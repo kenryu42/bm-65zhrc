@@ -21556,5 +21556,837 @@
       }
     ],
     "media": []
+  },
+  {
+    "id": "2132152867851051261",
+    "url": "https://x.com/thdxr/status/2132152867851051261",
+    "author": {
+      "name": "dax",
+      "handle": "thdxr"
+    },
+    "posted_at": "2026-12-13T16:37:11.000Z",
+    "saved_at": "2026-12-14T08:40:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "evergreen",
+    "tldr": "Great agent output can take hundreds of bad tries first",
+    "summary": "dax (OpenCode) says many people stop at one-shot prompts, while their best work took hundreds of attempts over days before the missing piece became clear.",
+    "text": "i’m realizing that a lot of people can’t do much more than one shotting \n\nsome of our best work took hundreds of tries over several days where it produced bad output that seemed to go nowhere\n\neventually you figure out what you’re missing and great output comes out",
+    "key_points": [
+      "One-shot results are a floor, not a ceiling.",
+      "Repeated failures are how you find what the prompt or context is missing."
+    ],
+    "action": "",
+    "links": [],
+    "media": []
+  },
+  {
+    "id": "2132202069406994826",
+    "url": "https://x.com/trq212/status/2132202069406994826",
+    "author": {
+      "name": "Thariq",
+      "handle": "trq212"
+    },
+    "posted_at": "2026-12-13T19:52:42.000Z",
+    "saved_at": "2026-12-14T08:40:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "evergreen",
+    "tldr": "Spec, interview, mockups, then build: a recipe for complex agent projects",
+    "summary": "Thariq of the Claude Code team lays out how he builds complex new projects with agents: a detailed spec the model interviews you on, interactive HTML mockups, piece-by-piece builds, and restarting when the work drifts. In a follow-up he says subagents help for separate threads of work, not for splitting one task.",
+    "text": "I think the best way to build complex new projects with agents is to:\n\n- write a detailed spec, ask the model to interview you\n- make interactive html mockups that cover the core flows, design, etc (iterate until it feels good)\n- give the agent that context and break down the work,  build it piece by piece\n- iterate as needed\n- if you end up diverging too much, throw it out and start again with the new information you've learned\n\none shotting from a spec (or even worse, a prompt) is still bad, and I usually regret it, even if the models can do it\n\nSome people asking about swarms and subagents.\n\nI think using subagents or swarms to breakdown a specific task is not super useful, a main thread can do it.\n\nBut it can be useful to split off separate threads of work, eg you might have one planning session and then ask it to “spin off two child sessions to implement each of these characters”",
+    "key_points": [
+      "Have the model interview you on a detailed spec before any code.",
+      "Iterate on interactive HTML mockups of the core flows until they feel right.",
+      "Throw the build away and restart with what you learned if it diverges.",
+      "Spin off child sessions for separate threads of work; one main thread can break down a single task."
+    ],
+    "action": "On your next new project, ask Claude Code to interview you on a written spec before it writes any code.",
+    "links": [],
+    "media": []
+  },
+  {
+    "id": "2132188811513770397",
+    "url": "https://x.com/adocomplete/status/2132188811513770397",
+    "author": {
+      "name": "Ado",
+      "handle": "adocomplete"
+    },
+    "posted_at": "2026-12-13T19:00:01.000Z",
+    "saved_at": "2026-12-14T08:40:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "evergreen",
+    "tldr": "Claude Code /btw answers side questions without touching the session",
+    "summary": "Advent of Claude day 13: typing /btw in Claude Code asks a side question while the agent keeps working; the answer shows in an overlay and leaves no trace in the history.",
+    "text": "Advent of Claude 2026 - Day 13 - Claude Code - /btw side questions\n\nCurious about something while Claude is busy? Type /btw and ask. It answers in a little overlay from what it already knows, does not interrupt the work, and leaves no trace in the conversation history. https://t.co/Cc9Myt6p6W",
+    "key_points": [
+      "/btw answers from what Claude already knows, without interrupting the task.",
+      "The side question does not enter the conversation history or context."
+    ],
+    "action": "While a long Claude Code task runs, type /btw and ask a quick question about the code.",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2131446162691674112/img/AnzL25SdE-9hImg6.jpg",
+        "link": "https://t.co/Cc9Myt6p6W"
+      }
+    ]
+  },
+  {
+    "id": "2132062103934804366",
+    "url": "https://x.com/simonklee/status/2132062103934804366",
+    "author": {
+      "name": "Simon Klee",
+      "handle": "simonklee"
+    },
+    "posted_at": "2026-12-13T10:36:32.000Z",
+    "saved_at": "2026-12-14T08:40:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "news",
+    "tldr": "OpenCode native terminal preview builds now self-update",
+    "summary": "Simon Klee is publishing preview builds of OpenCode's native (Rust) terminal client on GitHub; after one install, `opencode-native update` pulls each new build.",
+    "text": "Last week I started pushing preview builds of the OpenCode native Terminal here https://t.co/gKnrIuKAA4\n\nOnce installed, you can simply run `opencode-native update` to get the latest build going forward https://t.co/8KpWw37wxU",
+    "key_points": [
+      "Preview 6 of the Rust CLI is on the OpenCode releases page.",
+      "Run `opencode-native update` to stay on the latest preview."
+    ],
+    "action": "Install the OpenCode native preview and run `opencode-native update` to compare it with T3 Code.",
+    "links": [
+      {
+        "title": "OpenCode release: cli-rs v0.1.0 preview 6",
+        "url": "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.6",
+        "image": "https://pbs.twimg.com/news_img/2131504456982503424/qCmQcJRf?format=jpg&name=orig",
+        "short": "https://t.co/gKnrIuKAA4"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2132060985917632513/img/5D66BhfpxYpkdVOa.jpg",
+        "link": "https://t.co/8KpWw37wxU"
+      }
+    ],
+    "pick": true
+  },
+  {
+    "id": "2132155455061229836",
+    "url": "https://x.com/championswimmer/status/2132155455061229836",
+    "author": {
+      "name": "Arnav Gupta",
+      "handle": "championswimmer"
+    },
+    "posted_at": "2026-12-13T16:47:28.000Z",
+    "saved_at": "2026-12-14T08:40:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "news",
+    "tldr": "Clove promises fast, small git worktrees for parallel agents",
+    "summary": "Arnav Gupta recommends Clove for git worktrees, claiming it avoids the multi-second setup and gigabytes of disk that plain worktrees cost when running many agents.",
+    "text": "if you're still doing worktrees the caveman way (multi-second init, mult-GBs of disk space) you should stop that and move to https://t.co/jRkOaGG8mj https://t.co/Fk3h9gyFBa",
+    "key_points": [
+      "Plain worktrees copy dependencies and take seconds to set up.",
+      "Clove's speed and disk claims are the author's, not benchmarked here."
+    ],
+    "action": "Try clove.fast on one repo where you run parallel agents and compare setup time and disk use.",
+    "links": [
+      {
+        "title": "Clove: fast git worktrees",
+        "url": "https://clove.fast",
+        "image": "https://pbs.twimg.com/news_img/2130969654440984576/9jbStt9N?format=jpg&name=orig",
+        "short": "https://t.co/jRkOaGG8mj"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HZbwEdeW4AABzp8.jpg",
+        "link": "https://t.co/Fk3h9gyFBa"
+      }
+    ]
+  },
+  {
+    "id": "2132178701358129303",
+    "url": "https://x.com/GitHubNext/status/2132178701358129303",
+    "author": {
+      "name": "GitHub Next",
+      "handle": "GitHubNext"
+    },
+    "posted_at": "2026-12-13T18:19:51.000Z",
+    "saved_at": "2026-12-14T08:40:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "news",
+    "tldr": "GitHub Next turns package-lock diffs into a readable dependency view",
+    "summary": "GitHub Next's Projections gallery shows a package-dependencies view that summarizes lockfile changes instead of making reviewers read raw package-lock.json diffs.",
+    "text": "Woke up this morning thinking “sure hope we get to review a package-lock.json diff today!”\n\n…wait, no we didn’t\n\nhttps://t.co/MTGy3WzCQM\n\n#githubprojections https://t.co/dNevHyf5Hk",
+    "key_points": [
+      "Lockfile diffs are where supply-chain changes hide in review.",
+      "Projections is a GitHub Next research prototype, not a shipped feature."
+    ],
+    "action": "Open the Projections package-dependencies demo and compare it with your last npm lockfile review.",
+    "links": [
+      {
+        "title": "GitHub Next Projections: package dependencies",
+        "url": "https://projections.githubnext.com/gallery/package-dependencies",
+        "short": "https://t.co/MTGy3WzCQM"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HZcElhwbcAAR7oT.jpg",
+        "link": "https://t.co/dNevHyf5Hk"
+      }
+    ]
+  },
+  {
+    "id": "2132099291355254997",
+    "url": "https://x.com/nagasawatsubasa/status/2132099291355254997",
+    "author": {
+      "name": "長沢 翼@LIFULL CTO & CAIO",
+      "handle": "nagasawatsubasa"
+    },
+    "posted_at": "2026-12-13T13:04:18.000Z",
+    "saved_at": "2026-12-14T08:40:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "news",
+    "tldr": "Wiz Dev Companion scans agent-written code inside Claude Code and Codex",
+    "summary": "Wiz has a public preview that hooks into Claude Code, Cursor, Copilot and Codex, scans each file the agent writes, and returns findings to the agent to fix in the same session; only blocking-policy commits are stopped.",
+    "text": "Wizがコーディングエージェント内で動くセキュリティチェックを公開。\n\nClaude Code・Cursor・Copilot・Codex向けにパブリックプレビュー。エージェントが書いたファイルをフックで都度スキャンし、指摘をエージェントに返して同じセッション内で修正。止めるのはブロッキングポリシー違反時のコミットのみ。セッション開始時に担当コードの既存の重大課題も提示。スキャンはWizCLIでローカル実行、現状はmacOS。\n\nPRやCIより手前、エージェントが文脈を持っているうちに直させる発想は合理的です。確実に発火するフックを選んだ点も納得感があります。\n\nhttps://t.co/Q9ADV6L4C6\n\n#セキュリティ #開発ツール",
+    "key_points": [
+      "Scanning runs locally via WizCLI, macOS only for now.",
+      "At session start it lists existing critical issues in the code the agent touches.",
+      "Findings go back to the agent while it still has context, before PR or CI."
+    ],
+    "action": "Read Wiz's post and check whether its hook model fits your Claude Code hooks setup.",
+    "links": [
+      {
+        "title": "Wiz Blog: Meet Wiz Dev Companion",
+        "url": "https://www.wiz.io/blog/introducing-wiz-dev-companion",
+        "image": "https://pbs.twimg.com/card_img/2131145768874450944/criYzWsq?format=jpg&name=800x419",
+        "short": "https://t.co/Q9ADV6L4C6"
+      }
+    ],
+    "media": [],
+    "pick": true
+  },
+  {
+    "id": "2132186508119646444",
+    "url": "https://x.com/dgtl_chika/status/2132186508119646444",
+    "author": {
+      "name": "デジタル地下室",
+      "handle": "dgtl_chika"
+    },
+    "posted_at": "2026-12-13T18:50:52.000Z",
+    "saved_at": "2026-12-14T08:40:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "evergreen",
+    "tldr": "Deleted Codex CLI sessions may keep pasted API keys in plain text",
+    "summary": "A Japanese developer reports that deleting a Codex CLI session can leave pasted strings, including API keys, in plain text in its database, and released a read-only scanner, trace-leftover, that checks 350+ agent storage locations.",
+    "text": "「消したはずのセッション」に、APIキーが残ってました\n\nCodex CLI でセッションを削除しても、データベース側には貼った文字列が平文で残ることがあります。\n2026-11-29 に2台のマシン・2つのバージョンで実測して確認しました（削除したのに残っていた／削除せず残るものもあった）。\n\nそれを調べる道具を作って公開しています。\ntrace-leftover\n・読み取り専用（何も消さない・書き換えない）\n・値はマスク表示、ネット接続なしで動作\n・Codex / Claude Code / Gemini 等の記録など、350超の保存先が対象\n\nAIエージェントにキーを貼ったことがある人は、一度チェックを。\nhttps://t.co/MrXSzjGtiO",
+    "key_points": [
+      "The author says they reproduced it on two machines and two versions on 2026-11-29.",
+      "trace-leftover is read-only, masks values and runs offline.",
+      "It also covers Claude Code and Gemini records."
+    ],
+    "action": "Read the trace-leftover source, then run it to check whether keys you pasted into agents are still on disk.",
+    "links": [
+      {
+        "title": "GitHub repo: dgtlchika/trace-leftover",
+        "url": "https://github.com/dgtlchika/trace-leftover",
+        "image": "https://pbs.twimg.com/card_img/2132186461026041856/rclgakUr?format=jpg&name=800x419",
+        "short": "https://t.co/MrXSzjGtiO"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2132120796005044728",
+    "url": "https://x.com/siddharthmanjul/status/2132120796005044728",
+    "author": {
+      "name": "Siddharth Manjul",
+      "handle": "siddharthmanjul"
+    },
+    "posted_at": "2026-12-13T14:29:45.000Z",
+    "saved_at": "2026-12-14T08:40:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "evergreen",
+    "tldr": "Same model, nine harnesses, a 22-point Terminal-Bench spread",
+    "summary": "An X article argues that the harness moves Terminal-Bench scores almost as much as the model, mostly through configuration: the prompt, a verification step and a shorter tool list.",
+    "text": "Same model. Nine harnesses. A 22-point spread on Terminal-Bench.\nThe harness decides almost as much as the model. And most of what moves the score isn't the engine. It's configuration: a prompt, a verification step, a shorter tool list. https://t.co/qRYudheAW9",
+    "key_points": [
+      "Configuration choices, not the engine, drive most of the spread.",
+      "A verification step and fewer tools are cheap levers."
+    ],
+    "action": "",
+    "links": [
+      {
+        "title": "X article",
+        "url": "https://x.com/i/article/2132119631301345281",
+        "short": "https://t.co/qRYudheAW9"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2132190335648329828",
+    "url": "https://x.com/gregpr07/status/2132190335648329828",
+    "author": {
+      "name": "Gregor Zunic",
+      "handle": "gregpr07"
+    },
+    "posted_at": "2026-12-13T19:06:04.000Z",
+    "saved_at": "2026-12-14T08:40:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "evergreen",
+    "tldr": "Browser Use bets on a REPL and raw CDP over custom agent tools",
+    "summary": "Browser Use's cofounder calls the product an extreme case of the bitter lesson: give the agent a Python/JS REPL, a sandbox and a few tools, and let it write raw Chrome DevTools Protocol.",
+    "text": "Browser Use is an extreme example of the bitter lesson.\n\nDon't overcomplicate your agent with custom tools, frameworks or other \"smart\" stuff.\n\nGive it a Python/JS REPL, a sandbox and a few predefined tools. Let it write raw CDP.\n\nLet the model do the work. https://t.co/4lomRKu7is",
+    "key_points": [
+      "Custom tools and frameworks age badly as models improve.",
+      "A REPL plus sandbox lets the model write what it needs."
+    ],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HZcPzX-XgAAGUvS.png",
+        "link": "https://t.co/4lomRKu7is"
+      }
+    ]
+  },
+  {
+    "id": "2132158625691078896",
+    "url": "https://x.com/zachlloydtweets/status/2132158625691078896",
+    "author": {
+      "name": "Zach Lloyd",
+      "handle": "zachlloydtweets"
+    },
+    "posted_at": "2026-12-13T17:00:04.000Z",
+    "saved_at": "2026-12-14T08:40:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "evergreen",
+    "tldr": "Eight problems to solve before agents do more of the coding",
+    "summary": "Warp's CEO lists 2027's open problems for coding agents: review and verification, long tasks with sign-off checkpoints, value metrics, self-improvement, sandboxed security, team-shared setups, rules vs freedom, and product decisions.",
+    "text": "These are the big problems developers will need to solve in 2027 to let AI coding agents do more of the work without compromising on quality:\n\n1/ Code review and verification: Let agents merge low-risk changes on their own. Use videos and screenshots to show the work, and agent-generated harnesses with formal verification to prove robustness.\n\n2/ Long horizon tasks: Give agents whole projects, not small steps, with checkpoints where a human signs off.\n\n3/ \"Value\" metrics: Move beyond PRs shipped to measuring the business impact of shipped software, and tune your software factory to maximize it.\n\n4/ Self-improvement: Agent systems learn from their mistakes and get better on their own.\n\n5/ Security and safety: Run agents in locked-down cloud sandboxes, and use agents to continuously check and improve security.\n\n6/ Team-centric systems: Coding agents become shared team infrastructure instead of each developer's personal setup.\n\n7/ Determinism vs. orchestration: Set basic rules and checkpoints, then give agents room to figure out the rest.\n\n8/ Expanding into the product and business cycle: Agents start helping decide what to build, not just building it.",
+    "key_points": [
+      "Let agents merge low-risk changes, with video and screenshots as proof.",
+      "Run agents in locked-down cloud sandboxes.",
+      "Agents should become shared team infrastructure, not personal setups."
+    ],
+    "action": "",
+    "links": [],
+    "media": []
+  },
+  {
+    "id": "2132153883937968563",
+    "url": "https://x.com/mitsuhiko/status/2132153883937968563",
+    "author": {
+      "name": "Armin Ronacher ⇌",
+      "handle": "mitsuhiko"
+    },
+    "posted_at": "2026-12-13T16:41:14.000Z",
+    "saved_at": "2026-12-14T08:40:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "evergreen",
+    "tldr": "Armin Ronacher on Rust for agents and agent-only languages",
+    "summary": "Armin Ronacher's weekend essay, A language for nobody, weighs Rust as an agent target, agent-driven Rust forks, and new languages designed for agents rather than people.",
+    "text": "Some weekend thoughts on Rust for agents, agentic Rust forks and new agent specific languages. https://t.co/okSL4nH2a5",
+    "key_points": [
+      "New agent-specific languages are a live debate this week.",
+      "The essay is on his blog, lucumr.pocoo.org."
+    ],
+    "action": "Read Armin Ronacher's essay before deciding what language your next agent-built tool uses.",
+    "links": [
+      {
+        "title": "A language for nobody (Armin Ronacher)",
+        "url": "https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/",
+        "image": "https://pbs.twimg.com/news_img/2132153885879873536/9EAjMrlc?format=jpg&name=orig",
+        "short": "https://t.co/okSL4nH2a5"
+      }
+    ],
+    "media": [],
+    "pick": true
+  },
+  {
+    "id": "2132239697800048735",
+    "url": "https://x.com/poteto/status/2132239697800048735",
+    "author": {
+      "name": "lauren",
+      "handle": "poteto"
+    },
+    "posted_at": "2026-12-13T22:22:13.000Z",
+    "saved_at": "2026-12-14T08:40:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "evergreen",
+    "tldr": "Build things that only you can build",
+    "summary": "A one-line post from lauren (poteto) on where to aim when agents can build most generic software.",
+    "text": "build things that only you can build",
+    "key_points": [],
+    "action": "",
+    "links": [],
+    "media": []
+  },
+  {
+    "id": "2132107084930167078",
+    "url": "https://x.com/knshtyk/status/2132107084930167078",
+    "author": {
+      "name": "sabakichi",
+      "handle": "knshtyk"
+    },
+    "posted_at": "2026-12-13T13:35:16.000Z",
+    "saved_at": "2026-12-14T08:40:00+09:00",
+    "topic": "japan-tech",
+    "shelf_life": "news",
+    "tldr": "Astra 6.3 は実装後の修正で急に崩れる、という報告",
+    "summary": "GPT-6.3 Astra は計画と分析は優れているが、一度実装を終えた後に修正させるとサボったり間違えたりする、という個人の報告。同様の声が TL で増えているという。",
+    "text": "GPT-6.3 Astra、TLで報告が増えつつある「最初は最高だが急激にタスクが遂行できなくなる現象」が自分の開発環境でも起こった…計画は素晴らしく分析は冷静で専門的ながら近視眼的になりすぎず提案もできるが、一度実装を完了後に修正させようとすると猛烈にサボタージュしたり間違える…なんだこれは",
+    "key_points": [
+      "計画段階は高評価。",
+      "実装後の修正フェーズで品質が落ちるという体験談。"
+    ],
+    "action": "",
+    "links": [],
+    "media": []
+  },
+  {
+    "id": "2132225295143027048",
+    "url": "https://x.com/sho_fullhouse/status/2132225295143027048",
+    "author": {
+      "name": "松本 昇＠FULL HOUSE",
+      "handle": "sho_fullhouse"
+    },
+    "posted_at": "2026-12-13T21:24:59.000Z",
+    "saved_at": "2026-12-14T08:40:00+09:00",
+    "topic": "japan-tech",
+    "shelf_life": "evergreen",
+    "tldr": "AI で「未経験者歓迎」の求人が減っている、という現場の声",
+    "summary": "新卒就活支援会社の社長が、スタンフォードの研究（AI の影響を受けやすい職種で 22〜25 歳の雇用が約 11% 減）を引きつつ、日本でも未経験エンジニアの求人が 2026 年に急にしぼんだと書く。",
+    "text": "AIのおかげで「未経験でもできる仕事」はめちゃくちゃ増えたのに、「未経験者歓迎」の求人はむしろ減っていくかもしれない。\n\n新卒向けの就活支援を行う人材会社の社長をやっているのだが、最近これをものすごく実感している。\n\nそんな中、スタンフォード大学の面白い研究を見つけた（添付グラフ）。\n\n米国の給与データを見ると、2022年11月（縦線）から2026年6月にかけて、AIの影響を受けやすい職種の雇用者数は、\n\n・22〜25歳：約11％減\n・35〜49歳：約10％増\n\n一方、AIの影響を受けにくい職種では、逆に22〜25歳も約10％増えている。\n\n※添付画像左上の22〜25歳のグラフを見ると、AIの影響を受けやすい「黒線」だけがガクッと落ち、受けにくい「グレー線」と綺麗に二極化している。\n\n同じ22〜25歳でこれだけ差がついたのは、主にAIの影響を受けやすい職種で採用率がより大きく下がったからだそう。\n\n▼AIの影響を受けやすい職種（More exposed）：ソフトウェア開発者（エンジニア）、カスタマーサポート、事務・データ入力、会計・監査など\n\n▼AIの影響を受けにくい職種（Less exposed）：看護助手・医療介護スタッフ、接客・飲食サービス、現場作業・メンテナンス、対面営業など\n\nもちろん、どこまでがAIの影響かは分からないけど、日本の新卒採用市場でも似たようなことが起きているので、少し業界の裏話をしてみる。\n\n一番変化を感じるのは「全くの未経験や、実装経験の薄いエンジニア」の需要が極端に減ってきたこと。\n\n「全くの未経験って…それはエンジニアなのか？」と感じる人も多いかとは思うが、新卒採用エージェント市場では定番の紹介先として「文系エンジニア」というものがある。\n\nこれは、\n\n・全くプログラミングの経験がなくてもOKです\n・文系学部でもOKです\n・四大卒であれば学歴も高くなくてOKです\n・真面目にコツコツ勉強してくれるのであれば誰でも大丈夫です\n\nみたいな求人。\n\n要は「エンジニアが不足しすぎているので、未経験でもなんでもいいから、とりあえず飛ばなくて真面目な人を採って育てよう」ということ。\n\nこれが「文系だけど営業も接客もやりたくないです！」という層の大きな受け皿になっていたのだが、2026年に入って急激にしぼんできたと感じる。\n\nそういった「文系エンジニア」を大量に採用していたのが、いわゆるSIerやSES事業を営む企業（〇〇データとか〇〇システムとかそういう会社です）。\n\nところが最近は、クライアント側も「簡単な開発ならAIを活用してもっと安くできるのでは？」と考え始めていて、新卒〜数年目の若手に任せられる案件が急激に減っている。\n\n以前は若手でも多少開発経験があれば引く手あまただったのに、今は「リーダー経験はありますか？」「AIを活用した開発経験はありますか？」と厳しく問われ、エンジニアを多く抱える企業としてはなかなか次の案件が決まらない。\n\n逆に、接客や営業の需要が減った感じは全然しない。\n\nただし、同じ営業部門でも、営業アシスタントをもう1人採用するかとなると、経営者としてはかなり悩む。\n\nちょっとしたデータ集計や資料作成なら、今はChatGPTに頼めば済んでしまう。\n\n以前なら「まずはデータ整理から！それを見ながら徐々に勉強して慣れていこう」となっていた大半の仕事が、「教えながらやってもらうくらいなら、自分で（AIを使って）やった方がはるかに早い」となってしまう。\n\nそうすると、「経験者しかいらない」となる。\n\n「営業や接客など、現状は人にしか務まらない仕事」\nと\n「ある程度その業界に慣れている経験者」\n\n以外の需要が急速にしぼんでいる（要は若手や新卒が割を食っている）のは、肌感としては間違いないと思う。\n\nなので、急激に雇用が落ち込むところまでは現状いっていないし、人手不足が顕著だった飲食業界などがある程度吸収することで当面は成り立つだろうけど、やはり「AIのせいで仕事がない」という世界には片足を突っ込み始めている段階だと思っている。\n\nみんなが「経験者しかいらない」と言い出したら、一体どこで未経験者は経験を積めばいいのか。\n\n新卒の就活支援を生業にしている身としては非常に頭の痛い問題だけど、いざ自分の会社で未経験者をもう1人採用するかと聞かれると、以前より躊躇してしまう自分がいる。\n\n※グラフ出典：Stanford Digital Economy Lab \"Canaries in the Coal Mine? Six Facts about the Recent Employment Effects of Artificial Intelligence\"",
+    "key_points": [
+      "AI の影響を受けやすい職種で若手の雇用が減り、35〜49 歳は増えた。",
+      "「リーダー経験」「AI を使った開発経験」が問われるようになった。",
+      "経験者しかいらない市場で、未経験者がどこで経験を積むかが課題。"
+    ],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HZcue0PbkAAz1Gp.png"
+      }
+    ]
+  },
+  {
+    "id": "2132135740758970744",
+    "url": "https://x.com/mizchi/status/2132135740758970744",
+    "author": {
+      "name": "mizchi",
+      "handle": "mizchi"
+    },
+    "posted_at": "2026-12-13T15:29:08.000Z",
+    "saved_at": "2026-12-14T08:40:00+09:00",
+    "topic": "japan-tech",
+    "shelf_life": "news",
+    "tldr": "自作 rustc が上位 crate 266/273 をサポート",
+    "summary": "mizchi さんの自作 Rust コンパイラ zust が、人気上位 273 crate のうち 266 に対応。残りは axum ぐらいとのこと。",
+    "text": "自作 rustc, 上位 crate 266/273サポートした。あと axum ぐらい\nhttps://t.co/JlWJuH6qBA https://t.co/Mj2rP3258u",
+    "key_points": [
+      "対応状況は公開ページで一覧できる。"
+    ],
+    "action": "zust の crate 対応一覧ページを開いて、残りの未対応 crate を確認する。",
+    "links": [
+      {
+        "title": "zust: crate support list",
+        "url": "https://mizchi.github.io/zust/crates/",
+        "short": "https://t.co/JlWJuH6qBA"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HZbdv4AbkAAeaAq.jpg",
+        "link": "https://t.co/Mj2rP3258u"
+      }
+    ]
+  },
+  {
+    "id": "2132234486322786589",
+    "url": "https://x.com/MacFan/status/2132234486322786589",
+    "author": {
+      "name": "Mac Fan編集部｜マイナビ出版",
+      "handle": "MacFan"
+    },
+    "posted_at": "2026-12-13T22:01:31.000Z",
+    "saved_at": "2026-12-14T08:40:00+09:00",
+    "topic": "japan-tech",
+    "shelf_life": "news",
+    "tldr": "Mac 版 FileMaker で Claude Code や Codex による開発が可能に",
+    "summary": "Claris が AI エージェント向け開発キットを提供し、Mac 版 FileMaker の業務アプリを Claude Code や Codex で開発・改修できるようになった、と Mac Fan が報じた。",
+    "text": "Mac版FileMakerで、Claude CodeやCodexを使った業務アプリ開発・改修が可能に。ClarisがAIエージェント向け開発キットを提供\nhttps://t.co/8UtDpWNSlx",
+    "key_points": [
+      "社内の業務アプリにもコーディングエージェントが入ってくる。"
+    ],
+    "action": "",
+    "links": [
+      {
+        "title": "Mac Fan: FileMaker と AI エージェント開発キット",
+        "url": "https://macfan.book.mynavi.jp/business/article/119052/",
+        "image": "https://pbs.twimg.com/card_img/2132234491402010624/XLlqQ05k?format=jpg&name=800x419",
+        "short": "https://t.co/8UtDpWNSlx"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2132158212090757612",
+    "url": "https://x.com/fchollet/status/2132158212090757612",
+    "author": {
+      "name": "François Chollet",
+      "handle": "fchollet"
+    },
+    "posted_at": "2026-12-13T16:58:26.000Z",
+    "saved_at": "2026-12-14T08:40:00+09:00",
+    "topic": "models-releases",
+    "shelf_life": "news",
+    "tldr": "Keras adds ternary, 2-bit and GPTQ/AWQ quantization",
+    "summary": "François Chollet says Keras now supports ultra-low-bit quantization, including TernaryDense layers, 2-bit packing and GPTQ/AWQ, for any KerasHub model.",
+    "text": "Keras now supports ultra-low-bit quantization. You can use TernaryDense, 2-bit packing, and GPTQ/AWQ quantization to reduce memory overhead and accelerate inference for any KerasHub model.",
+    "key_points": [
+      "Cuts memory and speeds inference for KerasHub models."
+    ],
+    "action": "",
+    "links": [],
+    "media": []
+  },
+  {
+    "id": "2132133060837769481",
+    "url": "https://x.com/rasbt/status/2132133060837769481",
+    "author": {
+      "name": "Sebastian Raschka",
+      "handle": "rasbt"
+    },
+    "posted_at": "2026-12-13T15:18:29.000Z",
+    "saved_at": "2026-12-14T08:40:00+09:00",
+    "topic": "models-releases",
+    "shelf_life": "evergreen",
+    "tldr": "A family tree of open-weight LLMs across US, China and Europe",
+    "summary": "Sebastian Raschka posts a new version of his chart showing how open-weight LLMs build on each other, now split by US/China and Europe.",
+    "text": "By popular request, here’s the US/China &lt;-&gt; Europe version of my chart showing how open-weight LLMs build on each other. https://t.co/s6LzmPxBro",
+    "key_points": [
+      "Shows which open models are built on which."
+    ],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HZbbpyAWUAAFm9X.jpg",
+        "link": "https://t.co/s6LzmPxBro"
+      }
+    ]
+  },
+  {
+    "id": "2132068267481075890",
+    "url": "https://x.com/dummerspast39/status/2132068267481075890",
+    "author": {
+      "name": "Binkg",
+      "handle": "dummerspast39"
+    },
+    "posted_at": "2026-12-13T11:01:01.000Z",
+    "saved_at": "2026-12-14T08:40:00+09:00",
+    "topic": "science",
+    "shelf_life": "news",
+    "tldr": "Cheap AI image checks reportedly flag recycled Alzheimer's figures",
+    "summary": "A viral recap says physicist Casey Handmer spent under $100 on AI to find reused and altered images across Alzheimer's papers. The post links no study or data.",
+    "text": "🚨BREAKING: A physicist spent under $100 on AI and caught top Alzheimer's research labs recycling images across published papers.\n\nOne lab published a grey image of an untreated brain. Years later they rotated it and turned it green. It was now a treated brain, and the paper's main evidence. In another lab, the exact same sample came from an elderly woman in one paper and a man in another. A third lab copy-pasted the exact same graph from a mouse experiment for two completely different drugs.\n\nPeer review caught none of it. Even the guy who ran US government Alzheimer's research was caught with dozens of retracted papers. More than half of the core research drug trials are built on sits within two citations of retracted or flagged work.\n\nCasey Handmer ran this on his own computer and could only check the half of papers with public image files. The NIH spends $124 every second on Alzheimer's research. AI is about to audit all of science.",
+    "key_points": [
+      "Claims include a rotated, recolored brain image reused as a treated sample.",
+      "Only papers with public image files could be checked."
+    ],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HZaguOsWcAAMv34.jpg"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HZagwdSWYAAsJP0.jpg"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HZagxlIWAAAo1jo.jpg"
+      }
+    ]
+  },
+  {
+    "id": "2132222788840944123",
+    "url": "https://x.com/varun_mathur/status/2132222788840944123",
+    "author": {
+      "name": "Varun",
+      "handle": "varun_mathur"
+    },
+    "posted_at": "2026-12-13T21:15:02.000Z",
+    "saved_at": "2026-12-14T08:40:00+09:00",
+    "topic": "science",
+    "shelf_life": "news",
+    "tldr": "A quiet object in the gap between neutron stars and black holes",
+    "summary": "An independent researcher reports an object with a 34-year orbit found in Gaia data that may be the heaviest neutron star or lightest black hole known; the paper is submitted, not reviewed.",
+    "text": "Found a needle in a haystack nobody was looking at\n\ntl;dr: I found an object that is an extreme outlier on a plot of every black hole and neutron star with a measured mass. \n\n- possibly the heaviest neutron star, or one of the lightest black holes, ever found!\n- one lap of its orbit takes ~34 years, the longest of any neutron star or black hole whose mass has been measured!\n- hiding in plain sight as ESA's Gaia has only watched it for 5 years, too short for its catalogue to solve a 34 year orbit.. that's the puzzle we had to solve, but first we had to figure out what puzzle to even solve for!\n- it's quiet: the other objects this heavy were mostly caught in collisions or found as pulsars; this one gives off nothing and just orbits 🤷‍♂️\n\nnobody can yet explain how something like this forms and survives on such a wide orbit: the explosion that made it should have flung its partner away. yet here it is… \n\n📄 Paper: https://t.co/ynQEt5eFmZ (submitted to arXiv)\n🗂 https://t.co/SOwZNofch4",
+    "key_points": [
+      "Gaia's five years of data are too short to solve a 34-year orbit directly.",
+      "It emits nothing; similar objects were found in collisions or as pulsars."
+    ],
+    "action": "",
+    "links": [
+      {
+        "title": "Zenodo: paper on the outlier object",
+        "url": "https://doi.org/10.5281/zenodo.25165249",
+        "short": "https://t.co/ynQEt5eFmZ"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HZcl2ifWAAAa7Z1.jpg"
+      }
+    ]
+  },
+  {
+    "id": "2132140708114964487",
+    "url": "https://x.com/Joshua_WD/status/2132140708114964487",
+    "author": {
+      "name": "Josh Builds",
+      "handle": "Joshua_WD"
+    },
+    "posted_at": "2026-12-13T15:48:52.000Z",
+    "saved_at": "2026-12-14T08:40:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "evergreen",
+    "tldr": "Agents rebuilt VS Code in Rust over 1,997 sessions",
+    "summary": "An X article recounts someone using agents to rebuild VS Code in Rust in 19 days and 1,997 sessions for $10,434 at API prices, and argues the ledger, lints and checks that kept sessions on track are the lesson.",
+    "text": "Someone had AI agents rebuild VS Code in Rust: 19 days, 1,997 sessions, $10,434 at API prices. The price isn't the interesting part. The ledger, lints and checks that kept 2,000 sessions on track are. Here's what I'd copy. https://t.co/YwjTSR8Tff",
+    "key_points": [
+      "The cost is less interesting than the process that kept 2,000 sessions coherent."
+    ],
+    "action": "",
+    "links": [
+      {
+        "title": "X article",
+        "url": "https://x.com/i/article/2132127600302571520",
+        "short": "https://t.co/YwjTSR8Tff"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2132187561506292003",
+    "url": "https://x.com/amazing_physics/status/2132187561506292003",
+    "author": {
+      "name": "Amazing Physics",
+      "handle": "amazing_physics"
+    },
+    "posted_at": "2026-12-13T18:55:03.000Z",
+    "saved_at": "2026-12-14T08:40:00+09:00",
+    "topic": "science",
+    "shelf_life": "news",
+    "tldr": "Geminid meteor shower peaks before dawn on December 14",
+    "summary": "The Geminids, from debris of asteroid 3200 Phaethon, peak overnight with up to about 50 meteors an hour under dark skies and an early-setting Moon; best around 3 a.m. local time.",
+    "text": "Tomorrow Night, the Year's Strongest Meteor Shower Will Reach Its Peak.\n\nBefore you set your alarm for Monday morning, consider setting one for the stars.\n\nOn Sunday night, December 13, Earth will travel through a stream of debris left by the mysterious asteroid 3200 Phaethon, bringing the Geminid meteor shower to its spectacular annual peak.\n\nWith the crescent Moon setting early, NASA expects around 50 meteors per hour under clear, dark skies.\n\nThe best viewing is expected around 3 a.m. local time on Monday, December 14.\n\nYou won't need a telescope or binoculars. Just find a dark place, wrap up warmly and give your eyes time to adjust.\n\nSome nights are worth losing a little sleep for.\n\nThis could be one of them.\n\nVisual: Artistic illustration.\nSource: NASA | American Meteor Society\n\n#Geminids #MeteorShower #LookUp #Astronomy",
+    "key_points": [
+      "No telescope needed; let your eyes adapt in the dark."
+    ],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HZcNScAXIAA1b42.jpg"
+      }
+    ]
+  },
+  {
+    "id": "2132164185261736058",
+    "url": "https://x.com/RelicRocket/status/2132164185261736058",
+    "author": {
+      "name": "RelicRocket",
+      "handle": "RelicRocket"
+    },
+    "posted_at": "2026-12-13T17:22:10.000Z",
+    "saved_at": "2026-12-14T08:40:00+09:00",
+    "topic": "history",
+    "shelf_life": "evergreen",
+    "tldr": "What the ancient Egyptian wooden bird really was",
+    "summary": "An X article looks at the Saqqara bird, a small wooden carving sometimes called an ancient model airplane, and what flight science says it most likely was.",
+    "text": "A tiny wooden bird from ancient Egypt is called a model airplane. Engineers tested its shape. Here is what it most likely was, and what the science of flight says about it. https://t.co/UXOWHn9sY4",
+    "key_points": [],
+    "action": "",
+    "links": [
+      {
+        "title": "X article",
+        "url": "https://x.com/i/article/2132150895164940289",
+        "short": "https://t.co/UXOWHn9sY4"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2132139734092980323",
+    "url": "https://x.com/PhysInHistory/status/2132139734092980323",
+    "author": {
+      "name": "Physics In History",
+      "handle": "PhysInHistory"
+    },
+    "posted_at": "2026-12-13T15:45:00.000Z",
+    "saved_at": "2026-12-14T08:40:00+09:00",
+    "topic": "history",
+    "shelf_life": "evergreen",
+    "tldr": "At 23, Aryabhata wrote that the Earth spins and pi is 3.1416",
+    "summary": "In 499 CE Aryabhata's Aryabhatiya said the stars' daily motion comes from Earth's rotation, that eclipses are shadows, and that pi is 62832/20000.",
+    "text": "What Aryabhata wrote at 23\n\nIn 499 CE a 23-year-old astronomer from Kusumapura, near today's Patna, finished a short book of verses: the Aryabhatiya. We know his age only because he tells us in it.\n\nA few of the things in those verses:\n\n• The stars do not wheel around us. Their daily motion is only apparent: the Earth is rotating on its axis.\n• The Moon and the planets have no light of their own. They shine by reflected sunlight.\n• Eclipses are not caused by the demon Rahu swallowing the Sun or Moon, as was then believed. They are shadows: of the Earth on the Moon, and of the Moon on the Earth.\n• The ratio of a circle's circumference to its diameter is 62832/20000. That is π = 3.1416.\n\nMany later Indian astronomers could not accept a spinning Earth and changed or reinterpreted his words. He was right. India named its first satellite after him in 1975.",
+    "key_points": [
+      "Later astronomers rewrote his spinning-Earth idea; he was right."
+    ],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HZbJC0QWcAAIo_X.jpg"
+      }
+    ]
+  },
+  {
+    "id": "2132181256368771482",
+    "url": "https://x.com/4ki4/status/2132181256368771482",
+    "author": {
+      "name": "世界四季報",
+      "handle": "4ki4"
+    },
+    "posted_at": "2026-12-13T18:30:00.000Z",
+    "saved_at": "2026-12-14T08:40:00+09:00",
+    "topic": "economics",
+    "shelf_life": "news",
+    "tldr": "相続人のいない遺産 1285 億円が国庫へ",
+    "summary": "NHK によると、相続人がいないため国庫に入った財産は 1285 億円で、2 年連続で 1200 億円を超えた。",
+    "text": "相続人なき国庫帰属の財産1285億円、 2年連続で1200億円超に | NHKニュース\nhttps://t.co/XaSua5TuLI",
+    "key_points": [
+      "高齢化と単身世帯の増加が背景にある。"
+    ],
+    "action": "",
+    "links": [
+      {
+        "title": "NHK: 相続人なき国庫帰属の財産1285億円",
+        "url": "https://news.web.nhk/newsweb/na/nd-20261213de90787",
+        "image": "https://pbs.twimg.com/news_img/2132035568909574144/bTSqEizx?format=jpg&name=orig",
+        "short": "https://t.co/XaSua5TuLI"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2131883946606821848",
+    "url": "https://x.com/M_religiosa/status/2131883946606821848",
+    "author": {
+      "name": "CIDER",
+      "handle": "M_religiosa"
+    },
+    "posted_at": "2026-12-12T22:48:36.000Z",
+    "saved_at": "2026-12-14T08:40:00+09:00",
+    "topic": "science",
+    "shelf_life": "evergreen",
+    "tldr": "世界のカマキリの威嚇ポーズ写真集",
+    "summary": "カマキリ写真家が、これまで撮影した世界各地のカマキリの威嚇ポーズを 17 枚にまとめて投稿した。",
+    "text": "\"Threat Displays of the World's Mantises\"\nInstagramの投稿が好評なので、こちらにも投稿しておきます。\n私がこれまで撮影した威嚇写真の集大成みたいな感じ。\n文字数制限でこちらには書けませんが、インスタの方では種名と原産国も併記してます。 https://t.co/GBbC0Hrst4",
+    "key_points": [],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HZX5JGybwAAdHVB.jpg",
+        "link": "https://t.co/GBbC0Hrst4"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HZX5JG3bgAAc_7K.jpg",
+        "link": "https://t.co/GBbC0Hrst4"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HZX5JHjaUAAcw0D.jpg",
+        "link": "https://t.co/GBbC0Hrst4"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HZX5JGya8AAOVlM.jpg",
+        "link": "https://t.co/GBbC0Hrst4"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HZX5JG2aAAAX2wm.jpg",
+        "link": "https://t.co/GBbC0Hrst4"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HZX5JHBaIAAKbfy.jpg",
+        "link": "https://t.co/GBbC0Hrst4"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HZX5JG2aoAA5xWg.jpg",
+        "link": "https://t.co/GBbC0Hrst4"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HZX5JG4awAARMMj.jpg",
+        "link": "https://t.co/GBbC0Hrst4"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HZX5JGyaMAAeUAB.jpg",
+        "link": "https://t.co/GBbC0Hrst4"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HZX5JGzakAAMY4U.jpg",
+        "link": "https://t.co/GBbC0Hrst4"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HZX5JG2bcAExNLj.jpg",
+        "link": "https://t.co/GBbC0Hrst4"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HZX5JGzaAAEcTeA.jpg",
+        "link": "https://t.co/GBbC0Hrst4"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HZX5JG0bQAA1zbO.jpg",
+        "link": "https://t.co/GBbC0Hrst4"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HZX5JG1bQAAyzoc.jpg",
+        "link": "https://t.co/GBbC0Hrst4"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HZX5JGyaEAAjLUt.jpg",
+        "link": "https://t.co/GBbC0Hrst4"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HZX5JG9bMAANgws.jpg",
+        "link": "https://t.co/GBbC0Hrst4"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HZX5JGzaEAA1oCZ.jpg",
+        "link": "https://t.co/GBbC0Hrst4"
+      }
+    ]
+  },
+  {
+    "id": "2132227522586976376",
+    "url": "https://x.com/davepl1968/status/2132227522586976376",
+    "author": {
+      "name": "Dave W Plummer",
+      "handle": "davepl1968"
+    },
+    "posted_at": "2026-12-13T21:33:50.000Z",
+    "saved_at": "2026-12-14T08:40:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "evergreen",
+    "tldr": "Writing a NetBSD SCSI driver for a 1992 IBM 486 with AI",
+    "summary": "Retired Microsoft engineer Dave Plummer is writing a NetBSD driver for the IBM Corvette SCSI card in his PS/2 Model 95 with AI help: it loads in QEMU but the real machine still resets before boot.",
+    "text": "I needed a driver for my 1992 IBM 486.  There's no NetBSD driver for the \"Corvette\" fast/wide SCSI controller in the machine.\n\nHow hard can it be to crank out a UNIX SCSI driver for a card that I've never heard of before?  And one that's MicroChannel... not PCIe.  We'll find out!  \n\nThanks to Franz for the idea!  It honestly didn't occur to me until he mentioned it in a reply.\n\nThe machine in question is my IBM PS/2 Model 95, a 486DX-50 with 64MB of RAM, Micro Channel Architecture, and an IBM Corvette Fast/Wide SCSI-2 controller.  \n\nI've implemented a native NetBSD SCSI HBA driver called ibmsc, using the existing MCA, bus_space, bus_dma and SCSIPI frameworks, with the Linux driver and IBM documentation as references.\n\nHere's where I'm at:\n\n• Decode the POS registers to determine the adapter's I/O base and SCSI ID.\n\n• Map the eight-byte register window containing the Command Interface Register, Attention Register, Basic Control Register, Interrupt Status Register and Basic Status Register.\n\n• Allocate a contiguous, coherent DMA region below 16MB that doesn't cross a 64K boundary.\n\n• Construct 36-byte Subsystem Control Blocks and 32-byte Termination Status Blocks, explicitly encoding the little-endian hardware structures.\n\n• Issue immediate commands to manage logical device assignments, then translate incoming SCSI CDBs into native Corvette commands.\n\n• Support READ(6), READ(10), READ(12), READ(16), INQUIRY, REQUEST SENSE, READ CAPACITY, TEST UNIT READY and MODE SENSE.\n\nFor initial bring-up, I'm running the adapter in Locate Mode, polling for completion with interrupts masked, allowing one outstanding command and using a 16K DMA bounce buffer.\n\nI've deliberately left out writes. I'm quite capable of destroying a filesystem without having to write a device driver to do it.\n\nThe driver builds as a dynamically loadable kernel module, preloaded by the NetBSD bootloader so it can register before autoconfiguration and, hopefully, discover the very disk containing the root filesystem.\n\nI've also built a synthetic register and DMA test harness that exercises the actual driver transfer routines outside the kernel. It's passing tests for command encoding, byte ordering, transfer splitting, residual counts, timeouts, error handling and write rejection under ASan and UBSan.\n\nThe module successfully loads and registers under NetBSD in QEMU. Of course, QEMU doesn't emulate a Corvette, so that's where the easy part ends.\n\nOn the actual PS/2, the BIOS successfully loads the kernel from a 4GB ZuluSCSI disk. The machine then resets almost immediately, before I see the kernel banner. I'm currently isolating that problem.\n\nThe first milestone is getting a successful GET POS response from the physical adapter. The second is reading a sector. The third is mounting root.\n\nThirty-five years ago, I was writing software for machines like this for a living... and it would have taken months.  Not hours.\n\nApparently, retirement means I get to do it for free though!  Good thing AI carries the heavy stuff for me :-)",
+    "key_points": [
+      "Writes are left out on purpose to protect the filesystem.",
+      "A synthetic register and DMA harness tests the driver outside the kernel."
+    ],
+    "action": "",
+    "links": [
+      {
+        "title": "Quoted post by @fransvanberckel",
+        "url": "https://twitter.com/fransvanberckel/status/2132203223079616958"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HZcsKyMaYAAcdT2.jpg"
+      }
+    ]
   }
 ]

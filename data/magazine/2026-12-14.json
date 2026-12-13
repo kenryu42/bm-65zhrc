@@ -1,0 +1,387 @@
+{
+  "date": "2026-12-14",
+  "title": "Hundreds of tries",
+  "subtitle": "One-shot prompts are a floor; the builders you follow describe the climb",
+  "editor_note": "Your timeline spent the weekend one-shotting demos with Astra 6.3, while the people who ship said the good work comes from specs, mockups and many bad drafts. Today is about the climb.",
+  "theme": {
+    "palette": "ocean",
+    "fonts": "sans-serif",
+    "accent": "#1f7a8c"
+  },
+  "sections": [
+    {
+      "type": "cover-story",
+      "scan": "2132152867851051261",
+      "kicker": "Cover story",
+      "headline": "Hundreds of tries, then the good one",
+      "deck": "The best agent work took days of bad output first.",
+      "variant": "stacked",
+      "art": "cover-story.jpg",
+      "art_alt": "Many faint teal arcs rising toward one bright amber arc",
+      "why": "OpenCode's builder says most people stop at the first draft.",
+      "source_label": "dax, OpenCode",
+      "tags": [
+        "unverified"
+      ]
+    },
+    {
+      "type": "corner",
+      "corner": "brief",
+      "deck": "Tools you run, and two security checks."
+    },
+    {
+      "type": "brief-grid",
+      "headline": "Tools and checks",
+      "columns": 2,
+      "variant": "cards",
+      "items": [
+        {
+          "scan": "2132188811513770397",
+          "headline": "Claude Code /btw: ask without interrupting",
+          "why": "Side questions no longer cost context on long runs.",
+          "source_label": "Advent of Claude",
+          "tags": [
+            "unverified"
+          ]
+        },
+        {
+          "scan": "2132186508119646444",
+          "headline": "Deleted Codex sessions may keep your keys",
+          "why": "If you pasted keys into an agent, check the disk; read-only scanner included.",
+          "tags": [
+            "unverified",
+            "new-voice"
+          ],
+          "source_label": "trace-leftover"
+        },
+        {
+          "scan": "2132099291355254997",
+          "headline": "Wiz scans agent code inside Claude Code",
+          "why": "Security findings return to the agent while it still has context.",
+          "tags": [
+            "new-voice"
+          ],
+          "source_label": "Wiz Blog"
+        },
+        {
+          "scan": "2132178701358129303",
+          "headline": "Readable package-lock diffs",
+          "why": "Lockfile changes are where npm supply-chain risk slips through review.",
+          "source_label": "GitHub Next"
+        },
+        {
+          "scan": "2132062103934804366",
+          "headline": "OpenCode native terminal previews",
+          "why": "A Rust client from the OpenCode team, one command to update.",
+          "source_label": "GitHub release"
+        },
+        {
+          "scan": "2132155455061229836",
+          "headline": "Clove: lighter worktrees for parallel agents",
+          "why": "Worktree setup is the tax on every parallel agent run.",
+          "source_label": "clove.fast"
+        }
+      ]
+    },
+    {
+      "type": "interlude",
+      "variant": "wide",
+      "art": "interlude-wide.jpg",
+      "art_alt": "Layered teal waves with one amber line"
+    },
+    {
+      "type": "corner",
+      "corner": "lead"
+    },
+    {
+      "type": "feature",
+      "scan": "2132202069406994826",
+      "headline": "Spec, interview, mockup, then build",
+      "deck": "How a Claude Code team member starts complex projects.",
+      "variant": "drop-cap",
+      "art": "lead-draft.jpg",
+      "art_alt": "Stacked translucent panels, the top one sharp",
+      "why": "A concrete method from the team behind your main agent.",
+      "source_label": "Thariq, Anthropic",
+      "tags": [
+        "unverified"
+      ]
+    },
+    {
+      "type": "pull-quote",
+      "scan": "2132202069406994826",
+      "quote": "one shotting from a spec (or even worse, a prompt) is still bad, and I usually regret it, even if the models can do it",
+      "variant": "bar",
+      "span": "half"
+    },
+    {
+      "type": "sidebar-box",
+      "scan": "2132188811513770397",
+      "headline": "Try tonight",
+      "variant": "callout",
+      "span": "half"
+    },
+    {
+      "type": "corner",
+      "corner": "field-notes",
+      "deck": "How much should the harness do?"
+    },
+    {
+      "type": "compare",
+      "headline": "Harness: lever or clutter?",
+      "variant": "versus",
+      "verdict": "Both cut tools and add checks; the gains come from the setup, not the model.",
+      "items": [
+        {
+          "scan": "2132120796005044728",
+          "label": "Tune the harness",
+          "note": "Config moved Terminal-Bench by 22 points.",
+          "tags": [
+            "unverified"
+          ]
+        },
+        {
+          "scan": "2132190335648329828",
+          "label": "Get out of the way",
+          "note": "A REPL and a sandbox beat custom tools.",
+          "tags": [
+            "unverified"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "brief-grid",
+      "headline": "From builders you follow",
+      "columns": 3,
+      "variant": "plain",
+      "items": [
+        {
+          "scan": "2132158625691078896",
+          "headline": "Eight agent problems for 2027",
+          "why": "A checklist for where your own agent setup is thin.",
+          "source_label": "Warp",
+          "tags": [
+            "unverified"
+          ]
+        },
+        {
+          "scan": "2132153883937968563",
+          "headline": "A language for nobody",
+          "why": "Rust, agent forks and agent-only languages, from Flask's author.",
+          "source_label": "lucumr.pocoo.org"
+        },
+        {
+          "scan": "2132239697800048735",
+          "headline": "Build what only you can build",
+          "why": "One line worth keeping for the job hunt portfolio.",
+          "source_label": "poteto",
+          "tags": [
+            "unverified"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "interlude",
+      "variant": "square",
+      "art": "interlude-square.jpg",
+      "art_alt": "Concentric rings on deep teal"
+    },
+    {
+      "type": "corner",
+      "corner": "japan-desk",
+      "label": "日本から"
+    },
+    {
+      "type": "numbered-list",
+      "headline": "今日の日本語タイムライン",
+      "variant": "compact",
+      "items": [
+        {
+          "scan": "2132225295143027048",
+          "headline": "「未経験者歓迎」の求人が減っている",
+          "why": "就活中なら、AI を使った開発経験を前に出す理由になる。",
+          "source_label": "スタンフォード研究を引用",
+          "tags": [
+            "unverified"
+          ]
+        },
+        {
+          "scan": "2132107084930167078",
+          "headline": "Astra 6.3、実装後の修正で崩れる？",
+          "why": "計画は強いが手直しで崩れるなら、作り直す前提で使う。",
+          "tags": [
+            "unverified",
+            "new-voice"
+          ]
+        },
+        {
+          "scan": "2132135740758970744",
+          "headline": "自作 rustc が上位 crate の 97% に対応",
+          "why": "一人でコンパイラを育てる、何百回もの試行の見本。",
+          "source_label": "mizchi"
+        },
+        {
+          "scan": "2132234486322786589",
+          "headline": "FileMaker も Claude Code で開発可能に",
+          "why": "業務アプリの現場にもエージェントが入ってくる。",
+          "source_label": "Mac Fan"
+        }
+      ]
+    },
+    {
+      "type": "corner",
+      "corner": "adjacent"
+    },
+    {
+      "type": "brief-grid",
+      "headline": "One step out",
+      "columns": 2,
+      "variant": "cards",
+      "items": [
+        {
+          "scan": "2132140708114964487",
+          "headline": "VS Code rebuilt in Rust by agents",
+          "why": "2,000 sessions held together by a ledger and lints.",
+          "tags": [
+            "unverified",
+            "new-voice"
+          ]
+        },
+        {
+          "scan": "2132158212090757612",
+          "headline": "Keras goes ternary and 2-bit",
+          "why": "Smaller local models on the hardware you have.",
+          "source_label": "Keras",
+          "tags": [
+            "unverified"
+          ]
+        },
+        {
+          "scan": "2132133060837769481",
+          "headline": "Who builds on whom in open weights",
+          "why": "A map of the model lineages behind your local runs.",
+          "source_label": "Sebastian Raschka",
+          "tags": [
+            "unverified"
+          ]
+        },
+        {
+          "scan": "2132068267481075890",
+          "headline": "AI flags recycled Alzheimer's images",
+          "why": "Cheap automated checks reaching peer review; no study linked yet.",
+          "tags": [
+            "unverified"
+          ],
+          "source_label": "Viral recap"
+        },
+        {
+          "scan": "2132222788840944123",
+          "headline": "A star remnant in the mass gap",
+          "why": "One person and an agent swarm mining Gaia data; not yet reviewed.",
+          "tags": [
+            "unverified",
+            "new-voice"
+          ],
+          "source_label": "Preprint"
+        }
+      ]
+    },
+    {
+      "type": "interlude",
+      "variant": "quiet",
+      "art": "interlude-quiet.jpg",
+      "art_alt": "A thin band of drifting teal lines"
+    },
+    {
+      "type": "corner",
+      "corner": "open-window",
+      "deck": "Worth knowing, whatever you work on."
+    },
+    {
+      "type": "photo-spread",
+      "headline": "Look up, look close",
+      "variant": "mosaic",
+      "items": [
+        {
+          "scan": "2131883946606821848",
+          "caption": "カマキリの威嚇ポーズ、17 種",
+          "why": "Each display is a bluff that evolution tuned over many tries.",
+          "tags": [
+            "unverified",
+            "new-to-you",
+            "new-voice"
+          ],
+          "source_label": "CIDER"
+        },
+        {
+          "scan": "2132187561506292003",
+          "caption": "Geminids peak before dawn today",
+          "why": "Tonight is the year's best meteor shower; look up around 3 a.m.",
+          "tags": [
+            "new-to-you",
+            "unverified"
+          ]
+        },
+        {
+          "scan": "2132139734092980323",
+          "caption": "Aryabhata, 499 CE",
+          "why": "A 23-year-old got Earth's spin right; later scholars edited it out.",
+          "tags": [
+            "unverified",
+            "new-to-you"
+          ],
+          "source_label": "Physics In History"
+        }
+      ]
+    },
+    {
+      "type": "brief-grid",
+      "headline": "Also worth knowing",
+      "columns": 2,
+      "variant": "plain",
+      "items": [
+        {
+          "scan": "2132181256368771482",
+          "headline": "相続人なき遺産、1285 億円が国庫へ",
+          "why": "An aging, single-household society in one number.",
+          "tags": [
+            "new-to-you"
+          ],
+          "source_label": "NHK"
+        },
+        {
+          "scan": "2132164185261736058",
+          "headline": "The Saqqara bird was not a plane",
+          "why": "How flight science reads a 2,000-year-old carving.",
+          "tags": [
+            "new-to-you",
+            "unverified",
+            "new-voice"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "image-of-the-day",
+      "art": "iotd.jpg",
+      "headline": "The climb",
+      "caption": "Many drafts below, one line that finally holds.",
+      "art_alt": "Dozens of faint teal paths climbing a dark slope, one amber path reaching the top"
+    },
+    {
+      "type": "corner",
+      "corner": "kicker"
+    },
+    {
+      "type": "closer",
+      "scan": "2132227522586976376",
+      "headline": "A NetBSD driver for a 1992 486",
+      "note": "Hours, not months, and still not booting. Writes left out on purpose.",
+      "variant": "photo",
+      "why": "The hundreds-of-tries idea, applied to a 35-year-old SCSI card.",
+      "source_label": "Dave Plummer"
+    }
+  ]
+}
