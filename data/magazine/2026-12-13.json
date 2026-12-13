@@ -1,0 +1,544 @@
+{
+  "date": "2026-12-13",
+  "title": "Who gets the keys",
+  "subtitle": "A new frontier model, a fight over open weights, and breaches in the tools we trust",
+  "editor_note": "Astra 6.3 moved the frontier, and the day's arguments were about access: who may run strong models, and who holds the keys to our build tools. Patch Vite, rotate HCP tokens, then read on.",
+  "theme": {
+    "palette": "plum",
+    "fonts": "serif-sans",
+    "accent": "#9b4dca"
+  },
+  "sections": [
+    {
+      "type": "cover-story",
+      "scan": "2131466959531442389",
+      "kicker": "Cover story",
+      "headline": "GPT-6.3 Astra resets the frontier",
+      "deck": "Three times the usage on paid plans, and a launch video the model built.",
+      "variant": "overlay",
+      "why": "Your timeline spent two days testing it; it is now the default Codex model in T3 Code.",
+      "source_label": "OpenAI"
+    },
+    {
+      "type": "corner",
+      "corner": "brief",
+      "deck": "Patch first, then read."
+    },
+    {
+      "type": "brief-grid",
+      "headline": "In your stack",
+      "columns": 3,
+      "variant": "cards",
+      "items": [
+        {
+          "scan": "2131649657474552210",
+          "headline": "Patch Vite now: RCE exploited within a day",
+          "why": "Vite sits under most JS dev servers; attackers went for AI keys and GitHub tokens.",
+          "source_label": "The Hacker News",
+          "tags": [
+            "unverified"
+          ]
+        },
+        {
+          "scan": "2131705462735442108",
+          "headline": "HashiCorp confirms HCP Terraform breach",
+          "why": "Terraform state holds secrets; the service is still offline.",
+          "source_label": "The Hacker News",
+          "tags": [
+            "unverified"
+          ]
+        },
+        {
+          "scan": "2131537506256687337",
+          "headline": "IBM Bob down three days, and silence",
+          "why": "A Claude Code rival's outage and a claimed comms veto, both unconfirmed by IBM.",
+          "tags": [
+            "unverified"
+          ]
+        },
+        {
+          "scan": "2131563675374743689",
+          "headline": "Claude Code 2.1.346: Git inside the sandbox",
+          "why": "Sandboxed commands can now clone repos, and worktrees survive session deletes.",
+          "tags": [
+            "unverified"
+          ]
+        },
+        {
+          "scan": "2131655130609266820",
+          "headline": "Bun gets incremental type checks",
+          "why": "A faster tsc replacement in the runtime you already use.",
+          "tags": [
+            "unverified"
+          ]
+        },
+        {
+          "scan": "2131886021113713028",
+          "headline": "Astra 6.3 came 3.5 weeks after 6.2",
+          "why": "The release pace itself is the news; plan for monthly model swaps.",
+          "tags": [
+            "unverified"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "interlude",
+      "variant": "wide",
+      "art": "interlude-wide.jpg",
+      "art_alt": "Violet bands of light crossing a dark field like keys on a ring"
+    },
+    {
+      "type": "corner",
+      "corner": "lead"
+    },
+    {
+      "type": "feature",
+      "scan": "2131186019987063040",
+      "headline": "Anthropic raises two risks after its newest models",
+      "deck": "Automated AI research and misalignment both moved.",
+      "art": "lead-lock.jpg",
+      "art_alt": "An abstract lock of nested violet rings with a thin gold key line",
+      "span": "half",
+      "why": "The lab behind your daily agent says its own models changed its risk view.",
+      "source_label": "Anthropic"
+    },
+    {
+      "type": "pull-quote",
+      "scan": "2131186019987063040",
+      "quote": "These updates reflect how our latest internal models have changed our assessment of two risks: automated AI research and misalignment.",
+      "span": "half",
+      "variant": "bar"
+    },
+    {
+      "type": "corner",
+      "corner": "your-saves",
+      "deck": "29 saves since Nov 11."
+    },
+    {
+      "type": "numbered-list",
+      "headline": "Agents and the craft",
+      "variant": "compact",
+      "items": [
+        {
+          "bookmark": "2128595523787431957",
+          "why": "A ready prompt to delete agent docs that don't earn their tokens."
+        },
+        {
+          "bookmark": "2130046873268334977",
+          "why": "A checklist for making the codebase govern the agent."
+        },
+        {
+          "bookmark": "2130377920824877172",
+          "why": "Official word on harness mistakes that cap Claude."
+        },
+        {
+          "bookmark": "2122590683055993308",
+          "why": "How the Claude Code team runs many agents safely."
+        },
+        {
+          "bookmark": "2121646643124809848",
+          "why": "Quick fixes spread when agents copy them."
+        },
+        {
+          "bookmark": "2121691650162397302",
+          "why": "A counterweight to the speed talk."
+        },
+        {
+          "bookmark": "2123321668760469790",
+          "why": "Hands-on T3 Code tips from a heavy user."
+        },
+        {
+          "bookmark": "2120236734021587038",
+          "why": "One founder's setup for 20 parallel agents."
+        },
+        {
+          "bookmark": "2124336124172935336",
+          "why": "A bold bet on one agent layer over all software."
+        },
+        {
+          "bookmark": "2121622830664274249",
+          "why": "A usage-limit claim worth checking before you rely on it.",
+          "tags": [
+            "unverified"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "numbered-list",
+      "headline": "Tools, builds and big claims",
+      "variant": "compact",
+      "items": [
+        {
+          "bookmark": "2131045299930149283",
+          "why": "A Blender fork with MCP built in; speedups are vendor numbers.",
+          "tags": [
+            "unverified"
+          ]
+        },
+        {
+          "bookmark": "2131437607804391816",
+          "why": "An open music model that fits on 8 GB."
+        },
+        {
+          "bookmark": "2128782424326738428",
+          "why": "Pixel-diffed HTML twins as a video trick."
+        },
+        {
+          "bookmark": "2121936261925539992",
+          "why": "Explainer design worth studying."
+        },
+        {
+          "bookmark": "2121631050799468992",
+          "why": "Save RAM before paying for cloud simulators."
+        },
+        {
+          "bookmark": "2130198795678015606",
+          "why": "Use agents as editors, not authors."
+        },
+        {
+          "bookmark": "2124636606959345776",
+          "why": "A huge claim about a Riemann proof; check the math sources.",
+          "tags": [
+            "unverified"
+          ]
+        },
+        {
+          "bookmark": "2123859157208248430",
+          "why": "Notion's view of work shaped around agents."
+        },
+        {
+          "bookmark": "2123789428862660980",
+          "why": "Context for the AI market slide; commentary, not advice."
+        },
+        {
+          "bookmark": "2121029307980304854",
+          "why": "When AI phrasing stops looking odd to you."
+        }
+      ]
+    },
+    {
+      "type": "numbered-list",
+      "headline": "Work, life and the rest",
+      "variant": "compact",
+      "items": [
+        {
+          "bookmark": "2122184289681072489",
+          "why": "Office politics, decoded; useful for the job hunt."
+        },
+        {
+          "bookmark": "2121830806133850267",
+          "why": "Three questions that make AI a tutor, not a summarizer."
+        },
+        {
+          "bookmark": "2121417335055831368",
+          "why": "Build the demo instead of asking."
+        },
+        {
+          "bookmark": "2123326058644828366",
+          "why": "A funny edge of agent sales bots."
+        },
+        {
+          "bookmark": "2123803522307375261",
+          "why": "An assistant trying to earn its keep."
+        },
+        {
+          "bookmark": "2122668995891638416",
+          "why": "A site that shows what's possible."
+        },
+        {
+          "bookmark": "2121943801900020222",
+          "why": "Shibuya loses a 48-year landmark."
+        },
+        {
+          "bookmark": "2123250028722725152",
+          "why": "Ticket news you saved; long past now."
+        },
+        {
+          "bookmark": "2123720750070931474",
+          "why": "A fan's sharp eye on the recital outfit."
+        }
+      ]
+    },
+    {
+      "type": "sidebar-box",
+      "bookmark": "2128595523787431957",
+      "headline": "Try tonight",
+      "variant": "callout"
+    },
+    {
+      "type": "corner",
+      "corner": "field-notes",
+      "deck": "Open weights, chips and safety benches."
+    },
+    {
+      "type": "compare",
+      "headline": "Are open weights speech or arms?",
+      "variant": "versus",
+      "verdict": "The frame decides the rules: speech gets protection, arms get licences.",
+      "items": [
+        {
+          "scan": "2131792185213493552",
+          "label": "dax",
+          "note": "The gap is widest ever, so why limit open weights?",
+          "why": "Builders you follow push back on limits to open models.",
+          "tags": [
+            "unverified"
+          ]
+        },
+        {
+          "scan": "2132048156305334409",
+          "label": "Rhys Sullivan",
+          "note": "Closer to the right to bear arms than to speech.",
+          "why": "A sharper analogy that cuts the other way.",
+          "tags": [
+            "unverified"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "brief-grid",
+      "headline": "Worth the scroll",
+      "columns": 2,
+      "variant": "plain",
+      "items": [
+        {
+          "scan": "2131865781931753511",
+          "headline": "Checkpoint fingerprints place Blackwells in China",
+          "why": "Weights leak where they were trained; independent research, not confirmed by labs.",
+          "tags": [
+            "unverified"
+          ]
+        },
+        {
+          "scan": "2131866365023965508",
+          "headline": "T3 Code 0.1.16: 1,306 changes in four days",
+          "why": "Subagents panel, fast compaction and file attach over Tailscale.",
+          "tags": [
+            "unverified"
+          ]
+        },
+        {
+          "scan": "2131930012542513257",
+          "headline": "Cheap browser agents hand over card numbers",
+          "why": "If you build assistants, the model choice is a security choice.",
+          "tags": [
+            "unverified"
+          ]
+        },
+        {
+          "scan": "2131789035655798819",
+          "headline": "Cloudflare's security-audit skill, open source",
+          "why": "Runs in Claude Code; expect half the medium and low findings to be noise.",
+          "tags": [
+            "new-voice"
+          ]
+        },
+        {
+          "scan": "2131536704658165814",
+          "headline": "Job hunt: follow people leaving to found",
+          "why": "A concrete search tactic for your 2027 job hunt.",
+          "tags": [
+            "unverified"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "interlude",
+      "variant": "square",
+      "art": "interlude-square.jpg",
+      "art_alt": "A single violet keyhole shape glowing in a quiet square"
+    },
+    {
+      "type": "corner",
+      "corner": "japan-desk",
+      "label": "日本から"
+    },
+    {
+      "type": "feature",
+      "scan": "2131585313302851683",
+      "headline": "知らない概念はプロンプトで指示できない",
+      "art": "taste.jpg",
+      "art_alt": "Overlapping translucent violet and gold circles like a palette of tastes",
+      "why": "語彙を増やすことが、エージェントへの指示力そのものになる。",
+      "variant": "standard"
+    },
+    {
+      "type": "numbered-list",
+      "headline": "今週の日本語ニュース",
+      "variant": "compact",
+      "items": [
+        {
+          "scan": "2131501769155039372",
+          "why": "リスク報告の要約。原文で確かめてから読みたい。",
+          "tags": [
+            "unverified"
+          ]
+        },
+        {
+          "scan": "2132118857385226714",
+          "why": "HCP 利用者向けの日本語まとめ。",
+          "source_label": "Publickey"
+        },
+        {
+          "scan": "2131549433531941325",
+          "why": "身近なサービスの公式な漏えい報告。",
+          "source_label": "はてな"
+        },
+        {
+          "scan": "2131773813574807959",
+          "why": "米政府が AI 時代のサイバー防御に期限を設けた。"
+        }
+      ]
+    },
+    {
+      "type": "corner",
+      "corner": "adjacent"
+    },
+    {
+      "type": "brief-grid",
+      "headline": "One step out",
+      "columns": 3,
+      "variant": "cards",
+      "items": [
+        {
+          "scan": "2131512385060155713",
+          "headline": "A base model released for alignment research",
+          "why": "Rare chance to study character before post-training."
+        },
+        {
+          "scan": "2131571723019735066",
+          "headline": "One model for many kinds of brain scans",
+          "why": "Foundation models reach neuroscience.",
+          "tags": [
+            "unverified"
+          ]
+        },
+        {
+          "scan": "2131403865073274908",
+          "headline": "AI reroutes grid congestion in milliseconds",
+          "why": "Software getting more out of hardware already in place."
+        },
+        {
+          "scan": "2130971078004724007",
+          "headline": "Qwen-SVG: pictures and sound as code",
+          "why": "Output you can read and edit, like source."
+        },
+        {
+          "scan": "2132049391217242321",
+          "headline": "How much water does AI drink?",
+          "why": "The cost side of the model race.",
+          "source_label": "Nature"
+        },
+        {
+          "scan": "2131026645905551768",
+          "headline": "AlphaFold Kinome maps cell signalling",
+          "why": "Next step after protein shapes.",
+          "tags": [
+            "unverified"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "interlude",
+      "variant": "quiet",
+      "art": "interlude-quiet.jpg",
+      "art_alt": "A thin horizon of violet and gold light"
+    },
+    {
+      "type": "corner",
+      "corner": "open-window",
+      "deck": "Not about AI. Worth knowing anyway."
+    },
+    {
+      "type": "brief-grid",
+      "headline": "Beyond the screen",
+      "columns": 3,
+      "variant": "cards",
+      "items": [
+        {
+          "scan": "2132120860425146637",
+          "headline": "Malawi can't buy medicine without dollars",
+          "why": "How currency shortages turn into health crises.",
+          "tags": [
+            "new-to-you"
+          ],
+          "source_label": "Reuters"
+        },
+        {
+          "scan": "2132123378861457410",
+          "headline": "BepiColombo reaches Mercury after 8 years",
+          "why": "Japan's MIO orbiter just made contact.",
+          "tags": [
+            "new-to-you"
+          ],
+          "source_label": "Nature"
+        },
+        {
+          "scan": "2132094582796017736",
+          "headline": "The doctor who gave people lamb's blood",
+          "why": "How a moral idea drove a deadly experiment.",
+          "tags": [
+            "new-to-you"
+          ],
+          "source_label": "Public Domain Review"
+        },
+        {
+          "scan": "2132105908205256727",
+          "headline": "Rome versus a million starlings",
+          "why": "A city negotiating with wildlife, every winter.",
+          "tags": [
+            "new-to-you",
+            "unverified"
+          ],
+          "source_label": "AFP"
+        },
+        {
+          "scan": "2131849823267835985",
+          "headline": "Rejected, Bose wrote to Einstein",
+          "why": "A cold email that founded a branch of physics.",
+          "tags": [
+            "new-to-you",
+            "unverified"
+          ]
+        },
+        {
+          "scan": "2131836276965810441",
+          "headline": "An elephant who showers with a hose",
+          "why": "Tool use and petty sabotage among elephants.",
+          "tags": [
+            "new-to-you"
+          ],
+          "source_label": "Science"
+        }
+      ]
+    },
+    {
+      "type": "image-of-the-day",
+      "art": "iotd.jpg",
+      "headline": "Many keys, one ring",
+      "caption": "Keys for models, for clouds, for build tools: the day asked who holds them.",
+      "art_alt": "A ring of abstract violet and gold key shapes orbiting a dark centre"
+    },
+    {
+      "type": "corner",
+      "corner": "kicker"
+    },
+    {
+      "type": "closer",
+      "scan": "2131807544956072392",
+      "headline": "Venus draws a rose every eight years",
+      "note": "Five loops, five petals, then it starts again.",
+      "variant": "photo",
+      "why": "A slow pattern that only shows if you watch long enough.",
+      "tags": [
+        "new-to-you",
+        "unverified"
+      ]
+    }
+  ]
+}

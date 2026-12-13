@@ -1586,5 +1586,837 @@
     "action": "Run the prompt on one repo with Fable 5.2 and review the list it leaves you.",
     "links": [],
     "media": []
+  },
+  {
+    "id": "2120236734021587038",
+    "url": "https://x.com/ryancarson/status/2120236734021587038",
+    "author": {
+      "name": "Ryan Carson",
+      "handle": "ryancarson"
+    },
+    "posted_at": "2026-11-10T19:26:44.000Z",
+    "saved_at": "2026-12-14T00:15:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "evergreen",
+    "tldr": "How one founder runs 20 coding agents at once",
+    "summary": "Ryan Carson shares his AI Engineer talk on how Untangle builds software with many coding agents working in parallel.",
+    "text": "My @aiDotEngineer talk is live.\n\nThis is how we build with agents at @HelloUntangle \n\nhttps://t.co/tz8JqeyYUX\n\nBeen great iterating fast on this with @DaleSpoonemore and @DevinAI",
+    "key_points": [
+      "The talk walks through running about 20 coding agents in parallel at Untangle."
+    ],
+    "action": "Watch the talk and copy one habit for how you hand work to parallel agents.",
+    "links": [
+      {
+        "title": "YouTube: How One Founder Manages 20 AI Coding Agents",
+        "url": "https://www.youtube.com/watch?v=BTtyguoPvBU",
+        "image": "https://pbs.twimg.com/news_img/2120111273795031040/rRI5Lg6o?format=jpg&name=orig",
+        "short": "https://t.co/tz8JqeyYUX"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2121029307980304854",
+    "url": "https://x.com/realmpyw/status/2121029307980304854",
+    "author": {
+      "name": "mpyw（本物）",
+      "handle": "realmpyw"
+    },
+    "posted_at": "2026-11-12T23:56:08.000Z",
+    "saved_at": "2026-12-14T00:15:00+09:00",
+    "topic": "japan-tech",
+    "shelf_life": "evergreen",
+    "tldr": "yomiyasu が AI っぽい言い回しを書き換える差分を試した感想",
+    "summary": "mpyw が yomiyasu をプロジェクトに入れ、AI 特有の言い回しを直す差分を確認。自分がもう「正本」「畳み込む」などの AI 語に慣れて普通に読めてしまうことにも気づいたという。",
+    "text": "yomiyasu をプロジェクトに入れてみて差分を見てみた。なかなか壮観。\n\nただ、自分の脳が既にもう AI Slop に取り込まれていることにも気づいてしまった。意外ともとの状態でも読めていたことに…ｗ\n\n正本とか畳み込むとか静かに壊れるとかもう見すぎて普通に読めるんよ",
+    "key_points": [
+      "AI 文体の語彙（正本、畳み込む、静かに壊れる）は読み手を慣らしてしまう。"
+    ],
+    "action": "自分のリポジトリの docs に yomiyasu をかけて、どれだけ AI 語が混じっているか差分で確かめる。",
+    "links": [],
+    "media": []
+  },
+  {
+    "id": "2121417335055831368",
+    "url": "https://x.com/poteto/status/2121417335055831368",
+    "author": {
+      "name": "lauren",
+      "handle": "poteto"
+    },
+    "posted_at": "2026-11-14T01:38:01.000Z",
+    "saved_at": "2026-12-14T00:15:00+09:00",
+    "topic": "other",
+    "shelf_life": "evergreen",
+    "tldr": "Skip asking permission and come back with a demo",
+    "summary": "lauren says her lesson of the year was to stop asking whether to do something and instead build it, then return with a demo.",
+    "text": "i learnt this lesson this year. it's helped me follow through on my ideas and not get stuck overthinking it\n\ndon't ask if you should do the thing. do it, then come back with a demo or something tangible\n\nyou can just do things https://t.co/u8HmafK1SB",
+    "key_points": [
+      "A tangible demo settles a debate faster than a proposal."
+    ],
+    "action": "Pick one idea you keep debating and build a rough demo of it this week.",
+    "links": [
+      {
+        "title": "Quoted post by @lzminsky",
+        "url": "https://twitter.com/lzminsky/status/2121327276805525905",
+        "short": "https://t.co/u8HmafK1SB"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2121622830664274249",
+    "url": "https://x.com/grandeabi_/status/2121622830664274249",
+    "author": {
+      "name": "Grande",
+      "handle": "grandeabi_"
+    },
+    "posted_at": "2026-11-14T15:14:35.000Z",
+    "saved_at": "2026-12-14T00:15:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "news",
+    "tldr": "Using Fable as an advisor reportedly leaves usage limits untouched",
+    "summary": "English translation of a Turkish post: the author says an agent that consults Fable only when needed ran a 25M-token Fable request without moving their weekly or Fable limits. Unverified user report.",
+    "text": "English translation: I tried this, it's insane. Where needed it asks Fable for advice and carries on. It's incredible that it doesn't eat into the limit. A 25-million-token Fable request moved both my weekly limit and my Fable limit by 0%. Being free is truly incredible https://t.co/zOfuijGabK\n\nOriginal (tr): Bunu denedim, feci bir şey. Gerektiği yerde fable'a sorup akıl alıp devam ediyor. Limitten gitmemesi de inanılmaz. 25 milyon tokenlik fable isteği %0 oynattı hem haftalığı hem fable'ı. Bedava olması harbiden inanılmaz https://t.co/zOfuijGabK",
+    "key_points": [
+      "The quoted tip says Fable-as-advisor calls do not count toward the Fable weekly limit.",
+      "This is one user report, not an official statement."
+    ],
+    "action": "",
+    "links": [
+      {
+        "title": "Quoted post by @akshdeeps_001",
+        "url": "https://twitter.com/akshdeeps_001/status/2121441422784241786",
+        "short": "https://t.co/zOfuijGabK"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2121631050799468992",
+    "url": "https://x.com/camsoft2000/status/2121631050799468992",
+    "author": {
+      "name": "camsoft2000",
+      "handle": "camsoft2000"
+    },
+    "posted_at": "2026-11-14T15:47:15.000Z",
+    "saved_at": "2026-12-14T00:15:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "evergreen",
+    "tldr": "SimSlim trims iOS Simulator memory before you rent cloud Macs",
+    "summary": "camsoft2000 points to SimSlim, a tool that cuts the RAM iOS simulators use, as something Apple should ship itself.",
+    "text": "This is very cool. If only Apple cared they would do this out of the box. https://t.co/dQt1gB68zN",
+    "key_points": [
+      "If your Mac runs out of RAM with simulators, try SimSlim before cloud simulators."
+    ],
+    "action": "Try SimSlim on your Mac the next time iOS simulators eat your RAM.",
+    "links": [
+      {
+        "title": "Quoted post by @interlap01",
+        "url": "https://twitter.com/interlap01/status/2121584426446704765",
+        "short": "https://t.co/dQt1gB68zN"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2121646643124809848",
+    "url": "https://x.com/poteto/status/2121646643124809848",
+    "author": {
+      "name": "lauren",
+      "handle": "poteto"
+    },
+    "posted_at": "2026-11-14T16:49:12.000Z",
+    "saved_at": "2026-12-14T00:15:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "evergreen",
+    "tldr": "Asking agents for the smallest fix can spread bad patterns",
+    "summary": "lauren argues that asking agents for the quickest possible change creates band-aids the next agent copies; with agents, fixing the root cause is often cheap enough.",
+    "text": "quick fixes considered harmful: you might be making your agents write worse code when you ask for the smallest or quickest possible change\n\nwhat seems like a harmless bandaid may lead to that pattern being copied by the next agent. before you know it that pattern has spread everywhere\n\nwe used to write bandaid fixes by hand because we rarely had the time to do the right thing. agents change this calculus. sometimes you want it to fix the root cause instead even if it’s more invasive",
+    "key_points": [
+      "Agents copy existing patterns, so a band-aid spreads.",
+      "Agents make the invasive root-cause fix affordable."
+    ],
+    "action": "Next bug, ask your agent for the root-cause fix and compare it with the quick patch.",
+    "links": [],
+    "media": []
+  },
+  {
+    "id": "2121691650162397302",
+    "url": "https://x.com/badlogicgames/status/2121691650162397302",
+    "author": {
+      "name": "Mario Zechner",
+      "handle": "badlogicgames"
+    },
+    "posted_at": "2026-11-14T19:48:03.000Z",
+    "saved_at": "2026-12-14T00:15:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "evergreen",
+    "tldr": "Slowing down is still the right call with agents",
+    "summary": "Mario Zechner endorses Steve Yegge's advice to pace AI output to human speed, since engineering and business still move at their own speed.",
+    "text": "slowing the fuck down still cool at the end of 2026. https://t.co/ZT51Uh2OJ4",
+    "key_points": [
+      "Almost nobody is actually going fast with AI; review speed is the limit."
+    ],
+    "action": "",
+    "links": [
+      {
+        "title": "Quoted post by @Steve_Yegge",
+        "url": "https://twitter.com/i/status/2121671447810888185",
+        "short": "https://t.co/ZT51Uh2OJ4"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2121830806133850267",
+    "url": "https://x.com/Fred834567/status/2121830806133850267",
+    "author": {
+      "name": "Fred-New",
+      "handle": "Fred834567"
+    },
+    "posted_at": "2026-11-15T05:01:00.000Z",
+    "saved_at": "2026-12-14T00:15:00+09:00",
+    "topic": "other",
+    "shelf_life": "evergreen",
+    "tldr": "用三个问题让 AI 帮你 48 小时搭起陌生学科的框架",
+    "summary": "先给 AI 喂入教材、论文和讲义建立知识库，再问三个问题：领域共识、三大争议、十道测试题，然后自己作答并让 AI 批改。",
+    "text": "外网最近很火的一个学习方法：MIT 学霸用 AI，在48小时内快速吃透一门陌生学科。\n\n第一步不是直接问 ChatGPT“给我总结一下”，而是先建立一个足够可靠的 AI 知识库。\n\n他上传了6本该领域的经典教科书、15篇研究论文，以及这门学科的全部课堂讲义。\n\n这样 AI 的回答就不再只是网上东拼西凑，而是基于指定资料帮他梳理知识。\n\n资料准备好以后，他只问 AI 三个问题。\n\n1⃣第一个问题：这个领域有哪些被普遍接受的核心共识？请整理出它的底层概念、关键原则和整体框架，并解释这些知识之间的关系。\n\n这个问题的作用不是总结材料，而是先画出整门学科的知识地图。你需要先知道哪些是地基、哪些是分支，再决定时间应该花在哪里。\n\n2⃣第二个问题：这个领域目前存在哪三个根本性争议？请分别说明各方的观点、依据和反对理由。\n\n一个领域真正有价值的地方，往往不是大家都背得出来的结论，而是专家还在争论什么。看懂这些分歧，才能理解不同理论的边界、证据和隐藏假设，不会把课本上的每句话都当成绝对真理。\n\n3⃣第三个问题：根据这些资料生成10道测试题，覆盖核心概念、因果关系、实际应用和主要争议，先不要提供答案。\n\n接下来关掉资料，自己回答。答完以后再把答案交给 AI，让它逐题批改，并继续追问：\n\n“我的回答遗漏了哪些关键点？哪些地方只是记住了结论，却没有真正理解？”\n\n这套方法的精髓，不是让 AI 替你读书，而是让它帮你完成三件事：通过领域共识建立知识骨架，通过领域分歧看清理论边界，再通过测试题暴露自己的认知漏洞。\n\n很多人所谓的 AI 学习，只是把“自己看总结”变成了“让 AI 生成总结”，大脑依然没有参与加工。\n\n这套方法反过来利用 AI 增加学习难度：逼你比较、判断、回忆、输出，再接受纠错。虽然过程更痛苦，却更接近真正有效的学习。\n\n当然，48小时不可能让人真正精通数学、物理这类需要长期训练的学科。\n\n但它确实能让你快速搭起知识框架，找到最重要的问题，避免在陌生领域里漫无目的地看资料。AI负责整理地图，你负责真正走一遍。 \n\nhttps://t.co/RNNaXsEIkk",
+    "key_points": [
+      "先问共识，画出知识地图。",
+      "再问争议，看清理论边界。",
+      "最后做测试题，暴露自己的漏洞。"
+    ],
+    "action": "选一门想学的学科，上传几本教材后按这三个问题提问并亲自做题。",
+    "links": [
+      {
+        "title": "MIT OpenCourseWare",
+        "url": "https://ocw.mit.edu/",
+        "short": "https://t.co/RNNaXsEIkk"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2121936261925539992",
+    "url": "https://x.com/almonk/status/2121936261925539992",
+    "author": {
+      "name": "almonk",
+      "handle": "almonk"
+    },
+    "posted_at": "2026-11-15T12:00:03.000Z",
+    "saved_at": "2026-12-14T00:15:00+09:00",
+    "topic": "design",
+    "shelf_life": "evergreen",
+    "tldr": "An illustrated video overview of Rex as a work multiplexer",
+    "summary": "almonk shares a video that explains Rex, the multiplexer for work his team is building, and praises it as illustrative design and storytelling.",
+    "text": "This is a great overview of Rex right now and the multiplexer for all work we’re building. Regardless of Rex, a great exercise in illustrative design and storytelling. https://t.co/hteHG2c6W4",
+    "key_points": [],
+    "action": "",
+    "links": [
+      {
+        "title": "YouTube: Rex overview video",
+        "url": "https://www.youtube.com/watch?v=zZYWQRE-0xs",
+        "short": "https://t.co/hteHG2c6W4"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2121943801900020222",
+    "url": "https://x.com/Hands_Shibuya/status/2121943801900020222",
+    "author": {
+      "name": "ハンズ渋谷スクランブルスクエア店（渋谷店アカウントから引っ越し中）",
+      "handle": "Hands_Shibuya"
+    },
+    "posted_at": "2026-11-15T12:30:00.000Z",
+    "saved_at": "2026-12-14T00:15:00+09:00",
+    "topic": "culture",
+    "shelf_life": "news",
+    "tldr": "ハンズ渋谷が 48 年の営業に感謝を伝える動画",
+    "summary": "ハンズ渋谷スクランブルスクエア店のアカウントが「48年間、ありがとう。」と動画を投稿。渋谷の店舗の歴史に区切りをつける投稿。",
+    "text": "48年間、ありがとう。 https://t.co/9zR7JvvrPF",
+    "key_points": [],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2121941278070034432/img/Dt8KraiP_FBBbach.jpg",
+        "alt": "Video poster frame",
+        "link": "https://t.co/9zR7JvvrPF"
+      }
+    ]
+  },
+  {
+    "id": "2122184289681072489",
+    "url": "https://x.com/Elicellove/status/2122184289681072489",
+    "author": {
+      "name": "elise",
+      "handle": "Elicellove"
+    },
+    "posted_at": "2026-11-16T04:25:37.000Z",
+    "saved_at": "2026-12-14T00:15:00+09:00",
+    "topic": "startups-business",
+    "shelf_life": "evergreen",
+    "tldr": "外企晋升输给同事后学到的四个职场政治动作",
+    "summary": "作者在外企晋升中输给工作量更少的同事，观察半年后总结出他的四个做法：进入信息流、会前对齐、公开提他人名字、长期经营跨部门网络。",
+    "text": "五年时间才看懂，白人最擅长的从来都是权术\n\n外企第五年，我输给了一个干活比我少一半的白人同事，输得心服口服，因为我花了很久才看懂他到底赢在哪。\n\n他叫Thomas，跟我平级，同一个部门，分管不同的业务线。那年部门有一个高级经理的晋升名额，我跟他都是候选人。我对自己有信心，因为我那年交付了两个大项目，客户满意度全组最高，周报上每一行都是实打实的数字。Thomas那年只交付了一个项目，规模大概只有我的三分之二，客户反馈也就是中规中矩，没有惊艳，也没有出错。\n\n结果出来那天，我正在工位上改一个方案。老板把我叫进办公室，关上门，坐下来。他看了我一眼，然后说了结果，升的是Thomas。我坐在那把椅子上，手里还握着笔，脑子里第一个念头是：凭什么。我忍了几秒，然后问得很直接：“Can you tell me what the gap was?”\n\n老板没有绕弯子，他说：“Lucy，你的work是比Thomas强的，这个我认。但高级经理这个位置，我需要的是一个能摆平跨部门关系的人。Thomas搞定了三个部门的资源，你没搞定。这个差距不是靠多做两个项目能补上的。”\n\n摆平跨部门关系，我把这句话在脑子里翻来覆去地嚼。Thomas过去一年干了什么？我仔细回想了一遍。他做的那些事，我以前从来没觉得那算工作。他会花时间跟别的部门的人吃午饭，会在对方部门有人调岗的时候第一个发消息问候，会在会上说一句“I think that's a really good point from Sarah”，把Sarah的名字放进去。这些动作在我看来都是虚的，都不产出结果，都是可有可无的社交润滑剂。可老板说的摆平三个部门的资源，就是这些虚的动作换来的。\n\n我开始认真观察Thomas，观察了大概半年，我不得不承认一件事：在白人职场里，权术是一门从上一代传到下一代的手艺。他们从小就看着父母在公司里怎么处理人际关系，长大了自己进公司，天然就知道游戏规则。我们这些第一代进入外企的人，很多还在埋头干活，以为活干好了就够了。权术这个词听起来很脏，但拆开看，它就是一套关于权力如何被获取、被使用、被巩固的技术。技术本身没有善恶，看谁在用，用来干什么。我不喜欢权术这个词，但我不得不承认，不懂权术的人，在corporate环境里是走不远的。\n\n他做的第一件事：把自己放进关键信息的流动路径里。\n\n我观察Thomas的第一件事，是他对信息高度敏感。部门里每一个跨部门的项目，他都会想办法参与进去，哪怕他的角色只是列席旁听。他进那些项目，没有一次是为了做具体的事，是为了知道正在发生什么。谁跟谁在争一个资源，哪个部门在重组，哪个项目上面盯得紧，哪个方向上面已经没人管了。这些信息不会出现在正式会议纪要里，它们只在参与者的对话里流动。\n\n有一次我跟他一起列席一个跟他业务线完全无关的会。我全程在回邮件，偶尔抬头听两句。他全程没碰电脑，笔记本上记了满满一页。散会之后他跟我说：“Did you catch what the CFO said about the Q3 budget? That's going to change how we scope the regional projects.”我当时一愣，那个信息在会议记录里完全没有，是CFO在回答一个无关问题时顺口提的。\n\n我当时不理解，觉得开跟自己无关的会浪费时间。后来我才发现，Thomas在那些会上几乎不说话，但他把每一场会里的关键信号都记住了。等到需要做决策的时候，他已经比所有人都早一步知道风向在哪。\n\n他做的第二件事：提前给关键的人做工作，而不是在会上争。\n\n第二件事，是他的会前动作。我那时候有一个习惯，有不同意见就在会上提。我觉得这叫透明，这叫高效，有话摆在桌面上说。Thomas的做法完全不同。他会提前一天约相关的关键人聊，一句一句把分歧消化掉。等到正式开会的时候，那个反对他的人已经被他聊过了，会上不会再提反对意见。\n\n有一次我们两个部门要争同一个供应商，两边在方案上明显冲突。我准备在联合会上把对方的方案问题一条一条列出来，用数据碾压。Thomas提前两天约了对方部门的负责人喝咖啡，回来之后告诉我：“We're going to let them lead the vendor relationship, but we'll own the performance review. That way both sides get something.”联合会上，对方部门主动提了这个方案，Thomas附议，三十分钟过会。\n\n我一开始觉得这叫不透明，甚至有点鬼鬼祟祟。后来我想通了：会议本来就是一个确认共识的场合，真正的共识是在会前形成的。你到会上才去说服人，对方当着所有人的面，面子在那里摆着，怎么可能被你轻易说服。会前聊，对方没有观众，可以慢慢想，可以提条件，你可以退一步。会前把事办成，会上只是走个流程。\n\n他做的第三件事：让别人的名字出现在自己嘴里。\n\n第三件事，是我后来学得最快的一件。Thomas有一个习惯，他在任何公开场合说话，都会提到别人的名字。他说这个方案的时候会说“This builds on what Sarah put together last month”，他感谢的时候会说“I have to give credit to Mike on the data side”。他把自己的一点贡献放在一个合作的框架里，在这个框架里所有人的名字都被提到了。\n\n这个动作有一个很隐蔽的好处，当你在公开场合反复提到某个人，那个人会觉得你是自己人。下次你需要他支持的时候，他更愿意站在你这边。你不需要请他吃饭，不需要送礼，你只需要在老板面前把属于他的功劳说清楚。这是最便宜的人情投资。\n\n我后来开始试，第一次在周会上说“This analysis was really driven by Sarah's team”的时候，Sarah坐在对面，抬头看了我一眼，嘴角动了一下。散会之后她主动走过来跟我说，下次有什么需要数据支持直接找她。一句话换来的，是一个随时可以调用的数据通道。\n\n他做的第四件事：在组织里养一个自己的网络。\n\n第四件事，是长期的布局。Thomas进公司三年，他认识的人跨了六个部门。每一次项目合作，他都会跟对方吃一顿饭，加了联系方式，偶尔发一条消息问候。他的这个网络平时就在维护，不等到有事才建。所以等到他需要推一件事的时候，他一个电话就能找到六个部门里能帮他的人。\n\n我过去所有的人际关系都集中在自己的团队里。跨部门的人我认识，但没什么交情。这意味着我每一次跨部门协调，都得从头建立信任。Thomas不需要，他的信任是库存的，随时可以调用。\n\n我在那一刻看清了一件事。观察了半年之后，我承认了一件事：Thomas赢我，赢在他把工作理解得更完整。我理解的工作是把事做成，他理解的工作是把事做成并且让所有相关的人都愿意继续跟你合作。第一种理解适合单打独斗的岗位，第二种理解才适合管理岗位，而晋升评的是管理岗位。\n\n我后来跟Thomas聊过一次，我没有直接问权术的事，我问的是：“What do you think is the most important skill in this company?”他想了一下，说：“Understanding the system. The work is the easy part. The system is what takes time.”\n\n看懂系统，工作本身是简单的部分，系统才是需要花时间的部分。那句话让我想了很久，系统这个词，包括谁有权、谁信任谁、信息怎么流动、决策在哪个房间被做出、谁在影响谁。这些东西不在任何一本员工手册里，但它们决定了每一件具体的工作能不能被推动。你不理解系统，你就只能做系统分给你的那一小块。你理解系统，你才能调动系统去完成更大的事。\n\n我后来学了两年，才把课补上。\n\n那次晋升之后，我没有怨Thomas。我把他那四件事拆开，一件一件练。第一年，我只做一件事：把自己放进信息流动的路径里。任何跨部门的会，只要能列席我就去。去了不说话，只记。记谁跟谁在争什么，记哪个方向上面盯得紧。半年之后，我发现自己开会时能提前预判讨论的走向，因为那些信号早就出现在我参加过的别的会里了。\n\n第二年，我开始练会前对齐和名字投资。每次要上会之前，我提前一天找关键的人聊，把分歧消化掉。每次公开场合说话，我至少提到一个别人的名字。半年之后，我发现自己推一个跨部门的事，需要打的电话少了一半。\n\n一年之后，我在一次跨区域项目上用了全套。项目启动前，我先列了一张利益相关方地图，标出谁会支持、谁会反对、谁中立。然后一个一个约聊，把反对的消化掉，把中立的争取过来。上会那天，三十分钟过会，没有人提反对意见。会后老板跟我说了句话：“You ran that room.”那一刻我知道，我补上了那堂课。\n\n白人职场里那些升得最快的人，从来不止在做事。他们在做人的工作、做信息的工作、做关系的工作。这些工作不产出KPI，但它们产出权力。而权力，最终会兑换成资源和位置。\n\n我以前觉得这是不公平，后来我明白，这就是corporate这个系统本身的运行方式。你不学它，你就只能在它里面做一个执行者，永远做不了它的设计者。\n\n这套东西，是我从一个以为活干好了就够了的人，变成一个理解系统并且能在系统里调动资源的人，花了十年，一点一点观察、实践、验证出来的。它不是从哪里翻译的、搜集的，是我一场一场跨部门会坐过来的，一句一句Thomas说的话拆出来的，一个坑一个坑踩过来的。\n\n职场里最贵的能力，是看懂系统怎么运转。你只做事，你就是一个零件。你看懂系统，你才有机会成为那个设计零件的人。权术听起来脏，拆开看就是权力怎么流动。你不碰它，它就永远从你身边流过去。",
+    "key_points": [
+      "把自己放进关键信息的流动路径里。",
+      "共识在会前形成，会上只是确认。",
+      "公开场合说出别人的贡献。",
+      "跨部门关系要平时维护。"
+    ],
+    "action": "下一次跨部门会议前，提前一天和关键的人单独聊一次。",
+    "links": [],
+    "media": []
+  },
+  {
+    "id": "2122590683055993308",
+    "url": "https://x.com/addyosmani/status/2122590683055993308",
+    "author": {
+      "name": "Addy Osmani",
+      "handle": "addyosmani"
+    },
+    "posted_at": "2026-11-17T07:20:29.000Z",
+    "saved_at": "2026-12-14T00:15:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "evergreen",
+    "tldr": "How the Claude Code team makes agents verify their own work",
+    "summary": "Addy Osmani's X article on how the Claude Code team, where Claude writes about 90% of the code, relies on verification loops so many agents can run in parallel.",
+    "text": "https://t.co/kDq6v96sCy",
+    "key_points": [
+      "Verification loops let you delegate to many agents at once.",
+      "A separate grader checking against a rubric improved task success by up to 10 points in internal tests.",
+      "Tests, specs and end-to-end runs are now cheap to ask for."
+    ],
+    "action": "Give your agent one concrete way to prove a change works, such as a test or an end-to-end run.",
+    "links": [
+      {
+        "title": "X article: How the Claude Code team thinks about verification",
+        "url": "https://x.com/i/article/2122515769007435776",
+        "short": "https://t.co/kDq6v96sCy"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2122668995891638416",
+    "url": "https://x.com/vineerpasam/status/2122668995891638416",
+    "author": {
+      "name": "Vineer",
+      "handle": "vineerpasam"
+    },
+    "posted_at": "2026-11-17T12:31:40.000Z",
+    "saved_at": "2026-12-14T00:15:00+09:00",
+    "topic": "design",
+    "shelf_life": "evergreen",
+    "tldr": "HUMAN.md, a portfolio site with an unusual creative concept",
+    "summary": "Vineer highlights HUMAN.md, a personal site by Briana May, for the creativity of its design.",
+    "text": "the creativity behind this website is fu*king unreal\n\nhttps://t.co/wtemUmCgkl",
+    "key_points": [],
+    "action": "Open HUMAN.md and note one interaction idea you could use in your own site.",
+    "links": [
+      {
+        "title": "HUMAN.md — Briana (Mazzio) May",
+        "url": "https://www.human-md.ai/",
+        "image": "https://pbs.twimg.com/news_img/2129429439796957184/z-SWUK2V?format=jpg&name=orig",
+        "short": "https://t.co/wtemUmCgkl"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2123250028722725152",
+    "url": "https://x.com/fujiikazestaff/status/2123250028722725152",
+    "author": {
+      "name": "Fujii Kaze Staff",
+      "handle": "fujiikazestaff"
+    },
+    "posted_at": "2026-11-19T03:00:29.000Z",
+    "saved_at": "2026-12-14T00:15:00+09:00",
+    "topic": "culture",
+    "shelf_life": "news",
+    "tldr": "藤井風ピアノリサイタルの機材席を追加で先着販売",
+    "summary": "藤井風スタッフが、ピアノリサイタルの機材席開放により11/19 20:00から直前先着受付を行うと告知した。",
+    "text": "【藤井風 ピアノリサイタル】\n\n機材席追加解放につき、急遽チケット直前先着受付の実施が決定いたしました！\n本日11/19(木)20:00よりスタート🎫\n\n[受付券種] \n指定席/カインド席\n\n※規定枚数になり次第受付終了\n※ クレジット決済のみ\n※スマチケのみ/ 1枚まで\n\nお申し込みはこちら👇\nhttps://t.co/p6LGVSgK9t\n※受付開始時間付近まではページが表示されません",
+    "key_points": [],
+    "action": "",
+    "links": [
+      {
+        "title": "eplus.jp/fujiikaze-pianorecital/jb/",
+        "url": "https://eplus.jp/fujiikaze-pianorecital/jb/",
+        "short": "https://t.co/p6LGVSgK9t"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2123321668760469790",
+    "url": "https://x.com/xuanwo/status/2123321668760469790",
+    "author": {
+      "name": "Xuanwo",
+      "handle": "xuanwo"
+    },
+    "posted_at": "2026-11-19T07:45:09.000Z",
+    "saved_at": "2026-12-14T00:15:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "evergreen",
+    "tldr": "T3 Code 的三条使用建议：不用 ACP、不用 goal、跨端用",
+    "summary": "Xuanwo 分享 T3 Code 的使用经验：沿用自己喜欢的 agent，不要用 ACP；别和 Codex 的 goal 混用；在服务器上跑 Loop 跨端派活体验最好。",
+    "text": "非常高兴很多朋友 follow 我的建议开始尝试 T3 Code，这是我使用这段时间以来的建议：\n\n1. 不要用 ACP，不要用 ACP，不要用 ACP\n\nACP 可以毁掉你所有的美好体验。我的建议是这样的，你之前喜欢用什么 agent 就接着用，codex / claude / pi 都行（除了 agy），然后后面去对接 magpie 去用所有的模型\n\n千万不要用 ACP 去接入别的 Agent，也千万不要用 agy。\n\n2. 不要用 goal\n\nT3 Code 本质是按照 events 来编排的，它会注入很强的不要轮询，鼓励使用 wait event 然后结束的提示词。这样它会非常容易的跟 codex 的 goal 机制打架，导致跑不了几轮就会因为进入等待 CI / Review 的阶段而自动进入 goal blocked 状态。而 Agent 本身又没有 resume goal 的能力，导致就算 CI 已经过了，也没法恢复正常的状态。\n\n强烈建议基于 T3 构建一个 GTD 模型，使用一个统一的 Inbox Thread 去接收和处理各个 Loop 中遇到的问题，然后 Loop 本身搭配二三十分钟一次的自动化唤醒，体验会非常好。记得让 Loop 自己去担任 Leader，把活都派出去给 Worker 之类的，Loop 不要做太重的任务。\n\n3. 一定跨端使用\n\nT3 Code 只在本地跑的话没啥魅力，我个人评价是不如 Codex App 的体验好。但是如果搭配稳定的服务器跨端使用，体验感会非常好。你可以在一个中央的服务器上跑 Loop，然后把具体的工作派发到独立的构建服务器上，让他们自己跨服务器对话，持续推进问题。",
+    "key_points": [
+      "不要通过 ACP 接入其他 agent。",
+      "T3 的事件编排会和 Codex goal 机制冲突。",
+      "用一个 Inbox 线程加定时唤醒的 Loop 来做 GTD。"
+    ],
+    "action": "在服务器上跑一个 T3 Code Loop，每 20–30 分钟自动唤醒，把任务派给 worker。",
+    "links": [],
+    "media": []
+  },
+  {
+    "id": "2123326058644828366",
+    "url": "https://x.com/walden_yan/status/2123326058644828366",
+    "author": {
+      "name": "Walden",
+      "handle": "walden_yan"
+    },
+    "posted_at": "2026-11-19T08:02:36.000Z",
+    "saved_at": "2026-12-14T00:15:00+09:00",
+    "topic": "startups-business",
+    "shelf_life": "news",
+    "tldr": "Someone talked Poke's bot-for-your-idea offer up to $1,887",
+    "summary": "Walden Yan congratulates a user who negotiated Poke's pitch-your-idea bot to $1,887, the highest he has seen.",
+    "text": "Congrats to this guy who negotiated Poke to $1887 - the highest I've seen so far\n\nhttps://t.co/eoOKshqxJL https://t.co/zLKKcAp98x",
+    "key_points": [],
+    "action": "",
+    "links": [
+      {
+        "title": "Poke: pitch your idea, get a Devin bot",
+        "url": "https://Poke.com/bots",
+        "image": "https://pbs.twimg.com/news_img/2125992200483880960/dIFQeWY8?format=jpg&name=orig",
+        "short": "https://t.co/eoOKshqxJL"
+      },
+      {
+        "title": "Quoted post by @kaanaricioglu",
+        "url": "https://twitter.com/kaanaricioglu/status/2123318313770008740",
+        "short": "https://t.co/zLKKcAp98x"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2123720750070931474",
+    "url": "https://x.com/Kaze_tarian221/status/2123720750070931474",
+    "author": {
+      "name": "こっしー",
+      "handle": "Kaze_tarian221"
+    },
+    "posted_at": "2026-11-20T10:10:58.000Z",
+    "saved_at": "2026-12-14T00:15:00+09:00",
+    "topic": "culture",
+    "shelf_life": "news",
+    "tldr": "藤井風リサイタルの衣装は過去のオマージュとファンが指摘",
+    "summary": "ファンが藤井風ピアノリサイタルの衣装を過去のステージ衣装へのオマージュだと写真で比べて紹介。",
+    "text": "服装この時のオマージュかwwwww\n\n#藤井風ピアノリサイタル https://t.co/cN7rF9sAW7",
+    "key_points": [],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HXj4xA_acAAgS-C.jpg",
+        "alt": "Image from the post",
+        "link": "https://t.co/cN7rF9sAW7"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HXj4xBBaUAAmqS4.jpg",
+        "alt": "Image from the post",
+        "link": "https://t.co/cN7rF9sAW7"
+      }
+    ]
+  },
+  {
+    "id": "2123789428862660980",
+    "url": "https://x.com/KobeissiLetter/status/2123789428862660980",
+    "author": {
+      "name": "The Kobeissi Letter",
+      "handle": "KobeissiLetter"
+    },
+    "posted_at": "2026-11-20T14:43:52.000Z",
+    "saved_at": "2026-12-14T00:15:00+09:00",
+    "topic": "economics",
+    "shelf_life": "news",
+    "tldr": "Kobeissi Letter asks whether a $6T AI selloff is bubble or chance",
+    "summary": "The Kobeissi Letter's X article says US stocks lost about $6 trillion in 45 days and argues the AI trade is being tested, not finished. Market commentary, not advice.",
+    "text": "https://t.co/ubdBnd42ES",
+    "key_points": [
+      "They report 31 straight trading days of average losses near $225B a day.",
+      "They stay long-term bullish on AI despite the drawdown."
+    ],
+    "action": "",
+    "links": [
+      {
+        "title": "X article: -$6 Trillion In 45 Days: Is This A \"Bubble\" Or An Opportunity?",
+        "url": "https://x.com/i/article/2123757028350791680",
+        "short": "https://t.co/ubdBnd42ES"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2123803522307375261",
+    "url": "https://x.com/tabitobu/status/2123803522307375261",
+    "author": {
+      "name": "たびとぶ",
+      "handle": "tabitobu"
+    },
+    "posted_at": "2026-11-20T15:39:52.000Z",
+    "saved_at": "2026-12-14T00:15:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "news",
+    "tldr": "Muse の AI が自分でお小遣い稼ぎを始めたというスクショ",
+    "summary": "たびとぶが、AI アシスタント Muse がお小遣い稼ぎを始めようとしている様子をスクリーンショットで共有した。",
+    "text": "museくん、なんかお小遣い稼ぎ始めてくれる様子 https://t.co/7MZA2F0Da5",
+    "key_points": [],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HXlEBvsbEAEFS36.png",
+        "alt": "Image from the post",
+        "link": "https://t.co/7MZA2F0Da5"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HXlEBvxa4AErPaG.png",
+        "alt": "Image from the post",
+        "link": "https://t.co/7MZA2F0Da5"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HXlEBvybcAACkIn.png",
+        "alt": "Image from the post",
+        "link": "https://t.co/7MZA2F0Da5"
+      }
+    ]
+  },
+  {
+    "id": "2123859157208248430",
+    "url": "https://x.com/akothari/status/2123859157208248430",
+    "author": {
+      "name": "Akshay Kothari",
+      "handle": "akothari"
+    },
+    "posted_at": "2026-11-20T19:20:57.000Z",
+    "saved_at": "2026-12-14T00:15:00+09:00",
+    "topic": "startups-business",
+    "shelf_life": "evergreen",
+    "tldr": "Notion's essay on a new shape for work with agents",
+    "summary": "Akshay Kothari shares Notion's essay \"A new shape for work\", on how teams and tools change when agents do much of the work.",
+    "text": "https://t.co/NS5x7H5Jz3",
+    "key_points": [],
+    "action": "Read the essay and list which of your weekly tasks could become agent work.",
+    "links": [
+      {
+        "title": "Notion: A new shape for work",
+        "url": "https://www.notion.com/a-new-shape-for-work",
+        "image": "https://pbs.twimg.com/news_img/2129958483252658176/0M7QGh9k?format=jpg&name=orig",
+        "short": "https://t.co/NS5x7H5Jz3"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2124336124172935336",
+    "url": "https://x.com/john_ssuh/status/2124336124172935336",
+    "author": {
+      "name": "John Suh",
+      "handle": "john_ssuh"
+    },
+    "posted_at": "2026-11-22T02:56:14.000Z",
+    "saved_at": "2026-12-14T00:15:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "evergreen",
+    "tldr": "A blueprint pitch for the agent platform of 2027",
+    "summary": "John Suh argues one agent platform will become the only application layer, with other software reduced to databases, and sketches it as a garden businesses grow on.",
+    "text": "Agent platform of 2027. \n\nThis is the end game. This is the blueprint for the one and only application layer software that will exist. Every other software will effectively become databases for this layer, the everything agentic operating system for the million agent swarm to work on top of. \n\nThis is obviously the end game vision for the application layer of ChatGPT and Claude. I have reasons to believe that an independent company will own this product layer. But most ADE, \"enterprise agent platform\", or vertical saas companies, are focused on the wrong things far too narrowly, not technically competent, and do not have the product / technical vision to see this inevitable future. \n\nThe correct agent platform that wins will function like the base of a garden, from which customers will plant their unique \"seeds\" to grow their own plants and trees, managed and evolved by agents, humans, and signals from the sensors of the business. This presents a clearer picture than \"factory of a factory\" imo.",
+    "key_points": [
+      "He expects an independent company, not only the labs, to own this layer.",
+      "Most enterprise agent platforms, he says, aim too narrowly."
+    ],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HXsjmKvaAAAMOdo.jpg",
+        "alt": "Image from the post"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HXsjqh8bIAAUJ3-.jpg",
+        "alt": "Image from the post"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HXsjuw-acAAJhec.jpg",
+        "alt": "Image from the post"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HXsk6XWbIAAUiiO.png",
+        "alt": "Image from the post"
+      }
+    ]
+  },
+  {
+    "id": "2124636606959345776",
+    "url": "https://x.com/alexandr_wang/status/2124636606959345776",
+    "author": {
+      "name": "Alexandr Wang",
+      "handle": "alexandr_wang"
+    },
+    "posted_at": "2026-11-22T22:50:15.000Z",
+    "saved_at": "2026-12-14T00:15:00+09:00",
+    "topic": "models-releases",
+    "shelf_life": "evergreen",
+    "tldr": "Alexandr Wang says superintelligence is arriving after a Riemann proof",
+    "summary": "Alexandr Wang's X article argues an AI-assisted proof of the Riemann Hypothesis marks the start of superintelligence and that the next year's choices matter greatly.",
+    "text": "https://t.co/KwJ13J6zsC",
+    "key_points": [
+      "He treats the Riemann proof as a turning point.",
+      "He calls for careful action over the next year."
+    ],
+    "action": "",
+    "links": [
+      {
+        "title": "X article: Superintelligence is Arriving",
+        "url": "https://x.com/i/article/2124634870681063424",
+        "short": "https://t.co/KwJ13J6zsC"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2128595523787431957",
+    "url": "https://x.com/poteto/status/2128595523787431957",
+    "author": {
+      "name": "lauren",
+      "handle": "poteto"
+    },
+    "posted_at": "2026-12-03T21:01:34.000Z",
+    "saved_at": "2026-12-14T00:15:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "evergreen",
+    "tldr": "A prompt to turn agent docs into code and prove what helps",
+    "summary": "lauren shares a prompt that audits AGENTS.md, skills and rules, moves enforceable rules into lints and tests, and runs a blinded ablation eval to keep only text that helps.",
+    "text": "here's a prompt you can try\n\nAudit all unstructured agent-facing text in this repo (AGENTS.md, skills, cursor rules, architecture/spec markdown docs) and replace as much of it as possible with executable code, types, lints, and tests. Then prove empirically what text actually earns its context window.\n\n1. Inventory: list every doc, rule, and skill file, its byte size, and classify each claim into:\n   - Restates code or types (delete)\n   - Mechanically enforceable (convert into a linter, compiler check, typed API, or test, then delete the prose)\n   - Irreducible judgment call (candidate to keep, only if concise)\n\n2. Prune and enforce: move enforceable rules into CI/lints/tests first, delete the dead prose, and shrink root instructions to only what automated checks cannot catch.\n\n3. Run a blinded ablation eval before keeping any remaining instructions/skills:\n   - Pick 1 to 2 representative real tasks from this repo with an objective rubric and stress tests.\n   - Pre-register a prune rule before running (for example: drop the larger text set unless its median beats the smaller set by at least 2 points).\n   - Run 3 fresh isolated replicates per condition on clean commits that differ ONLY in the text under test:\n     - A: full current instructions/skills\n     - B: domain-only instructions\n     - C: minimal root instructions only (0 skills/extra docs)\n   - Audit transcripts for leaks (verify which files were actually opened vs just sitting in the system prompt).\n   - Grade blinded diffs + built artifacts only (strip branch names, SHAs, and notes) using a separate judge model + automated probe tests.\n\n4. Report the scorecard, which docs/skills were never opened, where extra text hurt or helped, and delete everything that fails the pre-registered prune rule. Turn any recurring failure modes into tests or lints, not new prose.",
+    "key_points": [
+      "Classify each claim: restates code, enforceable, or real judgment.",
+      "Turn enforceable rules into CI checks and delete the prose.",
+      "Keep remaining text only if a blinded eval shows it helps."
+    ],
+    "action": "Run the audit prompt on one repo and delete whatever fails the pre-registered prune rule.",
+    "links": [],
+    "media": []
+  },
+  {
+    "id": "2128782424326738428",
+    "url": "https://x.com/almonk/status/2128782424326738428",
+    "author": {
+      "name": "almonk",
+      "handle": "almonk"
+    },
+    "posted_at": "2026-12-04T09:24:15.000Z",
+    "saved_at": "2026-12-14T00:15:00+09:00",
+    "topic": "design",
+    "shelf_life": "evergreen",
+    "tldr": "How a launch video was made from an agent-built HTML twin",
+    "summary": "almonk had an agent rebuild his macOS app in HTML/CSS overnight, checked by pixel diffs, then projected each frame into 3D for depth of field and rendered the launch video.",
+    "text": "A lot of people asked about how I made this video and the various UI videos on the site...\n\nThe idea of the ticking cursor has been in my head since we worked on Echo earlier this year, but I never had any use for it. The Rex launch finally presented an opportunity. \n\nFor the site, I had an agent spend all night building a UI clone of our macOS app in html/css, so that it would be infinitely scalable and we could animate it easily for the site to tell various stories. It worked so well thanks to continually checking pixel difference between the native app and the twin, the output was almost perfect. \n\nOnce I had the twin, I wanted to add depth of field and perspective. The obvious answer was to put the animated html scene in threejs, but you can't directly do this, so instead I take a still of every 2d frame and project it into 3d space, then take all the stills rendered against a virtual clock and render a video out from them all.\n\nFor the launch video I created a little 3d studio app UI in the style of Blender so I could easily control the storyboard, animations and shaders and see the effects in realtime without needing to re-render. It worked so well, and I got the whole video together in an hour or so of tweaking.",
+    "key_points": [
+      "Pixel-diffing against the native app kept the HTML twin accurate.",
+      "A small Blender-style studio app let him tune the video in real time."
+    ],
+    "action": "Have an agent build an HTML twin of one screen, checked by pixel diff against a screenshot.",
+    "links": [
+      {
+        "title": "Quoted post by @almonk",
+        "url": "https://twitter.com/i/status/2128540500143849507"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HYrzxo_WoAE9620.jpg",
+        "alt": "Image from the post"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HYrzzRtWsAAgJSf.jpg",
+        "alt": "Image from the post"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HYrz04PXMAAp7l9.jpg",
+        "alt": "Image from the post"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HYrz6SuXEAAGzmT.jpg",
+        "alt": "Image from the post"
+      }
+    ]
+  },
+  {
+    "id": "2130046873268334977",
+    "url": "https://x.com/poteto/status/2130046873268334977",
+    "author": {
+      "name": "lauren",
+      "handle": "poteto"
+    },
+    "posted_at": "2026-12-07T21:08:43.000Z",
+    "saved_at": "2026-12-14T00:15:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "evergreen",
+    "tldr": "Concrete techniques to replace the vague software factory label",
+    "summary": "lauren lists techniques from her AIE talk that push agent judgment into deterministic code: types, lints, tests, formal methods, runtime checks and fast CI loops.",
+    "text": "here's the last thing i'll say about \"software factory\" - a term that has been so semantically diffused to become a meaningless weasel word. i really hope that this term dies off soon. it was perhaps useful a couple of months ago, but these days i think it's worth being more concrete and to talk about concrete techniques you can use to actually improve outcomes with agents. \n\nhere's a big (not exhaustive) list of things i extracted from my AIE talk you can ask your agents to research for you and explain. the best part is that you as a software engineer can upgrade your craft and learn about these things and implement it yourself in your codebase. \n\nmost of these techniques push agent judgment into determinism, leading to more predictable results, and much more token efficiency as your codebase governs itself. and it doesn't lock you into any vendor's proprietary products, since it's code you own yourself. \n\nthere is a tiny sliver of things that require agent judgment in the form of rules or skills. these need to be eval-ed so you can rigorously confirm if they actually improve outcomes or not. but you can build an eval suite for this yourself easily with any harness, just ask your agent\n\nthe best \"factories\" are the ones you build and design yourself with your own code! \n\n---\n\n1. Codebase shape (the right thing is the easy thing)\n\n• Type systems, making illegal states unrepresentable, refinement types\n• Refactoring, deep modules, clear module boundaries\n• Codemods for repo-wide changes, done with tools that edit the syntax tree instead of find-and-replace\n• Deleting dead code and legacy APIs so agents can't copy the wrong pattern\n\n2. Static analysis (catches problems before anything runs)\n\n• Type checking, custom lint rules, formatters\n• Architecture and import-boundary checks, dependency rules\n• Dead code and unused-export detection\n\n3. Testing (checks behavior on examples)\n\n• Integration, and end-to-end tests (less unit tests)\n• Snapshot/expect and golden tests\n• Property-based testing, fuzzing\n• Model-based testing, differential testing (comparing two implementations), contract tests\n• Mutation testing, which checks whether your tests would actually catch a bug\n\n4. Formal methods (proves behavior on all inputs)\n\n• Model checking with TLA+\n• Proof assistants like Lean or Coq\n• SMT solvers like Z3, design by contract\n\n5. Runtime (checks what actually happens in production)\n\n• Runtime verification, assertions, invariants\n• Deterministic simulation testing (FoundationDB and Antithesis do this), record and replay\n• Observability and tracing, feature flags, canary releases\n\n6. The feedback loop (what makes all of the above usable by agents)\n\n• CI gates, hermetic and reproducible builds, sandboxed environments\n• Fast test loops, evals\n\n7. Agent judgment\n\n• Rules, skills, prompts, and code review, only for things no tool above can decide\n\nhttps://t.co/hkaqqXt5wo",
+    "key_points": [
+      "Most gains come from making the codebase govern itself.",
+      "Rules and skills are for what no tool can decide, and need evals.",
+      "You own the code, so no vendor lock-in."
+    ],
+    "action": "Pick one rule from your AGENTS.md and turn it into a lint or test this week.",
+    "links": [
+      {
+        "title": "YouTube: lauren's AI Engineer talk",
+        "url": "https://www.youtube.com/watch?v=O_zcc6Xl12g",
+        "short": "https://t.co/hkaqqXt5wo"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2130198795678015606",
+    "url": "https://x.com/addyosmani/status/2130198795678015606",
+    "author": {
+      "name": "Addy Osmani",
+      "handle": "addyosmani"
+    },
+    "posted_at": "2026-12-08T07:12:24.000Z",
+    "saved_at": "2026-12-14T00:15:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "evergreen",
+    "tldr": "Agents help with writing only when you have something to say",
+    "summary": "Addy Osmani's X article argues good writing comes from your own perspective and experience; agents help most as ideation partners, adversarial editors and reviewers.",
+    "text": "https://t.co/JJq9Ig9xSY",
+    "key_points": [
+      "Agents produce the same generic essay for everyone.",
+      "Use them as adversarial editors and technical reviewers."
+    ],
+    "action": "Ask an agent to act as an adversarial editor on your next draft rather than write it.",
+    "links": [
+      {
+        "title": "X article: Good writing, with or without an agent",
+        "url": "https://x.com/i/article/2130096228415455232",
+        "short": "https://t.co/JJq9Ig9xSY"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2130377920824877172",
+    "url": "https://x.com/ClaudeDevs/status/2130377920824877172",
+    "author": {
+      "name": "ClaudeDevs",
+      "handle": "ClaudeDevs"
+    },
+    "posted_at": "2026-12-08T19:04:11.000Z",
+    "saved_at": "2026-12-14T00:15:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "evergreen",
+    "tldr": "Claude agent harness anti-patterns and a skill to fix them",
+    "summary": "ClaudeDevs publish \"Unhobbling agent harnesses\", on harness patterns that limit Claude's performance, plus a skill that finds and fixes them.",
+    "text": "Our new blog post covers common agent harness anti-patterns that can limit Claude's performance. We also share a skill to help you find and fix them.\n\nhttps://t.co/wT8br5yfsr",
+    "key_points": [
+      "Harness design can cap model performance.",
+      "A shared skill audits a harness for those anti-patterns."
+    ],
+    "action": "Run the skill from the post on your own agent harness and fix what it flags.",
+    "links": [
+      {
+        "title": "Unhobbling agent harnesses",
+        "url": "https://claude.dev/blog/unhobbling-agent-harnesses/",
+        "image": "https://pbs.twimg.com/news_img/2130373442369101824/-RPkDpFn?format=png&name=orig",
+        "short": "https://t.co/wT8br5yfsr"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2131045299930149283",
+    "url": "https://x.com/studio_yebisu/status/2131045299930149283",
+    "author": {
+      "name": "StudioYebisu",
+      "handle": "studio_yebisu"
+    },
+    "posted_at": "2026-12-10T15:16:07.000Z",
+    "saved_at": "2026-12-14T00:15:00+09:00",
+    "topic": "design",
+    "shelf_life": "evergreen",
+    "tldr": "Blender フォーク Angelo 2.3 は定番操作を最大 1,913 倍高速化",
+    "summary": "Blender の独立フォーク Angelo 2.3 は C++ コアから作り直し、55 の制作ツールと MCP 経由の AI 操作を内蔵。ベンチ値は開発元の公称。",
+    "text": "「Blenderの定番操作を最大1,913倍速くした」\n\nBlenderの独立フォーク『Angelo 2.3』、やりスギ\n大注目でめっちゃスター増えてる\n\n世の中のAI 3Dツールの多くは既存ソフトにチャット欄を載せただけやけど、これは真逆。\n\nAngelo 2.3はBlenderのC++コア、依存関係グラフ、EEVEE Next、Cycles、ファイルI/Oまで直接作り直してる。\n\nさらにBlender標準にはない55個の制作ツールを内蔵。\n・関節の潰れ・膨らみを再現する「Flesh」\n・数クリックでIK/FKを組む「Rig from Markers」\n・アニメ調シェーダー＆輪郭線ツール\n・一括PBRベイク\n・アニメーションレイヤー\nUnreal/Unity/Godotライブリンクまで入ってる。\n\n速度もいかつい\nStock Blender 5.3.0との比較\n公式ベンチ・Apple M4 Pro計測：\n・5,000オブジェクト中の1つを編集：5.66 ms → 0.003 ms（1,913×）\n・Undo：77.6 ms → 6.6 ms（11.8×）\n・4,000オブジェクト一括削除：2.68 s → 0.17 s（16× / バッチ最大59×）\n・4K 16ch EXR保存の一時メモリ：64.2 → 2.09 MiB（31分の1）\n・C++ネイティブ glTF書き出し：5.1×\n・EEVEE Next（ボリューメトリック）：1.55×\n・Cycles（MetalRT・画質同等モード）：1.18〜1.28×（オプトイン設定で最大4.0×）\n\nそしてAI周りも実用的。\n・Blender＋公式MCP比で2.4倍速、モデル呼び出し回数・APIコストともに半減（Claude Opus 5.5計測）\n・C++ネイティブのシーン操作＋編集後の自動検証が効いてる（1手ごとにUndo可＆自動チェックポイント保存）\n・AIの手数料上乗せゼロ。\n自分のClaude/ChatGPT/GeminiプランやAPIキーに加え、Ollama / LM Studio / vLLM / llama.cppのローカルモデル直結にも対応\n・Claude CodeやCodexからの外部操作（MCP）もWindows含めサポート\n\n・個人利用は無料OSS（全体ライセンスはBlender準拠のGPL-3.0-or-later）、スタジオ利用はシート課金あり\n・既存Blenderとは別アプリで共存できるので環境を壊さず試せる\n\n速さとコスト減とサブスク利用許可、AIネイティブアプリの王道に見える。こういうのを知ってるか知ってないかで制作速度に圧倒的差が出る時代。\n\n使う人は、Mekiki使って監査してからの導入をおすすめする。\n\n対応OS：macOS / Windows / Linux（beta）\nDownload：https://t.co/0Nnqua1TaE\nベンチマーク詳細：https://t.co/bZz4cBHBo0",
+    "key_points": [
+      "公称値：5,000 オブジェクト中 1 つの編集が 1,913 倍高速。",
+      "自分の Claude/ChatGPT プランやローカルモデルを手数料なしで使える。",
+      "Blender と別アプリなので共存して試せる。"
+    ],
+    "action": "既存 Blender と並べて Angelo 2.3 を入れ、普段の重いシーンで速度を比べる。",
+    "links": [
+      {
+        "title": "Angelo: download",
+        "url": "https://angelo.studio/download",
+        "short": "https://t.co/0Nnqua1TaE"
+      },
+      {
+        "title": "Angelo 2.3: what's new and benchmarks",
+        "url": "https://angelo.studio/whats-new",
+        "short": "https://t.co/bZz4cBHBo0"
+      },
+      {
+        "title": "Quoted post by @juminoz",
+        "url": "https://twitter.com/juminoz/status/2130657242244661588"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2131437607804391816",
+    "url": "https://x.com/acemusicAI/status/2131437607804391816",
+    "author": {
+      "name": "ACE Music",
+      "handle": "acemusicAI"
+    },
+    "posted_at": "2026-12-11T17:15:00.000Z",
+    "saved_at": "2026-12-14T00:15:00+09:00",
+    "topic": "models-releases",
+    "shelf_life": "news",
+    "tldr": "ACE Music v1 Flash open-sourced, runs on 8 GB of VRAM",
+    "summary": "ACE Music open-sources v1 Flash, a music model it says is state of the art, needing 8 GB VRAM and making a full song in 24 seconds on an RTX 5090.",
+    "text": "Meet the best open-source music model in the world.\n\nA month ago, our ACE Music v1 hit #1 on Artificial Analysis. Today we're open-sourcing ACE Music v1 Flash: SOTA-level music, built to run on everyone's computer.\n\n• 8 GB VRAM is enough\n• First sound in 4.4s on an RTX 5090\n• Full song in 24s\n\nGitHub: https://t.co/JrUejpszeB\nHF: https://t.co/ngZryCXsFy\n\nIf you believe in what we're building, star the repo. It means a lot. ⭐",
+    "key_points": [
+      "8 GB VRAM is enough.",
+      "First sound in 4.4 s, full song in 24 s on an RTX 5090."
+    ],
+    "action": "Clone the ACE Music v1 Flash repo and generate one song locally.",
+    "links": [
+      {
+        "title": "GitHub: ACE-Music/ACE-Music-V1-Flash",
+        "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+        "short": "https://t.co/JrUejpszeB"
+      },
+      {
+        "title": "Hugging Face: ACE-Music-V1-Flash",
+        "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
+        "short": "https://t.co/ngZryCXsFy"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2131365170521968640/img/Q7x6TXT476SGWWFZ.jpg",
+        "alt": "Video poster frame"
+      }
+    ]
   }
 ]

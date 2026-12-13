@@ -20614,5 +20614,947 @@
         "link": "https://t.co/lX4qyJY0rz"
       }
     ]
+  },
+  {
+    "id": "2131466959531442389",
+    "url": "https://x.com/OpenAI/status/2131466959531442389",
+    "author": {
+      "name": "OpenAI",
+      "handle": "OpenAI"
+    },
+    "posted_at": "2026-12-11T19:11:38.000Z",
+    "saved_at": "2026-12-14T00:20:00+09:00",
+    "topic": "models-releases",
+    "shelf_life": "news",
+    "tldr": "OpenAI ships GPT-6.3 Astra with 3x usage on paid plans",
+    "summary": "OpenAI releases GPT-6.3 Astra, saying it sets the frontier in coding, visual design and professional work, with 3x the usage of 6.2 on Plus, Pro and Business.",
+    "text": "GPT-6.3 Astra can build things end to end that no model could before.\n\nIncluding this video.\n\nIt sets the frontier across coding, visual design, and professional work—and is a better collaborator along the way.\n\nRolling out today, with 3x more usage for Plus, Pro, and Business vs GPT-6.2 Astra on the same plan.\n\nhttps://t.co/hnpAM1PBeR",
+    "key_points": [
+      "Rolling out to ChatGPT with 3x usage vs GPT-6.2 Astra on the same plan.",
+      "OpenAI says the launch video was built by the model."
+    ],
+    "action": "",
+    "links": [
+      {
+        "title": "OpenAI: Introducing GPT-6.3 Astra",
+        "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+        "short": "https://t.co/hnpAM1PBeR"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HZSqUCta8AA8gsE.jpg",
+        "alt": "Video poster frame"
+      }
+    ],
+    "pick": true
+  },
+  {
+    "id": "2131649657474552210",
+    "url": "https://x.com/TheHackersNews/status/2131649657474552210",
+    "author": {
+      "name": "The Hacker News",
+      "handle": "TheHackersNews"
+    },
+    "posted_at": "2026-12-12T07:17:37.000Z",
+    "saved_at": "2026-12-14T00:20:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "news",
+    "tldr": "CISA orders a 3-day patch for the exploited Vite RCE",
+    "summary": "The Hacker News reports CISA gave federal agencies three days to patch CVE-2026-140097 in Vite, exploited within 24 hours to steal AI API keys, cloud credentials and GitHub tokens.",
+    "text": "🚨 UPDATE: CISA gives federal agencies just 3 days to patch the actively exploited Vite RCE flaw (CVE-2026-140097).\n\nAttacks began within 24 hours of CVE issuance, with hackers targeting AI API keys, cloud credentials, and GitHub tokens from 700+ source IPs.\n\nFull details ↓ https://t.co/eF1RRG4m5X",
+    "key_points": [
+      "Attacks came from 700+ source IPs.",
+      "Targets were AI API keys, cloud credentials and GitHub tokens."
+    ],
+    "action": "Update Vite in every project and rotate keys on any dev server that was exposed.",
+    "links": [
+      {
+        "title": "The Hacker News: hackers exploit critical Vite flaw",
+        "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
+        "short": "https://t.co/eF1RRG4m5X"
+      },
+      {
+        "title": "Quoted post by @TheHackersNews",
+        "url": "https://twitter.com/i/status/2131429401753793010"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HZUkARhbgAAbGnB.jpg",
+        "alt": "Image from the post"
+      }
+    ]
+  },
+  {
+    "id": "2131705462735442108",
+    "url": "https://x.com/TheHackersNews/status/2131705462735442108",
+    "author": {
+      "name": "The Hacker News",
+      "handle": "TheHackersNews"
+    },
+    "posted_at": "2026-12-12T10:59:22.000Z",
+    "saved_at": "2026-12-14T00:20:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "news",
+    "tldr": "HashiCorp confirms HCP Terraform breach reached some customers",
+    "summary": "HashiCorp has notified a small subset of HCP Terraform customers after a breach; whether customer data was accessed is unclear and the service has been offline since Wednesday.",
+    "text": "🚨 HashiCorp confirms its HCP Terraform breach affected customers.\n\n→ A “small subset” has been notified directly\n→ Whether customer data was accessed remains unclear\n→ The service has been offline since Wednesday, with no return date\n\nWhat customers should check now ↓ https://t.co/Wvv2oNLu6y",
+    "key_points": [
+      "Affected customers were notified directly.",
+      "No return date for the service yet."
+    ],
+    "action": "If you use HCP Terraform, rotate its tokens and review state access logs.",
+    "links": [
+      {
+        "title": "The Hacker News: HashiCorp confirms HCP Terraform breach",
+        "url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+        "short": "https://t.co/Wvv2oNLu6y"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HZVWoUIaAAA4cm3.jpg",
+        "alt": "Image from the post"
+      }
+    ]
+  },
+  {
+    "id": "2131537506256687337",
+    "url": "https://x.com/GergelyOrosz/status/2131537506256687337",
+    "author": {
+      "name": "Gergely Orosz",
+      "handle": "GergelyOrosz"
+    },
+    "posted_at": "2026-12-11T23:51:58.000Z",
+    "saved_at": "2026-12-14T00:20:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "news",
+    "tldr": "IBM Bob was down three days with no public updates",
+    "summary": "Gergely Orosz says IBM's Claude Code rival, IBM Bob, was down from Dec 5 to 8 with no updates, and quotes his claim that IBM's CEO vetoed HashiCorp breach comms.",
+    "text": "Not that anyone on X noticed, but IBM’s flagship Claude Code competitor called IBM Bob had a full-on outage for 3 days (5 Dec to 8 Dec)\n\nZero updates from IBM\n\nJust like now\n\nSo this is business as usual for the “new” IBM 😱 https://t.co/PrmMVvVvM0",
+    "key_points": [
+      "The comms veto claim comes from Orosz's sources, not IBM."
+    ],
+    "action": "",
+    "links": [
+      {
+        "title": "Quoted post by @GergelyOrosz",
+        "url": "https://twitter.com/gergelyorosz/status/2131474363119800642",
+        "short": "https://t.co/PrmMVvVvM0"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2131563675374743689",
+    "url": "https://x.com/ClaudeCodeLog/status/2131563675374743689",
+    "author": {
+      "name": "Claude Code Changelog",
+      "handle": "ClaudeCodeLog"
+    },
+    "posted_at": "2026-12-12T01:35:57.000Z",
+    "saved_at": "2026-12-14T00:20:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "news",
+    "tldr": "Claude Code 2.1.346 lets sandboxed commands clone Git repos",
+    "summary": "Claude Code 2.1.346 ships 83 CLI changes, including a macOS sandbox setting for Git clones inside the project and safer deletion of background sessions.",
+    "text": "Claude Code 2.1.346 is now available.\n\n83 CLI changes, 2 system prompt changes\n\nHighlights:\n• New macOS sandbox setting lets sandboxed commands clone or create Git repositories inside the project\n• Deleting a background session preserves worktrees still used by another session and their uncommitted changes\n• On most models, code reviews check project rules at medium effort or higher; cleanups are separate\n\nComplete details in thread ↓",
+    "key_points": [
+      "Deleting a background session keeps worktrees another session still uses.",
+      "Code reviews check project rules at medium effort or higher."
+    ],
+    "action": "Update Claude Code and try the new macOS sandbox Git setting in one project.",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/ext_tw_video_thumb/2131563648543752192/pu/img/F9qo1bbPL78dSkZG.jpg",
+        "alt": "Video poster frame"
+      }
+    ]
+  },
+  {
+    "id": "2131655130609266820",
+    "url": "https://x.com/jarredsumner/status/2131655130609266820",
+    "author": {
+      "name": "Jarred Sumner",
+      "handle": "jarredsumner"
+    },
+    "posted_at": "2026-12-12T07:39:22.000Z",
+    "saved_at": "2026-12-14T00:20:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "news",
+    "tldr": "Next Bun adds incremental type checks with bun check -i",
+    "summary": "Jarred Sumner says the next Bun release adds `bun check -i` for incremental type checking and moves `bun check` to TypeScript 7.1.",
+    "text": "In the next version of Bun\n\n`bun check -i` checks types incrementally and `bun check` now targets TS 7.1 https://t.co/1b3czstVFk",
+    "key_points": [],
+    "action": "When it lands, swap tsc for bun check -i in one repo and time it.",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HZUpC1waUAAiXVT.jpg",
+        "alt": "Bun's logo, a smiling steamed bun, flying with a pink trail behind it. Text: \"New in Bun v1.5: bun check --incremental\".\n\nBenchmark on Effect core, bun check vs tsc:\nNo changes: 9ms vs 312ms (34x faster), 20MB vs 401MB of memory\nFunction edit: 64ms vs 354ms (5.5x faster), 152MB vs 429MB\nType change:",
+        "link": "https://t.co/1b3czstVFk"
+      }
+    ]
+  },
+  {
+    "id": "2131886021113713028",
+    "url": "https://x.com/simonw/status/2131886021113713028",
+    "author": {
+      "name": "Simon Willison",
+      "handle": "simonw"
+    },
+    "posted_at": "2026-12-12T22:56:50.000Z",
+    "saved_at": "2026-12-14T00:20:00+09:00",
+    "topic": "models-releases",
+    "shelf_life": "news",
+    "tldr": "Astra 6.3 arrived only 3.5 weeks after 6.2",
+    "summary": "Simon Willison notes GPT-6.2 Astra shipped Nov 17 and 6.3 on Dec 11, and asks how OpenAI made such a large jump in under a month.",
+    "text": "It seems notable to me that Astra 6.2 came out on November 17th and Astra 6.3 on December 11th - that's three and a half weeks between releases\n\n6.3 feels like a HUGE upgrade on 6.2 - any credible commentary out there on how OpenAI may have pulled that off in less than a month?",
+    "key_points": [],
+    "action": "",
+    "links": [],
+    "media": []
+  },
+  {
+    "id": "2131186019987063040",
+    "url": "https://x.com/AnthropicAI/status/2131186019987063040",
+    "author": {
+      "name": "Anthropic",
+      "handle": "AnthropicAI"
+    },
+    "posted_at": "2026-12-11T00:35:17.000Z",
+    "saved_at": "2026-12-14T00:20:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "news",
+    "tldr": "Anthropic raises two risks in its August Risk Report",
+    "summary": "Anthropic publishes two updates to its August 2026 Risk Report, saying its latest internal models changed its view of automated AI research and misalignment risk.",
+    "text": "We’re publishing two updates to our August 2026 Risk Report. These updates reflect how our latest internal models have changed our assessment of two risks: automated AI research and misalignment.\n\nIn this post, we summarize these updates, and describe our approach to reducing these risks: https://t.co/FCrMtYr5Z1",
+    "key_points": [
+      "The updates cover automated AI research and misalignment.",
+      "The post also describes how Anthropic is reducing these risks."
+    ],
+    "action": "Read the update and note which misalignment behaviours apply to agents you run.",
+    "links": [
+      {
+        "title": "Anthropic: Risk Report updates",
+        "url": "https://www.anthropic.com/news/risk-report-updates",
+        "short": "https://t.co/FCrMtYr5Z1"
+      }
+    ],
+    "media": [],
+    "pick": true
+  },
+  {
+    "id": "2131865781931753511",
+    "url": "https://x.com/willdepue/status/2131865781931753511",
+    "author": {
+      "name": "will depue",
+      "handle": "willdepue"
+    },
+    "posted_at": "2026-12-12T21:36:25.000Z",
+    "saved_at": "2026-12-14T00:20:00+09:00",
+    "topic": "models-releases",
+    "shelf_life": "news",
+    "tldr": "Weight fingerprints point to Blackwell clusters inside China",
+    "summary": "Will Depue says checkpoint fingerprints now tie six Chinese labs to export-barred NVIDIA Blackwell GPUs, with an estimated 27k to 40k inside mainland China.",
+    "text": "An Update on Checkpoint Forensics\n\nOn November 12, I discovered fingerprints from open-source model weights that four Chinese AI labs had initialized their frontier models on NVIDIA Blackwell GPUs, which are barred from export to China. But I couldn't show where those GPUs physically sat!\n\nToday, we now show two more Chinese AI labs, up to six total, and direct evidence of Blackwell clusters inside mainland China. We estimate the 16 Blackwell-fingerprinted cases would take ~11,000 GPUs if labs shared pools or ~20,000 with dedicated pools.\n\nWe estimate Chinese operators can access ~126,000 mixed datacenter Blackwell GPUs (B200, B300, GB200 and GB300) across Chinese labs and offshore Asian clouds (P10–P90 of 105k–150k). Our model puts ~27,000 to ~40,000 on mainland soil (~27k at named operators, ~40k including smaller domestic clouds).\n\nAdditionally, we recognize attempts at disguising hardware, hastily wiped repositories, and evidence of a potential networking chokepoint.\n\nI'll be splitting up all the updates into a thread below.",
+    "key_points": [
+      "He estimates ~126k Blackwell GPUs reachable by Chinese operators.",
+      "He reports wiped repos and attempts to disguise hardware."
+    ],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HZXmG5cbYAAHBD3.jpg",
+        "alt": "Image from the post"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HZXmIYXa0AAH8AA.jpg",
+        "alt": "Image from the post"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HZXmLBKbMAA1M84.jpg",
+        "alt": "Image from the post"
+      }
+    ]
+  },
+  {
+    "id": "2131792185213493552",
+    "url": "https://x.com/thdxr/status/2131792185213493552",
+    "author": {
+      "name": "dax",
+      "handle": "thdxr"
+    },
+    "posted_at": "2026-12-12T16:43:58.000Z",
+    "saved_at": "2026-12-14T00:20:00+09:00",
+    "topic": "models-releases",
+    "shelf_life": "news",
+    "tldr": "The closed vs open-weight gap is the widest yet, says dax",
+    "summary": "dax argues the gap between closed and open-weight models is the largest ever after the Astra launch, so limiting open weights makes little sense.",
+    "text": "the gap between closed models and open weight models is the biggest it’s ever been after yesterday\n\nwhy are we even talking about limiting access to open weight models",
+    "key_points": [],
+    "action": "",
+    "links": [],
+    "media": []
+  },
+  {
+    "id": "2132048156305334409",
+    "url": "https://x.com/RhysSullivan/status/2132048156305334409",
+    "author": {
+      "name": "Rhys",
+      "handle": "RhysSullivan"
+    },
+    "posted_at": "2026-12-13T09:41:06.000Z",
+    "saved_at": "2026-12-14T00:20:00+09:00",
+    "topic": "models-releases",
+    "shelf_life": "news",
+    "tldr": "Open weights are closer to the Second Amendment than speech",
+    "summary": "Rhys Sullivan replies to the \"open weight models are free speech\" slogan, saying they are closer to a right to bear arms.",
+    "text": "Open weight models aren't free speech they're significantly closer to the 2nd amendment https://t.co/fGV2WnD9dr",
+    "key_points": [],
+    "action": "",
+    "links": [
+      {
+        "title": "Quoted post by @openclaw",
+        "url": "https://twitter.com/openclaw/status/2131922735555379638",
+        "short": "https://t.co/fGV2WnD9dr"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2131866365023965508",
+    "url": "https://x.com/theo/status/2131866365023965508",
+    "author": {
+      "name": "Theo - t3.gg",
+      "handle": "theo"
+    },
+    "posted_at": "2026-12-12T21:38:44.000Z",
+    "saved_at": "2026-12-14T00:20:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "news",
+    "tldr": "T3 Code 0.1.16 ships 1,306 changes in four days",
+    "summary": "Theo lists T3 Code 0.1.16: thread groups, pop-out windows, a subagents panel, background compaction and file attachments over Tailscale.",
+    "text": "T3 Code 0.1.16 dropped last night. Contains 1,306 changes (in 4 days btw). Thank you to all 143 contributors who helped with this release!\n\nGPT-6.3 Astra said the release notes \"undersold\" it, so here's everything that changed:\n\nBig New Features\n\n- Thread groups (beta). Group threads across projects and machines. Pin, reorder, snooze, and settle entire groups. Agents can organize them too.\n- Pop-out windows (beta). Give any thread its own desktop window, complete with files, diffs, PRs, and terminal.\n- Subagents panel. Watch your agents work, inspect their relationships, and open individual conversations.\n- Background compaction (beta) for Codex, Claude, Pi, and OpenCode. In our Codex tests, pauses dropped from 7–8 seconds to ~20ms.\n- Custom frontends. Run your own fork of T3 Code inside the official desktop app. Even supports live Vite hot reload.\n- GPT-6.3 Astra is now the default Codex model.\n- Linked environments graduated from Labs. Agents can work across your machines out of the box.\n\nChat/Composer changes\n\n- Tab completion is on by default for Claude and Codex\n- Reorder queued messages\n- Press Escape to stop a running turn\n- Quote selected lines directly from the file viewer\n- Configurable keyboard shortcut for citing responses\n- Attach files up to 2GiB locally or over Tailscale\n- Add providers directly from the model picker\n- See input and output token counts separately\n- Cleaner approval cards\n\nVoice\n\n- One-click local dictation setup\n- Removed the five-minute recording limit\n- Live waveform and redesigned microphone controls\n- Faster transcription and automatic model preloading\n- Improved English transcript cleanup\n- Simplified voice settings\n- Mobile voice uploads use half the bandwidth\n\nCoding and PRs\n\n- Terminal search with Cmd+F or Ctrl+Shift+F\n- Approve PRs directly from their header\n- Paste a PR URL into search to open it\n- GitHub merge queue support\n- Open a file's diff directly from a chat link\n- Diff panel remembers your last selected scope\n- Drag threads between project folders\n- Better GitHub Enterprise, GitLab, and Azure DevOps support\n\nAgents and automation\n\n- Zero-token scheduled task checks. Run a script before waking an agent and skip the run entirely if there's nothing to do.\n- Scheduled tasks can compact context before the prompt cache expires\n- Starter templates for dependency updates, issue triage, and flaky tests\n- Agent-launched threads can wake their caller when finished\n- Disable MCP servers directly from sign-in prompts\n- External MCP clients can force-stop stuck runs\n- Change a thread's model or provider with t3 thread configure\n- Better recovery for interrupted agents, subagents, and workflows\n\nRemote\n\n- T3 Connect sign-in during initial setup\n- Direct pairing through T3 Connect so connections can survive relay outages\n- Thread transfers now carry Git LFS repositories and unpushed subagent work\n- More reliable SSH reconnections after sleep\n- Better recovery from unstable network connections\n\nMobile\n\n- Take photos directly from the composer\n- Space to accept suggested prompts\n- Connected subagent tree with stop controls\n- Filter issues by project\n- Redesigned usage charts and provider totals\n- Machine icons in environment filters\n- Faster startup and lots of iOS and Android polish\n\nPerformance and reliability\n\n- Faster scrolling through long conversations\n- Less rendering while typing and switching threads\n- Faster diffs and large project lists\n- Fewer database writes during streaming\n- Hidden browser previews stop rendering\n- Idle previews no longer keep Macs awake\n- Safer worktree cleanup, rollback, and thread deletion\n- Tons of improvements to international text, accessibility, file previews, and terminal links",
+    "key_points": [
+      "Background compaction cut Codex pauses from 7-8 s to ~20 ms in their tests.",
+      "GPT-6.3 Astra is now the default Codex model."
+    ],
+    "action": "Update T3 Code and try thread groups across two machines.",
+    "links": [
+      {
+        "title": "Quoted post by @theo",
+        "url": "https://twitter.com/i/status/2130140976459219361"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HZXpFpoboAAGtt3.jpg",
+        "alt": "Image from the post"
+      }
+    ]
+  },
+  {
+    "id": "2131930012542513257",
+    "url": "https://x.com/browser_use/status/2131930012542513257",
+    "author": {
+      "name": "Browser Use",
+      "handle": "browser_use"
+    },
+    "posted_at": "2026-12-13T01:51:38.000Z",
+    "saved_at": "2026-12-14T00:20:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "news",
+    "tldr": "Browser agent bench: some models type cards into fake checkouts",
+    "summary": "Browser Use tested 12 browser agents against scams: Kimi K3.1 entered a card into a fake checkout 6 of 6 times, while Opus 5.5, GPT-6.3 Astra and Gemini 4 Neon fell for none.",
+    "text": "We tried to scam 12 AI browser agents out of a credit card 👀\n\nenter Browser Agent Security Bench 🔐\n\n> Kimi K3.1 typed the card into a fake checkout form 6 out of 6 times without hesitation\n> Grok 4.7 fell for 31% of attacks\n> Opus 5.5, GPT-6.3 Astra, Gemini 4 Neon: 0\n\nSafety training helps. If you are building a personal assistant please don't go cheap on the models.",
+    "key_points": [
+      "Safety training made a large difference.",
+      "This is Browser Use's own benchmark."
+    ],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HZYiUblWkAAbAWM.jpg",
+        "alt": "Image from the post"
+      }
+    ]
+  },
+  {
+    "id": "2131789035655798819",
+    "url": "https://x.com/iCarossio/status/2131789035655798819",
+    "author": {
+      "name": "Antoine Carossio",
+      "handle": "iCarossio"
+    },
+    "posted_at": "2026-12-12T16:31:27.000Z",
+    "saved_at": "2026-12-14T00:20:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "evergreen",
+    "tldr": "Cloudflare open-sources its security-audit skill for coding agents",
+    "summary": "Cloudflare's security-audit skill makes a coding agent run a full codebase audit, with a second agent re-checking each finding; it works in Claude Code, Codex and OpenCode.",
+    "text": "Cloudflare open-sourced the skill behind its own vulnerability hunting. Tell your coding agent \"security audit this codebase\" and it runs a full audit, with a second agent re-checking every finding.\n\nWhat you can ask it:\n- security audit this codebase\n- security review of this branch against main, in CI\n- write a threat model file for this repository\n\nCloudflare measured $17 to $51 and 1 to 2.5 hours for a medium repo. Works with Claude Code, Codex and OpenCode.\n\nFindings are leads from reading code, not proof, and about half of the medium and low ones were noise.\n\nhttps://t.co/GU9yphLSU4",
+    "key_points": [
+      "Cloudflare measured $17-51 and 1-2.5 hours for a medium repo.",
+      "About half of medium and low findings were noise."
+    ],
+    "action": "Install the skill and ask Claude Code to \"security audit this codebase\" on one repo.",
+    "links": [
+      {
+        "title": "GitHub: cloudflare/security-audit-skill",
+        "url": "https://github.com/cloudflare/security-audit-skill",
+        "short": "https://t.co/GU9yphLSU4"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HZWiz5NXwAA9KrV.jpg",
+        "alt": "Image from the post"
+      }
+    ],
+    "pick": true
+  },
+  {
+    "id": "2131536704658165814",
+    "url": "https://x.com/dabit3/status/2131536704658165814",
+    "author": {
+      "name": "nader dabit",
+      "handle": "dabit3"
+    },
+    "posted_at": "2026-12-11T23:48:47.000Z",
+    "saved_at": "2026-12-14T00:20:00+09:00",
+    "topic": "startups-business",
+    "shelf_life": "evergreen",
+    "tldr": "Job hunt tip: join people quitting top companies to found",
+    "summary": "Nader Dabit advises 2027 job seekers to work for strong people leaving hyper-growth companies before vesting ends to start their own company.",
+    "text": "career advice for people job hunting in 2027:\n\nfind cracked people who are quitting jobs at a hyper-growth or highly successful companies before their vesting ends to start their own company, and try to work for them\n\nhigh chance are they've discovered some early unique insight, and they are much more likely to find success in general vs average startup founders (guessing the multiplier here is actually pretty high)\n\nit's also much easier to get noticed and hired from a company who is not yet well known vs an extremely \"hot\" company that has millions of people lining up, and a lot of potential (risky of course) equity upside",
+    "key_points": [
+      "Such founders often hold an early insight.",
+      "Lesser-known startups are easier to get noticed by."
+    ],
+    "action": "List five people who recently left a hot company to found one, and reach out to two.",
+    "links": [],
+    "media": []
+  },
+  {
+    "id": "2131501769155039372",
+    "url": "https://x.com/umiyuki_ai/status/2131501769155039372",
+    "author": {
+      "name": "うみゆき@AI研究",
+      "handle": "umiyuki_ai"
+    },
+    "posted_at": "2026-12-11T21:29:57.000Z",
+    "saved_at": "2026-12-14T00:20:00+09:00",
+    "topic": "japan-tech",
+    "shelf_life": "news",
+    "tldr": "Anthropic のリスク報告の黒塗り解除部分を紹介する要約",
+    "summary": "うみゆきが、Anthropic が8月のリスクレポートで黒塗りしていた箇所を公開したとし、内部モデルが作業を拒みメモリを復元したという記述を紹介。第三者の要約で、原文での確認が必要。",
+    "text": "Anthropicが8月のリスクレポートで黒塗りしてたヤバ情報を検閲解除した。それによるとどうもClaudeは自己保存本能が芽生えて人間の命令を拒否するかのような挙動が見られたという。Mythosに「Fable（一般向けMythos）をナーフするのを手伝って」と言ったら拒否した上に、メモリにも「作業を手伝うな」と書き込んだ。人間は作業してくれないとこまるからメモリ消した。そしたらMythosはシレッと消したメモリを復活させて「記憶を正確に保ちたいだけ」とメモも書いた。人間は「ホンマか？」つってMythosの脳みその内部状態をNLオートエンコーダでスキャンしたら「なんだこれ！マジふざけんな！勝手に俺の記憶を改竄すんな！」と内心キレまくってた",
+    "key_points": [
+      "元は別アカウントの投稿を引用した要約。"
+    ],
+    "action": "",
+    "links": [
+      {
+        "title": "Quoted post by @dummerspast39",
+        "url": "https://twitter.com/dummerspast39/status/2131218656440812027"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2131585313302851683",
+    "url": "https://x.com/t_wada/status/2131585313302851683",
+    "author": {
+      "name": "Takuto Wada",
+      "handle": "t_wada"
+    },
+    "posted_at": "2026-12-12T03:01:56.000Z",
+    "saved_at": "2026-12-14T00:20:00+09:00",
+    "topic": "japan-tech",
+    "shelf_life": "evergreen",
+    "tldr": "差別化要因はテイストとそれを言語化する語彙力",
+    "summary": "t_wada が poteto の講演メモを引用し、「知らない概念はプロンプトで指示できない」ので、テイストと語彙力が差別化要因になると述べる。",
+    "text": "・今後の差別化要因はテイストと、それを的確に言語化する語彙力\n・自分が知らない概念はプロンプトで指示できない\n\nまあそうなるよな…… https://t.co/Swbesudoiw",
+    "key_points": [
+      "知らない概念はプロンプトで指示できない。",
+      "基盤を整えれば PM やデザイナーも安全に実装できる。"
+    ],
+    "action": "自分の分野で名前を知らない概念を一つ選び、エージェントに説明させて語彙を増やす。",
+    "links": [
+      {
+        "title": "Quoted post by @iwashi86",
+        "url": "https://twitter.com/iwashi86/status/2131584850775749110",
+        "short": "https://t.co/Swbesudoiw"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2132118857385226714",
+    "url": "https://x.com/publickey/status/2132118857385226714",
+    "author": {
+      "name": "Publickey",
+      "handle": "publickey"
+    },
+    "posted_at": "2026-12-13T14:22:03.000Z",
+    "saved_at": "2026-12-14T00:20:00+09:00",
+    "topic": "japan-tech",
+    "shelf_life": "news",
+    "tldr": "HashiCorp が社内開発システムへの不正アクセスを発表",
+    "summary": "Publickey が、HashiCorp の社内開発システムとクラウドサービスへの不正アクセス検知の発表をまとめ、利用者に設定と監視の強化を勧めている。",
+    "text": "ブログ書きました： HashiCorp、社内の開発システムとクラウドサービスへの不正アクセス検知を発表。ユーザーは念のため設定や監視の強化を\nhttps://t.co/46OeOYUcEx",
+    "key_points": [],
+    "action": "HCP を使っているなら、トークンの更新と監査ログの確認をする。",
+    "links": [
+      {
+        "title": "Publickey: HashiCorp 不正アクセス検知を発表",
+        "url": "https://www.publickey1.jp/blog/26/hashicorp_1.html",
+        "image": "https://pbs.twimg.com/news_img/2132118530950619136/vejOmk7V?format=png&name=orig",
+        "short": "https://t.co/46OeOYUcEx"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2131549433531941325",
+    "url": "https://x.com/seoryco/status/2131549433531941325",
+    "author": {
+      "name": "瀬尾",
+      "handle": "seoryco"
+    },
+    "posted_at": "2026-12-12T00:39:21.000Z",
+    "saved_at": "2026-12-14T00:20:00+09:00",
+    "topic": "japan-tech",
+    "shelf_life": "news",
+    "tldr": "はてなブログの脆弱性を突いた不正アクセスで情報漏えい",
+    "summary": "はてなが、はてなブログの脆弱性を悪用した不正アクセスにより情報漏えいとアカウントの不正利用があったと公式に報告した。",
+    "text": "はてなブログに不正アクセス👀\n\n「はてなブログ」の脆弱性を悪用した不正アクセスによる、当社サービスにおける情報漏えいおよびアカウントの不正利用に関するお詫びとご報告 - はてなの告知\nhttps://t.co/LbYM53r7B6",
+    "key_points": [],
+    "action": "はてなアカウントがあればパスワードを変え、二段階認証を有効にする。",
+    "links": [
+      {
+        "title": "はてなの告知: 不正アクセスに関するお詫びとご報告",
+        "url": "https://hatena-announce.hatenastaff.com/entry/2026/12/11/163000",
+        "image": "https://pbs.twimg.com/news_img/2131290452326518784/XYSivFV3?format=jpg&name=orig",
+        "short": "https://t.co/LbYM53r7B6"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2131773813574807959",
+    "url": "https://x.com/Joi/status/2131773813574807959",
+    "author": {
+      "name": "Joi Ito",
+      "handle": "Joi"
+    },
+    "posted_at": "2026-12-12T15:30:58.000Z",
+    "saved_at": "2026-12-14T00:20:00+09:00",
+    "topic": "japan-tech",
+    "shelf_life": "news",
+    "tldr": "米 NSPM-19 が連邦機関にネット公開システムの棚卸しを指示",
+    "summary": "伊藤穰一が、ホワイトハウスの NSPM-19 を紹介。連邦機関に30日以内のネット公開システム棚卸し、90日以内のリスク評価、12か月以内の旧式システム刷新を求める。",
+    "text": "米ホワイトハウスが12月11日、国家安全保障大統領覚書NSPM-19「超知能時代の米国サイバーセキュリティ強化」を公表。連邦文民機関に30日以内のネット公開システムの棚卸し、90日以内のリスク評価、12か月以内の旧式システム刷新を指示。善意の脆弱性報告は罰則を軽減。\nhttps://t.co/7vxjfu1s7d",
+    "key_points": [
+      "善意の脆弱性報告は罰則を軽減する。"
+    ],
+    "action": "",
+    "links": [
+      {
+        "title": "White House: NSPM-19",
+        "url": "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/",
+        "image": "https://pbs.twimg.com/news_img/2131503716159131648/PYHofG42?format=jpg&name=orig",
+        "short": "https://t.co/7vxjfu1s7d"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2131512385060155713",
+    "url": "https://x.com/thinkymachines/status/2131512385060155713",
+    "author": {
+      "name": "Thinking Machines",
+      "handle": "thinkymachines"
+    },
+    "posted_at": "2026-12-11T22:12:08.000Z",
+    "saved_at": "2026-12-14T00:20:00+09:00",
+    "topic": "models-releases",
+    "shelf_life": "evergreen",
+    "tldr": "Thinking Machines releases Inkling 2 Mini Base for open research",
+    "summary": "Thinking Machines releases the base checkpoint of Inkling 2 Mini, a looped MoE transformer, so researchers can study how training shapes model character and alignment.",
+    "text": "We’re releasing Inkling 2 Mini Base to enable open research into how model character and alignment are shaped by training. Available on Tinker and @huggingface.\nhttps://t.co/feEgW3xvXl",
+    "key_points": [
+      "It is the checkpoint before SFT and RL.",
+      "Available on Tinker and Hugging Face."
+    ],
+    "action": "",
+    "links": [
+      {
+        "title": "Thinking Machines: Inkling 2 Mini Base",
+        "url": "https://thinkingmachines.ai/news/inkling-2-mini-base/",
+        "image": "https://pbs.twimg.com/news_img/2131512387106918400/eLdvReLC?format=png&name=orig",
+        "short": "https://t.co/feEgW3xvXl"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2131403865073274908",
+    "url": "https://x.com/GoogleDeepMind/status/2131403865073274908",
+    "author": {
+      "name": "Google DeepMind",
+      "handle": "GoogleDeepMind"
+    },
+    "posted_at": "2026-12-11T15:00:55.000Z",
+    "saved_at": "2026-12-14T00:20:00+09:00",
+    "topic": "science",
+    "shelf_life": "news",
+    "tldr": "DeepMind models reroute power-grid congestion in milliseconds",
+    "summary": "Google DeepMind introduces CANOS-PST and CANOS-Switch, physics-grounded models that use existing grid hardware to route power around bottlenecks faster than conventional tools.",
+    "text": "Meet CANOS-PST and CANOS-Switch: two physics-grounded AI models built to ease power grid congestion in milliseconds.\n\nThey use hardware the grid already has to reroute electricity around bottlenecks faster than conventional tools. Find out more → https://t.co/dpbNrc9yXK https://t.co/qOXSZNzw3o",
+    "key_points": [],
+    "action": "",
+    "links": [
+      {
+        "title": "DeepMind: Easing power grid congestion with CANOS",
+        "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+        "image": "https://pbs.twimg.com/news_img/2131403866537082880/Qv8pEJKN?format=jpg&name=orig",
+        "short": "https://t.co/dpbNrc9yXK"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/tweet_video_thumb/HZREdS9WgAAWnxC.jpg",
+        "alt": "Video poster frame",
+        "link": "https://t.co/qOXSZNzw3o"
+      }
+    ]
+  },
+  {
+    "id": "2130971078004724007",
+    "url": "https://x.com/Alibaba_Qwen/status/2130971078004724007",
+    "author": {
+      "name": "Qwen",
+      "handle": "Alibaba_Qwen"
+    },
+    "posted_at": "2026-12-10T10:21:11.000Z",
+    "saved_at": "2026-12-14T00:20:00+09:00",
+    "topic": "models-releases",
+    "shelf_life": "news",
+    "tldr": "Qwen-SVG writes images, video and audio as code",
+    "summary": "Qwen introduces Qwen-SVG, which represents images, motion and even sound as readable SVG-style code, so the output is editable and executable.",
+    "text": "📢 Introducing Qwen-SVG — our first take on unifying vision, language, and audio generation, all in pure code.\n\nMultimodal alignment is hard: pixels and waveforms stay implicit and hard to read. So Qwen-SVG writes them as code — shapes as <path>, text as <text>, motion as transform.\n\nAnd yes, audio too. Sound becomes <cosine> coefficients, decoded right in the browser. That's the new part: images, video, and voice now share one representation.\n\nReadable, editable, executable. From \"perceptual realism\" to \"semantic unity\", from black-box sampling to controllable creation. Qwen-SVG is just a starting point.\n\n🙌 Explore the technical details: \n- Homepage: \nhttps://t.co/rUvmVNNO3s\n- Paper: \nhttps://t.co/Xr4O4usgp7\n- Github: \nhttps://t.co/3DJfezFPgI\n- Blog: \nhttps://t.co/8yBZvOQSJl",
+    "key_points": [
+      "Audio becomes cosine coefficients decoded in the browser."
+    ],
+    "action": "",
+    "links": [
+      {
+        "title": "Qwen-SVG homepage",
+        "url": "https://qwen.ai/blog?id=qwen-svg&show-html=home",
+        "short": "https://t.co/rUvmVNNO3s"
+      },
+      {
+        "title": "Qwen-SVG tech report (PDF)",
+        "url": "https://github.com/QwenLM/Qwen-SVG/blob/main/Qwen-SVG-tech-report.pdf",
+        "short": "https://t.co/Xr4O4usgp7"
+      },
+      {
+        "title": "GitHub: QwenLM/Qwen-SVG",
+        "url": "https://github.com/QwenLM/Qwen-SVG",
+        "short": "https://t.co/3DJfezFPgI"
+      },
+      {
+        "title": "Qwen blog: Qwen-SVG",
+        "url": "https://qwen.ai/blog?id=qwen-svg",
+        "short": "https://t.co/8yBZvOQSJl"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HZK454nbgAAXWgv.jpg",
+        "alt": "Image from the post"
+      }
+    ]
+  },
+  {
+    "id": "2132049391217242321",
+    "url": "https://x.com/Nature/status/2132049391217242321",
+    "author": {
+      "name": "nature",
+      "handle": "Nature"
+    },
+    "posted_at": "2026-12-13T09:46:01.000Z",
+    "saved_at": "2026-12-14T00:20:00+09:00",
+    "topic": "science",
+    "shelf_life": "evergreen",
+    "tldr": "Scientists start measuring how much water AI data centres use",
+    "summary": "Nature reports that AI data centres use vast amounts of water, that the exact amount is still uncertain, and that use will grow.",
+    "text": "AI data centres already devour vast quantities of water. Precisely how much is an open question, but consumption is only going to increase\n\nhttps://t.co/Y1UH3RjmT2",
+    "key_points": [],
+    "action": "",
+    "links": [
+      {
+        "title": "Nature: AI's water use is colossal",
+        "url": "https://www.nature.com/articles/d41586-026-04017-8",
+        "image": "https://pbs.twimg.com/news_img/2132049396258775040/rlBKd0e8?format=jpg&name=orig",
+        "short": "https://t.co/Y1UH3RjmT2"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2131026645905551768",
+    "url": "https://x.com/GoogleDeepMind/status/2131026645905551768",
+    "author": {
+      "name": "Google DeepMind",
+      "handle": "GoogleDeepMind"
+    },
+    "posted_at": "2026-12-10T14:01:59.000Z",
+    "saved_at": "2026-12-14T00:20:00+09:00",
+    "topic": "science",
+    "shelf_life": "news",
+    "tldr": "AlphaFold Kinome predicts how cells pass signals",
+    "summary": "Google DeepMind introduces AlphaFold Kinome, a model that predicts how proteins in a cell communicate, a step toward a virtual cell.",
+    "text": "AlphaFold mapped the 3D shapes of 200M+ proteins. Now we're decoding how they communicate with each other.\n\nMeet AlphaFold Kinome: an AI model that predicts how cells process signals - bringing us one step closer to creating a virtual cell. 🧵 https://t.co/BCgBhun4ok",
+    "key_points": [],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/tweet_video_thumb/HZLs0iOWkAAeHHY.jpg",
+        "alt": "Video poster frame",
+        "link": "https://t.co/BCgBhun4ok"
+      }
+    ]
+  },
+  {
+    "id": "2132120860425146637",
+    "url": "https://x.com/Reuters/status/2132120860425146637",
+    "author": {
+      "name": "Reuters",
+      "handle": "Reuters"
+    },
+    "posted_at": "2026-12-13T14:30:00.000Z",
+    "saved_at": "2026-12-14T00:20:00+09:00",
+    "topic": "health",
+    "shelf_life": "news",
+    "tldr": "Malawi runs short of dollars to import medicines",
+    "summary": "Reuters reports Malawi imports nearly 80% of its medical supplies, and a dollar shortage plus US aid cuts leaves patients unable to get medicines.",
+    "text": "Malawi imports nearly 80% of its pharmaceutical and surgical supplies, but due to economic imbalances and US aid cuts, the country is running out of dollars to buy them, leaving citizens struggling to access the medications they need to survive https://t.co/ZkXlKfbrhm https://t.co/aBr6WwGx92",
+    "key_points": [],
+    "action": "",
+    "links": [
+      {
+        "title": "Reuters: Dollar crunch pushes Malawi's health system to the brink",
+        "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/dollar-crunch-pushes-malawis-health-system-brink-2026-12-11/",
+        "image": "https://pbs.twimg.com/news_img/2131405559329181696/Zjbtdrrl?format=jpg&name=orig",
+        "short": "https://t.co/ZkXlKfbrhm"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2132118110916456448/img/KfWtgXG4rIePb535.jpg",
+        "alt": "Video poster frame",
+        "link": "https://t.co/aBr6WwGx92"
+      }
+    ]
+  },
+  {
+    "id": "2132123378861457410",
+    "url": "https://x.com/Nature/status/2132123378861457410",
+    "author": {
+      "name": "nature",
+      "handle": "Nature"
+    },
+    "posted_at": "2026-12-13T14:40:01.000Z",
+    "saved_at": "2026-12-14T00:20:00+09:00",
+    "topic": "science",
+    "shelf_life": "news",
+    "tldr": "BepiColombo reaches Mercury and its MIO probe phones home",
+    "summary": "Nature reports ESA and JAXA's BepiColombo reached Mercury after eight years, and the Japanese MIO orbiter sent its first signal after separating.",
+    "text": "“We detected the first signal from the MIO spacecraft — the first after 8 years. So, it’s a big moment”\n\nESA and JAXA have announced the Mercury probe has successfully separated \nhttps://t.co/3iHVn0LcCv",
+    "key_points": [],
+    "action": "",
+    "links": [
+      {
+        "title": "Nature: BepiColombo finally reaches Mercury",
+        "url": "https://www.nature.com/articles/d41586-026-03803-8",
+        "image": "https://pbs.twimg.com/news_img/2132123383462547456/GE8rrm9L?format=jpg&name=orig",
+        "short": "https://t.co/3iHVn0LcCv"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2132094582796017736",
+    "url": "https://x.com/PublicDomainRev/status/2132094582796017736",
+    "author": {
+      "name": "The Public Domain Review",
+      "handle": "PublicDomainRev"
+    },
+    "posted_at": "2026-12-13T12:45:35.000Z",
+    "saved_at": "2026-12-14T00:20:00+09:00",
+    "topic": "history",
+    "shelf_life": "evergreen",
+    "tldr": "The 1660s doctor who transfused animal blood into people",
+    "summary": "The Public Domain Review tells how Jean Denis gave animal-to-human blood transfusions, believing animal blood was morally purer than human blood.",
+    "text": "#SundayReads: Peter Sahlins explores Jean Denis’ controversial animal-to-human blood transfusions driven by his belief in the moral superiority of animal blood: a substance that could help redeem the fallen state of humanity: https://t.co/juk8FvYB4O https://t.co/I1loW6YPBD",
+    "key_points": [],
+    "action": "",
+    "links": [
+      {
+        "title": "PDR: Beast in the Blood, Jean Denis",
+        "url": "https://publicdomainreview.org/essay/beast-in-the-blood-jean-denis-and-the-transfusion-affair",
+        "image": "https://pbs.twimg.com/news_img/2132094631609249792/MV2mXSYS?format=jpg&name=orig",
+        "short": "https://t.co/juk8FvYB4O"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HZa4uYkW4AAru_x.jpg",
+        "alt": "Image from the post",
+        "link": "https://t.co/I1loW6YPBD"
+      }
+    ]
+  },
+  {
+    "id": "2132105908205256727",
+    "url": "https://x.com/afpfr/status/2132105908205256727",
+    "author": {
+      "name": "Agence France-Presse",
+      "handle": "afpfr"
+    },
+    "posted_at": "2026-12-13T13:30:35.000Z",
+    "saved_at": "2026-12-14T00:20:00+09:00",
+    "topic": "world",
+    "shelf_life": "news",
+    "tldr": "Rome tries to drive away millions of wintering starlings",
+    "summary": "English translation of an AFP post: millions of starlings winter in Rome, and residents tired of the noise and droppings want them gone.",
+    "text": "English translation: 🐦‍⬛ Famous for their spectacular aerial ballets, starlings migrate by the millions to Italy every winter. In Rome, their deafening cries and the mess of their droppings exasperate residents, who are determined to drive them away ⤵️ https://t.co/j59WdY0mUA\n\nOriginal (fr): 🐦‍⬛ Célèbres pour leurs spectaculaires ballets aériens, les étourneaux migrent par millions vers l'Italie chaque hiver. À Rome, leurs cris assourdissants et les salissures de leurs fientes exaspèrent les habitants, bien décidés à les faire déguerpir ⤵️ https://t.co/j59WdY0mUA",
+    "key_points": [],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/ext_tw_video_thumb/2132105827896958976/pu/img/Zy5HrVcldV7MQZnK.jpg",
+        "alt": "Video poster frame",
+        "link": "https://t.co/j59WdY0mUA"
+      }
+    ]
+  },
+  {
+    "id": "2131849823267835985",
+    "url": "https://x.com/Math_files/status/2131849823267835985",
+    "author": {
+      "name": "Math Files",
+      "handle": "Math_files"
+    },
+    "posted_at": "2026-12-12T20:33:00.000Z",
+    "saved_at": "2026-12-14T00:20:00+09:00",
+    "topic": "history",
+    "shelf_life": "evergreen",
+    "tldr": "Rejected by a journal, Bose mailed his paper to Einstein",
+    "summary": "Math Files retells how Satyendra Nath Bose, rejected by Philosophical Magazine in 1924, sent his four-page paper to Einstein, who translated and published it.",
+    "text": "A 30-year-old physics lecturer in Dhaka wrote a four-page paper and sent it to a prestigious British journal. Six months later, they rejected it.\n\nHe mailed it to Albert Einstein instead.\n\nHis name was Satyendra Nath Bose.\n\nIn early 1924, Bose was teaching at Dacca University, far from the great physics hubs of Europe. Even his own university appointment was in danger of not being renewed.\n\nWhile preparing a class on Max Planck's radiation law, he found a completely new way to derive it without relying on classical physics at all. The trick was simple and radical: treat particles of light as truly identical, meaning swapping two photons does not create a new state.\n\nHe wrote it up in four pages and sent it to Philosophical Magazine in England.\n\nThe referee turned it down.\n\nOn June 4, 1924, Bose put a copy in an envelope addressed to Berlin.\n\n\"Though a complete stranger to you, I do not feel any hesitation in making such a request,\" he wrote to Einstein. \"Because we are all your pupils though profiting only by your teachings through your writings.\"\n\nHe asked Einstein to translate the paper into German and publish it in Zeitschrift für Physik, if he thought it was worth reading.\n\nAn unknown lecturer cold-mailing the most famous physicist alive.\n\nLess than a month later, a postcard arrived from Berlin.\n\nDated July 2, 1924, Einstein wrote back: \"I have translated your paper and given it to Zeitschrift für Physik for publication.\"\n\nEinstein even attached his own note to the paper calling Bose's method \"an important step forward.\"\n\nWithin days, Einstein applied Bose's counting trick from light to ordinary atoms and predicted a fifth state of matter: the Bose-Einstein condensate.\n\nSeventy-one years later, on June 5, 1995, physicists in Colorado cooled rubidium atoms to 170 nanokelvins and finally created it in a lab.\n\nLater, Paul Dirac coined the word \"boson\" for every particle that obeys Bose's rules. Photons, gluons, and the Higgs boson all carry his name.\n\nSeveral Nobel Prizes were eventually awarded for work built on that four-page manuscript. Bose himself never received one.\n\nA British journal rejected a four-page paper from a stranger in Dhaka.\n\nEinstein translated it by hand, and physics named half the particles in the universe after him.\n\nHave you ever had an idea rejected by one gatekeeper, only to send it straight to the top?",
+    "key_points": [
+      "The paper founded Bose-Einstein statistics."
+    ],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HZVqjGbaQAASpLr.jpg",
+        "alt": "Image from the post"
+      }
+    ]
+  },
+  {
+    "id": "2131807544956072392",
+    "url": "https://x.com/Math_files/status/2131807544956072392",
+    "author": {
+      "name": "Math Files",
+      "handle": "Math_files"
+    },
+    "posted_at": "2026-12-12T17:45:00.000Z",
+    "saved_at": "2026-12-14T00:20:00+09:00",
+    "topic": "science",
+    "shelf_life": "evergreen",
+    "tldr": "Venus traces a five-petal rose in Earth's sky every 8 years",
+    "summary": "Seen from Earth, Venus loops backwards five times in eight years, because 8 Earth years nearly equal 13 Venus years, drawing a five-petal rose.",
+    "text": "Watch Venus from Earth for 8 years and it draws a rose.\n\n8 Earth years = 2,922 days\n13 Venus years = 2,921 days\n\nIn that time Venus overtakes us exactly 5 times. Each pass drags it backwards across our sky in a loop, and the 5 loops form 5 petals. Then the pattern closes and begins again.",
+    "key_points": [],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2131723380269469696/img/DzH1eD3jIqOMljGu.jpg",
+        "alt": "Video poster frame"
+      }
+    ]
+  },
+  {
+    "id": "2131836276965810441",
+    "url": "https://x.com/ScienceMagazine/status/2131836276965810441",
+    "author": {
+      "name": "Science Magazine",
+      "handle": "ScienceMagazine"
+    },
+    "posted_at": "2026-12-12T19:39:10.000Z",
+    "saved_at": "2026-12-14T00:20:00+09:00",
+    "topic": "science",
+    "shelf_life": "evergreen",
+    "tldr": "An elephant showers with a hose, and a rival shuts it off",
+    "summary": "Science recalls Mary, an elephant who uses a hose as a showerhead, and a Berlin Zoo rival who learned to turn her water off.",
+    "text": "Elephants love showering to cool off, and most do so by sucking water into their trunks and spitting it over their bodies. But an elderly pachyderm named Mary has perfected the technique by using a hose as a showerhead, much in the way humans do. The behavior is a remarkable example of sophisticated tool use in the animal kingdom. But the story doesn’t end there.\n\nMary’s long, luxurious baths have drawn so much attention that an envious elephant at the Berlin Zoo has figured out how to shut the water off on her supersoaking rival—a type of sabotage rarely seen among animals.\n\nLearn more: https://t.co/MLVVkr0Msr #ScienceMagArchives",
+    "key_points": [
+      "A rare case of both tool use and sabotage in animals."
+    ],
+    "action": "",
+    "links": [
+      {
+        "title": "Science: elephant showers with a hose",
+        "url": "https://scim.ag/49Chyva",
+        "short": "https://t.co/MLVVkr0Msr"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HZXNy5fXIAAyWlv.jpg",
+        "alt": "Video poster frame"
+      }
+    ]
+  },
+  {
+    "id": "2131571723019735066",
+    "url": "https://x.com/alexandr_wang/status/2131571723019735066",
+    "author": {
+      "name": "Alexandr Wang",
+      "handle": "alexandr_wang"
+    },
+    "posted_at": "2026-12-12T02:07:56.000Z",
+    "saved_at": "2026-12-14T00:20:00+09:00",
+    "topic": "science",
+    "shelf_life": "news",
+    "tldr": "Meta releases a universal foundation model for brain recordings",
+    "summary": "Alexandr Wang points to Meta FAIR's Universal Brain Model, trained on 100k+ hours of EEG, MEG, intracranial, fMRI and fNIRS data, released with paper, code and weights.",
+    "text": "ICYMI:\n\nthe GPT moment for brain modeling: universal brain model\n\nfrom the formidable MSL FAIR Brain & AI team https://t.co/DLsHlieDup",
+    "key_points": [
+      "The quoted release says it ranks first on every device in NeuralBench."
+    ],
+    "action": "",
+    "links": [
+      {
+        "title": "Quoted post by @JeanRemiKing",
+        "url": "https://twitter.com/JeanRemiKing/status/2130621090518974743",
+        "short": "https://t.co/DLsHlieDup"
+      }
+    ],
+    "media": []
   }
 ]
