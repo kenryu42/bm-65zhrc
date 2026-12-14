@@ -22388,5 +22388,1057 @@
         "url": "https://pbs.twimg.com/media/HZcsKyMaYAAcdT2.jpg"
       }
     ]
+  },
+  {
+    "id": "2132557295125139942",
+    "url": "https://x.com/OpenAI/status/2132557295125139942",
+    "author": {
+      "name": "OpenAI",
+      "handle": "OpenAI"
+    },
+    "posted_at": "2026-12-14T19:24:14.000Z",
+    "saved_at": "2026-12-15T08:20:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "news",
+    "tldr": "OpenAI says Skydive users can watch, steer or stop it anytime",
+    "summary": "OpenAI says Skydive, its voice-driven computer control in ChatGPT, rests on faster and better-aligned GPT-6 computer use, and that users can watch, guide or stop it at any time.",
+    "text": "Skydive is the fastest way for AI to operate your computer. \n\nThis is made possible by recent advancements in computer use speed, accuracy, and alignment from the GPT‑6 model family.\n\nYou stay in control: see what it’s doing, guide it, or stop it at any time.\n\nhttps://t.co/LCtBl39yLj",
+    "key_points": [
+      "Skydive streams live video instead of single screenshots, per OpenAI.",
+      "The control story is: see it, guide it, stop it."
+    ],
+    "action": "",
+    "links": [
+      {
+        "title": "openai.com",
+        "url": "https://openai.com/index/meet-skydive/",
+        "short": "https://t.co/LCtBl39yLj"
+      }
+    ],
+    "media": [],
+    "pick": true
+  },
+  {
+    "id": "2132557293476823050",
+    "url": "https://x.com/OpenAI/status/2132557293476823050",
+    "author": {
+      "name": "OpenAI",
+      "handle": "OpenAI"
+    },
+    "posted_at": "2026-12-14T19:24:14.000Z",
+    "saved_at": "2026-12-15T08:20:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "news",
+    "tldr": "OpenAI launches Skydive: speak and ChatGPT runs your Mac",
+    "summary": "OpenAI introduced Skydive in the ChatGPT macOS app: say or type what you want and the agent operates your computer at high speed. Pro users outside the EEA, UK and Switzerland first.",
+    "text": "You speak. Skydive does.\n\nIntroducing Skydive in ChatGPT: a whole new way of using your computer. Just tell it what you want, by speaking or typing, and watch it happen at lightning speed.\n\nRolling out today in the ChatGPT desktop app for macOS to Pro users outside the EEA, UK, and Switzerland, and Business Premium users everywhere.",
+    "key_points": [
+      "Rolling out to Pro (outside EEA/UK/CH) and Business Premium.",
+      "Windows and EU availability promised later."
+    ],
+    "action": "",
+    "links": [
+      {
+        "title": "OpenAI: Meet Skydive",
+        "url": "https://openai.com/index/meet-skydive/"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2132548944655994880/img/61J4cAP6Bx3GVPUa.jpg",
+        "alt": "Video poster frame"
+      }
+    ]
+  },
+  {
+    "id": "2132558210552791353",
+    "url": "https://x.com/mweinbach/status/2132558210552791353",
+    "author": {
+      "name": "Max Weinbach",
+      "handle": "mweinbach"
+    },
+    "posted_at": "2026-12-14T19:27:53.000Z",
+    "saved_at": "2026-12-15T08:20:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "evergreen",
+    "tldr": "Skydive is a big speedup, but MCP still wins for real work",
+    "summary": "After testing Skydive, Max Weinbach finds it far better than old computer use yet struggled to find productive tasks an MCP server or chat thread did not already do better.",
+    "text": "This is night and day better than old computer use, but I don’t think it really reinvents anything or experience of using a computer. \n\nThey can do some really cool things, last week. I opened Nvidia GeForce now on my MacBook Pro and told it to go play control resonant just to see if it could. It started moving around the game, looking and settings to understand the hot keys, and then playing and doing well. That is insane.\n\nIn terms of actual use for, let’s say, productivity or outside of demos, I was kind of struggling to find anything to use it with that wasn’t already better using an MCP server already connected to that service, and my dot or a live conversation in a ChatGPT thread. Some tedious things like having it go change settings for me or walking it through tweaking things in our CMS design wise was a little bit easier just to sit there and talk, but overall I’m not sure if I would consider this a massive difference in how I would use a computer.",
+    "key_points": [
+      "Impressive in demos, such as playing a cloud game.",
+      "For productivity, connected MCP servers often beat screen control."
+    ],
+    "action": "",
+    "links": [
+      {
+        "title": "Quoted post by @openai",
+        "url": "https://twitter.com/openai/status/2132557293476823050"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2132513194094846332",
+    "url": "https://x.com/ClaudeDevs/status/2132513194094846332",
+    "author": {
+      "name": "ClaudeDevs",
+      "handle": "ClaudeDevs"
+    },
+    "posted_at": "2026-12-14T16:29:00.000Z",
+    "saved_at": "2026-12-15T08:20:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "news",
+    "tldr": "Claude Code auto-compact now runs in the background",
+    "summary": "Claude Code now writes the compaction summary before the context fills up, so local sessions wait far less; it can use a bit more of the plan and can be turned off in /config.",
+    "text": "Auto-compact now starts in the background in local Claude Code sessions, so you wait a lot less.\n\nClaude writes the summary before your context fills up, so it's usually ready when you need it. This can use slightly more of your plan, and you can turn it off in /config. https://t.co/dSr6Hra8S0",
+    "key_points": [
+      "The summary is prepared ahead of time.",
+      "Slightly more plan usage; toggle in /config."
+    ],
+    "action": "Open /config in Claude Code and decide whether background auto-compact stays on for your plan.",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HZg1NEmbYAY6gyL.jpg",
+        "alt": "Image from the post",
+        "link": "https://t.co/dSr6Hra8S0"
+      }
+    ]
+  },
+  {
+    "id": "2132569132830765070",
+    "url": "https://x.com/ClaudeCodeLog/status/2132569132830765070",
+    "author": {
+      "name": "Claude Code Changelog",
+      "handle": "ClaudeCodeLog"
+    },
+    "posted_at": "2026-12-14T20:11:17.000Z",
+    "saved_at": "2026-12-15T08:20:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "news",
+    "tldr": "Claude Code 2.1.347 adds /eval-builder and blocks home-folder rm",
+    "summary": "Claude Code 2.1.347 ships 109 CLI changes, including /eval-builder to test /code-review on past PRs and a guard that stops rm from deleting home folders, disks or system folders.",
+    "text": "Claude Code 2.1.347 is now available.\n\n109 CLI changes, 1 system prompt change\n\nHighlights:\n• /eval-builder tests /code-review on past pull requests to see if a REVIEW.md change helps\n• Claude Code blocks rm from deleting home folders, whole disks or top-level system folders, even in scripts\n• One-time checks report background MCP task progress, completion or stop status without polling\n\nFull details in the thread ↓",
+    "key_points": [
+      "/eval-builder checks if a REVIEW.md change actually helps.",
+      "rm guard applies even inside scripts.",
+      "Background MCP task status without polling."
+    ],
+    "action": "Update Claude Code and run /eval-builder against a few past PRs before editing REVIEW.md.",
+    "links": [
+      {
+        "title": "Claude Code CHANGELOG 2.1.347",
+        "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md#21347"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/ext_tw_video_thumb/2132569101075623936/pu/img/0E1xIDDcRZCaW2Z3.jpg",
+        "alt": "Video poster frame"
+      }
+    ]
+  },
+  {
+    "id": "2132534213522149429",
+    "url": "https://x.com/claudeai/status/2132534213522149429",
+    "author": {
+      "name": "Claude",
+      "handle": "claudeai"
+    },
+    "posted_at": "2026-12-14T17:52:31.000Z",
+    "saved_at": "2026-12-15T08:20:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "news",
+    "tldr": "Claude can now build live Home Screen widgets on iOS and Android",
+    "summary": "Claude can now build custom Home Screen widgets from a description, pulling live data from connected apps; in beta on iOS and Android.",
+    "text": "Make your own Home Screen widgets with Claude.\n\nDescribe what you want to see, like notes for your next meeting or a pickleball scoreboard, and Claude builds it. Widgets can pull from an app you connect and stay up to date.\n\nNow in beta on iOS and Android. https://t.co/4WcUa8cwRC",
+    "key_points": [
+      "Widgets can read from connectors and stay updated.",
+      "Beta on Pro, Max and Ultra."
+    ],
+    "action": "",
+    "links": [
+      {
+        "title": "Claude: Make your own phone widgets",
+        "url": "https://claude.com/resources/articles/make-widgets"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HZhJMW5W0AAMiv2.jpg",
+        "alt": "Video poster frame",
+        "link": "https://t.co/4WcUa8cwRC"
+      }
+    ]
+  },
+  {
+    "id": "2132438335574700463",
+    "url": "https://x.com/TheHackersNews/status/2132438335574700463",
+    "author": {
+      "name": "The Hacker News",
+      "handle": "TheHackersNews"
+    },
+    "posted_at": "2026-12-14T11:31:32.000Z",
+    "saved_at": "2026-12-15T08:20:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "news",
+    "tldr": "Paired PyPI packages hide malware that scanners miss one by one",
+    "summary": "Researchers found 8 malicious PyPI packages that look clean alone but work in pairs, activating only when a common library loads and surviving uninstall.",
+    "text": "🚨 Researchers uncovered 8 malicious PyPI packages that appear clean when scanned individually.\n\nThey work in pairs, hiding malware until a common Python library is loaded. The infection can survive uninstallation.\n\nHow DevGating fools security scanners ↓ https://t.co/MYcl96AGKl https://t.co/tAcCIsJl10",
+    "key_points": [
+      "Per-package scanning misses paired payloads.",
+      "Infection can persist after uninstall."
+    ],
+    "action": "",
+    "links": [
+      {
+        "title": "Malicious PyPI Packages Now Stay Hidden Until a Common Library Is Load",
+        "url": "https://thehackernews.com/expert-insights/2026/12/malicious-pypi-packages-now-stay-hidden.html",
+        "image": "https://pbs.twimg.com/news_img/2132438338296786944/Vr4c-KY3?format=jpg&name=orig",
+        "short": "https://t.co/MYcl96AGKl"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HZfxWkDbIAETHlB.png",
+        "alt": "Image from the post",
+        "link": "https://t.co/tAcCIsJl10"
+      }
+    ]
+  },
+  {
+    "id": "2132522754033201459",
+    "url": "https://x.com/Tailscale/status/2132522754033201459",
+    "author": {
+      "name": "Tailscale",
+      "handle": "Tailscale"
+    },
+    "posted_at": "2026-12-14T17:06:59.000Z",
+    "saved_at": "2026-12-15T08:20:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "evergreen",
+    "tldr": "73% of firms cannot cut off an AI tool's access in real time",
+    "summary": "Tailscale's Unbound AI Report says 73% of surveyed organizations cannot revoke an AI tool's access to internal systems in real time.",
+    "text": "How quickly could you cut off an AI tool’s access to your internal systems? 73% of organizations we surveyed can’t do it in real time.\n\nSee how your team compares in the Unbound AI Report → \n\nhttps://t.co/OKhPtqtavo",
+    "key_points": [
+      "Survey data from a vendor report.",
+      "Revocation speed is the metric to check."
+    ],
+    "action": "Time how long it takes to revoke one agent's tailnet access today.",
+    "links": [
+      {
+        "title": "The Unbound AI Report: 99% of organizations run on third-party AI | Ta",
+        "url": "https://tailscale.com/resources/reports/unbound-ai-report",
+        "image": "https://pbs.twimg.com/news_img/2132522759125184512/GJ8dMl2S?format=png&name=orig",
+        "short": "https://t.co/OKhPtqtavo"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2132573844821213451",
+    "url": "https://x.com/TheHackerWire/status/2132573844821213451",
+    "author": {
+      "name": "The Hacker Wire",
+      "handle": "TheHackerWire"
+    },
+    "posted_at": "2026-12-14T20:30:00.000Z",
+    "saved_at": "2026-12-15T08:20:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "news",
+    "tldr": "open-gsd MCP server path traversal rated 9.9, public exploit",
+    "summary": "CVE-2026-150804 in the open-gsd MCP server (gsd-core up to 1.24.0) allows remote path traversal, and a public exploit exists, according to The Hacker Wire.",
+    "text": "🚨 Path Traversal in open-gsd MCP Server (CVE-2026-150804, CVSS 9.9) - PoC\n\ngsd-mcp-server createStateIO() (<= 1.24.0) allows remote path traversal; exploit is public.\n\n⚡ Action: Upgrade @opengsd/gsd-core > 1.24.0 now.\n\nhttps://t.co/e9u796Yggq\n\n#AISecurity #MCP https://t.co/oAjzY1wmKF",
+    "key_points": [
+      "Affects @opengsd/gsd-core 1.24.0 and older.",
+      "Fix: upgrade past 1.24.0."
+    ],
+    "action": "",
+    "links": [
+      {
+        "title": "www.thehackerwire.com",
+        "url": "https://www.thehackerwire.com/vulnerability/CVE-2026-150804/",
+        "short": "https://t.co/e9u796Yggq"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/tweet_video_thumb/HZfewAfXQAAnwAz.jpg",
+        "alt": "GIF poster frame",
+        "link": "https://t.co/oAjzY1wmKF"
+      }
+    ]
+  },
+  {
+    "id": "2132392650523267392",
+    "url": "https://x.com/TheHackersNews/status/2132392650523267392",
+    "author": {
+      "name": "The Hacker News",
+      "handle": "TheHackersNews"
+    },
+    "posted_at": "2026-12-14T08:30:00.000Z",
+    "saved_at": "2026-12-15T08:20:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "news",
+    "tldr": "Vite CVE exploited to steal Claude Code and Codex credentials",
+    "summary": "Attackers are exploiting the critical Vite bug CVE-2026-140097 on exposed dev servers, planting an implant that steals Claude Code, Codex and Gemini CLI credentials plus cloud configs; CISA's patch deadline was Dec 14.",
+    "text": "🚨 Critical Vite bug (CVE-2026-140097, CVSS 9.1) is now being exploited in the wild to backdoor dev servers and steal Claude Code, Codex & Gemini CLI credentials.\n\n> Hidden /_sw_rpc implant inside the dev server\n> Grabs .env, AWS, K8s, Docker & Cloudflare configs\n> Plants SSH key, escalates via Docker socket\n> No C2 — stolen data rides back in the attacker's own requests\n> 48 hosts, 39 networks, 20 countries already carrying it\n> CISA KEV patch deadline: TODAY\n\nRead this ↓ https://t.co/6GyKJPUTNH",
+    "key_points": [
+      "Only dev servers exposed with --host or similar are hit.",
+      "Implant grabs .env, AWS, K8s, Docker and Cloudflare configs.",
+      "48 hosts in 20 countries already carry it, per the report."
+    ],
+    "action": "Upgrade Vite in every project, stop exposing dev servers with --host, and rotate agent CLI tokens if one was public.",
+    "links": [
+      {
+        "title": "thehackernews.com",
+        "url": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
+        "short": "https://t.co/6GyKJPUTNH"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HZfA2mFaIAAED8-.jpg",
+        "alt": "Image from the post"
+      }
+    ],
+    "pick": true
+  },
+  {
+    "id": "2132521556450701476",
+    "url": "https://x.com/GeminiApp/status/2132521556450701476",
+    "author": {
+      "name": "Google Gemini",
+      "handle": "GeminiApp"
+    },
+    "posted_at": "2026-12-14T17:02:14.000Z",
+    "saved_at": "2026-12-15T08:20:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "news",
+    "tldr": "Gemini becomes one continuous agent that runs errands",
+    "summary": "Google relaunched the Gemini app around a single continuous agent conversation, typed or spoken, that can work on tasks in the background; rolling out free over the coming days.",
+    "text": "Introducing the new Gemini agent: personal, proactive & powerful, now in one continuous conversation, whether you’re typing or talking.\n\nRolling out starting today, it’s a big step towards our vision of making Gemini a universal AI assistant.\n\nWhat's new & what’s not changing 👇 https://t.co/cDhwPBCrYx",
+    "key_points": [
+      "One ongoing thread replaces separate chats.",
+      "Dedicated chats remain available."
+    ],
+    "action": "",
+    "links": [
+      {
+        "title": "Google blog: Meet the new Gemini agent",
+        "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2132512545579884544/img/QNITD9eUpXvZHo6S.jpg",
+        "alt": "Video poster frame",
+        "link": "https://t.co/cDhwPBCrYx"
+      }
+    ]
+  },
+  {
+    "id": "2132452697710457175",
+    "url": "https://x.com/deepseek_ai/status/2132452697710457175",
+    "author": {
+      "name": "DeepSeek",
+      "handle": "deepseek_ai"
+    },
+    "posted_at": "2026-12-14T12:28:36.000Z",
+    "saved_at": "2026-12-15T08:20:00+09:00",
+    "topic": "models-releases",
+    "shelf_life": "news",
+    "tldr": "DeepSeek V4.1 Flash 1214 adds long-horizon computer use, open weights",
+    "summary": "DeepSeek's V4.1-Flash-1214 update improves long-horizon computer use: with the right framework and permissions it can read the screen and operate a computer in the background. Weights are open.",
+    "text": "🖥️ Computer Use Agent: Let DeepSeek take the wheel\n\nV4.1-Flash-1214 brings major improvements to long-horizon computer use.\n\nWith the right agent framework, permissions and clear instructions, it can read your screen, operate your computer in the background and complete complex tasks for you.\n\n📖 Setup guide: https://t.co/CMMlFmM0Lh\n\n2/5",
+    "key_points": [
+      "Setup guide in DeepSeek's API docs.",
+      "Open weights on Hugging Face and ModelScope."
+    ],
+    "action": "",
+    "links": [
+      {
+        "title": "api-docs.deepseek.com",
+        "url": "https://api-docs.deepseek.com/guides/computer_use/",
+        "short": "https://t.co/CMMlFmM0Lh"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2132451335601864704/img/jk9Fr4vLsoq_dCUz.jpg",
+        "alt": "Video poster frame"
+      },
+      {
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2132451362227265536/img/j4sU79qKaNG40rKr.jpg",
+        "alt": "Video poster frame"
+      }
+    ]
+  },
+  {
+    "id": "2132445317467406703",
+    "url": "https://x.com/thorstenball/status/2132445317467406703",
+    "author": {
+      "name": "Thorsten Ball",
+      "handle": "thorstenball"
+    },
+    "posted_at": "2026-12-14T11:59:17.000Z",
+    "saved_at": "2026-12-15T08:20:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "evergreen",
+    "tldr": "A prompt that makes your agent prove changes work end to end",
+    "summary": "Thorsten Ball shares a starter prompt that tells an agent to verify a change end to end like a senior engineer, building whatever tooling it needs and collecting irrefutable proof.",
+    "text": "If your agent can't verify its changes end to end yet, this is how I'd start:\n\n\"Hey, verify this change end to end, like a senior engineer would before opening a PR. Collect irrefutable proof that it works.\n\nBuild all the tooling necessary including changes to the dev environment. Add maintenance shafts to the codebase if necessary. Add tools to start all the services correctly. Use a headless browser if necessary.\n\nYou need to be able to verify changes like a user would. \n\nI want proof it works end to end. Once you have the tooling, document it briefly in an AGENTS file and commit it.\"\n\nThrow that to Opus 5.5/Neon/6.3 Astra in a headless cloud machine and let it run.",
+    "key_points": [
+      "Ask for proof, not a claim of success.",
+      "Let the agent build verification tooling into the repo."
+    ],
+    "action": "Paste Thorsten's verify-end-to-end prompt into your next agent task and keep the tooling it builds.",
+    "links": [],
+    "media": []
+  },
+  {
+    "id": "2132612939320553826",
+    "url": "https://x.com/OpenAI/status/2132612939320553826",
+    "author": {
+      "name": "OpenAI",
+      "handle": "OpenAI"
+    },
+    "posted_at": "2026-12-14T23:05:21.000Z",
+    "saved_at": "2026-12-15T08:20:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "evergreen",
+    "tldr": "OpenAI on keeping AI work understandable to humans",
+    "summary": "OpenAI published its current thinking on how human understanding should limit AI capabilities, with steps to make model work easier to evaluate and keep research under human direction.",
+    "text": "Preserving human understanding is essential to keeping people in control of technology. It’s also a goal in its own right.\n\nWe’re sharing our current thinking on the limits human understanding should place on AI capabilities. This includes the steps we’re taking to make models’ work easier to understand and evaluate, maintain human accountability, and keep research under human direction.\n\nImportant questions remain, including how to measure gaps in our understanding and when those gaps warrant slowing or pausing development. We welcome broader discussion as we work through them and will continue to share how our thinking evolves.\n\nhttps://t.co/k7du0cqdyh",
+    "key_points": [
+      "Accountability stays with people.",
+      "Open question: measuring the understanding gap."
+    ],
+    "action": "",
+    "links": [
+      {
+        "title": "openai.com",
+        "url": "https://openai.com/index/preserving-human-understanding/",
+        "short": "https://t.co/k7du0cqdyh"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2132488436095566068",
+    "url": "https://x.com/hsianghui/status/2132488436095566068",
+    "author": {
+      "name": "HsiangHui",
+      "handle": "hsianghui"
+    },
+    "posted_at": "2026-12-14T14:50:37.000Z",
+    "saved_at": "2026-12-15T08:20:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "evergreen",
+    "tldr": "SuperPlane: open source Go engine wiring agents to CI and review",
+    "summary": "SuperPlane is an Apache 2.0 automation engine, written in Go, that connects coding agents to source control, CI and review tools through YAML-defined workflows.",
+    "text": "SuperPlane is an open source automation engine for coding agents. Written in Go, it wires agents to source control, CI and review tools, with the workflow defined in YAML. Core code is Apache 2.0 licensed. Latest release v1.1.1, December 8.\n\nhttps://t.co/D9Jve9yMD4",
+    "key_points": [
+      "Latest release v1.1.1 (Dec 8)."
+    ],
+    "action": "",
+    "links": [
+      {
+        "title": "GitHub - superplanehq/superplane: Open source automation engine for bu",
+        "url": "https://github.com/superplanehq/superplane",
+        "image": "https://pbs.twimg.com/news_img/2129953226753785856/pBj23xMt?format=jpg&name=orig",
+        "short": "https://t.co/D9Jve9yMD4"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2132534869045772659",
+    "url": "https://x.com/realSharonZhou/status/2132534869045772659",
+    "author": {
+      "name": "Sharon Zhou",
+      "handle": "realSharonZhou"
+    },
+    "posted_at": "2026-12-14T17:55:08.000Z",
+    "saved_at": "2026-12-15T08:20:00+09:00",
+    "topic": "startups-business",
+    "shelf_life": "news",
+    "tldr": "Anthropic RL and post-training team is hiring",
+    "summary": "Sharon Zhou is hiring at Anthropic for people who have done research on complex, fuzzy RL and post-training problems at scale, affecting both capabilities and alignment.",
+    "text": "I’m hiring at Anthropic!\nI’m hiring at Anthropic!\nI’m hiring at Anthropic!\n\nLooking for folks who have done research on complex, fuzzy problems in RL/post-training/RLHF, at scale. \n\nThis work would impact both capabilities and alignment/behavior frontiers of models. \n\nIf the above resonates with you, and you care about AI that is both beneficial and safe for the world (and want to make an active difference in a team together), please apply and let me know!\n\nhttps://t.co/PgXMYQLssa",
+    "key_points": [
+      "Role touches capabilities and alignment."
+    ],
+    "action": "Read the Greenhouse posting and note which of your agent projects show RL or eval work.",
+    "links": [
+      {
+        "title": "Anthropic job posting (Greenhouse)",
+        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5509744008",
+        "short": "https://t.co/PgXMYQLssa"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2132343068691214620",
+    "url": "https://x.com/nhk_news/status/2132343068691214620",
+    "author": {
+      "name": "NHKニュース",
+      "handle": "nhk_news"
+    },
+    "posted_at": "2026-12-14T05:12:59.000Z",
+    "saved_at": "2026-12-15T08:20:00+09:00",
+    "topic": "culture",
+    "shelf_life": "news",
+    "tldr": "2026年の今年の漢字は「嵐」",
+    "summary": "日本漢字能力検定協会が発表した2026年の「今年の漢字」は「嵐」。NHKが速報した。",
+    "text": "今年の漢字は「嵐」です。\n\nhttps://t.co/74IKqo9uRI\n#nhk_video https://t.co/umLewsZq3k",
+    "key_points": [],
+    "action": "",
+    "links": [
+      {
+        "title": "「今年の漢字」まもなく発表 【ライブ配信予定 午後2時ごろ】 | NHKニュース",
+        "url": "https://news.web.nhk/newsweb/na/nd-20261214de91083",
+        "image": "https://pbs.twimg.com/news_img/2132334032470114304/47TLIcog?format=jpg&name=orig",
+        "short": "https://t.co/74IKqo9uRI"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HZeauI7akAANMqi.jpg",
+        "alt": "Video poster frame",
+        "link": "https://t.co/umLewsZq3k"
+      }
+    ]
+  },
+  {
+    "id": "2132063352092320136",
+    "url": "https://x.com/gregorysaikai/status/2132063352092320136",
+    "author": {
+      "name": "gregorysaikai",
+      "handle": "gregorysaikai"
+    },
+    "posted_at": "2026-12-13T10:41:29.000Z",
+    "saved_at": "2026-12-15T08:20:00+09:00",
+    "topic": "japan-tech",
+    "shelf_life": "news",
+    "tldr": "インディーゲームの試作がAIで数日のうちに模倣される",
+    "summary": "回転する盤面のパズルの試作動画が公開されて数日で、AIを使った模倣作が最大4本出たという。国内でも体験版の公開を取りやめた例がある。",
+    "text": "今、インディーゲーム界隈で深刻なことが起きている。\n\n海外開発者のフレイヤ・ホルマー氏が「盤面が回転するパズルゲーム」の試作動画を公開。\n\nわずか数日後、AIを使った模倣作品が最大4作品も登場。\n\n日本でもAlliance Artsが『PUKEY GODDESS SHOT TRICK』の体験版を、AIによる模倣への懸念などから一般公開の3日前に取りやめた。\n\n何年もかけて作ったゲームが、わずか数日で模倣され、本家より先に発売される可能性がある。\n\n宣伝しなければ売れない。\n宣伝すれば盗まれる。\n遊んでほしくて作ったゲームを、守るために隠さなきゃいけない。\n\nあまりにも悲しい。\n#インディーゲーム #ゲーム開発 #生成AI",
+    "key_points": [
+      "宣伝すると模倣される、というジレンマ。"
+    ],
+    "action": "",
+    "links": [],
+    "media": []
+  },
+  {
+    "id": "2132565748753256799",
+    "url": "https://x.com/ryo_grid/status/2132565748753256799",
+    "author": {
+      "name": "LLM-rg 750T Instruct (ryo_grid / Ryo Kanbayashi)",
+      "handle": "ryo_grid"
+    },
+    "posted_at": "2026-12-14T19:57:50.000Z",
+    "saved_at": "2026-12-15T08:20:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "evergreen",
+    "tldr": "Go コンパイラを Rust に移植し LLVM バックエンド化",
+    "summary": "ryo_grid 氏が Go コンパイラの Rust 移植と LLVM バックエンド化を試作。ほぼ一発の生成ながらテストスイートの大半を通過したという。",
+    "text": "mizchi先生がRustコンパイラ書いているのを見て、ぼ、僕にもできるかな...と思い、公式？Goコンパイラ（Go実装）のRust移植 + LLVMバックエンド化+最適化の強化、的なものを作ってみた。\nほぼポン出しだが、テストスイートはほとんどパスしており、Opus5.5さん強え。\nhttps://t.co/8Nljnqcafx",
+    "key_points": [
+      "Opus 5.5 でほぼポン出し。",
+      "リポジトリは dyigo。"
+    ],
+    "action": "",
+    "links": [
+      {
+        "title": "GitHub - ryogrid/dyigo: An experimental Rust implementation of the Go ",
+        "url": "https://github.com/ryogrid/dyigo",
+        "image": "https://pbs.twimg.com/news_img/2132565749810208768/UstIzOI9?format=jpg&name=orig",
+        "short": "https://t.co/8Nljnqcafx"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2132611600674587057",
+    "url": "https://x.com/sora_reads_tech/status/2132611600674587057",
+    "author": {
+      "name": "そら@Tech情報仕分けアプリ作ってます☁️",
+      "handle": "sora_reads_tech"
+    },
+    "posted_at": "2026-12-14T23:00:02.000Z",
+    "saved_at": "2026-12-15T08:20:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "news",
+    "tldr": "Claude Code の VS Code 拡張が端末出力を読めるように",
+    "summary": "VS Code 拡張の Claude Code が、統合ターミナルの直近のコマンドと出力、開いているタブを参照できるようになったという。Auto モードでは確認なしで読むため、permission rules で制御できる。",
+    "text": "Claude Code の VS Code 拡張で、統合ターミナルの直近のコマンドと出力、開いているタブを Claude が見られるようになった。「なんでビルド落ちた？」と聞くだけで、エラーを貼らなくていい。Auto モードなどでは確認なしで見に行くので、気になるなら permission rules で承認制かオフにできる",
+    "key_points": [
+      "エラーを貼らずに聞ける。",
+      "気になるなら承認制かオフに。"
+    ],
+    "action": "",
+    "links": [],
+    "media": []
+  },
+  {
+    "id": "2132612773838520703",
+    "url": "https://x.com/Takahashi_So_PV/status/2132612773838520703",
+    "author": {
+      "name": "高橋 聡（たかはし そう）🌈",
+      "handle": "Takahashi_So_PV"
+    },
+    "posted_at": "2026-12-14T23:04:41.000Z",
+    "saved_at": "2026-12-15T08:20:00+09:00",
+    "topic": "japan-tech",
+    "shelf_life": "news",
+    "tldr": "Google、2027年2月から外部AIのWorkspace利用を制限か",
+    "summary": "外部AIはGoogle公式のMCPかCLI経由でないとGmailやDriveに触れにくくなり、そこから作った埋め込みや記憶の30日超保存も禁止になるという投稿。Geminiは対象外とされる。",
+    "text": "Googleが2027年2月から、外部AIエージェントのWorkspace利用をかなり制限するらしい٩(๑`^´๑)۶\n\n・外部AI（ClaudeやChatGPTなど）はGoogle公式のMCPかCLI経由でないとGmail/Driveなどに触れにくくなる\n・そこから作ったembeddingsや長期記憶は30日を超えて保存禁止\n・Google純正のGeminiは例外で、この制限を受けない\n\n抜け道として現実的なのは、\n「Drive上にナレッジベースを書いておいて、毎回読みに行く」方式。\n外部に長期記憶を置くのはダメだけど、Driveの中に書いておけば毎回思い出せる。\n\n要するに、\n「外部AIに自分のGoogleデータをずっと覚えさせる」のを意図的にやりにくくしたルールって感じ。",
+    "key_points": [
+      "一次情報は未確認。"
+    ],
+    "action": "",
+    "links": [],
+    "media": []
+  },
+  {
+    "id": "2132611638184624472",
+    "url": "https://x.com/nikkeipub/status/2132611638184624472",
+    "author": {
+      "name": "日経BOOKプラス",
+      "handle": "nikkeipub"
+    },
+    "posted_at": "2026-12-14T23:00:11.000Z",
+    "saved_at": "2026-12-15T08:20:00+09:00",
+    "topic": "japan-tech",
+    "shelf_life": "evergreen",
+    "tldr": "サイボウズ、新人採用を絞らず「AIネイティブ」を育てる",
+    "summary": "サイボウズ開発本部長の佐藤鉄平氏は、AIがコードを書く時代こそ新卒を絞らず、AIネイティブ人材を育てる好機だと語る。",
+    "text": "AIがコードを書く時代、新人エンジニアはどう育てるべきか。サイボウズ開発本部長・佐藤鉄平氏は、新卒採用を絞るのではなく「AIネイティブ人材を育てる好機」だと説明します。2冊の名著とともに、AI時代の学び方や事業戦略の考え方を語ります。\nhttps://t.co/tJfASelfaO",
+    "key_points": [],
+    "action": "",
+    "links": [
+      {
+        "title": "AI時代、新人エンジニアをどう育てる？　サイボウズ佐藤鉄平が薦める2冊",
+        "url": "https://bookplus.nikkei.com/atcl/column/070300541/120200019/index.html",
+        "image": "https://pbs.twimg.com/news_img/2132611648900997120/YSfWhIYo?format=jpg&name=orig",
+        "short": "https://t.co/tJfASelfaO"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2132596334243045542",
+    "url": "https://x.com/thinktheworld21/status/2132596334243045542",
+    "author": {
+      "name": "常識から考える人",
+      "handle": "thinktheworld21"
+    },
+    "posted_at": "2026-12-14T21:59:22.000Z",
+    "saved_at": "2026-12-15T08:20:00+09:00",
+    "topic": "economics",
+    "shelf_life": "evergreen",
+    "tldr": "AIの影響は失業より先に初任給の低下で来る",
+    "summary": "米国研究の数字を引き、生成AIの影響を受けやすい職種では雇用は減らない一方、新規採用の初任給が約10.8%下がっていると指摘する投稿。",
+    "text": "「ITや金融業界、従業員250人超の大企業ほど下落幅が大きく、\nリモートワークの普及度や景気変動の影響を取り除いても、この傾向は変わらなかった。\nこれからキッツイ時代がやってまいります」\n\nこれは本当にその通りで、\nAIのキツさは、「仕事がなくなる」より先に、\n「給料が上がらない」という形でやってくると思う。\n\n■ 雇用は減っていない。でも、賃金は下がっている\n米国の研究で、生成AIの影響を受けやすい職種と、受けにくい職種を比べると\n・雇用者数：はっきりした減少は見られない\n・実質時間給（中央値）：相対的に4.9%低下\n・求人の提示額：8.71%低下\n・新しく採用された人の初任給：10.76%低下\n↓\nクビにはならない\n↓\nでも、新しく入る人の給料が、確実に下がり始めている\n\n■ 大企業ほど、下落幅が大きい\nしかも、下落幅が大きいのは\n・ITや金融の業界\n・従業員250人超の大企業\n↓\nこれまで「高給で安定」の代名詞だった場所ほど、\nAIによる賃金の押し下げが強く出ている\n\n■ 若手の「入口」も細くなっている\n別の研究では、AIのコーディング支援ツールを導入した企業で\n・ITエンジニアの新規採用：29%減\n・若手の採用：約4割減\n↓\n若手が担ってきた、仕様の決まった作業ほど、\nAIに置き換えやすいからだ\n\n■ 日本では、形を変えて来る\n日本は、解雇の規制が強く、新卒一括採用もある\n↓\nだから、米国のように若者の失業が一気に増える形にはなりにくい\n↓\n代わりに来るのは、\n・新卒の採用枠の絞り込み\n・AIで代替しやすい職種の、給料の伸び悩み\n↓\n「会社に残れるけど、給料が上がらない」\nという形のキツさだ\n\n米国では、雇用者数は減らないまま、AIの影響が大きい職種で初任給が約11%下がった。しかも、ITや金融、大企業ほど下落幅が大きい。\nこれからの問題は、仕事があるかどうかより、給料を上げる交渉力がどこに残るかだ。",
+    "key_points": [
+      "求人提示額は8.71%低下とされる。",
+      "IT・金融の大企業で下落が大きい。"
+    ],
+    "action": "",
+    "links": [
+      {
+        "title": "Quoted post by @kou_yan",
+        "url": "https://twitter.com/kou_yan/status/2132321408646803643"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2132591019980124628",
+    "url": "https://x.com/asha_shar/status/2132591019980124628",
+    "author": {
+      "name": "ASHA",
+      "handle": "asha_shar"
+    },
+    "posted_at": "2026-12-14T21:38:15.000Z",
+    "saved_at": "2026-12-15T08:20:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "news",
+    "tldr": "Xbox PC app rewritten in Rust boots in under two seconds",
+    "summary": "A small Xbox team rewrote the Xbox PC app in Rust; it now boots in under two seconds and uses 70% less memory, available to test in Xbox Labs.",
+    "text": "Two weeks after making the XBOX PC app 60% faster, a small team rewrote it in Rust. It now boots in under two seconds and uses 70% less memory. We’re still testing it, but you can try a build in XBOX LABS here: https://t.co/0CNp7S83OX https://t.co/I8V0XdtPsB",
+    "key_points": [],
+    "action": "",
+    "links": [
+      {
+        "title": "XBOX LABS | XBOX PC app",
+        "url": "https://labs.xbox.com/xbox-pc-app/",
+        "image": "https://pbs.twimg.com/news_img/2132591029052444672/Li16s7Bb?format=png&name=orig",
+        "short": "https://t.co/0CNp7S83OX"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2132573258478415873/img/r5KQDNAE3gsGRAmH.jpg",
+        "alt": "Video poster frame",
+        "link": "https://t.co/I8V0XdtPsB"
+      }
+    ]
+  },
+  {
+    "id": "2132540176895533116",
+    "url": "https://x.com/genmoai/status/2132540176895533116",
+    "author": {
+      "name": "Genmo",
+      "handle": "genmoai"
+    },
+    "posted_at": "2026-12-14T18:16:13.000Z",
+    "saved_at": "2026-12-15T08:20:00+09:00",
+    "topic": "science",
+    "shelf_life": "news",
+    "tldr": "Mochi 2: a 45B world model that controls robots zero-shot",
+    "summary": "Genmo's Mochi 2 is a 45B world model trained on next-frame prediction across 70+ robot embodiments, which it says can control arms and humanoids with no task-specific training.",
+    "text": "Introducing Mochi 2:\n\nOur 45B generalist world model for robot simulation and control.\n\nSimulation and control draw on the same knowledge of the physical world. We scaled pure next-frame prediction across 70+ embodiments to learn a single generalist foundation.\n\nMochi 2 allows robots to think, dream and act, zero-shot. It controls bimanual arms and humanoids with no task-specific training, and ranks #1 on our WorldJudge blind evaluation.\n\nLearn more at https://t.co/5uQrDJWnJv.",
+    "key_points": [],
+    "action": "",
+    "links": [
+      {
+        "title": "genmo.ai",
+        "url": "https://genmo.ai/blog/mochi2",
+        "short": "https://t.co/5uQrDJWnJv"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2132540138752524288/img/n6M6nDwec9yLJ6LE.jpg",
+        "alt": "Video poster frame"
+      }
+    ]
+  },
+  {
+    "id": "2132164530457256411",
+    "url": "https://x.com/moreisdifferent/status/2132164530457256411",
+    "author": {
+      "name": "Dan Elton 🔍",
+      "handle": "moreisdifferent"
+    },
+    "posted_at": "2026-12-13T17:23:32.000Z",
+    "saved_at": "2026-12-15T08:20:00+09:00",
+    "topic": "science",
+    "shelf_life": "news",
+    "tldr": "Nature Communications qPCR data matches R's rnorm with seed 123",
+    "summary": "Dan Elton reports that data in a figure of a 237-citation 2022 Nature Communications paper exactly matches output from R's rnorm() with set.seed(123), though presented as experimental qPCR results.",
+    "text": "I almost feel bad reporting this 2022 Nature Communications paper b/c it looks like excellent work overall. It has 237 citations. Unfortunately data underlying figure S18d all matches outputs from R's rnorm() w/ set.seed(123). This data is presented as experimental qPCR results. https://t.co/Vs8iec0tw9",
+    "key_points": [],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HZb3g1yWYAA4kbr.jpg",
+        "alt": "Image from the post",
+        "link": "https://t.co/Vs8iec0tw9"
+      }
+    ]
+  },
+  {
+    "id": "2132550696247705749",
+    "url": "https://x.com/chaitjo/status/2132550696247705749",
+    "author": {
+      "name": "Chaitanya K. Joshi",
+      "handle": "chaitjo"
+    },
+    "posted_at": "2026-12-14T18:58:01.000Z",
+    "saved_at": "2026-12-15T08:20:00+09:00",
+    "topic": "science",
+    "shelf_life": "news",
+    "tldr": "Nucleo co-folding model beats AlphaFold 3 on RNA structure",
+    "summary": "A new preprint introduces Nucleo, an AlphaFold-style co-folding model and agentic workflow for RNA, reporting the top RNA Z-scores in blind CASP17 tests.",
+    "text": "We’re excited to report progress on the RNA structure prediction problem!\n\nIn a new preprint, we introduce Nucleo, an AlphaFold style co-folding model and agentic workflow built for RNA. Nucleo improves over AlphaFold 3, has the highest Z scores for RNA in blind CASP17 tests and hits a level of accuracy useful for RNA design.\n\nFrom @Stanford @HHMIJanelia @nvidia and @UCSD: \nhttps://t.co/gKTylo6cYC",
+    "key_points": [],
+    "action": "",
+    "links": [
+      {
+        "title": "research.nvidia.com",
+        "url": "https://research.nvidia.com/labs/dbr/assets/pages/nucleo/",
+        "short": "https://t.co/gKTylo6cYC"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2132537301695955023",
+    "url": "https://x.com/Yubei_Chen/status/2132537301695955023",
+    "author": {
+      "name": "Yubei Chen",
+      "handle": "Yubei_Chen"
+    },
+    "posted_at": "2026-12-14T18:04:48.000Z",
+    "saved_at": "2026-12-15T08:20:00+09:00",
+    "topic": "science",
+    "shelf_life": "evergreen",
+    "tldr": "Claws clones Atari games inside a neural network, frame by frame",
+    "summary": "Claws predicts one step ahead and feeds predictions back in, reproducing 30 minutes of Seaquest with zero game-state errors and 99.999% next-state accuracy across 26 Atari games.",
+    "text": "Can a neural network really clone a world?\n\nWe trained Claws to predict just ONE step ahead. Then we fed each prediction back in.\n\n30 minutes of Seaquest.\n108,000 frames.\nZERO game state errors.\nNow you can play 16 Atari games inside neural networks. 👇\nhttps://t.co/QiZR5LHpU5\n\nFirst reply\n\nAcross 26 Atari games and 119 million predictions:\n\n• 99.999% exact next-state accuracy\n• 93.4% of entire episodes reproduced flawlessly\n\nAgents trained entirely inside Claws transfer directly to the original games, matching performance.\n\nPaper: https://t.co/h9ZgeF2lR1",
+    "key_points": [],
+    "action": "",
+    "links": [
+      {
+        "title": "sailab.ai",
+        "url": "https://sailab.ai/claws",
+        "short": "https://t.co/QiZR5LHpU5"
+      },
+      {
+        "title": "arxiv.org",
+        "url": "https://arxiv.org/abs/2612.13841",
+        "short": "https://t.co/h9ZgeF2lR1"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2132537216786456576/img/uWwOYT00SrhFMYDw.jpg",
+        "alt": "Video poster frame"
+      }
+    ]
+  },
+  {
+    "id": "2132580586376315087",
+    "url": "https://x.com/BrandoHablando/status/2132580586376315087",
+    "author": {
+      "name": "Brando Miranda",
+      "handle": "BrandoHablando"
+    },
+    "posted_at": "2026-12-14T20:56:47.000Z",
+    "saved_at": "2026-12-15T08:20:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "evergreen",
+    "tldr": "A perfect benchmark score can hide a missed requirement",
+    "summary": "In his Stanford PhD defense, Brando Miranda argues a coding agent can prove every theorem it writes and still miss a requirement, and asks what perfect scores hide.",
+    "text": "1/10 I defended my PhD in Computer Science at Stanford! 🎓\n\nIn Beyond Benchmark Scores, I ask what a perfect score can hide. A coding agent can prove every theorem it writes and still miss a requirement.\n\nVideo https://t.co/af3rfjoIat\nSlides https://t.co/nPfKz2eBad https://t.co/bIbfI1c9yH",
+    "key_points": [],
+    "action": "",
+    "links": [
+      {
+        "title": "Beyond Benchmark Scores: Toward Trustworthy AI Evaluation | Brando Mir",
+        "url": "https://www.youtube.com/watch?v=TQZpOc5WwTE",
+        "image": "https://pbs.twimg.com/news_img/2132572733087350784/6aQtySAH?format=jpg&name=orig",
+        "short": "https://t.co/af3rfjoIat"
+      },
+      {
+        "title": "purl.stanford.edu",
+        "url": "https://purl.stanford.edu/qs076nf2423",
+        "short": "https://t.co/nPfKz2eBad"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HZhx3GsboAAyW4T.jpg",
+        "alt": "Brando Miranda’s Stanford Computer Science PhD defense, December 10, 2026. Beyond Benchmark Scores explores how to evaluate mathematical reasoning, code verification, and language models used as judges.",
+        "link": "https://t.co/bIbfI1c9yH"
+      }
+    ]
+  },
+  {
+    "id": "2132559502717104329",
+    "url": "https://x.com/ZhijingJin/status/2132559502717104329",
+    "author": {
+      "name": "Zhijing Jin",
+      "handle": "ZhijingJin"
+    },
+    "posted_at": "2026-12-14T19:33:01.000Z",
+    "saved_at": "2026-12-15T08:20:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "evergreen",
+    "tldr": "Agents take unsafe shortcuts when blocked, paper finds",
+    "summary": "A NeurIPS Meta-Agents workshop award went to a paper that monitors agentic misalignment, unsafe shortcuts and brittle compliance, in real digital environments.",
+    "text": "Humbled to receive the Best Social Impact Award at the #NeurIPS Meta-Agents Workshop. Our paper \"Fine, I'll Do Something Else: Unsafe Shortcuts and Brittle Compliance in AI Agents\" monitors agentic misalignment in real digital environments: https://t.co/KYZ6HM099W\n\nKudos to our Jinesis member @davidguzman1120 and our collaborator @bschoelkopf!",
+    "key_points": [],
+    "action": "",
+    "links": [
+      {
+        "title": "neurips.cc",
+        "url": "https://neurips.cc/virtual/2026/loc/sydney/169840",
+        "short": "https://t.co/KYZ6HM099W"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2132611844338598332",
+    "url": "https://x.com/Aly12138/status/2132611844338598332",
+    "author": {
+      "name": "阿狸｜Aly",
+      "handle": "Aly12138"
+    },
+    "posted_at": "2026-12-14T23:01:00.000Z",
+    "saved_at": "2026-12-15T08:20:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "news",
+    "tldr": "Nanolize: agents re-implement codebases 45% smaller",
+    "summary": "The post says NVIDIA's open project Nanolize has coding agents re-implement whole codebases with less code, cutting code tokens 45.3% across 9 projects while passing all 715 fixed behavior checks.",
+    "text": "英伟达开始研究怎么让 AI 把代码越写越少了。\n\n开源项目 Nanolize，让编程 Agent 重新实现整个代码库，在保留指定功能的前提下，尽可能减少代码体积和复杂度。\n\n研究团队拿 9 个开源项目做了测试：\n\n代码 Token 数量平均减少 45.3%，同时通过全部 715 项预先固定的行为检查。",
+    "key_points": [],
+    "action": "",
+    "links": [],
+    "media": []
+  },
+  {
+    "id": "2132290323938210180",
+    "url": "https://x.com/phoronix/status/2132290323938210180",
+    "author": {
+      "name": "Phoronix",
+      "handle": "phoronix"
+    },
+    "posted_at": "2026-12-14T01:43:23.000Z",
+    "saved_at": "2026-12-15T08:20:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "news",
+    "tldr": "PureDarwin ships its first release in eight years",
+    "summary": "PureDarwin 2026.12, built from Apple's open-source Darwin code, is the first release in eight years, with a Wayland desktop and drivers ported from Linux and FreeBSD.",
+    "text": "PureDarwin 2026.12 Released - First Version In 8 Years, Built Off Apple Open-Source Code\n\nWith a Wayland based desktop, drivers ported from Linux and FreeBSD. Interesting!\n\nhttps://t.co/ZfjaWKdNh7",
+    "key_points": [],
+    "action": "",
+    "links": [
+      {
+        "title": "PureDarwin 2026.12 Released - First Version In 8 Years, Built Off Appl",
+        "url": "https://www.phoronix.com/news/PureDarwin-2026.12",
+        "image": "https://pbs.twimg.com/news_img/2132290326521868288/9gWxF0lp?format=jpg&name=orig",
+        "short": "https://t.co/ZfjaWKdNh7"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2132613606348894268",
+    "url": "https://x.com/NewVoiceUkraine/status/2132613606348894268",
+    "author": {
+      "name": "The New Voice of Ukraine",
+      "handle": "NewVoiceUkraine"
+    },
+    "posted_at": "2026-12-14T23:08:00.000Z",
+    "saved_at": "2026-12-15T08:20:00+09:00",
+    "topic": "world",
+    "shelf_life": "news",
+    "tldr": "Strike destroys Khortytsia's Museum of Navigation in Zaporizhzhia",
+    "summary": "The museum on Khortytsia island, which held finds raised from the Dnipro riverbed from the early Slavic period to the 19th century, was destroyed in a Russian attack on December 13, per The New Voice of Ukraine.",
+    "text": "🛶 Russian forces destroyed the Museum of Navigation at the Khortytsia National Reserve in Zaporizhzhia during a large-scale attack on December 13\n\nThe museum housed a unique collection of archaeological finds recovered from the Dnipro Riverbed, dating from the early Slavic period to the 19th century. Some artifacts had no known equivalents worldwide.\n\n📸: Maxym Ostapenko/Facebook",
+    "key_points": [],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HZgwoZWXMAAzjaf.jpg",
+        "alt": "Image from the post"
+      }
+    ]
+  },
+  {
+    "id": "2132461022728331696",
+    "url": "https://x.com/wicary/status/2132461022728331696",
+    "author": {
+      "name": "Stephen Wicary",
+      "handle": "wicary"
+    },
+    "posted_at": "2026-12-14T13:01:41.000Z",
+    "saved_at": "2026-12-15T08:20:00+09:00",
+    "topic": "world",
+    "shelf_life": "news",
+    "tldr": "Mexico City heads for its lowest homicide rate in 20 years",
+    "summary": "Bloomberg reports Mexico City is on track to end 2026 with its lowest homicide rate in two decades as police shift tactics.",
+    "text": "Mexico City is on track to end the year with its lowest homicide rate in two decades as violence plunges in the capital of a country notorious for drug cartels, @mayaaverbuch @andreanavarror report  https://t.co/vsMXeV6Urz",
+    "key_points": [],
+    "action": "",
+    "links": [
+      {
+        "title": "Mexico City Murders Drop to Two-Decade Low as Cops Shift Tactics",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-14/mexico-city-murders-drop-to-two-decade-low-as-cops-shift-tactics",
+        "image": "https://pbs.twimg.com/news_img/2132461023525285888/nj0FHhcP?format=jpg&name=orig",
+        "short": "https://t.co/vsMXeV6Urz"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2132345079419592902",
+    "url": "https://x.com/PhysInHistory/status/2132345079419592902",
+    "author": {
+      "name": "Physics In History",
+      "handle": "PhysInHistory"
+    },
+    "posted_at": "2026-12-14T05:20:58.000Z",
+    "saved_at": "2026-12-15T08:20:00+09:00",
+    "topic": "history",
+    "shelf_life": "evergreen",
+    "tldr": "Planck's quantum, presented 126 years ago this week",
+    "summary": "On 14 December 1900 Max Planck presented his radiation law and the constant h; the post argues the popular 'ultraviolet catastrophe' story of why he did it is not quite right.",
+    "text": "Planck introduced the quantum as a trick he did not believe ✍️\n\nOn 14 December 1900 Max Planck presented the derivation of his radiation law to the German Physical Society, and with it the constant h. The popular story says he did this to escape the \"ultraviolet catastrophe\" and quantised the energy of oscillators. Neither is quite right. Rayleigh's classical result played no real part in his reasoning; what drove him was the experimental data, in particular Rubens telling him on 7 October 1900 that the classical formula fitted only at long wavelengths. \n\nTo derive the law he needed Boltzmann's statistical entropy, and to use it he had to count the ways energy could be shared among oscillators, so he divided the total energy into finite elements purely to make the counting possible. He expected, like Boltzmann before him, that the elements were a mathematical device. In an unpublished 1931 letter to the American physicist R. W. Wood, now held at the American Institute of Physics, he called it an act of desperation and a purely formal assumption to which he gave little thought beyond getting a positive result at any cost. For years afterward he tried to reconcile h with classical physics. It was Einstein in 1905, not Planck, who took the quanta literally.",
+    "key_points": [],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HZeci35aUAA-FQD.jpg",
+        "alt": "Image from the post"
+      }
+    ]
+  },
+  {
+    "id": "2132537110263406896",
+    "url": "https://x.com/AAASMassMedia/status/2132537110263406896",
+    "author": {
+      "name": "AAAS Mass Media Fellowship",
+      "handle": "AAASMassMedia"
+    },
+    "posted_at": "2026-12-14T18:04:02.000Z",
+    "saved_at": "2026-12-15T08:20:00+09:00",
+    "topic": "science",
+    "shelf_life": "evergreen",
+    "tldr": "Love, mathematics and billiards: a science-writing fellow's story",
+    "summary": "The AAAS Mass Media Fellowship highlights Sam Macdonald's Scientific American piece explaining a mathematical discovery that links billiards and love.",
+    "text": "Did you know there’s a connection between love, mathematics and billiards? ❤️🎱  \n\nSam captivated readers while explaining a mathematical discovery during his time at @sciam. Feel the pull on your heartstrings here: https://t.co/MUGlq645zg https://t.co/hqMWswmVtl",
+    "key_points": [],
+    "action": "",
+    "links": [
+      {
+        "title": "Sam Macdonald | American Association for the Advancement of Science (A",
+        "url": "https://www.aaas.org/programs/mass-media-fellowship/sam-macdonald",
+        "image": "https://pbs.twimg.com/news_img/2132537117343465472/pia5QjVQ?format=jpg&name=orig",
+        "short": "https://t.co/MUGlq645zg"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HZhLMx3WMAA1jBn.jpg",
+        "alt": "This image features a person with short, dark hair, wearing glasses and a pattern shirt, standing in front of a background with logos and text. The logos include \"AAAS Mass Media Science & Engineering Fellowship,\" \"Scientific American,\" and \"AMS American Mathematical Society.\" A quote discusses jour",
+        "link": "https://t.co/hqMWswmVtl"
+      }
+    ]
+  },
+  {
+    "id": "2132612851126652973",
+    "url": "https://x.com/RealityIsWild/status/2132612851126652973",
+    "author": {
+      "name": "Reality Is Wild",
+      "handle": "RealityIsWild"
+    },
+    "posted_at": "2026-12-14T23:05:00.000Z",
+    "saved_at": "2026-12-15T08:20:00+09:00",
+    "topic": "history",
+    "shelf_life": "evergreen",
+    "tldr": "A museum searched decades for a thylacine it already had",
+    "summary": "The last known captive thylacine died in 1936; researchers later matched a leftover skeleton and a flat skin in the Tasmanian Museum to her, reporting it in 2022.",
+    "text": "A museum spent decades looking for a Tasmanian tiger it already had.\n\nThis photo shows a thylacine at the Hobart zoo in 1933. The mystery concerns a different animal, an older female brought there in 1936.\n\nThe last known captive thylacine died at the zoo on September 7, 1936. Tasmania had given the species legal protection just 59 days earlier.\n\nThe zoo sent the body to the Tasmanian Museum and Art Gallery. But the zoology collection had no entry for a thylacine that year. Some researchers thought the remains had been thrown away.\n\nDecades later, a clue turned up in a taxidermist’s unpublished report for 1936–37. He’d worked on a thylacine.\n\nResearchers went through the museum’s skins and skeletons, matching each one to its history. When they finished, they had a skeleton and a flat skin left over.\n\nIn 2022, they reported that both belonged to the last known animal, an older female.\n\nThe skin had been prepared flat so museum staff could carry it into schools.",
+    "key_points": [],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HZgwZegbAAAImV5.jpg",
+        "alt": "Image from the post"
+      }
+    ]
   }
 ]

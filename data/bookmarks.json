@@ -2418,5 +2418,70 @@
         "alt": "Video poster frame"
       }
     ]
+  },
+  {
+    "id": "2125277893223940424",
+    "url": "https://x.com/tobi/status/2125277893223940424",
+    "author": {
+      "name": "tobi lutke",
+      "handle": "tobi"
+    },
+    "posted_at": "2026-11-24T17:18:30.000Z",
+    "saved_at": "2026-12-15T08:20:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "evergreen",
+    "tldr": "Have AI map implicit state machines and model them in TLA+",
+    "summary": "Tobi Lutke endorses a skill built from his podcast advice: ask AI to find implicit state machines in a codebase, map states and transitions, and build a TLA+ model to find bugs; the quoted builder found 10+ bugs.",
+    "text": "My words can heal your codebase https://t.co/9l7O5rB2sh",
+    "key_points": [
+      "Implicit state machines hide in most codebases.",
+      "A TLA+ model of them surfaces bugs tests miss.",
+      "Turning a podcast tip into a reusable skill paid off."
+    ],
+    "action": "Ask your agent to list implicit state machines in one repo, map their transitions, and model the riskiest in TLA+.",
+    "links": [
+      {
+        "title": "Quoted post by @azolotov: TLA+ skill found 10+ bugs",
+        "url": "https://twitter.com/azolotov/status/2125273542568853615",
+        "short": "https://t.co/9l7O5rB2sh"
+      },
+      {
+        "title": "Tobi Lutke podcast episode (YouTube)",
+        "url": "https://www.youtube.com/watch?v=w0oOxs0WKNk&t=2557"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2132138745126363163",
+    "url": "https://x.com/davidsenra/status/2132138745126363163",
+    "author": {
+      "name": "David Senra",
+      "handle": "davidsenra"
+    },
+    "posted_at": "2026-12-13T15:41:04.000Z",
+    "saved_at": "2026-12-15T08:20:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "evergreen",
+    "tldr": "Tobi Lutke's prompt: claim a 10x speedup exists and ask for it",
+    "summary": "Tobi Lutke tells an agent a friend found a 10x runtime improvement it must find; it usually comes back with 6x on code thought fully optimized. His point: ambitious prompts that pose a problem beat narrow instructions.",
+    "text": "A new prompt Tobi Lutke is getting a lot of value from: \n\n\"Hey my really cracked engineering friend had a look at what we're doing here and told me there was like a 10x improvement in runtime speed and I just can't find it. Can you help?”\n\nAnd after a while it'll come back saying \"I cannot find it. I'm so sorry. I ended up just six times faster.” \n\n“And this is a super cracked optimized codebase that you didn't even think had any room.”\n\n“And again this goes back to  insufficiently ambitious prompting.”\n\n“The core point is if you ask people to do a particular thing you will hopefully likely get it. But if you tell them to solve a problem and let them do... you might get something that you just could never possibly have imagined.”",
+    "key_points": [
+      "Setting an ambitious target unlocks gains on code that seems done.",
+      "Pose the problem, not the exact steps."
+    ],
+    "action": "Tell your agent a 10x speedup exists in one hot path and ask it to find it.",
+    "links": [
+      {
+        "title": "Quoted post by @davidsenra",
+        "url": "https://twitter.com/davidsenra/status/2132128766310899776"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2132138366552735744/img/Q6EzcaHGiG2V_cP0.jpg",
+        "alt": "Video poster frame"
+      }
+    ]
   }
 ]

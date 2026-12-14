@@ -1,0 +1,430 @@
+{
+  "date": "2026-12-15",
+  "title": "Who holds the wheel",
+  "subtitle": "Agents got the controls; attackers went for their keys",
+  "editor_note": "Skydive, Gemini and DeepSeek all asked for the controls of your computer this week. The same day, attackers went after the keys your agents hold.",
+  "theme": {
+    "palette": "sunset",
+    "fonts": "serif",
+    "accent": "#c2410c"
+  },
+  "sections": [
+    {
+      "type": "cover-story",
+      "scan": "2132557295125139942",
+      "kicker": "Cover story",
+      "headline": "Skydive takes the wheel. Can you take it back?",
+      "deck": "OpenAI's voice agent runs your Mac. Its promise: watch, steer, stop.",
+      "variant": "stacked",
+      "art": "cover-story.jpg",
+      "art_alt": "A dark amber steering ring over a glowing grid, one thin line held at its edge",
+      "source_label": "OpenAI",
+      "why": "Computer control is now a consumer default; the stop button is the feature to judge."
+    },
+    {
+      "type": "corner",
+      "corner": "brief",
+      "deck": "Your tools, and what to patch."
+    },
+    {
+      "type": "brief-grid",
+      "headline": "Tools you run, risks to check",
+      "columns": 2,
+      "variant": "cards",
+      "items": [
+        {
+          "scan": "2132569132830765070",
+          "headline": "Claude Code 2.1.347: rm guard and /eval-builder",
+          "why": "Test REVIEW.md changes on old PRs; home folders are now safe from rm.",
+          "source_label": "Claude Code changelog"
+        },
+        {
+          "scan": "2132513194094846332",
+          "headline": "Auto-compact now runs in the background",
+          "why": "Fewer stalls in long sessions; costs a bit more plan.",
+          "source_label": "ClaudeDevs",
+          "tags": [
+            "unverified"
+          ]
+        },
+        {
+          "scan": "2132522754033201459",
+          "headline": "73% can't cut off an AI tool in real time",
+          "why": "The kill switch matters as much as the agent. Vendor survey.",
+          "source_label": "Tailscale",
+          "tags": [
+            "unverified"
+          ]
+        },
+        {
+          "scan": "2132573844821213451",
+          "headline": "MCP server path traversal, CVSS 9.9, public PoC",
+          "why": "Another MCP server with a full-disk read; check what you have installed.",
+          "source_label": "The Hacker Wire",
+          "tags": [
+            "unverified"
+          ]
+        },
+        {
+          "scan": "2132438335574700463",
+          "headline": "PyPI malware that only works in pairs",
+          "why": "Scanning one package at a time stops being enough.",
+          "source_label": "The Hacker News"
+        }
+      ]
+    },
+    {
+      "type": "interlude",
+      "variant": "wide",
+      "art": "interlude-wide.jpg",
+      "art_alt": "Bands of amber and plum dusk with one bright thin line"
+    },
+    {
+      "type": "corner",
+      "corner": "lead"
+    },
+    {
+      "type": "feature",
+      "scan": "2132392650523267392",
+      "headline": "The Vite bug now steals agent keys",
+      "deck": "New since Dec 13: exploited in the wild, aimed at Claude Code and Codex tokens.",
+      "variant": "standard",
+      "why": "Upgrade Vite, stop exposing dev servers, and rotate agent CLI tokens if one was public.",
+      "source_label": "The Hacker News"
+    },
+    {
+      "type": "pull-quote",
+      "scan": "2132392650523267392",
+      "quote": "now being exploited in the wild to backdoor dev servers and steal Claude Code, Codex & Gemini CLI credentials.",
+      "variant": "bar"
+    },
+    {
+      "type": "corner",
+      "corner": "your-saves"
+    },
+    {
+      "type": "numbered-list",
+      "headline": "Saved since yesterday",
+      "variant": "large",
+      "items": [
+        {
+          "bookmark": "2125277893223940424",
+          "headline": "Find hidden state machines, then model them in TLA+",
+          "why": "A cheap bug hunt your agents can run on any repo."
+        },
+        {
+          "bookmark": "2132138745126363163",
+          "headline": "Tell the agent a 10x exists",
+          "why": "A bigger target gets bigger results, even on tuned code."
+        }
+      ]
+    },
+    {
+      "type": "sidebar-box",
+      "bookmark": "2125277893223940424",
+      "headline": "Try tonight",
+      "variant": "note"
+    },
+    {
+      "type": "corner",
+      "corner": "field-notes",
+      "deck": "Agents with hands, and who checks them."
+    },
+    {
+      "type": "compare",
+      "headline": "Skydive: new era or nice demo?",
+      "variant": "versus",
+      "verdict": "Fast screen control is real; for daily work, connected tools may still win.",
+      "items": [
+        {
+          "scan": "2132557293476823050",
+          "label": "OpenAI",
+          "note": "Speak, and it runs the Mac."
+        },
+        {
+          "scan": "2132558210552791353",
+          "label": "A tester",
+          "note": "Great demo; MCP did the real jobs better."
+        }
+      ]
+    },
+    {
+      "type": "brief-grid",
+      "headline": "Hands on the controls",
+      "columns": 3,
+      "variant": "plain",
+      "items": [
+        {
+          "scan": "2132521556450701476",
+          "headline": "Gemini turns into one ongoing agent",
+          "why": "Google's answer to Skydive, free.",
+          "source_label": "Google Gemini"
+        },
+        {
+          "scan": "2132452697710457175",
+          "headline": "DeepSeek Flash adds computer use, open weights",
+          "why": "Computer use you can host yourself.",
+          "source_label": "DeepSeek"
+        },
+        {
+          "scan": "2132612939320553826",
+          "headline": "OpenAI: keep AI work understandable",
+          "why": "The policy side of the same stop button.",
+          "source_label": "OpenAI"
+        },
+        {
+          "scan": "2132445317467406703",
+          "headline": "Make the agent prove it works",
+          "why": "A ready prompt for end-to-end checks.",
+          "source_label": "Thorsten Ball",
+          "tags": [
+            "unverified"
+          ]
+        },
+        {
+          "scan": "2132488436095566068",
+          "headline": "SuperPlane wires agents to CI",
+          "why": "Open source glue between agents, CI and review.",
+          "source_label": "GitHub",
+          "tags": [
+            "new-voice"
+          ]
+        },
+        {
+          "scan": "2132534869045772659",
+          "headline": "Anthropic is hiring for RL research",
+          "why": "An open role for your job hunt.",
+          "source_label": "Greenhouse"
+        }
+      ]
+    },
+    {
+      "type": "interlude",
+      "variant": "square",
+      "art": "interlude-square.jpg",
+      "art_alt": "A single amber ring inside nested plum circles"
+    },
+    {
+      "type": "corner",
+      "corner": "japan-desk",
+      "label": "日本から"
+    },
+    {
+      "type": "numbered-list",
+      "headline": "日本のタイムラインから",
+      "variant": "compact",
+      "items": [
+        {
+          "scan": "2132343068691214620",
+          "headline": "今年の漢字は「嵐」",
+          "why": "一年を一字で振り返る年末の行事。",
+          "source_label": "NHK"
+        },
+        {
+          "scan": "2132063352092320136",
+          "headline": "インディーゲームの試作、数日でAI模倣",
+          "why": "公開すると真似される、というAI時代の悩み。",
+          "tags": [
+            "unverified"
+          ]
+        },
+        {
+          "scan": "2132565748753256799",
+          "headline": "Go コンパイラを Rust へ、ほぼ一発",
+          "why": "エージェントで言語処理系を作る実例。",
+          "source_label": "GitHub"
+        },
+        {
+          "scan": "2132611600674587057",
+          "headline": "VS Code 拡張の Claude が端末出力を読む",
+          "why": "便利だが、読む権限は permission rules で絞れる。",
+          "tags": [
+            "unverified"
+          ]
+        },
+        {
+          "scan": "2132612773838520703",
+          "headline": "Google、外部AIの Workspace 利用を制限か",
+          "why": "Claude から Gmail を使うなら影響あり。一次情報は未確認。",
+          "tags": [
+            "unverified"
+          ]
+        },
+        {
+          "scan": "2132611638184624472",
+          "headline": "サイボウズ「新人は絞らず AI ネイティブに」",
+          "why": "就活中なら、育てる側の考え方が分かる。",
+          "source_label": "日経BOOKプラス"
+        },
+        {
+          "scan": "2132596334243045542",
+          "headline": "AIの影響は、まず初任給に",
+          "why": "転職の交渉材料として知っておきたい数字。",
+          "tags": [
+            "unverified"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "corner",
+      "corner": "adjacent"
+    },
+    {
+      "type": "brief-grid",
+      "headline": "One step out",
+      "columns": 2,
+      "variant": "cards",
+      "items": [
+        {
+          "scan": "2132591019980124628",
+          "headline": "Xbox PC app in Rust: boots under 2 s",
+          "why": "A big app rewrite with numbers attached.",
+          "source_label": "Xbox Labs"
+        },
+        {
+          "scan": "2132164530457256411",
+          "headline": "A paper's lab data matches rnorm(seed 123)",
+          "why": "Auditing old research is becoming a job for tools.",
+          "tags": [
+            "unverified"
+          ]
+        },
+        {
+          "scan": "2132580586376315087",
+          "headline": "What a perfect score can hide",
+          "why": "Agents can pass every proof and miss the spec.",
+          "source_label": "Stanford PhD",
+          "tags": [
+            "new-voice"
+          ]
+        },
+        {
+          "scan": "2132559502717104329",
+          "headline": "Agents take unsafe shortcuts when blocked",
+          "why": "Field evidence for why the stop button matters.",
+          "source_label": "NeurIPS workshop",
+          "tags": [
+            "new-voice"
+          ]
+        },
+        {
+          "scan": "2132537301695955023",
+          "headline": "Atari games cloned inside a network",
+          "why": "World models get exact enough to train agents in.",
+          "source_label": "arXiv",
+          "tags": [
+            "new-voice"
+          ]
+        },
+        {
+          "scan": "2132540176895533116",
+          "headline": "Mochi 2 drives robots zero-shot",
+          "why": "Computer use today, robot use next.",
+          "source_label": "Genmo"
+        },
+        {
+          "scan": "2132550696247705749",
+          "headline": "Nucleo folds RNA better than AlphaFold 3",
+          "why": "Biology's next structure problem moves.",
+          "source_label": "NVIDIA Research"
+        },
+        {
+          "scan": "2132611844338598332",
+          "headline": "Nanolize: agents rewrite code 45% smaller",
+          "why": "Agents can delete code, not just add it.",
+          "tags": [
+            "unverified"
+          ]
+        },
+        {
+          "scan": "2132290323938210180",
+          "headline": "PureDarwin's first release in 8 years",
+          "why": "Apple's open Darwin core, booting a Wayland desktop.",
+          "source_label": "Phoronix"
+        }
+      ]
+    },
+    {
+      "type": "interlude",
+      "variant": "quiet",
+      "art": "interlude-quiet.jpg",
+      "art_alt": "A narrow strip of soft amber light over plum"
+    },
+    {
+      "type": "corner",
+      "corner": "open-window",
+      "deck": "Worth knowing, whatever you work on."
+    },
+    {
+      "type": "brief-grid",
+      "headline": "Beyond the screen",
+      "columns": 2,
+      "variant": "cards",
+      "items": [
+        {
+          "scan": "2132613606348894268",
+          "headline": "A river museum on Khortytsia is lost",
+          "why": "Finds from the Dnipro riverbed, some with no equal, gone in one night.",
+          "source_label": "The New Voice of Ukraine",
+          "tags": [
+            "new-to-you",
+            "unverified"
+          ]
+        },
+        {
+          "scan": "2132461022728331696",
+          "headline": "Mexico City's murders hit a 20-year low",
+          "why": "A rare piece of good news on crime, with a policing reason.",
+          "source_label": "Bloomberg",
+          "tags": [
+            "new-to-you"
+          ]
+        },
+        {
+          "scan": "2132345079419592902",
+          "headline": "Planck's quantum, 126 years on",
+          "why": "The famous origin story of quantum theory is mostly wrong.",
+          "source_label": "Physics In History",
+          "tags": [
+            "new-to-you",
+            "unverified"
+          ]
+        },
+        {
+          "scan": "2132537110263406896",
+          "headline": "Love, math and billiards",
+          "why": "How a science writer made a proof feel personal.",
+          "source_label": "AAAS",
+          "tags": [
+            "new-to-you"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "image-of-the-day",
+      "art": "iotd.jpg",
+      "headline": "Hands off, hands on",
+      "caption": "Many paths run on their own; one amber line can still reach in and stop them.",
+      "art_alt": "Plum hills crossed by many faint moving lines and one amber line reaching a still point"
+    },
+    {
+      "type": "corner",
+      "corner": "kicker"
+    },
+    {
+      "type": "closer",
+      "scan": "2132612851126652973",
+      "headline": "The tiger was in the drawer all along",
+      "note": "A museum hunted decades for a thylacine it already had.",
+      "variant": "photo",
+      "why": "Sometimes the thing you lost is in your own archive.",
+      "source_label": "Reality Is Wild",
+      "tags": [
+        "unverified",
+        "new-to-you"
+      ]
+    }
+  ]
+}
