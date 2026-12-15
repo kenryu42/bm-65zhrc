@@ -1,0 +1,348 @@
+{
+  "date": "2026-12-16",
+  "title": "Grade the work first",
+  "subtitle": "Evals for reviewers, agent-run labs, and exploits that adapt",
+  "editor_note": "Agents now do most of the talking at Anthropic, and Claude Code ships a way to score their reviews. Trust follows the scoreboard.",
+  "theme": {
+    "palette": "forest",
+    "fonts": "sans-serif",
+    "accent": "#3f7d58"
+  },
+  "sections": [
+    {
+      "type": "cover-story",
+      "scan": "2132635379463537078",
+      "kicker": "Cover story",
+      "headline": "Grade the reviewer before you trust it",
+      "deck": "/eval-builder replays PRs with known bugs and counts what the review missed.",
+      "variant": "split",
+      "why": "You run /code-review daily; this tells you what it actually misses.",
+      "tags": [
+        "unverified"
+      ],
+      "source_label": "ClaudeDevs"
+    },
+    {
+      "type": "corner",
+      "corner": "brief"
+    },
+    {
+      "type": "brief-grid",
+      "headline": "Overnight in your stack",
+      "columns": 2,
+      "items": [
+        {
+          "scan": "2132935849792663923",
+          "headline": "Claude Code 2.1.348 fixes 2.1.347 regressions",
+          "why": "Fixes the gateway and MCP breakage from 347; MEMORY.md stops acting as orders.",
+          "source_label": "Claude Code changelog"
+        },
+        {
+          "scan": "2132951643415367772",
+          "headline": "Talk to Claude Code out loud",
+          "why": "Voice planning, then the plan lands in your session.",
+          "tags": [
+            "unverified"
+          ]
+        },
+        {
+          "scan": "2132911536733602047",
+          "headline": "Broadcast mode masks keys on screen",
+          "why": "Worth turning on before any stream or screen share.",
+          "tags": [
+            "unverified"
+          ]
+        },
+        {
+          "scan": "2132928707832766743",
+          "headline": "Bun v1.5 lands Thursday",
+          "why": "Plan an upgrade check for Friday.",
+          "tags": [
+            "unverified"
+          ]
+        },
+        {
+          "scan": "2132816911729828299",
+          "headline": "Suspected AI agent ran a NetScaler break-in",
+          "why": "A six-hour agent-paced intrusion; attribution is still the researchers’ guess.",
+          "tags": [
+            "unverified"
+          ],
+          "source_label": "The Hacker News"
+        },
+        {
+          "scan": "2132874469404446981",
+          "headline": "GitHub Actions logs leaked Bex secrets",
+          "why": "Public CI logs are an exfiltration path; check what yours print.",
+          "source_label": "The Hacker News"
+        }
+      ]
+    },
+    {
+      "type": "interlude",
+      "variant": "quiet",
+      "art": "interlude-line.jpg",
+      "art_alt": "A row of pale points along a line, a few gold points lifted above it"
+    },
+    {
+      "type": "corner",
+      "corner": "lead"
+    },
+    {
+      "type": "feature",
+      "scan": "2132907661876142081",
+      "headline": "Anthropic now runs on teams of agents",
+      "deck": "Agent hours up about 500-fold; 99% of public internal messages involve an agent.",
+      "variant": "standard",
+      "art": "lead-teams.jpg",
+      "art_alt": "Clusters of small green points linked to gold hubs on a dark green field",
+      "why": "A primary look at what agent-heavy work does to a lab, including its security costs.",
+      "source_label": "Anthropic Institute"
+    },
+    {
+      "type": "pull-quote",
+      "scan": "2132907661876142081",
+      "quote": "99% of our public internal messages are now written to or by an agent.",
+      "variant": "bar"
+    },
+    {
+      "type": "corner",
+      "corner": "field-notes"
+    },
+    {
+      "type": "feature",
+      "scan": "2132929517748642068",
+      "headline": "Evals are the scoreboard; hill climbing raises it",
+      "variant": "aside",
+      "span": "full",
+      "why": "The clearest how-to for the eval loop, with held-out cases to catch overfitting."
+    },
+    {
+      "type": "sidebar-box",
+      "scan": "2132929517748642068",
+      "headline": "Try tonight",
+      "variant": "callout"
+    },
+    {
+      "type": "numbered-list",
+      "headline": "Trust, harnesses and live exploits",
+      "variant": "compact",
+      "items": [
+        {
+          "scan": "2132883415104118993",
+          "headline": "Risk-graded merges and proof videos",
+          "why": "A concrete 2027 plan for the agent PR pileup.",
+          "tags": [
+            "unverified"
+          ]
+        },
+        {
+          "scan": "2132963443158511930",
+          "headline": "GPT-6 Cyber rewrites its exploit mid-attack",
+          "why": "Patch priority now hinges on how adaptable an exploit is, per OpenAI.",
+          "source_label": "OpenAI"
+        }
+      ]
+    },
+    {
+      "type": "compare",
+      "headline": "Own your harness: two answers",
+      "variant": "versus",
+      "items": [
+        {
+          "scan": "2132895414244237579",
+          "label": "Nanocode 1.0",
+          "note": "Durable agents, database-style state.",
+          "tags": [
+            "unverified"
+          ]
+        },
+        {
+          "scan": "2132958083437736343",
+          "label": "FreeHand",
+          "note": "One bash tool; the model edits its own memory."
+        }
+      ],
+      "verdict": "Both claim to beat first-party harnesses on cost. Neither has independent numbers yet."
+    },
+    {
+      "type": "interlude",
+      "variant": "wide",
+      "art": "interlude-field.jpg",
+      "art_alt": "A drifting field of pale points along a curve, with a few gold rings"
+    },
+    {
+      "type": "corner",
+      "corner": "japan-desk",
+      "label": "日本から"
+    },
+    {
+      "type": "brief-grid",
+      "headline": "エージェントと信頼",
+      "columns": 2,
+      "items": [
+        {
+          "scan": "2132653434994331760",
+          "headline": "Sakana Code、Apache 2.0で公開",
+          "why": "システムプロンプトまで書き換えられるOSSエージェント。",
+          "source_label": "Sakana AI"
+        },
+        {
+          "scan": "2132753720190652570",
+          "headline": "【】ルールがSlackの見出しに反応",
+          "why": "書式で決めた特権命令は、読み込んだデータにも効いてしまう好例。",
+          "tags": [
+            "unverified"
+          ]
+        },
+        {
+          "scan": "2132974982695366694",
+          "headline": "平文パスワードはローカルLLMで伏せる",
+          "why": "エージェントに秘密を見せない実装例。",
+          "tags": [
+            "new-voice"
+          ]
+        },
+        {
+          "scan": "2132755500119040122",
+          "headline": "中途エンジニアの採用ハードルも上昇",
+          "why": "転職活動中の実感と重なる、現場からの一言。",
+          "tags": [
+            "unverified"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "corner",
+      "corner": "adjacent"
+    },
+    {
+      "type": "brief-grid",
+      "headline": "One step out",
+      "columns": 3,
+      "items": [
+        {
+          "scan": "2132855709708787920",
+          "headline": "Edit what a model learns, as text",
+          "why": "Removing a written insight removed the matching reward hack.",
+          "source_label": "arXiv"
+        },
+        {
+          "scan": "2132868323578913091",
+          "headline": "Kyber: live queries in plain Postgres",
+          "why": "Reactivity without a sync engine, from the Zod author.",
+          "tags": [
+            "unverified"
+          ]
+        },
+        {
+          "scan": "2132895966264991800",
+          "headline": "Fix security basics before banning weights",
+          "why": "A counterweight to the week’s AI-attack headlines.",
+          "tags": [
+            "unverified"
+          ]
+        },
+        {
+          "scan": "2132898781733761348",
+          "headline": "Lyria 4 edits songs from your stems",
+          "why": "Music models move from generate to rework.",
+          "tags": [
+            "unverified"
+          ]
+        },
+        {
+          "scan": "2132809326272323693",
+          "headline": "Mac mini assembly comes to Houston",
+          "why": "Your likely next agent box, now partly US-built.",
+          "tags": [
+            "unverified"
+          ]
+        },
+        {
+          "scan": "2132795117283025184",
+          "headline": "Isuzu’s い becomes two pillars",
+          "why": "A 1974 logo that carried a company abroad.",
+          "source_label": "Logo Histories"
+        }
+      ]
+    },
+    {
+      "type": "interlude",
+      "variant": "square",
+      "art": "interlude-gauge.jpg",
+      "art_alt": "A round gauge of ticks with one gold needle over faint contour rings"
+    },
+    {
+      "type": "corner",
+      "corner": "open-window",
+      "deck": "Worth knowing, whatever you work on."
+    },
+    {
+      "type": "numbered-list",
+      "headline": "Music, rails, stars and a mall",
+      "variant": "large",
+      "items": [
+        {
+          "scan": "2132964832269967567",
+          "headline": "Britten’s War Requiem, music for everyone",
+          "why": "A composer who treated art as a public tool.",
+          "tags": [
+            "new-to-you"
+          ],
+          "source_label": "People’s World"
+        },
+        {
+          "scan": "2132959870416498901",
+          "headline": "The lawsuit that made Boston transit accessible",
+          "why": "How one settlement changed a city’s daily travel.",
+          "tags": [
+            "new-to-you"
+          ],
+          "source_label": "MBTA"
+        },
+        {
+          "scan": "2132845160480322041",
+          "headline": "Henrietta Leavitt measured the universe from a desk",
+          "why": "Barred from telescopes, she found the cosmic yardstick.",
+          "tags": [
+            "new-to-you",
+            "new-voice"
+          ]
+        },
+        {
+          "scan": "2132931079916978214",
+          "headline": "Titusville’s Apollo-era mall",
+          "why": "A small town shaped by the Moon race, 58 years on.",
+          "tags": [
+            "new-to-you",
+            "new-voice"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "image-of-the-day",
+      "art": "iotd-climb.jpg",
+      "headline": "Keep it if it’s better",
+      "caption": "A trail of small steps up a green ridge, each one checked before the next.",
+      "art_alt": "Layered green ridges at dusk under a pale moon, with a dotted trail climbing to a gold point"
+    },
+    {
+      "type": "corner",
+      "corner": "kicker"
+    },
+    {
+      "type": "closer",
+      "scan": "2132619249952911462",
+      "headline": "キーボード禁止、エージェント時代の予行演習",
+      "variant": "photo",
+      "note": "約1時間後、USBキーボードはロック解除が必要だったと判明。",
+      "why": "音声で頼む時代、まず鍵が開かない。",
+      "tags": [
+        "unverified"
+      ]
+    }
+  ]
+}

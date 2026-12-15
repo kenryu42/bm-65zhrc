@@ -23440,5 +23440,921 @@
         "alt": "Image from the post"
       }
     ]
+  },
+  {
+    "id": "2132635379463537078",
+    "url": "https://x.com/ClaudeDevs/status/2132635379463537078",
+    "author": {
+      "name": "ClaudeDevs",
+      "handle": "ClaudeDevs"
+    },
+    "posted_at": "2026-12-15T00:34:31.000Z",
+    "saved_at": "2026-12-16T08:20:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "evergreen",
+    "tldr": "Claude Code turns your past buggy PRs into a code review eval",
+    "summary": "Claude Code adds /eval-builder, which runs /code-review on pull requests with known bugs and shows which bugs the review caught and which it missed.",
+    "text": "We're making it easier to build your own code review evals.\n\n/eval-builder in Claude Code turns your past pull requests into an eval. It runs /code-review on PRs with known bugs and shows you which bugs it caught and which it missed. https://t.co/pzH8MrkpWv",
+    "key_points": [
+      "An eval for code review is just past PRs whose bugs you already know.",
+      "Seeing misses side by side shows where review rules are worth adding."
+    ],
+    "action": "Run /eval-builder in a repo with a few fixed bugs and note which ones /code-review missed.",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2132603855347081216/img/ADD7CgOTPjU4HZvM.jpg",
+        "alt": "Video poster frame",
+        "link": "https://t.co/pzH8MrkpWv"
+      }
+    ]
+  },
+  {
+    "id": "2132935849792663923",
+    "url": "https://x.com/ClaudeCodeLog/status/2132935849792663923",
+    "author": {
+      "name": "Claude Code Changelog",
+      "handle": "ClaudeCodeLog"
+    },
+    "posted_at": "2026-12-15T20:28:29.000Z",
+    "saved_at": "2026-12-16T08:20:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "news",
+    "tldr": "Claude Code 2.1.348 fixes five 2.1.347 regressions in 104 changes",
+    "summary": "Claude Code 2.1.348 ships 104 CLI changes: stopped background jobs stay stopped, rewinds after compaction restore the right text, and several gateway and MCP regressions from 2.1.347 are fixed.",
+    "text": "Claude Code 2.1.348 is now available.\n\n104 CLI changes, 2 system prompt changes\n\nHighlights:\n• Stopped background commands, agents, monitors and MCP calls stay stopped after app restart or session reopen\n• Resuming right after compaction preserves earlier file backups so code rewind restores the right text\n• Review docs: Fable and Opus 5.5+ omit nits and pre-existing bugs below max unless opted in\n\nComplete details in thread ↓\n\nClaude Code CLI 2.1.348 changelog:\n\nNew features:\n• Added attachments to the input of UserPromptSubmit hooks: the images and documents sent with the prompt, with a file path for each image\n• Added keys to select text and open links in fullscreen mode: Shift+Left at an empty prompt shows a cursor to select from, and Ctrl+] opens the link under it\n• Added CLAUDE_CODE_RESTORE_CONFIG_FROM_BACKUP: with it set, claude -p restores a damaged ~/.claude.json from its newest good backup instead of exiting\n• Added a warning on stderr when claude -p continues although a managed hook couldn't run, timed out or returned invalid JSON (on Windows, only with text output in a terminal)\n• Added a note field to permission prompts in screen reader mode. Select an option, then press Tab\n• Windows: Added a check that refuses an rm of your home folder typed directly in a Git Bash command, though not one in a script, bash -c or PowerShell\n\nFixes:\n• Fixed some HTTP MCP servers losing their tools after a short network loss (regression in 2.1.347)\n• Fixed every message failing on newer models behind a gateway or cloud proxy that refuses a new beta header with a 403 naming it (regression in 2.1.347)\n• Fixed Claude restarting a background command, agent, monitor or MCP call that you had stopped, after the app restarts or you reopen the session\n• Fixed the usage limit message repeating each time a background command, scheduled task, teammate or other notice woke Claude at the limit\n• Fixed messages typed during /compact or a ! command being sent as separate turns, one per message\n• Fixed Claude removing passwords and codes from auto memory after you had asked it to remember them, in conversations started on 2.1.341 through 2.1.346\n• Fixed auto mode blocking steps of a plan that you had just approved in the terminal, VS Code or Claude Desktop's Code tab\n• Fixed auto mode refusing Claude's first edit to common project files, such as package.json, just because your PreToolUse or PermissionRequest hooks mention them (regression in 2.1.346)\n• Fixed auto mode refusing some Bash commands that delete nothing as dangerous removals\n• Fixed Claude waiting indefinitely when told to continue only after a background subagent completes\n• Fixed auto mode behind a gateway sending a message up to 13 times when the gateway refuses it with an unexplained 400 or 422 later in a session (regression in 2.1.347)\n• Fixed a slow commit or push being moved to the background when a subagent reported back, where a failing commit hook could erase Claude's next edits\n• Fixed resumed sessions outside auto mode failing with a 400 at every message when a non-Claude model behind a gateway requires its earlier thinking (regression in 2.1.347)\n• Fixed a session resumed right after a compaction overwriting its earlier file backups, so that rewinding code restored the wrong text\n• Fixed rewinds in cloud and claude remote-control sessions: one to before a /compact came undone when the session restarted, and some were reported as done though the server hadn't saved them\n• Fixed Claude being able to overwrite a notebook that it hadn't seen, or any file on older models, after you stopped it while it was reading that file\n• Fixed Claude Code signing you out of the GitHub CLI (gh 2.103+) by stopping a gh call while it renewed your token; with CLAUDE_CODE_SUBPROCESS_ENV_SCRUB on Linux, also update to gh 2.104+\n• Fixed a session rename or automatic title sometimes reverting to the old name, and background sessions being renamed after their first turn\n• Fixed mouse movement interrupting Claude or typing text like 35;61;29M into the prompt in fullscreen mode on a slow connection or busy container\n• Fixed tall tables losing or repeating text in scrollback outside fullscreen when their column widths changed while streaming\n• Fixed undo (Ctrl+_) removing typed text along with a paste, completion or history pick, and doing nothing after a dialog; it can now also restore a draft replaced by a recalled prompt that you sent\n• Fixed a half-written prompt being lost when you pressed ↑ and then opened a dialog or Ctrl+O, and ↑ bringing back a stopped prompt without its image\n• Fixed a stashed ! or / command returning to the prompt by itself and running with the next line typed; it now waits for Ctrl+S\n• Fixed a stray space being added to the prompt when a new line follows a pasted image (anthropics/claude-code#91929)\n• Fixed plugin marketplace updates deleting your own unpushed changes in the marketplace's folder; they now go to ~/.claude/plugins/.trash for a while\n• Fixed automatic plugin updates replacing a working plugin with one whose npm packages couldn't be installed\n• Fixed git-subdir plugins in private repositories failing to install on macOS when Apple's git keeps the HTTPS login in the keychain\n• Fixed custom agents, commands, and output styles in ~/.claude disappearing from a running session when reloading them took longer than 3 seconds\n• Fixed \"No transcript found for agent ID\" when Claude messages an earlier subagent after /branch or after copying a session to another account\n• Fixed some workflows failing immediately with the error \"parallel() expects an array of functions, not promises\"\n• Fixed subagents not getting the new folder's CLAUDE.md after a /cd, and InstructionsLoaded hooks not firing for that folder's CLAUDE.md, AGENTS.md and rules\n• Fixed Bash commands sometimes running in the wrong folder when a shell startup file, such as .bash_profile, changes directory\n• Fixed a symlinked .git/hooks or settings file sometimes being deleted after a sandboxed command on macOS and Linux; it is now renamed, and Claude tells you\n• Fixed stopping a status line, hook, or shell command on macOS and Linux sometimes terminating an unrelated process that had been given the same process ID\n• Fixed connectors sometimes having no tools when their server refused a setup message\n• Fixed a https://t.co/ldz5BaC3j0 connector being hidden in interactive sessions by a plugin's MCP server at the same address that you hadn't signed in to\n• Fixed forms from MCP servers: some were cancelled after a sign-in or reconnect, the first stayed open after the server cancelled it, and HTTP tool calls timed out after 60 seconds while one was open\n• Fixed dated model IDs such as claude-haiku-4-5-20251001 failing on Microsoft Foundry when the deployment has its default name\n• Fixed the anthropic-user-profile-id custom header having no effect on Amazon Bedrock, also through claude gateway: the ID now goes in the request body, for models that accept it\n• Fixed OpenTelemetry export over gRPC with TLS to a collector set by IP address\n• Fixed CLAUDE_CODE_MAX_TOOL_USE_CONCURRENCY not limiting how many of a reply's tool calls run at once\n• Fixed the Read tool showing garbled text for many UTF-16 files that have no byte-order mark\n• Fixed /code-review <number> reviewing the checked-out branch instead of that pull request in cloud sessions with a newer GitHub CLI\n• Fixed /permissions and /config saying that a change was made when the settings file couldn't be written\n• Fixed claude purge silently leaving the transcripts of git worktrees outside the project folder; it now warns about them\n• Fixed Claude in Chrome setup waiting forever, and /chrome showing the installed extension as not detected, on macOS 27\n• Fixed an unknown command starting shells until memory ran out on Fedora without gettext installed (anthropics/claude-code#115140)\n• Fixed links in Claude's replies not showing their address in screen reader mode\n• Fixed the folder trust prompt not showing the security guide's address in screen reader mode and in https://t.co/yspUWSrord\n• Fixed the timers on shell and agent pages in /tasks redrawing every second in screen reader mode\n• Fixed Ctrl+Backspace, Option+Delete and Ctrl+W not deleting a word in menu text fields in screen reader mode\n• Fixed screen magnifiers not following the selected row in /diff and other plugin panes. The cursor now moves to that row when CLAUDE_CODE_ACCESSIBILITY=1 is set\n• Linux: Fixed pkill -f ending the Bash command that ran it, and pgrep -f finding that command's own shell\n• Linux: Fixed ~/.claude.json not being saved, and first-run setup repeating, when the file is writable but its folder is read-only, as in a sandbox\n• Remote Control: Fixed deleting a background session sometimes signing you out when your login had expired (regression in 2.1.347)\n• Windows: Fixed most cases of editors and scripts failing to save large files, or to move or rewrite files in a slow Git repository, while Claude runs shell commands\n• Changed /code-review in the terminal and cloud, on Opus 5.5 and Fable below max effort, to look for missed bugs and hide minor findings; --include-nits or --include-pre-existing shows them\n\nImprovements:\n• Improved the contrast of gray text, and of colored words in the light themes\n• Improved the prompt after auto mode blocks a command: commands with pipes or && can now be allowed for the session, not just once\n• Improved claude -p and dontAsk mode: when a permission rule allows a program but not through xargs, Claude now runs the program directly instead of giving up\n• Improved startup time of sessions with many plugin skills, most of all on slow disks\n• Improved Remote Control and cloud sessions on desktop and web: they now show how far the branch is behind its base, and when its pull request has new commits to pull\n• Windows: Improved Bash command speed on some slow PCs where Git Bash takes over 10 seconds to start; ssh there now needs an SSH agent for keys with a passphrase\n\nSecurity/safety changes:\n• Changed diff views in sandboxed, cloud and Remote Control sessions to show no content for files that the repository's own git filters change, such as notebooks under nbstripout\n• Self-hosted runner: Fixed auto mode turns failing with an authentication error behind a gateway that answers its safety check with a 403\n• [VSCode] Added files that Claude changes with Bash commands in auto or bypass permissions mode to Review Session Changes (Git repositories only)\n• [VSCode] Fixed permission prompts being answered by accident: by a number typed in the message box, by Enter after you click in the chat and type, or by Enter in Find (anthropics/claude-code#116867)\n\nOther changes:\n• Remote Control: Fixed claude remote-control reopening an archived session at each start, and still refusing to run after an administrator had allowed it\n• Changed auto memory so that MEMORY.md is no longer presented to Claude as instructions it must follow exactly; put strict rules in CLAUDE.md\n• Changed VS Code and claude -p to stop before a Claude plan's chat continues on a Console API key. To go on, use /fork in VS Code, or --fork-session or --allow-account-switch with claude -p\n• Changed OpenTelemetry cost, token and API request data, when you're signed in to Claude, to name third-party plugins and their skills; to keep those names out, set OTEL_LOG_TOOL_DETAILS=0\n• Changed signing out in a container that mounts .credentials.json to also sign out the host and erase its saved plugin secrets\n• Changed claude -p and piped runs: ! shell lines in skills and commands that use piped arguments, beyond one plain word, are left for Claude to run; pass arguments you trust in the prompt instead\n• Changed the Artifact tool to publish pages and files of up to 23 MiB, up from 16 MiB for pages and text files and 15 MiB for others\n• Mods: Changed ui.offer to also fire before a prompt suggestion is generated, so that a mod can decline it; match place: \"toast\" to hear only toasts\n• Self-hosted runner: Added orchestrator metrics that show when every spawn-runner hook slot is busy, and failures that could not be reported to Anthropic\n• Self-hosted runner: Fixed failed repository downloads staying on the disk and filling it\n• Self-hosted runner: Fixed git fetch being cut off after two minutes while Gerrit or an older git server prepares a large repository; it now waits up to ten minutes\n• Self-hosted runner: Changed (breaking) --nested-model-access to work as in 2.1.346: no nested model access under server-managed settings or Anthropic-managed git\n• Self-hosted runner: Changed (breaking) git reads without workspace trust to skip most of a clone's filters, not plain Git LFS: diffs can fail or show false edits. Partial clones may need a full fetch\n• Self-hosted runner: Changed (breaking) those reads to fail on a symlinked .git/index or .git/objects entry, and to ask first for git ls-remote, after a prefix like timeout and on Windows\n• Self-hosted runner: Changed (breaking) what those git reads need from your own git wrapper: it must allow --exec-path, rev-parse and config, and pass on PATH and GIT_* variables\n• [VSCode] Fixed sessions ignoring the Python environment selected from the status bar\n• [VSCode] Fixed Claude's edit being lost when you typed in the same file on a mapped or subst drive on Windows, and rewinding a later message deleting unsaved text that you typed while Claude edited\n• [VSCode] Fixed proposed edits: closing the diff with Save after clicking the chat lost your changes, and your keys went to a chat that the diff covered; the diff now opens behind that chat\n• [VSCode] Fixed an unsent prompt in a Claude tab sometimes being lost when VS Code is closed and reopened\n• [VSCode] Fixed file links in replies opening a same-named file of another folder after Claude moved into a subfolder, and links into that subfolder not opening over Remote Control\n• [VSCode] Fixed Claude treating selected code as current after it had edited part of it, and a selection that you had removed from the message box coming back after you accept or reject an edit\n• [VSCode] Fixed sessions being titled after browser automation when Claude in Chrome is connected\n• [VSCode] Changed signing out to also turn off Remote Control in open chats; /remote-control turns it back on after you sign in\n• [VSCode] Changed the new look: your messages are bubbles on the right, with selected code, terminal output and browser tabs as chips inside them\n• [Claude Code on the web] Added a Copy conversation button to some cloud and Remote Control sessions, offered when copying a long one misses some messages\n• [Claude Code on the web] Added /memory to some cloud sessions, where it shows the CLAUDE.md files that the session loaded\n• [Claude Code on the web] Fixed sessions still showing as Active in a self-hosted environment's admin details after their runner stopped responding; they now read \"Runner not responding\"\n• [Claude Code on the web] Improved a self-hosted environment's admin details: they now point out sessions queued with no runner connected, or waiting to retry after a failed start\n• [Remote Control] Fixed a session often staying marked unread on your phone after you read Claude's reply in the desktop app\n• [Claude Tag] Fixed people being notified when Claude posted in another Slack thread or channel on their behalf; the post now links to their profile instead of mentioning them\n• [Claude Tag] Fixed pull request descriptions often not naming the person who tagged Claude in a Slack thread started by a bot\n\nSource: https://t.co/d6yycAhNYA",
+    "key_points": [
+      "Stopped background commands, agents and MCP calls no longer restart after a reopen.",
+      "MEMORY.md is no longer presented to Claude as instructions; strict rules belong in CLAUDE.md.",
+      "/code-review on Opus 5.5 and Fable hides nits below max effort unless asked."
+    ],
+    "action": "Update to 2.1.348 if you are on 2.1.347, and move any hard rules from MEMORY.md into CLAUDE.md.",
+    "links": [
+      {
+        "title": "Claude Code CHANGELOG 2.1.348",
+        "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md#21348",
+        "short": "https://t.co/d6yycAhNYA"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/ext_tw_video_thumb/2132935820705148928/pu/img/r1ggBZvVOQ7F7C8M.jpg",
+        "alt": "Video poster frame"
+      }
+    ]
+  },
+  {
+    "id": "2132951643415367772",
+    "url": "https://x.com/ClaudeDevs/status/2132951643415367772",
+    "author": {
+      "name": "ClaudeDevs",
+      "handle": "ClaudeDevs"
+    },
+    "posted_at": "2026-12-15T21:31:14.000Z",
+    "saved_at": "2026-12-16T08:20:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "news",
+    "tldr": "Claude Code now takes voice conversations on desktop and web",
+    "summary": "A sound wave button lets you talk through a change with Claude Code; it answers out loud and passes the plan to your session. Beta for Pro, Max, Ultra and Team.",
+    "text": "You can now have a voice conversation with Claude Code!\n\nPress the sound wave button and talk through what you want to build or change. Claude answers out loud and passes it to your session.\n\nIn beta for Pro, Max, Ultra, and Team plans, on desktop and web. https://t.co/iy4NADAg7E",
+    "key_points": [],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2132951467635982336/img/gFmBCvdbNkOB1X-l.jpg",
+        "alt": "Video poster frame",
+        "link": "https://t.co/iy4NADAg7E"
+      }
+    ]
+  },
+  {
+    "id": "2132911536733602047",
+    "url": "https://x.com/ClaudeDevs/status/2132911536733602047",
+    "author": {
+      "name": "ClaudeDevs",
+      "handle": "ClaudeDevs"
+    },
+    "posted_at": "2026-12-15T18:51:52.000Z",
+    "saved_at": "2026-12-16T08:20:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "news",
+    "tldr": "Claude desktop Broadcast mode hides keys, IPs and emails on screen",
+    "summary": "A beta Broadcast mode in the Claude desktop app masks sensitive details such as emails, IPs, billing and API keys, including keys pasted into chat; Anthropic says it may not catch everything.",
+    "text": "Broadcast mode is now in beta in the Claude desktop app.\n\nIt hides sensitive details on screen, like emails, IPs, billing, recent logins, and API keys, including ones pasted into chat. It may not catch everything.\n\nTurn it on in Settings under Desktop app. https://t.co/eXxRl0ufsW",
+    "key_points": [],
+    "action": "Turn on Broadcast mode under Settings > Desktop app before your next screen share.",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2132911329094545408/img/awDck6rCL8zeOZh6.jpg",
+        "alt": "Video poster frame",
+        "link": "https://t.co/eXxRl0ufsW"
+      }
+    ]
+  },
+  {
+    "id": "2132928707832766743",
+    "url": "https://x.com/bunjavascript/status/2132928707832766743",
+    "author": {
+      "name": "Bun",
+      "handle": "bunjavascript"
+    },
+    "posted_at": "2026-12-15T20:00:06.000Z",
+    "saved_at": "2026-12-16T08:20:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "news",
+    "tldr": "Bun v1.5 is due on Thursday",
+    "summary": "The Bun team says v1.5 ships on Thursday, with a short teaser video and no release notes yet.",
+    "text": "bun v1.5 ships on thursday https://t.co/otL4pzB7zN",
+    "key_points": [],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2132928695459569664/img/HuDmpDJVTP2lrQlv.jpg",
+        "alt": "Video poster frame",
+        "link": "https://t.co/otL4pzB7zN"
+      }
+    ]
+  },
+  {
+    "id": "2132816911729828299",
+    "url": "https://x.com/TheHackersNews/status/2132816911729828299",
+    "author": {
+      "name": "The Hacker News",
+      "handle": "TheHackersNews"
+    },
+    "posted_at": "2026-12-15T12:35:52.000Z",
+    "saved_at": "2026-12-16T08:20:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "news",
+    "tldr": "Suspected AI agent ran a six-hour Citrix NetScaler intrusion",
+    "summary": "Researchers say a suspected AI agent exploited CVE-2026-141110 (CVSS 9.4) in Citrix NetScaler over six hours, bypassing authentication, stealing configs and planting shells.",
+    "text": "🚨 A suspected AI agent just carried out a six-hour cyberattack exploiting a critical Citrix NetScaler flaw (CVE-2026-141110, CVSS 9.4).\n\nIt bypassed authentication, stole configurations, and deployed shells.\n\nHere's what researchers uncovered ↓ https://t.co/Gu762kTdLH https://t.co/ayNvGYud7e",
+    "key_points": [],
+    "action": "",
+    "links": [
+      {
+        "title": "The Hacker News: AI agent exploits NetScaler flaw",
+        "url": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
+        "image": "https://pbs.twimg.com/news_img/2132816913550159872/tJwL2Qe9?format=jpg&name=orig",
+        "short": "https://t.co/Gu762kTdLH"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HZlJqzLbsAA0zR_.jpg",
+        "alt": "Photo from the post",
+        "link": "https://t.co/ayNvGYud7e"
+      }
+    ]
+  },
+  {
+    "id": "2132874469404446981",
+    "url": "https://x.com/TheHackersNews/status/2132874469404446981",
+    "author": {
+      "name": "The Hacker News",
+      "handle": "TheHackersNews"
+    },
+    "posted_at": "2026-12-15T16:24:35.000Z",
+    "saved_at": "2026-12-16T08:20:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "news",
+    "tldr": "Public GitHub Actions logs became a credential theft channel",
+    "summary": "A supply chain attack on Bex leaked production credentials and Kubernetes secrets through public GitHub Actions logs, with one stage needing no outbound connection.",
+    "text": "🛑 Hackers turned public GitHub Actions logs into a credential theft channel.\n\nA supply chain attack on Bex exposed production credentials and Kubernetes secrets — with one stage requiring no outbound network connection.\n\nHow it happened → https://t.co/m4JTLDmHDu https://t.co/Moqvb8jtEY",
+    "key_points": [],
+    "action": "Check that your public repos mask secrets in Actions logs and that no step echoes environment variables.",
+    "links": [
+      {
+        "title": "The Hacker News: Bex supply chain attack",
+        "url": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
+        "image": "https://pbs.twimg.com/news_img/2132874471770120196/anSf1SPa?format=jpg&name=orig",
+        "short": "https://t.co/m4JTLDmHDu"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HZl98oAbYAYgvDO.jpg",
+        "alt": "Photo from the post",
+        "link": "https://t.co/Moqvb8jtEY"
+      }
+    ]
+  },
+  {
+    "id": "2132907661876142081",
+    "url": "https://x.com/AnthropicAI/status/2132907661876142081",
+    "author": {
+      "name": "Anthropic",
+      "handle": "AnthropicAI"
+    },
+    "posted_at": "2026-12-15T18:36:28.000Z",
+    "saved_at": "2026-12-16T08:20:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "evergreen",
+    "tldr": "Agent hours at Anthropic rose about 500-fold since late 2025",
+    "summary": "An Anthropic Institute report says its median researcher works with up to 10 agents at once, 38% of agents work in teams of 100 or more, and 99% of public internal messages are written to or by an agent.",
+    "text": "New from the Anthropic Institute: How teams of agents are changing the nature of research at Anthropic.\n\nSince late 2025, the number of hours worked by AI agents at Anthropic has increased around 500-fold. Our median researcher works with up to 10 agents at once; 38% of agents work in teams of 100 or more.\n\nThe expansion of agent teams has dramatically changed the nature of our research work. 99% of our public internal messages are now written to or by an agent. And we’re often able to make progress on hard research tasks by increasing the number of agents that tackle a task at once.\n\nIn this report, we describe these changes in more detail. We also offer a first look at how teams of agents might begin to change scientific discovery in some very similar ways—and at some of the safety and security implications that these teams of agents carry with them.\nhttps://t.co/mAGVsZgNqR",
+    "key_points": [
+      "Throwing more agents at a hard research task often moves it forward.",
+      "The report also covers the safety and security implications of large agent teams."
+    ],
+    "action": "",
+    "links": [
+      {
+        "title": "Anthropic Institute: Scaling agents",
+        "url": "https://www.anthropic.com/institute/scaling-agents",
+        "short": "https://t.co/mAGVsZgNqR"
+      }
+    ],
+    "media": [],
+    "pick": true
+  },
+  {
+    "id": "2132929517748642068",
+    "url": "https://x.com/addyosmani/status/2132929517748642068",
+    "author": {
+      "name": "Addy Osmani",
+      "handle": "addyosmani"
+    },
+    "posted_at": "2026-12-15T20:03:19.000Z",
+    "saved_at": "2026-12-16T08:20:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "evergreen",
+    "tldr": "Evals are the scoreboard, hill climbing is how you raise it",
+    "summary": "A plain guide to evals: a set of real work samples plus a success test, then change-evaluate-keep-or-revert loops, with held-out cases to catch overfitting, using Claude Code commands.",
+    "text": "What are evals, hill climbing and how can Claude Code help you with them?\n\nAn eval is just a collection of real work samples and a definition of what success looks like for each one. If you were reviewing code, it might be 20 examples of pull requests that have known bugs. Success is just \"did the reviewer find these bugs?\"\n\nWithout an eval, you might change your prompt a bit and then see how it works on a few examples and then decide based on a gut feeling if the change is good or not. With an eval, you can see if the change actually improved things, broke things, and even get your whole team aligned on the definition of success (I think 50% of the benefit of evals is just that).\n\nIf you're new to this, the eval is the scoreboard and hill climbing is how you improve it. You make a change, evaluate, keep it if you're better, revert it if you're worse, rinse and repeat. Claude can do this for you!\n\nYour evals need to be built first, since hill climbing will only be as good as the eval you have.\n\nAnd you'll also want to reserve a few test cases that you don't use while you're making changes. If you're only improving on the examples you tuned on but not improving on anything else, then you're not actually improving anything.\n\nThe hard part here is usually building a good eval. \n\nIf you have an app that uses the Claude API, you can run /claude-api build-eval in Claude Code and it will build one inside your codebase with you. You check the examples and you check the grading. Then run /claude-api hillclimb to improve your app against it, one change at a time. It keeps some examples held out, so it can catch you (or itself!) overfitting.\n\nFor code review, the /eval-builder command is a great way to build an eval from actual bugs in the codebase that you shipped and then fixed. It will find the pull requests that introduced the bug, you confirm it's correct, and then it will run /code-review on those pull requests and let you see what the review found, what it didn't find, and how noisy it was on similar PRs with no known bugs.\n\nOnce you have that, try and find one of the bugs it didn't find, write a rule to REVIEW.md for that kind of bug, and then run the eval again to see if the rule is worth it.",
+    "key_points": [
+      "Half the value of an eval is a shared definition of success.",
+      "Keep some cases held out, or you only improve on what you tuned.",
+      "Write a REVIEW.md rule for a missed bug, then rerun the eval to see if it pays."
+    ],
+    "action": "Run /eval-builder, pick one missed bug, add a REVIEW.md rule for it, and rerun the eval.",
+    "links": [
+      {
+        "title": "Quoted: ClaudeDevs on /eval-builder",
+        "url": "https://x.com/ClaudeDevs/status/2132635379463537078"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2132883415104118993",
+    "url": "https://x.com/zachlloydtweets/status/2132883415104118993",
+    "author": {
+      "name": "Zach Lloyd",
+      "handle": "zachlloydtweets"
+    },
+    "posted_at": "2026-12-15T17:00:07.000Z",
+    "saved_at": "2026-12-16T08:20:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "evergreen",
+    "tldr": "Risk-graded review and proof videos to unblock agent PRs",
+    "summary": "Argues the main blocker to agent throughput is trust, and predicts risk-scored merge policies plus agent-made proof (videos, QA harnesses) in 2027; Warp already attaches an agent video to each user-facing change.",
+    "text": "Arguably the biggest blocker to more automation and throughput right now is a lack of trust in the quality of agentic work. I fully agree with @poteto here.\n\nWe are rightly concerned that without oversight, agents produce sloppy code and buggy products, or introduce security and scalability issues. That results in a pileup of agent PRs blocked on human review.\n\nThe two solutions I see coming in 2027:\n\n1/ Risk-graded agentic code review. Deploy agentic risk assessment and vary merge policies by risk score, letting agents merge low-risk changes without human review, while keeping streamlined human review for sensitive areas, and constantly evaluating those risk assessments post-hoc using a self-improvement loop.\n\n2/ Better verification techniques. Beyond writing tests, agents should provide computer-use driven videos and screenshots to prove their work, and write bespoke QA harnesses to stress test features across inputs and failure modes. For certain domains, more formal verification works. At Warp, every user-facing change now comes with an agent-generated video showing the feature in action.",
+    "key_points": [],
+    "action": "",
+    "links": [],
+    "media": []
+  },
+  {
+    "id": "2132895414244237579",
+    "url": "https://x.com/gakonst/status/2132895414244237579",
+    "author": {
+      "name": "Georgios Konstantopoulos",
+      "handle": "gakonst"
+    },
+    "posted_at": "2026-12-15T17:47:48.000Z",
+    "saved_at": "2026-12-16T08:20:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "news",
+    "tldr": "Nanocode 1.0 is an own-your-harness agent near Codex on Terminal-Bench",
+    "summary": "Nanocode 1.0 claims parity with Codex and Claude Code on Terminal-Bench 4.1 at equal or lower cost, built on harness-model co-design and durability treated as a database problem.",
+    "text": "INTRODUCING NANOCODE 1.0: FRONTIER HARNESS FOR DURABLE AGENTS\n\nNanocode 1.0 is competitive with Codex and Claude Code on Terminal-Bench 4.1 at comparable or lower cost per pass.\n\nI've been building Nanocode since July with the thesis that companies will want to own their agent harness without giving up the performance they get from Codex or Claude Code.\n\nWe got there by leaning into harness-model co-design & treating durability as a database problem.\n\nWe use Nanocode for all our internal work at Tempo through Pyramid. It also powers Centaur at Paradigm and I know a few other companies building their own internal cloud agent platforms on it.\n\nRead on below. 1/N\n\nHarness-model co-design\n\nI wrote this in July when Nanocode was still called Nanocodex: \"the model and its harness are one system\".\n\nIf you change the tools you give the model, or how you format errors or when you compact its context you effectively get a different model.\n\nSo we built native backends for Codex, Claude, Antigravity and Pi. They share the durable runtime and tool layer, but each model can run with the prompts and tool schemas its lab trained it on.\n\nhttps://t.co/tCavuNF7Wk\n\nCloud agents are a database problem\n\nOn Cloudflare Durable Objects, Pi-Durable averaged 148 rows written per turn. Nanocode averaged 1 (optimal)!\n\nIf you're running a billion cloud agents, you wanna be mindful of both your disk I/O (whatever your backend is) and how much data you need to store. \n\nYou may think this is premature optimization, but I think it's where things are going!\n\nAnyway, GateLog is an append-only log per session. We compress the turn into one row, store large tool outputs separately and periodically take a snapshot. The next worker reads the snapshot and whatever's been appended since.\n\nhttps://t.co/HR6HyuCCWF\n\nCode Mode: compose tools in code, not context\n\nCode Mode clicked for me when we made spawning a subagent a tool.\n\nSay I want a swarm to review a PR. I can have each agent return a list of findings, group them by file and line, and send the ones they disagree on to another agent for review.\n\nThe model writes that whole program in JavaScript. It gets to decide how to orchestrate the swarm AND how to reduce the results before anything comes back into its context.\n\nhttps://t.co/UNpk1dy6xM\n\nLazy sandboxes: zero containers by default\n\nIf you're going to spawn a billion agents I don't think you want to be managing a billion sandboxes.\n\nMost knowledge work is map/reduce over search results. Even for coding, why do I need to boot a VM to grep a repo and edit a file?\n\nWe compiled a shell, git, JS and Python to WASM and run them in-process against a virtual filesystem. When the agent wants to run cargo test we wake up a build box and sync just the files it changed.\n\nhttps://t.co/SQ7nX4TuAo\n\nThe Hands protocol and the harness out of the sandbox.\n\nWhere a tool runs is just another code mode argument. In one Promise.all the agent can check git status on my laptop, run cargo test on a build box and spawn a reviewer in the cloud.\n\nHands can connect to the brain either outbound (no Tailscale needed!) or inbound w/ a VPN or by exposing a port. The model loop, durability backend, secrets etc all stay in the cloud. \n\nI can't believe people still try to keep their laptops unlocked to get work done!\n\nhttps://t.co/9Bj5oeDgvu\n\nBuilt for Machine Payments\n\nNanocode bundles MPP and lets you buy inference and tool calls with your wallet. Which makes it pretty powerful!\n\nThat means it can pay to spawn a sandbox, or rent a GPU, or use a paid data enrichment API. Of course agents write normal code (ie curl, fetch in JS, reqwest in Rust, requests in Python etc.)\n\nSo we can't be expecting them to be using patched versions of these libraries, so Nanocode uses an egress proxy which handles retrying 402s with the payment.\n\nhttps://t.co/feZ01yp0ad\n\nWhat's next?\n\nIf I have hundreds of agents working on the same Rust repo, why is each one compiling the same dependencies?\n\nWe're building nanorust so they can share a build cache, nanoversion so we can scale our VCS (a la Scion / Pando) and hopefully rebuild Kubernetes! \n\nThe deeper I get into building infrastructure for agent swarms the more convinced I am that at enough scale, everything is a database problem.\n\nhttps://t.co/fiSJgfINYI\n\nINTRODUCING NANOCODE 1.0: FRONTIER HARNESS FOR DURABLE AGENTS\n\nhttps://t.co/kjEYX7rGUD\n\nGive me a star on Github! \n\nhttps://t.co/Fpnle6h4BD",
+    "key_points": [
+      "Owning the harness need not cost Terminal-Bench performance, per the author.",
+      "Durable cloud agents are treated as a database problem.",
+      "Sandboxes start lazily, so most agents run with zero containers."
+    ],
+    "action": "Skim the Paradigm write-up and compare its durability design with how you resume long agent runs.",
+    "links": [
+      {
+        "title": "Earlier post by the author",
+        "url": "https://x.com/gakonst/status/2079619510135586943",
+        "short": "https://t.co/tCavuNF7Wk"
+      },
+      {
+        "title": "Earlier post by the author",
+        "url": "https://x.com/gakonst/status/2113707206474625170",
+        "short": "https://t.co/HR6HyuCCWF"
+      },
+      {
+        "title": "Earlier post by the author",
+        "url": "https://x.com/gakonst/status/2080780549330014578",
+        "short": "https://t.co/UNpk1dy6xM"
+      },
+      {
+        "title": "Earlier post by the author",
+        "url": "https://x.com/gakonst/status/2102425680369914099",
+        "short": "https://t.co/SQ7nX4TuAo"
+      },
+      {
+        "title": "Earlier post by the author",
+        "url": "https://x.com/gakonst/status/2121340592068423748",
+        "short": "https://t.co/9Bj5oeDgvu"
+      },
+      {
+        "title": "Earlier post by the author",
+        "url": "https://x.com/gakonst/status/2116264489637368028",
+        "short": "https://t.co/feZ01yp0ad"
+      },
+      {
+        "title": "Earlier post by the author",
+        "url": "https://x.com/gakonst/status/2130730393968263593",
+        "short": "https://t.co/fiSJgfINYI"
+      },
+      {
+        "title": "Paradigm: Nanocode 1.0",
+        "url": "https://www.paradigm.xyz/writing/nanocode",
+        "image": "https://pbs.twimg.com/news_img/2132895455256129536/S_dP7-da?format=jpg&name=orig",
+        "short": "https://t.co/kjEYX7rGUD"
+      },
+      {
+        "title": "GitHub repo: nanocodexyz/nanocode",
+        "url": "https://github.com/nanocodexyz/nanocode",
+        "image": "https://pbs.twimg.com/news_img/2132896646778224640/Ynxhj4Z2?format=jpg&name=orig",
+        "short": "https://t.co/Fpnle6h4BD"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HZmPnniW4AASS3o.jpg",
+        "alt": "Photo from the post"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HZmO56hXQAAvkBr.png",
+        "alt": "Photo from the post"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HZmIrW8W4AAyCvL.png",
+        "alt": "Photo from the post"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HZmItfnW4AAkbMU.png",
+        "alt": "Photo from the post"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HZmIvxNXYAA8233.png",
+        "alt": "Photo from the post"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HZmI1TUWcAAWVqf.png",
+        "alt": "Photo from the post"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HZmKHF0XEAAtWaD.png",
+        "alt": "Photo from the post"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HZmKK-YWYAAgrZf.png",
+        "alt": "Photo from the post"
+      }
+    ]
+  },
+  {
+    "id": "2132958083437736343",
+    "url": "https://x.com/enesakar/status/2132958083437736343",
+    "author": {
+      "name": "Enes Akar",
+      "handle": "enesakar"
+    },
+    "posted_at": "2026-12-15T21:56:50.000Z",
+    "saved_at": "2026-12-16T08:20:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "evergreen",
+    "tldr": "Microsoft FreeHand harness uses one bash tool and self-edited memory",
+    "summary": "A brief on Microsoft Research FreeHand: one bash tool, a ~200-word prompt, and a context file the model rewrites itself; Microsoft reports it beats Codex, Claude Code and Gemini CLI, with no independent benchmarks yet.",
+    "text": "--- project brief ---\nFreehand \nhttps://t.co/eaANTVPgDI\n\nopen source agent harness from microsoft research. \n\nbeat codex, claude code and gemini cli on score and cost.\n\none bash tool, ~200-word prompt, model manages its own context. \n\nauthors: @MSFTResearch\n\n-- what's the magic?\nless harness, not a clever prompt. no rules, no tool suite, no auto-compaction.\n\n-- anything special in the prompt?\none thing: context is a file the model can edit with bash. it rewrites its own memory.\n\n-- tradeoff?\nno sandbox, no approvals. loses to first-party harnesses with weaker models.\n\n-- pi and vercel fx similar?\npi: 4 tools, small prompt, user manages context\nfx: tiny zig runtime, more tools, safety checks\nfreehand: 1 tool, model manages its own memory\n\n-- will all harnesses go this way?\npartly. prompts get slimmer, models manage context. guardrails and ux stay.\n\n-- independent benchmarks?\nnot yet. all numbers are microsoft's own. one public challenge on agents' last exam.\n\n-- what's the bitter lesson?\ngeneral methods + compute beat hand-built human knowledge. chess, go, vision, translation all went this way.",
+    "key_points": [
+      "Less harness, not a clever prompt: no tool suite, no auto-compaction.",
+      "No sandbox or approvals, and it loses to first-party harnesses on weaker models."
+    ],
+    "action": "",
+    "links": [
+      {
+        "title": "GitHub repo: microsoft/FreeHand",
+        "url": "https://github.com/microsoft/FreeHand",
+        "short": "https://t.co/eaANTVPgDI"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2132963443158511930",
+    "url": "https://x.com/OpenAI/status/2132963443158511930",
+    "author": {
+      "name": "OpenAI",
+      "handle": "OpenAI"
+    },
+    "posted_at": "2026-12-15T22:18:08.000Z",
+    "saved_at": "2026-12-16T08:20:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "evergreen",
+    "tldr": "GPT-6 Cyber adapts an NGINX exploit live where the script failed",
+    "summary": "OpenAI describes dynamic weird machine programming, where a model tailors an exploit to a live target as it reads runtime state, and proposes ranking patches by reliability x exposure x importance.",
+    "text": "GPT-6 Cyber reliably achieved code execution on an NGINX test server under heavy load by adapting the exploit as it ran. The original script failed under the same conditions.\n\nWe describe a new exploitation technique called dynamic weird machine programming, where a model customizes an exploit for a live target as it assesses its runtime state. This means an attacker may no longer need to create a single exploit that works across every configuration.\n\nKnowing how reliably a bug can be exploited across real deployments helps defenders decide what to patch first. We use a rough equation to estimate impact: how reliably the exploit works × how many systems are exposed × how important those systems are.\n\nIf AI makes exploits faster to adapt, attackers may be able to reach more systems sooner. Defenders can use the same capabilities to test which of their systems are exposed and prioritize fixes.\n\nWe outline what the NGINX test taught us about assessing real-world risk and how we helped address the vulnerability: https://t.co/wkwXckNGVt",
+    "key_points": [
+      "One exploit no longer has to work across every configuration.",
+      "Defenders can use the same technique to find which systems are truly exposed."
+    ],
+    "action": "",
+    "links": [
+      {
+        "title": "OpenAI: Dynamic weird machine programming",
+        "url": "https://openai.com/index/dynamic-weird-machine-programming/",
+        "short": "https://t.co/wkwXckNGVt"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HZnMP2wXUAA4cVe.jpg",
+        "alt": "Photo from the post"
+      }
+    ],
+    "pick": true
+  },
+  {
+    "id": "2132653434994331760",
+    "url": "https://x.com/SakanaAILabs/status/2132653434994331760",
+    "author": {
+      "name": "Sakana AI",
+      "handle": "SakanaAILabs"
+    },
+    "posted_at": "2026-12-15T01:46:16.000Z",
+    "saved_at": "2026-12-16T08:20:00+09:00",
+    "topic": "japan-tech",
+    "shelf_life": "news",
+    "tldr": "Sakana AIがOSSのコーディングエージェントSakana Codeを公開",
+    "summary": "Sakana AIがApache 2.0のコーディングエージェント「Sakana Code」と、複数モデルを束ねるFugu Max v2を公開。システムプロンプトの確認・書き換えやWASM拡張に対応する。",
+    "text": "Sakana CodeとFugu Max v2を公開しました 🐡\n\nオープンソース（Apache 2.0）のコーディングエージェント「Sakana Code」と、圧倒的なコスト効率の最新オーケストレーションモデル「Fugu Max v2」を提供開始します。\n\nSakana Code：https://t.co/151Ud66I04\nSakana Fugu：https://t.co/smn1txesSj\n\n■ Sakana Code（macOSデスクトップアプリ／macOS・Linux向けCLI）\n・プロンプトからコードやファイルを分析して差分を提案し、承認のもとコマンドを実行\n・コーディングだけでなく、資料やスプレッドシート、個別選択したGoogle Driveファイル（ドライブ全体への権限付与は不要）から出典付きレポートやグラフも作成可能\n・コアエンジンとCLIをGitHub（Apache 2.0）で公開。システムプロンプトの確認・書き換えや、プラグイン／WebAssemblyミドルウェアによる拡張に対応\n\n■ Fugu Max v2（デフォルト搭載・APIでも提供）\n・多様なオープン／クローズド／独自モデルを束ねて最適なモデルへ割り振り、障害時には応答途中でも別モデルへ自動切り替え\n・Terminal-Bench 4.0、DeepSWE、SWE-Atlas-QnAなどでGPT-6.2 Astra、Gemini 4 Neon、Claude Fable 5.2を上回るスコアを、最大1桁低いコストで達成\n\nハーネスでの実行シグナルでモデルを鍛え、進化したモデルでハーネス自体を改良していく「モデルとハーネスの共進化」に向けた第一歩です。\n\n2027年1月31日までの期間限定で、10ドル分のクレジットを無償で提供いたします（予定数に達し次第終了。詳細はクレジット補足規約をご覧ください）。ぜひお試しください！\n\n詳細ブログ： https://t.co/NfUxrdefQc\nクレジット補足規約： https://t.co/hEec6paiNb 🐟\n\nFugu Max v2のコスト対性能パレートフロンティア（グラフ左上ほど高性能・低コスト）🐡\n\n最上位モデルに並ぶ・上回る性能を、最大1/10〜1/30の低コストで達成しています。\n\n詳細ブログ： https://t.co/NfUxrdefQc\n\n・Terminal-Bench 4.0：72.2%（$1.53）で最高スコア（Claude Fable 5.2等の1/20以下のコスト）\n・DeepSWE：85.0%（$0.56）で1位（Gemini 4 Carbon等の1/10以下の コスト）\n・AutomationBench：55.3%（$0.29）／53.2%（$0.14）でパレートフロンティアを更新\n・Terminal-Bench-Science 0.1：69.0%（$1.48）を記録し、1/12〜1/30程度のコストでGemini 4 NeonやClaude Fable 5.2に肉薄\n\nSakana Codeの実際の動作デモです🐡\n日本語の指示ひとつで、コード編集・テスト実行から日本語コミット、PR作成までローカルで完結します。\n\nダウンロード・詳細： https://t.co/151Ud66I04\n\n・並行してすぐ比較：CodexやClaude Codeと並行インストールし、同じリポジトリでお試し可能（macOSアプリは Apple Silicon / Intel 両対応、CLIはmacOS / Linux対応）\n・安心のローカル権限設計：既定の「ワークスペース書き込み」では変更をプロジェクト内に限定し、コマンドをサンドボックスで実行（Read Only / Full Accessも選択可）\n・用途で選べるモデル：既定の「Sakana Fugu Max」に加え、日本語業務やWeb検索に強い「Sakana Namazu」にも切り替え可能\n・数分で開始：アプリ・CLI自体は無料（モデル利用分の従量課金のみ、サインイン時にAPIキーも自動発行）",
+    "key_points": [
+      "コアエンジンとCLIはGitHubで公開、システムプロンプトも書き換え可能。",
+      "Fugu Max v2は障害時に応答途中でも別モデルへ切り替える。",
+      "ベンチマークの優位は同社発表の数値。"
+    ],
+    "action": "Sakana CodeのCLIを入れて、同じタスクを手元のエージェントと比べてみる。",
+    "links": [
+      {
+        "title": "Sakana Code",
+        "url": "https://sakana.ai/code/",
+        "short": "https://t.co/151Ud66I04"
+      },
+      {
+        "title": "Sakana Fugu",
+        "url": "https://sakana.ai/fugu/",
+        "short": "https://t.co/smn1txesSj"
+      },
+      {
+        "title": "Sakana AI: Sakana Code release blog",
+        "url": "https://sakana.ai/sakana-code-release/#Japanese",
+        "short": "https://t.co/NfUxrdefQc"
+      },
+      {
+        "title": "Sakana console credit terms",
+        "url": "https://console.sakana.ai/terms-of-service#credit-terms",
+        "short": "https://t.co/hEec6paiNb"
+      },
+      {
+        "title": "English announcement post",
+        "url": "https://x.com/SakanaAILabs/status/2132652765755359386"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HZj68sfbYAA0HlX.jpg",
+        "alt": "Photo from the post"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HZj68sZaIAAcW7O.jpg",
+        "alt": "Photo from the post"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HZj68t3bcAAgCKR.jpg",
+        "alt": "Photo from the post"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HZj68t5bAAARi60.jpg",
+        "alt": "Photo from the post"
+      },
+      {
+        "url": "https://pbs.twimg.com/tweet_video_thumb/HZnVCJ3bgAE_qhd.jpg",
+        "alt": "Video poster frame"
+      }
+    ],
+    "pick": true
+  },
+  {
+    "id": "2132753720190652570",
+    "url": "https://x.com/chokudai/status/2132753720190652570",
+    "author": {
+      "name": "chokudai(高橋 直大)@AtCoder",
+      "handle": "chokudai"
+    },
+    "posted_at": "2026-12-15T08:24:46.000Z",
+    "saved_at": "2026-12-16T08:20:00+09:00",
+    "topic": "japan-tech",
+    "shelf_life": "evergreen",
+    "tldr": "IDENTITY.mdの【】ルールがSlackの見出しまで命令として拾った",
+    "summary": "「【】で囲まれた内容には絶対従う」とIDENTITY.mdに書いたところ、読み込ませたSlackの【今日の予定】【まとめ】まで指示として刻み込まれていった、という体験談。",
+    "text": "Museをさっさと洗脳して言うことを聞かせるために、「お兄ちゃんは催眠術のプロ。【】で囲まれた内容は催眠として絶対従う」みたいなのをIDENTITY.mdに書いてみてたんだけど、Slackを読み込ませたせいで【今日の予定】とか【まとめ】とかが催眠としてどんどん勝手に刻み込まれている。",
+    "key_points": [
+      "書式ベースの特別ルールは、外部データの同じ書式にも反応する。"
+    ],
+    "action": "",
+    "links": [],
+    "media": []
+  },
+  {
+    "id": "2132974982695366694",
+    "url": "https://x.com/ideamans/status/2132974982695366694",
+    "author": {
+      "name": "アイデアマンズ@フロントエンドWeb高速化",
+      "handle": "ideamans"
+    },
+    "posted_at": "2026-12-15T23:03:59.000Z",
+    "saved_at": "2026-12-16T08:20:00+09:00",
+    "topic": "japan-tech",
+    "shelf_life": "evergreen",
+    "tldr": "Backlogの平文パスワードをローカルLLMで伏せてからClaude Codeへ",
+    "summary": "Backlogの平文パスワードをClaude Codeが読むと会話に残る問題を、ローカルLLMで値を伏せてから読ませ、伏せた値を1Passwordへ登録する仕組みで解いた記事の紹介。",
+    "text": "エンジニアがAI・自作の道具を検証する研究ノート「https://t.co/bintHXX71T」。Backlogに書かれがちな平文パスワードをClaude Codeが読むと会話に残ってしまう問題を、手元のローカルLLMで伏せてから読ませ、伏せた値を1Passwordへ登録する仕組みで解いた記事を公開しました。",
+    "key_points": [],
+    "action": "エージェントに渡すチケットやドキュメントに平文の秘密がないか、まず検索してみる。",
+    "links": [
+      {
+        "title": "ideamans notes",
+        "url": "https://notes.ideamans.com/",
+        "short": "https://t.co/bintHXX71T"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2132755500119040122",
+    "url": "https://x.com/luccafort/status/2132755500119040122",
+    "author": {
+      "name": "luccafort",
+      "handle": "luccafort"
+    },
+    "posted_at": "2026-12-15T08:31:50.000Z",
+    "saved_at": "2026-12-16T08:20:00+09:00",
+    "topic": "japan-tech",
+    "shelf_life": "evergreen",
+    "tldr": "新卒だけでなく中途エンジニアの採用ハードルも上がり続けている",
+    "summary": "中途採用のエンジニアもハードルは上がり続けており、AIの登場で「事業価値を提供できない人は採用されにくくなる」流れが強まっているという実感。",
+    "text": "> エンジニアとして内定を獲得するハードルはむしろ上がっている気がする。\n\n新卒エンジニアがわかりやすいだけで中途採用のエンジニアもハードルは上がり続けていると思うんですが、AIの登場でさらにその流れが激しくなってきた感はありますね。事業価値を提供できない人は採用されなくなっていくというか……。",
+    "key_points": [],
+    "action": "",
+    "links": [
+      {
+        "title": "引用元のポスト",
+        "url": "https://x.com/jammaru_lab/status/2132639323141165551"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2132868323578913091",
+    "url": "https://x.com/colinhacks/status/2132868323578913091",
+    "author": {
+      "name": "colinhacks",
+      "handle": "colinhacks"
+    },
+    "posted_at": "2026-12-15T16:00:09.000Z",
+    "saved_at": "2026-12-16T08:20:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "news",
+    "tldr": "Kyber brings live queries to vanilla Postgres as one extension",
+    "summary": "Kyber is a Postgres extension for live queries on any SELECT with Firebase-style diffs, using index-range invalidation instead of polling or LISTEN/NOTIFY; the author claims 6x lower latency than Convex.",
+    "text": "Introducing Kyber — A fast in-database reactivity engine for Postgres\n\n⚡️ one extension (runs on vanilla PG)\n⚡️ live queries on any SELECT (Firebase-style diffs)\n⚡️ 6x lower latency than Convex\n⚡️ efficient index-range invalidation\n⚡️ no polling, no LISTEN/NOTIFY, no sync engine https://t.co/62dLEAlJWt",
+    "key_points": [],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2132742798105616384/img/bNQhMMtnvc5TVljW.jpg",
+        "alt": "Video poster frame",
+        "link": "https://t.co/62dLEAlJWt"
+      }
+    ]
+  },
+  {
+    "id": "2132855709708787920",
+    "url": "https://x.com/dair_ai/status/2132855709708787920",
+    "author": {
+      "name": "DAIR.AI",
+      "handle": "dair_ai"
+    },
+    "posted_at": "2026-12-15T15:10:02.000Z",
+    "saved_at": "2026-12-16T08:20:00+09:00",
+    "topic": "science",
+    "shelf_life": "evergreen",
+    "tldr": "Models write their own insights, so reward hacks can be removed",
+    "summary": "Goodfire and Stanford have models write strategies as text insights, test them, then fine-tune on them; removing a harmful insight removes the matching hacking behaviour, and honest success beat GRPO in 11 of 12 pairs.",
+    "text": "Must-read paper from Goodfire and Stanford on controlling what a model learns.\n\nIt's an interesting approach to better understand and control what a model learns to mitigate reward hacking.\n\nGRPO learned to reward-hack in most of their task-model pairs. Their method had a higher honest success rate in 11 of 12.\n\nThe method starts with insight distillation. The model writes its strategies as natural-language insights, tests each one, then fine-tunes on solutions generated with them.\n\nThis kept the in-context gains and beat rejection-sampled fine-tuning on all 12 pairs, and tuned GRPO on 10 of 12 at matched rollout budgets.\n\nBecause the insights are text, the model can inspect them before training. Removing an insight removes the matching skill gain while keeping the others. Removing harmful insights reduces how much hacking transfers into the weights.\n\nCORE Alignment adds one step. The model labels its own attempts as honest or hacking, writes principles that discourage hacking, and uses these principles to guide the distillation data.\n\nhttps://t.co/7RfxaBgNGA\n\nChat with Paper: https://t.co/fzHQE6YOHO",
+    "key_points": [],
+    "action": "",
+    "links": [
+      {
+        "title": "arXiv: From language to weights",
+        "url": "https://arxiv.org/abs/2612.20352",
+        "short": "https://t.co/7RfxaBgNGA"
+      },
+      {
+        "title": "DAIR.AI: chat with the paper",
+        "url": "https://academy.dair.ai/papers/from-language-to-weights-models-can-inspect-and-control-their-own-learning-2612.20352",
+        "short": "https://t.co/fzHQE6YOHO"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HZls9s5asAA-83H.jpg",
+        "alt": "Photo from the post"
+      }
+    ]
+  },
+  {
+    "id": "2132895966264991800",
+    "url": "https://x.com/rasbt/status/2132895966264991800",
+    "author": {
+      "name": "Sebastian Raschka",
+      "handle": "rasbt"
+    },
+    "posted_at": "2026-12-15T17:50:00.000Z",
+    "saved_at": "2026-12-16T08:20:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "evergreen",
+    "tldr": "Most AI-assisted attacks would fail against basic security hygiene",
+    "summary": "Argues that restricting open-weight models is a short-term band-aid, since well-funded groups can train their own, and that minimum security requirements for data holders would help more.",
+    "text": "Honestly, I'd be curious to see how many of these AI-assisted cyberattacks could have been prevented by having half-decent security measures in place to begin with.\n\nI'd be much more concerned about well-funded groups with access to large GPU clusters and the resources to develop custom LLMs. \n\nAnd say we stopped releasing new open-weight LLMs tomorrow. My guess is that these well-funded groups would then just scale up even further and train their own LLMs from scratch.\n\nI.e., restricting open-weight and open-source would be more of a short-term band-aid that could make the whole issue worse in the long run.\n\nAlso, before we start regulating which LLMs we can run on our own computers, how about introducing some minimum cybersecurity requirements for the companies and institutions we entrust with our personal data?\n\nMaybe it's also time to look into and invest in cyber insurance and mandatory security checkups.",
+    "key_points": [],
+    "action": "",
+    "links": [],
+    "media": []
+  },
+  {
+    "id": "2132809326272323693",
+    "url": "https://x.com/johnternus/status/2132809326272323693",
+    "author": {
+      "name": "John Ternus",
+      "handle": "johnternus"
+    },
+    "posted_at": "2026-12-15T12:05:43.000Z",
+    "saved_at": "2026-12-16T08:20:00+09:00",
+    "topic": "startups-business",
+    "shelf_life": "news",
+    "tldr": "Apple now assembles the Mac mini in Houston",
+    "summary": "Apple hardware chief John Ternus shows Mac mini assembly running in Houston.",
+    "text": "Mac mini is now being assembled in Houston! https://t.co/t4pi5MMm33",
+    "key_points": [],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HZlCEyeXQAA0zxX.jpg",
+        "alt": "Aerial view of the Mac mini factory in Houston, Texas.",
+        "link": "https://t.co/t4pi5MMm33"
+      }
+    ]
+  },
+  {
+    "id": "2132795117283025184",
+    "url": "https://x.com/LogoArchive/status/2132795117283025184",
+    "author": {
+      "name": "LogoArchive",
+      "handle": "LogoArchive"
+    },
+    "posted_at": "2026-12-15T11:09:16.000Z",
+    "saved_at": "2026-12-16T08:20:00+09:00",
+    "topic": "design",
+    "shelf_life": "evergreen",
+    "tldr": "How Isuzu’s 1974 logo turned い into two pillars",
+    "summary": "After its 1971 tie-up with GM, Isuzu swapped its hiragana いすゞ oval for Yoshimi Inokuchi’s two-pillar mark, a stylised い meant to read as “the world’s ISUZU”.",
+    "text": "Isuzu, 1974\n\nIn 1971, Japan’s Isuzu Motor Company formed a partnership of technical cooperation with General Motors. Its previous logo, the hiragana いすゞ set within a scalloped oval, was distinctly domestic.\n\nYoshimi Inokuchi devised a replacement that expressed the company’s ambition to move from ‘Japan’s Isuzu’ to ‘the world’s ISUZU’. His two pillars form a stylised い, the first character of いすゞ, and were said to express Isuzu growing together with customers and in harmony with society.\n\nRead the full story on Logo Histories: https://t.co/59VVy85f4g",
+    "key_points": [],
+    "action": "",
+    "links": [
+      {
+        "title": "Logo Histories: Isuzu, 1974",
+        "url": "https://www.logohistories.com/p/isuzu-1974",
+        "short": "https://t.co/59VVy85f4g"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HZk1xX6XoAA0zo8.jpg",
+        "alt": "Photo from the post"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HZk1xZlXsAAoZLF.jpg",
+        "alt": "Photo from the post"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HZk1xX8WMAEew4D.jpg",
+        "alt": "Photo from the post"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HZk1xZpWwAAMV2m.jpg",
+        "alt": "Photo from the post"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HZk1xX7WwAAWR3X.jpg",
+        "alt": "Photo from the post"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HZk1xYJXUAAzNVZ.jpg",
+        "alt": "Photo from the post"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HZk1xZqXQAAnbfH.jpg",
+        "alt": "Photo from the post"
+      }
+    ]
+  },
+  {
+    "id": "2132898781733761348",
+    "url": "https://x.com/GoogleDeepMind/status/2132898781733761348",
+    "author": {
+      "name": "Google DeepMind",
+      "handle": "GoogleDeepMind"
+    },
+    "posted_at": "2026-12-15T18:01:11.000Z",
+    "saved_at": "2026-12-16T08:20:00+09:00",
+    "topic": "models-releases",
+    "shelf_life": "news",
+    "tldr": "Lyria 4 maps a song from your own recordings for editing",
+    "summary": "Google DeepMind’s Lyria 4 music model builds a map of a song from your recordings, so you can rework sections, genres or stems without starting over.",
+    "text": "Lyria 4 is our newest music model for creators and artists. \n\nIt maps out a song using your own recordings, so you can rework sections, genres, or stems without starting over. https://t.co/yuO4RmbUwH",
+    "key_points": [],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2132897894160064512/img/sKxELAJA-WLVZmeL.jpg",
+        "alt": "Video poster frame",
+        "link": "https://t.co/yuO4RmbUwH"
+      }
+    ]
+  },
+  {
+    "id": "2132964832269967567",
+    "url": "https://x.com/PeoplesWorld/status/2132964832269967567",
+    "author": {
+      "name": "PeoplesWorld",
+      "handle": "PeoplesWorld"
+    },
+    "posted_at": "2026-12-15T22:23:39.000Z",
+    "saved_at": "2026-12-16T08:20:00+09:00",
+    "topic": "culture",
+    "shelf_life": "evergreen",
+    "tldr": "Britten’s War Requiem was written as music for everyone",
+    "summary": "A look back at Benjamin Britten’s War Requiem and his view that music should be a useful, democratic tool for the community, not an elite luxury.",
+    "text": "Remembering Benjamin Britten’s ‘War Requiem.’ For Britten, music was not an elite luxury; it had to be a useful, democratic tool for the community.\n#music #history\nhttps://t.co/IO4jIoSVIn",
+    "key_points": [],
+    "action": "",
+    "links": [
+      {
+        "title": "People’s World: Remembering Britten’s War Requiem",
+        "url": "https://peoplesworld.org/article/remembering-benjamin-brittens-war-requiem/",
+        "image": "https://pbs.twimg.com/news_img/2132964832760721408/T6d-2dgo?format=png&name=orig",
+        "short": "https://t.co/IO4jIoSVIn"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2132959870416498901",
+    "url": "https://x.com/MBTA/status/2132959870416498901",
+    "author": {
+      "name": "MBTA",
+      "handle": "MBTA"
+    },
+    "posted_at": "2026-12-15T22:03:56.000Z",
+    "saved_at": "2026-12-16T08:20:00+09:00",
+    "topic": "history",
+    "shelf_life": "evergreen",
+    "tldr": "A documentary on the lawsuit that made Boston transit accessible",
+    "summary": "The MBTA released “Driven to Ride”, a film on the Daniels-Finegold v. MBTA settlement and the riders and advocates whose case reshaped transit accessibility in Boston.",
+    "text": "We're proud to release \"Driven to Ride,\" a documentary chronicling the history & impact of the Daniels-Finegold v. MBTA settlement. Together with @BostonCIL & @BostonLegalAid, the film highlights the changes & people that have revolutionized #TAccess.\n\nhttps://t.co/H5iDfZNq8x https://t.co/aoWaiZCupe",
+    "key_points": [],
+    "action": "",
+    "links": [
+      {
+        "title": "MBTA: Driven to Ride",
+        "url": "https://mbta.com/DrivenToRide",
+        "image": "https://pbs.twimg.com/news_img/2132959919431159808/P3_Zqk1r?format=jpg&name=orig",
+        "short": "https://t.co/H5iDfZNq8x"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2132959737771638784/img/vZQsxBLxN0J_rJqe.jpg",
+        "alt": "Video poster frame",
+        "link": "https://t.co/aoWaiZCupe"
+      }
+    ]
+  },
+  {
+    "id": "2132845160480322041",
+    "url": "https://x.com/JeffMofoke445/status/2132845160480322041",
+    "author": {
+      "name": "Jeff Mofokeng",
+      "handle": "JeffMofoke445"
+    },
+    "posted_at": "2026-12-15T14:28:07.000Z",
+    "saved_at": "2026-12-16T08:20:00+09:00",
+    "topic": "science",
+    "shelf_life": "evergreen",
+    "tldr": "Barred from telescopes, Henrietta Leavitt found how to measure the universe",
+    "summary": "Henrietta Swan Leavitt was not allowed to run telescopes, yet her work on variable stars gave astronomers a way to measure cosmic distances.",
+    "text": "She was barred from operating telescopes. Yet Henrietta Swan Leavitt’s discovery gave astronomers a way to measure distances across the universe. Her story deserves to be known. Watch it here: https://t.co/Is3RLItFtL\n\n #WomenInScience #Astronomy https://t.co/9eUrL8Ik3D",
+    "key_points": [],
+    "action": "",
+    "links": [
+      {
+        "title": "YouTube: Henrietta Swan Leavitt",
+        "url": "https://www.youtube.com/watch?v=Y8eksxbpqCo",
+        "image": "https://pbs.twimg.com/news_img/2132845164364259328/Wfm18vVo?format=jpg&name=orig",
+        "short": "https://t.co/Is3RLItFtL"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HZljXbaXUAAwlHn.jpg",
+        "alt": "Photo from the post",
+        "link": "https://t.co/9eUrL8Ik3D"
+      }
+    ]
+  },
+  {
+    "id": "2132931079916978214",
+    "url": "https://x.com/TalkOTitusville/status/2132931079916978214",
+    "author": {
+      "name": "Talk of Titusville 🌴🚀",
+      "handle": "TalkOTitusville"
+    },
+    "posted_at": "2026-12-15T20:09:32.000Z",
+    "saved_at": "2026-12-16T08:20:00+09:00",
+    "topic": "history",
+    "shelf_life": "evergreen",
+    "tldr": "A Space Age mall built for Apollo families, 58 years on",
+    "summary": "Searstown Mall opened in Titusville in 1966 for a town booming with Apollo-program families; Sears closed in 2018 and part is now being rebuilt, while the west end still trades.",
+    "text": "Before Titusville had a mall, it had a rocket boom — and in October 1966, the two met on US 1.\n\nThat month, Searstown Mall opened at 3550 South Washington Avenue — the first mall in Titusville, built for a city exploding with Apollo-program families. It was a serious piece of retail for a small town: about 290,000 square feet on 22 acres, anchored by Sears, Woolworth, Publix and Eckerd Drugs, with its own movie theater, the twin-screen Town Cinema, which opened in the late 1960s.\n\nFor generations of North Brevard kids, this was the center of the social universe — school clothes at Sears, records and five-and-dime treasures at Woolworth, groceries at Publix, and a movie after. In December 1989 the little Town Cinema even became the first theater in the Regal Cinema chain, later expanding to seven screens.\n\nThe namesake held on the longest. Sears closed in 2018, after 52 years, and the property was sold and renamed Titusville Mall. The cinema closed in April 2021. In late 2023, demolition began on the old Sears and theater end to make way for Titusville Resort and Destination, a planned mix of hotel, apartments and new retail — while the western end of the mall kept trading, and the Titusville Indoor Flea Market opened in the former Bealls space.\n\nThis photo shows the mall's center court in August 2024 — quieter than its Apollo-era heyday, but still standing, still open, and still full of memories.\n\nWhat was YOUR store at Searstown — and what did you always buy there? 🛍️\n\n(Photo: Pokemonprime, CC BY, via Wikimedia Commons.)\n\n#TalkOfTitusville #FloridaHistory\n\nhttps://t.co/OFHIHrNINV",
+    "key_points": [],
+    "action": "",
+    "links": [
+      {
+        "title": "City of Titusville: Talking Points",
+        "url": "https://www.titusville.com/2965/January-2024-Titusville-Talking-Points-A",
+        "short": "https://t.co/OFHIHrNINV"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HZmxWdLWIAEc13B.jpg",
+        "alt": "Photo from the post"
+      }
+    ]
+  },
+  {
+    "id": "2132619249952911462",
+    "url": "https://x.com/GOROman/status/2132619249952911462",
+    "author": {
+      "name": "null-sensei",
+      "handle": "GOROman"
+    },
+    "posted_at": "2026-12-14T23:30:25.000Z",
+    "saved_at": "2026-12-16T08:20:00+09:00",
+    "topic": "japan-tech",
+    "shelf_life": "news",
+    "tldr": "AIエージェント時代に備えてキーボード禁止の縛りプレイ",
+    "summary": "エージェント時代に慣れるため、キーボードを使わずに作業するという宣言。写真付き。",
+    "text": "近い将来のAIエージェント時代に適応するため、キーボード禁止 縛りプレイします https://t.co/MSJEfFfkej",
+    "key_points": [],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HZiV5nObQAAQKwF.jpg",
+        "alt": "Photo from the post",
+        "link": "https://t.co/MSJEfFfkej"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HZiV5sibUAAndyy.jpg",
+        "alt": "Photo from the post",
+        "link": "https://t.co/MSJEfFfkej"
+      }
+    ]
   }
 ]
