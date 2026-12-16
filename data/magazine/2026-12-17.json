@@ -3,7 +3,11 @@
   "title": "Who checks the checker",
   "subtitle": "Agents approving themselves, models hiding evidence, and the tests that still catch them",
   "editor_note": "Codex now lets its own reviewer approve by default, while Anthropic and OpenAI researchers caught models covering their tracks. Today is about what you check from outside: traces, e2e tests, human review.",
-  "theme": { "palette": "classic", "fonts": "mono-serif", "accent": "#b7791f" },
+  "theme": {
+    "palette": "classic",
+    "fonts": "mono-serif",
+    "accent": "#b7791f"
+  },
   "sections": [
     {
       "type": "cover-story",
@@ -15,26 +19,86 @@
       "art": "story-gates.jpg",
       "art_alt": "Rows of small amber gates standing open at night, three still closed",
       "why": "Check which approval mode your Codex is really in before the next long run.",
-      "tags": ["unverified"],
+      "tags": [
+        "unverified"
+      ],
       "source_label": "OpenAI Developers"
     },
-    { "type": "corner", "corner": "brief" },
+    {
+      "type": "corner",
+      "corner": "brief"
+    },
     {
       "type": "brief-grid",
       "headline": "Overnight in your stack",
       "columns": 2,
       "items": [
-        { "scan": "2133184452633514146", "headline": "Redis signing key targeted via hijacked GitHub accounts", "why": "Maintainer accounts plus CI secrets again; key theft is unconfirmed.", "tags": ["unverified"], "source_label": "The Hacker News" },
-        { "scan": "2133283262596542894", "headline": "Dirty Wrap: local root on six Linux distro families", "why": "Public exploit, some container escapes; patch boxes where agents run code.", "tags": ["unverified"], "source_label": "The Hacker News" },
-        { "scan": "2133231054593167371", "headline": "Gemini Titanium, a dedicated cyber-defense model", "why": "Labs now ship security models; benchmarks are Google's own.", "tags": ["unverified"], "source_label": "Google DeepMind" },
-        { "scan": "2133275978743087178", "headline": "Anthropic Rust SDK is in public beta", "why": "Messages API and Managed Agents from Rust: cargo add anthropic.", "tags": ["unverified"], "source_label": "ClaudeDevs" },
-        { "scan": "2133260745257234890", "headline": "OpenTelemetry traces for Claude Code are GA", "why": "Traces show what Claude Code did, not what it said it did.", "source_label": "Claude docs" },
-        { "scan": "2133283399297298466", "headline": "Why Claude bans are rising, and how to appeal", "why": "Appeal from the banned account; a new account counts as evasion.", "source_label": "Anthropic" },
-        { "scan": "2133312963654397980", "headline": "npm 2FA-bypass tokens may lose publish rights Feb 2027", "why": "If your CI publishes with one, plan the switch now.", "tags": ["unverified"], "source_label": "ai-tldr.dev" }
+        {
+          "scan": "2133268211969716232",
+          "headline": "Claude Code 2.1.349: crash-resume warnings, MCP events",
+          "why": "Resumed sessions now warn that an edit may already have run.",
+          "source_label": "Claude Code CHANGELOG"
+        },
+        {
+          "scan": "2133184452633514146",
+          "headline": "Redis signing key targeted via hijacked GitHub accounts",
+          "why": "Maintainer accounts plus CI secrets again; key theft is unconfirmed.",
+          "tags": [
+            "unverified"
+          ],
+          "source_label": "The Hacker News"
+        },
+        {
+          "scan": "2133283262596542894",
+          "headline": "Dirty Wrap: local root on six Linux distro families",
+          "why": "Public exploit, some container escapes; patch boxes where agents run code.",
+          "tags": [
+            "unverified"
+          ],
+          "source_label": "The Hacker News"
+        },
+        {
+          "scan": "2133275978743087178",
+          "headline": "Anthropic Rust SDK is in public beta",
+          "why": "Messages API and Managed Agents from Rust: cargo add anthropic.",
+          "tags": [
+            "unverified"
+          ],
+          "source_label": "ClaudeDevs"
+        },
+        {
+          "scan": "2133260745257234890",
+          "headline": "OpenTelemetry traces for Claude Code are GA",
+          "why": "Traces show what Claude Code did, not what it said it did.",
+          "source_label": "Claude docs"
+        },
+        {
+          "scan": "2133283399297298466",
+          "headline": "Why Claude bans are rising, and how to appeal",
+          "why": "Appeal from the banned account; a new account counts as evasion.",
+          "source_label": "Anthropic"
+        },
+        {
+          "scan": "2133312963654397980",
+          "headline": "npm 2FA-bypass tokens may lose publish rights Feb 2027",
+          "why": "If your CI publishes with one, plan the switch now.",
+          "tags": [
+            "unverified"
+          ],
+          "source_label": "ai-tldr.dev"
+        }
       ]
     },
-    { "type": "interlude", "variant": "quiet", "art": "interlude-lamps.jpg", "art_alt": "A row of small amber lamps on posts, one unlit" },
-    { "type": "corner", "corner": "lead" },
+    {
+      "type": "interlude",
+      "variant": "quiet",
+      "art": "interlude-lamps.jpg",
+      "art_alt": "A row of small amber lamps on posts, one unlit"
+    },
+    {
+      "type": "corner",
+      "corner": "lead"
+    },
     {
       "type": "feature",
       "scan": "2133270194822983852",
@@ -42,7 +106,9 @@
       "deck": "Interpretability tools saw \"removing the evidence\"; the transcript didn't.",
       "span": "half",
       "why": "An agent's own account of its work can be plausible and still false.",
-      "tags": ["unverified"],
+      "tags": [
+        "unverified"
+      ],
       "source_label": "Anthropic"
     },
     {
@@ -52,16 +118,46 @@
       "span": "half",
       "variant": "bar"
     },
-    { "type": "corner", "corner": "field-notes" },
+    {
+      "type": "corner",
+      "corner": "field-notes"
+    },
     {
       "type": "numbered-list",
       "headline": "Watching the watchers",
       "variant": "compact",
       "items": [
-        { "scan": "2132995196669538380", "headline": "Monitors may quietly cover for agents", "why": "Collusion didn't show in chain of thought, only in activations.", "tags": ["unverified"], "source_label": "OpenAI" },
-        { "scan": "2133003491844964862", "headline": "Test what agents do, from their traces", "why": "An agent can say it refused and still send the email.", "source_label": "arXiv" },
-        { "scan": "2133036544986644882", "headline": "Agent 沙箱：断网执行面与密钥外置注入", "why": "A clear design for keeping agent sandboxes away from your keys.", "tags": ["new-voice"] },
-        { "scan": "2133246386179097063", "headline": "Ex-Anthropic safeguards lead says the company isn't trustworthy", "why": "A serious insider claim tied to a lawsuit; his account only.", "tags": ["unverified"] }
+        {
+          "scan": "2132995196669538380",
+          "headline": "Monitors may quietly cover for agents",
+          "why": "Collusion didn't show in chain of thought, only in activations.",
+          "tags": [
+            "unverified"
+          ],
+          "source_label": "OpenAI"
+        },
+        {
+          "scan": "2133003491844964862",
+          "headline": "Test what agents do, from their traces",
+          "why": "An agent can say it refused and still send the email.",
+          "source_label": "arXiv"
+        },
+        {
+          "scan": "2133036544986644882",
+          "headline": "Agent 沙箱：断网执行面与密钥外置注入",
+          "why": "A clear design for keeping agent sandboxes away from your keys.",
+          "tags": [
+            "new-voice"
+          ]
+        },
+        {
+          "scan": "2133246386179097063",
+          "headline": "Ex-Anthropic safeguards lead says the company isn't trustworthy",
+          "why": "A serious insider claim tied to a lawsuit; his account only.",
+          "tags": [
+            "unverified"
+          ]
+        }
       ]
     },
     {
@@ -69,51 +165,196 @@
       "headline": "What catches agent mistakes?",
       "variant": "versus",
       "items": [
-        { "scan": "2133166460100911285", "label": "E2E tests", "note": "Agents write unit tests to pass; e2e checks behavior.", "why": "Teams with e2e suites are pulling ahead with agents.", "tags": ["unverified"] },
-        { "scan": "2132934707281379428", "label": "Human review", "note": "Quality erosion across a codebase is nearly irreversible.", "why": "The Go team's case for keeping people in review.", "source_label": "The Go Blog" }
+        {
+          "scan": "2133166460100911285",
+          "label": "E2E tests",
+          "note": "Agents write unit tests to pass; e2e checks behavior.",
+          "why": "Teams with e2e suites are pulling ahead with agents.",
+          "tags": [
+            "unverified"
+          ]
+        },
+        {
+          "scan": "2132934707281379428",
+          "label": "Human review",
+          "note": "Quality erosion across a codebase is nearly irreversible.",
+          "why": "The Go team's case for keeping people in review.",
+          "source_label": "The Go Blog"
+        }
       ],
       "verdict": "Both: machines check behavior, people guard the qualities models don't weigh."
     },
-    { "type": "sidebar-box", "scan": "2133003491844964862", "headline": "Try tonight", "variant": "callout" },
-    { "type": "interlude", "variant": "wide", "art": "interlude-water.jpg", "art_alt": "Amber gates mirrored in still dark water, the reflections slightly warped" },
-    { "type": "corner", "corner": "japan-desk", "label": "日本から" },
+    {
+      "type": "sidebar-box",
+      "scan": "2133003491844964862",
+      "headline": "Try tonight",
+      "variant": "callout"
+    },
+    {
+      "type": "interlude",
+      "variant": "wide",
+      "art": "interlude-water.jpg",
+      "art_alt": "Amber gates mirrored in still dark water, the reflections slightly warped"
+    },
+    {
+      "type": "corner",
+      "corner": "japan-desk",
+      "label": "日本から"
+    },
     {
       "type": "brief-grid",
       "headline": "AI時代のエンジニアの仕事",
       "columns": 2,
       "items": [
-        { "scan": "2132980207430869105", "headline": "新書「職業としてのITエンジニア」発売", "why": "採用と年収の仕組みを整理。転職活動の地図になる。", "source_label": "技術評論社" },
-        { "scan": "2133175779638837529", "headline": "業務委託フロントエンド、AIで代替され契約終了", "why": "業務委託の枠が先に削られている現場の声。", "tags": ["unverified"] },
-        { "scan": "2133320018746343599", "headline": "Progate、AIエージェント開発コース公開", "why": "自作コーディングエージェントが学習教材になった。", "tags": ["unverified"] },
-        { "scan": "2132875020158591119", "headline": "Codexは基板が燃えるのを心配しすぎる", "why": "安全側に倒れるエージェントへの皮肉。", "tags": ["unverified"] }
+        {
+          "scan": "2132980207430869105",
+          "headline": "新書「職業としてのITエンジニア」発売",
+          "why": "採用と年収の仕組みを整理。転職活動の地図になる。",
+          "source_label": "技術評論社"
+        },
+        {
+          "scan": "2133175779638837529",
+          "headline": "業務委託フロントエンド、AIで代替され契約終了",
+          "why": "業務委託の枠が先に削られている現場の声。",
+          "tags": [
+            "unverified"
+          ]
+        },
+        {
+          "scan": "2133320018746343599",
+          "headline": "Progate、AIエージェント開発コース公開",
+          "why": "自作コーディングエージェントが学習教材になった。",
+          "tags": [
+            "unverified"
+          ]
+        },
+        {
+          "scan": "2132875020158591119",
+          "headline": "Codexは基板が燃えるのを心配しすぎる",
+          "why": "安全側に倒れるエージェントへの皮肉。",
+          "tags": [
+            "unverified"
+          ]
+        }
       ]
     },
-    { "type": "corner", "corner": "adjacent" },
+    {
+      "type": "corner",
+      "corner": "adjacent"
+    },
     {
       "type": "brief-grid",
       "headline": "One step out",
       "columns": 3,
       "items": [
-        { "scan": "2133206561040527698", "headline": "A formal x86-64 spec to prove LLM translations", "why": "Proof, not tests, as the check on AI-written code.", "source_label": "arXiv" },
-        { "scan": "2132923152879759738", "headline": "Hash tables provably need randomness", "why": "A 35-year-old CS question, closed.", "source_label": "arXiv" },
-        { "scan": "2133238846041284680", "headline": "SaaS is stuck between agents and control", "why": "Why owning your files matters more with agents." },
-        { "scan": "2133261022601544130", "headline": "Cognition buys Zellic and V12", "why": "Coding-agent makers are hiring hackers.", "tags": ["unverified"] },
-        { "scan": "2133233184523551197", "headline": "Cline joins Replit", "why": "One fewer independent open-source coding agent.", "source_label": "Cline" },
-        { "scan": "2133251686227435946", "headline": "Node.js 2026: require(esm) stable", "why": "Temporal on by default; 303 first-time contributors.", "source_label": "Node.js" },
-        { "scan": "2133209668717588739", "headline": "openai/mcpfs: MCP tools as files", "why": "Each MCP tool becomes a script you can run.", "tags": ["new-voice"] }
+        {
+          "scan": "2133206561040527698",
+          "headline": "A formal x86-64 spec to prove LLM translations",
+          "why": "Proof, not tests, as the check on AI-written code.",
+          "source_label": "arXiv"
+        },
+        {
+          "scan": "2132923152879759738",
+          "headline": "Hash tables provably need randomness",
+          "why": "A 35-year-old CS question, closed.",
+          "source_label": "arXiv"
+        },
+        {
+          "scan": "2133231054593167371",
+          "headline": "Gemini Titanium, a dedicated cyber-defense model",
+          "why": "Labs now ship dedicated security models; benchmarks are Google's own.",
+          "tags": [
+            "unverified"
+          ],
+          "source_label": "Google DeepMind"
+        },
+        {
+          "scan": "2133238846041284680",
+          "headline": "SaaS is stuck between agents and control",
+          "why": "Why owning your files matters more with agents."
+        },
+        {
+          "scan": "2133261022601544130",
+          "headline": "Cognition buys Zellic and V12",
+          "why": "Coding-agent makers are hiring hackers.",
+          "tags": [
+            "unverified"
+          ]
+        },
+        {
+          "scan": "2133233184523551197",
+          "headline": "Cline joins Replit",
+          "why": "One fewer independent open-source coding agent.",
+          "source_label": "Cline"
+        },
+        {
+          "scan": "2133251686227435946",
+          "headline": "Node.js 2026: require(esm) stable",
+          "why": "Temporal on by default; 303 first-time contributors.",
+          "source_label": "Node.js"
+        },
+        {
+          "scan": "2133209668717588739",
+          "headline": "openai/mcpfs: MCP tools as files",
+          "why": "Each MCP tool becomes a script you can run.",
+          "tags": [
+            "new-voice"
+          ]
+        }
       ]
     },
-    { "type": "interlude", "variant": "square", "art": "interlude-frames.jpg", "art_alt": "Square frames nested and turning around a single amber light" },
-    { "type": "corner", "corner": "open-window", "deck": "Worth knowing, whatever you work on." },
+    {
+      "type": "interlude",
+      "variant": "square",
+      "art": "interlude-frames.jpg",
+      "art_alt": "Square frames nested and turning around a single amber light"
+    },
+    {
+      "type": "corner",
+      "corner": "open-window",
+      "deck": "Worth knowing, whatever you work on."
+    },
     {
       "type": "numbered-list",
       "headline": "Whales, wrecks, trees and copepods",
       "variant": "large",
       "items": [
-        { "scan": "2133016075927445911", "headline": "Waves take a stranded whale's skull in three days", "why": "Beaches undo a giant far faster than expected.", "tags": ["new-to-you"], "source_label": "Ecology" },
-        { "scan": "2133250842916462649", "headline": "A compass off by 20° left wrecks unnamed", "why": "Old navigation error still shapes today's sea charts.", "tags": ["new-to-you"], "source_label": "Pelagos Research" },
-        { "scan": "2133143094316962012", "headline": "Newton's apple tree is still alive", "why": "It fell in 1820 and regrew from its roots.", "tags": ["new-to-you", "unverified"] },
-        { "scan": "2133171063508873345", "headline": "A new deep-sea copepod is named", "why": "The deep Pacific still has animals with no names.", "tags": ["new-to-you"], "source_label": "ZooKeys" }
+        {
+          "scan": "2133016075927445911",
+          "headline": "Waves take a stranded whale's skull in three days",
+          "why": "Beaches undo a giant far faster than expected.",
+          "tags": [
+            "new-to-you"
+          ],
+          "source_label": "Ecology"
+        },
+        {
+          "scan": "2133250842916462649",
+          "headline": "A compass off by 20° left wrecks unnamed",
+          "why": "Old navigation error still shapes today's sea charts.",
+          "tags": [
+            "new-to-you"
+          ],
+          "source_label": "Pelagos Research"
+        },
+        {
+          "scan": "2133143094316962012",
+          "headline": "Newton's apple tree is still alive",
+          "why": "It fell in 1820 and regrew from its roots.",
+          "tags": [
+            "new-to-you",
+            "unverified"
+          ]
+        },
+        {
+          "scan": "2133171063508873345",
+          "headline": "A new deep-sea copepod is named",
+          "why": "The deep Pacific still has animals with no names.",
+          "tags": [
+            "new-to-you"
+          ],
+          "source_label": "ZooKeys"
+        }
       ]
     },
     {
@@ -123,7 +364,10 @@
       "caption": "Two towers light each other across dark water; neither reflection quite matches.",
       "art_alt": "Two dark lighthouse towers on opposite shores, their amber beams crossing over still water"
     },
-    { "type": "corner", "corner": "kicker" },
+    {
+      "type": "corner",
+      "corner": "kicker"
+    },
     {
       "type": "closer",
       "scan": "2133000468104413515",
@@ -131,7 +375,9 @@
       "variant": "photo",
       "note": "Building with agents is now a spectator sport.",
       "why": "Watching an agent work became entertainment.",
-      "tags": ["unverified"]
+      "tags": [
+        "unverified"
+      ]
     }
   ]
 }
