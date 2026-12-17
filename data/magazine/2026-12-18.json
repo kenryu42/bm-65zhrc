@@ -1,0 +1,376 @@
+{
+  "date": "2026-12-18",
+  "title": "Make it checkable",
+  "subtitle": "Claude Code best practices, Claude Conjectures, and patches for Node and PHP",
+  "editor_note": "Today's posts agree that generating is now cheap and checking is the work. Claude Code's team and Anthropic's biology grants both spend on the checks.",
+  "theme": {
+    "palette": "forest",
+    "fonts": "serif-sans",
+    "accent": "#2f855a"
+  },
+  "sections": [
+    {
+      "type": "cover-story",
+      "scan": "2133613460378243115",
+      "kicker": "Cover story",
+      "headline": "Claude guesses, labs check",
+      "deck": "Hundreds of AI-made biology conjectures, and $100m to test them.",
+      "variant": "overlay",
+      "why": "The money goes to checking, not generating: the day's idea in one launch.",
+      "source_label": "Anthropic"
+    },
+    {
+      "type": "corner",
+      "corner": "brief",
+      "deck": "Patches and tools you run."
+    },
+    {
+      "type": "brief-grid",
+      "headline": "Patch, update, check",
+      "columns": 3,
+      "items": [
+        {
+          "scan": "2133651071004520883",
+          "headline": "Critical Node.js 26 JSON.parse RCE",
+          "why": "Node 26 JSON.parse RCE; npm tooling runs on Node, so upgrade to 26.15.1.",
+          "tags": [
+            "unverified"
+          ],
+          "source_label": "The Hacker News"
+        },
+        {
+          "scan": "2133636394383704317",
+          "headline": "Claude Code 2.1.352",
+          "why": "New --stack review, per-parameter MCP rules, and a proxy-path change to note before Jan 5.",
+          "source_label": "Claude Code Changelog"
+        },
+        {
+          "scan": "2133570931343999067",
+          "headline": "PHP security releases are out",
+          "why": "PHP fixes are out; per PHP the critical bugs hit uncommon setups.",
+          "source_label": "国家サイバー統括室"
+        },
+        {
+          "scan": "2133699857416397121",
+          "headline": "Poisoned agent configs in cloned repos",
+          "why": "A cloned repo's .claude/ folder can be the attack; scan before the agent runs.",
+          "tags": [
+            "unverified",
+            "new-voice"
+          ],
+          "source_label": "Taylor Kalin"
+        },
+        {
+          "scan": "2133699378774966601",
+          "headline": "Drupal core flaw exploited",
+          "why": "Exploited in the wild per an aggregator; patch Drupal core if you host any.",
+          "tags": [
+            "unverified"
+          ],
+          "source_label": "DataMine"
+        },
+        {
+          "scan": "2133656801111679125",
+          "why": "Check on a long run without stopping it.",
+          "source_label": "ClaudeDevs",
+          "tags": [
+            "unverified"
+          ]
+        },
+        {
+          "scan": "2133624240683589660",
+          "why": "Voice input across apps, on every plan.",
+          "source_label": "Claude",
+          "tags": [
+            "unverified"
+          ]
+        },
+        {
+          "scan": "2133681668548641192",
+          "headline": "TypeScript 7.1 ships",
+          "why": "Content mappers and a modular compiler API for tool builders.",
+          "source_label": "TypeScript"
+        }
+      ]
+    },
+    {
+      "type": "interlude",
+      "variant": "quiet",
+      "art": "interlude-rows.jpg",
+      "art_alt": "Rows of small green squares, a few marked with a pale tick of light"
+    },
+    {
+      "type": "corner",
+      "corner": "lead",
+      "deck": "Build the checks, then let it run."
+    },
+    {
+      "type": "feature",
+      "scan": "2133677663692947473",
+      "headline": "Set up the repo, then trust the work",
+      "deck": "Claude Code's team rewrites its best practices for hours-long sessions.",
+      "art": "lead-scaffold.jpg",
+      "art_alt": "A green lattice of beams holding up a pale block, with small lights at each joint",
+      "variant": "standard",
+      "span": "half",
+      "why": "Your agent setup lives in CLAUDE.md and hooks; this says what to keep and what to move to checks.",
+      "source_label": "ClaudeDevs"
+    },
+    {
+      "type": "pull-quote",
+      "scan": "2133677663692947473",
+      "quote": "how to set up your repo so you can trust the work you get back.",
+      "variant": "bar",
+      "span": "half"
+    },
+    {
+      "type": "corner",
+      "corner": "field-notes",
+      "deck": "Verifying agents, and the people who build them."
+    },
+    {
+      "type": "numbered-list",
+      "headline": "Notes from the timeline",
+      "variant": "compact",
+      "items": [
+        {
+          "scan": "2133385146942529738",
+          "headline": "Tech Credit: work deferred to future models",
+          "why": "Naming a habit you may already have: waiting for the next model instead of building.",
+          "source_label": "Boris Cherny",
+          "tags": [
+            "unverified"
+          ]
+        },
+        {
+          "scan": "2133631777524883932",
+          "why": "Your own merged PRs make the honest eval for your agent.",
+          "source_label": "Mistral"
+        },
+        {
+          "scan": "2133695781588636087",
+          "why": "Stale package names in skills are an open door for agents.",
+          "tags": [
+            "unverified"
+          ],
+          "source_label": "Bloom Security via news"
+        },
+        {
+          "scan": "2133587609079185590",
+          "why": "A 48-person team recovered in hours and wrote it up.",
+          "source_label": "The Pragmatic Engineer"
+        },
+        {
+          "scan": "2133660330526228907",
+          "why": "A safety lead inside Anthropic says the checks can't keep up.",
+          "source_label": "LessWrong"
+        }
+      ]
+    },
+    {
+      "type": "sidebar-box",
+      "scan": "2133631777524883932",
+      "headline": "Try tonight",
+      "variant": "callout"
+    },
+    {
+      "type": "interlude",
+      "variant": "wide",
+      "art": "interlude-terraces.jpg",
+      "art_alt": "Green terraced fields stepping down a hill toward still water"
+    },
+    {
+      "type": "corner",
+      "corner": "japan-desk",
+      "label": "日本から",
+      "deck": "判断は人、作業はAI。"
+    },
+    {
+      "type": "brief-grid",
+      "headline": "今日の日本",
+      "columns": 2,
+      "items": [
+        {
+          "scan": "2133384922350199072",
+          "why": "政府が「作業はAI、判断と責任は人」を標準手法として文書化した。",
+          "source_label": "デジタル庁"
+        },
+        {
+          "scan": "2133402867147169836",
+          "why": "今日のリード記事の要点が日本語で読める。",
+          "source_label": "Oikon",
+          "tags": [
+            "unverified"
+          ]
+        },
+        {
+          "scan": "2125187206428176806",
+          "why": "AIに実装を任せる時、仕様とテストに何を残すかの本。",
+          "source_label": "広木大地",
+          "tags": [
+            "unverified"
+          ]
+        },
+        {
+          "scan": "2133551131062370690",
+          "why": "AIの証明を人が理解する側に回るという実感。",
+          "tags": [
+            "unverified"
+          ],
+          "source_label": "研究者"
+        },
+        {
+          "scan": "2133494584080744557",
+          "why": "休み前にパッチと連絡体制を見直す合図。",
+          "source_label": "国家サイバー統括室"
+        }
+      ]
+    },
+    {
+      "type": "corner",
+      "corner": "adjacent",
+      "deck": "One step out: verifiers in research and tools."
+    },
+    {
+      "type": "brief-grid",
+      "headline": "Around the edges",
+      "columns": 2,
+      "items": [
+        {
+          "scan": "2133699815355662747",
+          "headline": "AI in math is Breakthrough of the Year",
+          "why": "Math moved first because Lean checks every step; the same logic applies to code.",
+          "source_label": "Science"
+        },
+        {
+          "scan": "2133324137750003761",
+          "why": "More compute kept paying off on research math, no plateau yet.",
+          "source_label": "Epoch AI",
+          "tags": [
+            "unverified"
+          ]
+        },
+        {
+          "scan": "2133641926641668201",
+          "why": "Models from different families give you different ideas.",
+          "source_label": "SSRN"
+        },
+        {
+          "scan": "2133629913743663493",
+          "why": "New open-weight options, with benchmark claims from Mistral itself.",
+          "tags": [
+            "unverified"
+          ],
+          "source_label": "Mistral"
+        },
+        {
+          "scan": "2133359859802538468",
+          "why": "Less unsafe code in a runtime you use daily.",
+          "source_label": "Bun"
+        },
+        {
+          "scan": "2133552919609778442",
+          "why": "A desktop agent app rebuilt natively in about a month.",
+          "tags": [
+            "unverified"
+          ],
+          "source_label": "OpenCode"
+        },
+        {
+          "scan": "2133372891727077869",
+          "why": "A place on the PR for an agent to show its proof: diffs, perf reports.",
+          "source_label": "GitHub"
+        },
+        {
+          "scan": "2133699934524461482",
+          "why": "A blood test that flags Parkinson's about ten years early.",
+          "source_label": "JST"
+        },
+        {
+          "scan": "2133568957819081148",
+          "why": "A 49-year-old probe, fixed from the edge of the solar system.",
+          "tags": [
+            "unverified"
+          ],
+          "source_label": "Latest in space"
+        }
+      ]
+    },
+    {
+      "type": "interlude",
+      "variant": "square",
+      "art": "interlude-seed.jpg",
+      "art_alt": "A single seed pod split open on a dark green ground"
+    },
+    {
+      "type": "corner",
+      "corner": "open-window",
+      "deck": "Rivers, words, gods and clocks."
+    },
+    {
+      "type": "numbered-list",
+      "headline": "Worth knowing",
+      "variant": "large",
+      "items": [
+        {
+          "scan": "2133699284000194850",
+          "why": "A continent's biggest river once ran the other way.",
+          "tags": [
+            "new-to-you",
+            "unverified"
+          ],
+          "source_label": "Brobservation"
+        },
+        {
+          "scan": "2133700014954430818",
+          "why": "A familiar word with a history nobody can pin down.",
+          "tags": [
+            "new-to-you",
+            "unverified"
+          ],
+          "source_label": "Lite Linguistics"
+        },
+        {
+          "scan": "2133700050421194854",
+          "why": "Romans kept their protectors at home, not in a far temple.",
+          "tags": [
+            "new-to-you"
+          ],
+          "source_label": "The Met"
+        },
+        {
+          "scan": "2133698904843554847",
+          "why": "Portable time began with a 12-hour wind and half-hour accuracy.",
+          "tags": [
+            "new-to-you",
+            "unverified"
+          ],
+          "source_label": "Walters Art Museum"
+        }
+      ]
+    },
+    {
+      "type": "image-of-the-day",
+      "art": "iotd-greenhouse.jpg",
+      "headline": "Every seed gets a test bed",
+      "caption": "Rows of seedlings under glass, each in its own marked bed: ideas are cheap, the checking is the work.",
+      "art_alt": "A glass greenhouse at dawn with long rows of seedlings in numbered beds"
+    },
+    {
+      "type": "corner",
+      "corner": "kicker"
+    },
+    {
+      "type": "closer",
+      "scan": "2133667529038168225",
+      "headline": "The 1915 world's fair, rebuilt from photos",
+      "variant": "photo",
+      "note": "A city that tore down its fair now gets to walk it again.",
+      "why": "Old photos as the check on what the model rebuilds.",
+      "tags": [
+        "unverified"
+      ],
+      "source_label": "Jared Friedman"
+    }
+  ]
+}

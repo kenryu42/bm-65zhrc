@@ -25305,5 +25305,1091 @@
         "alt": "Video thumbnail for the 2.1.349 release"
       }
     ]
+  },
+  {
+    "id": "2133613460378243115",
+    "url": "https://x.com/AnthropicAI/status/2133613460378243115",
+    "author": {
+      "name": "Anthropic",
+      "handle": "AnthropicAI"
+    },
+    "posted_at": "2026-12-17T17:21:04.000Z",
+    "saved_at": "2026-12-18T08:30:00+09:00",
+    "topic": "science",
+    "shelf_life": "news",
+    "tldr": "Anthropic shares hundreds of Claude-made biology conjectures and $100m to test them",
+    "summary": "Anthropic says Claude agents generated tens of thousands of candidate molecular-biology discoveries; it is publishing the first several hundred and offering up to $100m in grants for labs to test them.",
+    "text": "We’ve worked with Claude to produce tens of thousands of candidate discoveries in molecular biology.\n\nWe’re now sharing the first several hundred of these Claude Conjectures—and providing up to $100m in grant funding for scientists to test them.\n\nhttps://t.co/Yfx1KLsmJ2",
+    "key_points": [
+      "The output is framed as conjectures, not findings, until a wet lab checks them.",
+      "Grant money goes to the testing step, not the generating step."
+    ],
+    "action": "",
+    "links": [
+      {
+        "title": "Anthropic: Claude Conjectures",
+        "url": "https://www.anthropic.com/conjectures",
+        "short": "https://t.co/Yfx1KLsmJ2"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2133612376008114176/img/TVucP6WTlZYO3-2l.jpg",
+        "alt": "Image attached to the post"
+      }
+    ],
+    "pick": true
+  },
+  {
+    "id": "2133651071004520883",
+    "url": "https://x.com/TheHackersNews/status/2133651071004520883",
+    "author": {
+      "name": "The Hacker News",
+      "handle": "TheHackersNews"
+    },
+    "posted_at": "2026-12-17T19:50:31.000Z",
+    "saved_at": "2026-12-18T08:30:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "news",
+    "tldr": "Critical Node.js 26 JSON.parse flaw allows unauthenticated RCE",
+    "summary": "The Hacker News reports CVE-2026-143945 (CVSS 9.8) in Node.js 26 built-in JSON.parse, with RCE reproduced; the fix is 26.15.1.",
+    "text": "‼️ Critical Node.js 26 vulnerability (CVSS 9.8) could let attackers execute code on servers without logging in.\n\nCVE-2026-143945 lies in the built-in JSON.parse() function. Node.js security researchers have reproduced RCE.\n\nUpgrade to 26.15.1 immediately.\n\nFull details ↓ https://t.co/hxnCmXQEJz",
+    "key_points": [
+      "Affects the built-in JSON.parse in Node.js 26.",
+      "Fixed in 26.15.1."
+    ],
+    "action": "Run node -v on your machines and upgrade any Node.js 26 install to 26.15.1 or later.",
+    "links": [
+      {
+        "title": "The Hacker News: Node.js 26 JSON.parse flaw",
+        "url": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
+        "short": "https://t.co/hxnCmXQEJz"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HZxAUQlaYAAqM-4.jpg",
+        "alt": "Image attached to the post"
+      }
+    ]
+  },
+  {
+    "id": "2133570931343999067",
+    "url": "https://x.com/cyber_forecast/status/2133570931343999067",
+    "author": {
+      "name": "国家サイバー統括室(注意・警戒情報)",
+      "handle": "cyber_forecast"
+    },
+    "posted_at": "2026-12-17T14:32:04.000Z",
+    "saved_at": "2026-12-18T08:30:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "news",
+    "tldr": "PHP ships fixes for several flaws including a critical one",
+    "summary": "Japan's National Cybersecurity Office says PHP published fixes for multiple vulnerabilities, including critical ones, on Dec 17 around 23:00 JST, and asks admins to check and update.",
+    "text": "【事業者向け】2026年12月17日23時過ぎ（日本時間）、PHPにおいて、深刻度「重大」を含む複数の脆弱性情報及び修正パッチが公開されました。対象環境の管理者は、影響の有無を確認の上、アップデートの適用など必要な対策をお願いします。\nhttps://t.co/XbnNZSViUl",
+    "key_points": [
+      "All supported PHP branches got security releases.",
+      "Per PHP, the critical flaws hit non-default or uncommon setups."
+    ],
+    "action": "Check any PHP hosts you run against the php.net release notes and update.",
+    "links": [
+      {
+        "title": "PHP news archive 2026",
+        "url": "https://www.php.net/archive/2026.php",
+        "image": "https://pbs.twimg.com/news_img/2133288794640297984/jsXt9DnT?format=png&name=small",
+        "short": "https://t.co/XbnNZSViUl"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2133656801111679125",
+    "url": "https://x.com/ClaudeDevs/status/2133656801111679125",
+    "author": {
+      "name": "ClaudeDevs",
+      "handle": "ClaudeDevs"
+    },
+    "posted_at": "2026-12-17T20:13:17.000Z",
+    "saved_at": "2026-12-18T08:30:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "news",
+    "tldr": "Claude Code desktop now answers messages mid-task",
+    "summary": "Claude Code on desktop can reply to questions or take added requests while it keeps working, without interrupting the task.",
+    "text": "Claude Code on desktop can now answer your messages while it's still working.\n\nAsk how it's going or add a request, and Claude replies quickly without interrupting the task.\n\nRolling out now, make sure to update the app. https://t.co/XxuaRN7kf3",
+    "key_points": [
+      "Ask for status or add a request during a long run.",
+      "Rolling out now; update the app."
+    ],
+    "action": "Update Claude Code desktop and ask a running session how it is going.",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2133656234612199424/img/qe7rXnef7-pb1Adz.jpg",
+        "alt": "Image attached to the post",
+        "link": "https://t.co/XxuaRN7kf3"
+      }
+    ]
+  },
+  {
+    "id": "2133624240683589660",
+    "url": "https://x.com/claudeai/status/2133624240683589660",
+    "author": {
+      "name": "Claude",
+      "handle": "claudeai"
+    },
+    "posted_at": "2026-12-17T18:03:54.000Z",
+    "saved_at": "2026-12-18T08:30:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "news",
+    "tldr": "Claude quick write brings voice dictation to almost any app",
+    "summary": "Claude desktop adds quick write: hold a shortcut and speak into almost any app, or ask Claude to draft a reply; in beta on all plans.",
+    "text": "You can now talk rather than type in almost any app on your computer with quick write.\n\nHold a shortcut and speak, or ask Claude to draft a reply for you.\n\nTurn it on in the Claude desktop app. In beta on Free, Pro, Max, and Ultra. https://t.co/Lu0I632kfY",
+    "key_points": [
+      "Works across apps, not only inside Claude.",
+      "Beta on Free, Pro, Max and Ultra."
+    ],
+    "action": "Turn on quick write in the Claude desktop app and dictate your next commit message.",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2133621360421113856/img/TxoQzerUuZf50vhV.jpg",
+        "alt": "Image attached to the post",
+        "link": "https://t.co/Lu0I632kfY"
+      }
+    ]
+  },
+  {
+    "id": "2133681668548641192",
+    "url": "https://x.com/typescript/status/2133681668548641192",
+    "author": {
+      "name": "TypeScript",
+      "handle": "typescript"
+    },
+    "posted_at": "2026-12-17T21:52:06.000Z",
+    "saved_at": "2026-12-18T08:30:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "news",
+    "tldr": "TypeScript 7.1 adds content mappers, speed gains and a modular API",
+    "summary": "TypeScript 7.1 ships first-class content mappers for non-TS files, speed and memory gains, a new modular compiler API and experimental WebAssembly support.",
+    "text": "📣 TypeScript 7.1 is now available! 📣\n\nThis release brings first-class content mappers, major speed & memory gains, a new modular API, experimental WebAssembly support, and more!\n\nRead all about it! https://t.co/AjorpZ8I8y",
+    "key_points": [
+      "Content mappers are registered in tsconfig.json.",
+      "New modular API for building tools on the compiler and checker."
+    ],
+    "action": "Read the 7.1 notes and try a content mapper on one non-TS file type in a side project.",
+    "links": [
+      {
+        "title": "Announcing TypeScript 7.1",
+        "url": "https://devblogs.microsoft.com/typescript/announcing-typescript-7-1/",
+        "image": "https://pbs.twimg.com/news_img/2133681669496516608/Q646ksV7?format=png&name=small",
+        "short": "https://t.co/AjorpZ8I8y"
+      }
+    ],
+    "media": [],
+    "pick": true
+  },
+  {
+    "id": "2133699857416397121",
+    "url": "https://x.com/Taylorkdev/status/2133699857416397121",
+    "author": {
+      "name": "Taylor Kalin",
+      "handle": "Taylorkdev"
+    },
+    "posted_at": "2026-12-17T23:04:22.000Z",
+    "saved_at": "2026-12-18T08:30:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "news",
+    "tldr": "Agent-guard scans cloned repos for poisoned agent configs",
+    "summary": "Citing an \"AI-Hulud\" campaign said to have poisoned .claude/, .cursor/, .gemini/ and .vscode/ configs in about 385 GitHub repos, the author built a zero-dependency Python CLI that scans a repo before a coding agent opens it.",
+    "text": "Opening a cloned repo is now a security decision.\n\nAfter the AI-Hulud campaign hit ~385 GitHub repos by poisoning .claude/, .cursor/, .gemini/, and .vscode/ configs, I built agent-guard: a zero-dependency Python CLI to scan any repo before your coding agent touches it. https://t.co/2kVB7SNXxg",
+    "key_points": [
+      "Agent config folders in a cloned repo are an attack surface.",
+      "The campaign figures come from the author and are not confirmed here."
+    ],
+    "action": "Before running an agent in a cloned repo, inspect its .claude/ and .vscode/ folders by hand.",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HZxsst_akAAtbFS.jpg",
+        "alt": "Image attached to the post",
+        "link": "https://t.co/2kVB7SNXxg"
+      }
+    ]
+  },
+  {
+    "id": "2133359859802538468",
+    "url": "https://x.com/jarredsumner/status/2133359859802538468",
+    "author": {
+      "name": "Jarred Sumner",
+      "handle": "jarredsumner"
+    },
+    "posted_at": "2026-12-17T00:33:21.000Z",
+    "saved_at": "2026-12-18T08:30:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "evergreen",
+    "tldr": "Bun cut unsafe code 79% relative to codebase size since July",
+    "summary": "Jarred Sumner says unsafe usage in Bun's Rust code fell 48% in absolute count and 79% relative to codebase size since July.",
+    "text": "Since July, usage of `unsafe` in Bun's codebase has dropped by 48% in absolute count and 79% relative to codebase size, thanks to @dylanconway111 https://t.co/qdbL4gEhlu https://t.co/zUHDwFtcix",
+    "key_points": [
+      "The drop is shown in a line chart from July to December."
+    ],
+    "action": "",
+    "links": [
+      {
+        "title": "Quoted post by @jarredsumner",
+        "url": "https://twitter.com/jarredsumner/status/2057587641277984935",
+        "short": "https://t.co/zUHDwFtcix"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HZs2wlFaYAAnXOH.jpg",
+        "alt": "Line chart of Bun's Rust code from July to December 2026, titled \"79% lower unsafe usage per line of Rust in Bun\". Two lines start at the same point in July. The amount of code rises to 2.4 times what it was. Uses of the unsafe keyword fall 48%. The Bun logo, a smiling steamed bun, sits in the gap between them.",
+        "link": "https://t.co/qdbL4gEhlu"
+      }
+    ]
+  },
+  {
+    "id": "2133699378774966601",
+    "url": "https://x.com/DataMineNews/status/2133699378774966601",
+    "author": {
+      "name": "DataMine",
+      "handle": "DataMineNews"
+    },
+    "posted_at": "2026-12-17T23:02:28.000Z",
+    "saved_at": "2026-12-18T08:30:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "news",
+    "tldr": "Drupal core flaw CVE-2026-154269 reported exploited in the wild",
+    "summary": "A news aggregator reports Drupal says CVE-2026-154269 is exploited in the wild and site operators should update core to the fixed release for their branch.",
+    "text": "⚠️ Drupal says CVE-2026-154269 is exploited in the wild, so site operators should patch affected Drupal core relea…\n\nAV26-1276\n\nWhat to do: Update Drupal core to the fixed release for your installed branch or a later release.\n\nhttps://t.co/dmQHLlBtHK",
+    "key_points": [
+      "Update Drupal core to the fixed release for your branch."
+    ],
+    "action": "",
+    "links": [
+      {
+        "title": "DataMine: Drupal CVE exploited in the wild",
+        "url": "https://datamine.news/drupal-cve-2026-154269-exploited-in-the-wild/",
+        "image": "https://pbs.twimg.com/news_img/2133699381027332096/6_XWxKVu?format=jpg&name=small",
+        "short": "https://t.co/dmQHLlBtHK"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2133677663692947473",
+    "url": "https://x.com/ClaudeDevs/status/2133677663692947473",
+    "author": {
+      "name": "ClaudeDevs",
+      "handle": "ClaudeDevs"
+    },
+    "posted_at": "2026-12-17T21:36:11.000Z",
+    "saved_at": "2026-12-18T08:30:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "evergreen",
+    "tldr": "Claude Code best practices move from prompts to repo setup",
+    "summary": "The Claude Code team wrote a deep dive on how work changes as sessions run for hours, and how to set up a repo so you can trust what comes back.",
+    "text": "As the models get better and sessions run much longer, the way we work with them in Claude Code changes too.\n\nWe've written a deep dive on what that looks like in practice, and how to set up your repo so you can trust the work you get back.\n\nhttps://t.co/uaAnftDy8d",
+    "key_points": [
+      "Trim CLAUDE.md to what the code cannot tell the model.",
+      "Put hard rules in deny rules, hooks and CI, not in prose.",
+      "Check work with acceptance tests, a stop hook, CI and an independent review."
+    ],
+    "action": "Run the post's audit on your CLAUDE.md and move one \"never do X\" line into a deny rule or hook.",
+    "links": [
+      {
+        "title": "Rethinking Claude Code best practices",
+        "url": "https://claude.dev/blog/rethinking-claude-code-best-practices/",
+        "image": "https://pbs.twimg.com/news_img/2133265507709308928/zrfJu3eq?format=png&name=small",
+        "short": "https://t.co/uaAnftDy8d"
+      }
+    ],
+    "media": [],
+    "pick": true
+  },
+  {
+    "id": "2133385146942529738",
+    "url": "https://x.com/bcherny/status/2133385146942529738",
+    "author": {
+      "name": "Boris Cherny",
+      "handle": "bcherny"
+    },
+    "posted_at": "2026-12-17T02:13:50.000Z",
+    "saved_at": "2026-12-18T08:30:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "evergreen",
+    "tldr": "Tech Credit: engineers defer work to smarter future models",
+    "summary": "Boris Cherny says people on his team now punt features until newer models can build them faster, calling it Tech Credit, the opposite of tech debt.",
+    "text": "As models have gotten smarter, a new thing I have noticed is people on the team deferring work to the future, when newer models will be able to do the work more easily. Instead of building a feature today, they might punt it to a month or two from now when a more capable model will be able to build the feature better and faster.\n\nThis is a side effect of accelerating progress, and of the growing opportunity cost of human time as our tools become more capable. Because product overhang is large, an hour of engineering time shipping something is often more valuable than an hour spent making slow progress on a problem that a future model will be able to make quick work of.\n\nA less generous interpretation is that we (engineers) are becoming lazier, expect models to do more, and are growing increasingly allergic to work that the model cannot do fairly autonomously.\n\nI’ve been calling this phenomenon Tech Credit, since it’s kind of the opposite of tech debt (doing work now and paying the cost later).",
+    "key_points": [
+      "With large product overhang, shipping today often beats slow progress on what a future model will do quickly.",
+      "The less generous reading: engineers grow allergic to work models cannot do alone."
+    ],
+    "action": "",
+    "links": [],
+    "media": []
+  },
+  {
+    "id": "2133631777524883932",
+    "url": "https://x.com/qtnx_/status/2133631777524883932",
+    "author": {
+      "name": "Q",
+      "handle": "qtnx_"
+    },
+    "posted_at": "2026-12-17T18:33:51.000Z",
+    "saved_at": "2026-12-18T08:30:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "evergreen",
+    "tldr": "Mistral tests models on reproducing 200 real PRs from its monorepo",
+    "summary": "A Mistral researcher says the team used 200 real PRs from its monorepo as ground truth and charted how 2026 models and Opus 5.5 reproduce them.",
+    "text": "at mistral we really care about realistic LLM use\nso we took 200 real PRs from our monorepo as ground truth, and tested our models from 2026 and Opus 5.5 on their ability to reproduce them\n\nwe got a nice curve :) https://t.co/l61en9LfK0 https://t.co/BoHlHKVcV7",
+    "key_points": [
+      "Real PRs from your own repo make a more honest eval than public benchmarks."
+    ],
+    "action": "Pick 20 merged PRs from your repo and see how often your agent reproduces them from the issue text.",
+    "links": [
+      {
+        "title": "Quoted post by @MistralAI",
+        "url": "https://twitter.com/mistralai/status/2133629913743663493",
+        "short": "https://t.co/BoHlHKVcV7"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HZwuyt7WsAAqJQ8.jpg",
+        "alt": "Image attached to the post",
+        "link": "https://t.co/l61en9LfK0"
+      }
+    ]
+  },
+  {
+    "id": "2133695781588636087",
+    "url": "https://x.com/TweetThreatNews/status/2133695781588636087",
+    "author": {
+      "name": "Cybersecurity News Everyday",
+      "handle": "TweetThreatNews"
+    },
+    "posted_at": "2026-12-17T22:48:11.000Z",
+    "saved_at": "2026-12-18T08:30:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "news",
+    "tldr": "Agents fetched researcher-planted packages named in stale skills",
+    "summary": "Bloom Security reportedly published harmless packages under names referenced by stale AI agent skills, and agents at several enterprises, including Fortune 500 firms, downloaded them.",
+    "text": "Bloom Security found that AI agents at multiple enterprises, including Fortune 500 firms, downloaded harmless packages it published under names referenced by stale AI agent skills, exposing a potential software supply-chain attack path.\nhttps://t.co/xGdh7IFkSa",
+    "key_points": [
+      "Stale package names in agent skills are a supply-chain opening.",
+      "The report comes via a secondary news site."
+    ],
+    "action": "Grep your agent skills for package names and check each still exists under the owner you expect.",
+    "links": [
+      {
+        "title": "AI agents download researcher-planted packages",
+        "url": "https://cyber.hendryadrian.com/article/22029/ai-agents-at-fortune-500-firms-download-researcher-planted-packages-in-supply-chain-experiment",
+        "image": "https://pbs.twimg.com/news_img/2133695785728360448/c4d0WyHq?format=jpg&name=small",
+        "short": "https://t.co/xGdh7IFkSa"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2133587609079185590",
+    "url": "https://x.com/GergelyOrosz/status/2133587609079185590",
+    "author": {
+      "name": "Gergely Orosz",
+      "handle": "GergelyOrosz"
+    },
+    "posted_at": "2026-12-17T15:38:20.000Z",
+    "saved_at": "2026-12-18T08:30:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "evergreen",
+    "tldr": "Railway evicted attackers in 5 hours and published a postmortem",
+    "summary": "Gergely Orosz compares the Railway breach (5 hours to evict, 9 to restore, public postmortem) with IBM HashiCorp (2 days to first update, 6 to restore).",
+    "text": "Security breach at Railway (48 engineers): \n- 5 hours to evict the attacker \n- 9 hours to restore the service after hardening\n\nSecurity breach at IBM HashiCorp (thousands of engineers):\n- 2 DAYS to post the first update to customers\n- ?? days to evict the attacker\n- 6 DAYS to restore the service after hardening\n\nPlus Railway shared a postmortem. Doubt IBM ever will (prove me wrong!) Details on the Railway hack (and what we can learn from it): https://t.co/RqhyxgYWld",
+    "key_points": [
+      "A small team with a practiced response beat a big one on time to recover.",
+      "Railway shared a postmortem worth reading."
+    ],
+    "action": "",
+    "links": [
+      {
+        "title": "The Pulse: lessons from the Railway hack",
+        "url": "https://blog.pragmaticengineer.com/the-pulse-what-can-we-learn-from-the-railway-hack/",
+        "short": "https://t.co/RqhyxgYWld"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HZwGZRrXQAACpVU.jpg",
+        "alt": "Image attached to the post"
+      }
+    ]
+  },
+  {
+    "id": "2133660330526228907",
+    "url": "https://x.com/saprmarks/status/2133660330526228907",
+    "author": {
+      "name": "Samuel Marks",
+      "handle": "saprmarks"
+    },
+    "posted_at": "2026-12-17T20:27:18.000Z",
+    "saved_at": "2026-12-18T08:30:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "evergreen",
+    "tldr": "Anthropic safety lead argues governments should slow AI development",
+    "summary": "Samuel Marks, who leads a safety team at Anthropic, says AI is moving too fast for safety to keep up and argues for input controls to pace development, as his personal view.",
+    "text": "Based on my experience leading a safety team at Anthropic and speaking to safety researchers across the AI industry, AI is moving too fast for safety to keep up. I think governments should urgently act to slow AI development down.\n\nMany people find this unintuitive. Why slow down? Why not just be safer? In a new post, I explain my perspective.\n\nhttps://t.co/XJZzEpZAhQ\n\n(This is all my personal opinion, not speaking for my employer.)",
+    "key_points": [
+      "He argues for limits on inputs such as compute, rather than only safer practices."
+    ],
+    "action": "",
+    "links": [
+      {
+        "title": "Why I like input controls for pacing AI",
+        "url": "https://www.lesswrong.com/posts/hCgg7Zzwx2PHPNEax/why-i-like-input-controls-for-pacing-ai-development",
+        "short": "https://t.co/XJZzEpZAhQ"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2133384922350199072",
+    "url": "https://x.com/digital_jpn/status/2133384922350199072",
+    "author": {
+      "name": "デジタル庁",
+      "handle": "digital_jpn"
+    },
+    "posted_at": "2026-12-17T02:12:56.000Z",
+    "saved_at": "2026-12-18T08:30:00+09:00",
+    "topic": "japan-tech",
+    "shelf_life": "evergreen",
+    "tldr": "デジタル庁がAI駆動開発実践ガイドブックを公表",
+    "summary": "デジタル庁が、作業の多くをAIに任せ判断と責任は人間が担う、政府システム開発向けの「AI駆動開発実践ガイドブック」を公表した。",
+    "text": "「AI駆動開発実践ガイドブック」を公表しました📄\n\n作業の多くはAIに任せ、判断と責任は人間が担う。\n政府情報システムの開発に携わる行政機関の職員・受託事業者に向けて、そのための考え方と実践方法をまとめました。ぜひご活用ください。\n\n🔗詳細 https://t.co/a3t7pRpIdc https://t.co/EQZa6CNYJ1",
+    "key_points": [
+      "作業はAI、判断と責任は人間という分担を標準手法として示す。",
+      "行政職員と受託事業者向け。"
+    ],
+    "action": "ガイドブックの検証とレビューの章を読み、自分のチームの手順と比べる。",
+    "links": [
+      {
+        "title": "デジタル庁: AI駆動開発実践ガイドブック",
+        "url": "https://www.digital.go.jp/press/f6c7d91a-85ac-48ce-b5d8-c6dbb2495c79",
+        "image": "https://pbs.twimg.com/news_img/2133366863296073728/jKSDC1QY?format=jpg&name=small",
+        "short": "https://t.co/a3t7pRpIdc"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HZtOHrObsAAS5n8.jpg",
+        "alt": "DS-930 デジタル社会推進実践ガイドブック『AI駆動開発実践ガイドブック ― AIを活用した政府デジタルサービス開発の標準手法 ―』の表紙画像",
+        "link": "https://t.co/EQZa6CNYJ1"
+      }
+    ]
+  },
+  {
+    "id": "2133402867147169836",
+    "url": "https://x.com/oikon48/status/2133402867147169836",
+    "author": {
+      "name": "Oikon | Claude Code本出しました",
+      "handle": "oikon48"
+    },
+    "posted_at": "2026-12-17T03:24:14.000Z",
+    "saved_at": "2026-12-18T08:30:00+09:00",
+    "topic": "japan-tech",
+    "shelf_life": "evergreen",
+    "tldr": "Claude Codeの新ベストプラクティスを日本語で要約",
+    "summary": "Anthropicの新しいClaude Codeベストプラクティス記事を、Steering・Approving・Checking・Orchestratingの4部に沿って日本語で長文要約している。",
+    "text": "Anthropic から最新のClaude Codeのベストプラクティスについての記事が出てる。\n \nめっちゃ長いけど勉強になると思います\n \n以下概要↓\n  \n1. なぜベストプラクティスが変わったのか\n  \n以前のClaude Codeでは、人間が細かく指示し、コマンドを承認し、作業結果を確認していた。\n \nしかし、モデルの性能向上により、Claude Codeは何時間も自律的に作業できるようになった。Claude Codeチームでは、複数のセッションを同時に実行し、セッションが別のセッションを管理する使い方も行われている。\n \nその結果、ベストプラクティスの中心は「プロンプトの書き方」から「実行環境の設計」に移った。\n \n記事では、従来人間が担当していた仕事を次のように分担する。\n\n・作業方法を指示する：モデル\n・コマンドを承認する：Auto mode\n・危険な操作を拒否する：Deny rulesと実行環境\n・作業結果を確認する：テスト、Hooks、CI、独立したレビュー担当\n・セッションを開始する：人間またはCoordinator（Claude Projectなど）\n\nこの変化について、Steering、Approving、Checking、Orchestratingの観点から見ていく\n\n【Part1: Steering】\n\n■ CLAUDE.mdから不要な指示を削除する\n\n以前のモデルでは、CLAUDE.mdに詳細な指示を書く必要があった。しかし、Opus 5.5のような新しいモデルでは、過剰な指示が逆効果になる場合がある。\n\n削除を検討する内容：\n・ディレクトリ構成の説明（Claudeがコードを直接調べられる）\n・「Think hard」「Be thorough」（Effort levelで制御できる）\n・IMPORTANTやMUSTの多用（指示を必要以上に広く適用する場合がある）\n・細かい作業手順（Claude自身が手順を判断できる）\n・過去のモデルの失敗対策（新しいモデルでは不要な可能性がある）\n・フォーマットなどのルール（LinterやHookで確実に確認できる）\n\nCLAUDE.mdに残す内容：\n\nコードから読み取れない情報を中心に残す。\n\n・正確なテストコマンド\n・コードに現れない外部システムとの依存関係\n・プロジェクト固有の制約とその理由\n\n既存の指示は、/doctor prompt-auditで点検叶\n\n絶対に守るべきルールについて、CLAUDE.mdに「絶対に実行しない」と書いても、最終的にはモデルの判断に依存する。\n\nそのため、必ず守る必要があるルールは次の仕組みに移す。\n\n・Deny rules\n・Hooks\n・CI checks\n\nただし、すべてのルールを強制的な制約にする必要はない。判断が必要な指示はCLAUDE.mdに残す。\n\n【Part 2：Approving】\n\n■ Auto modeでコマンド承認を自動化する\n\nAuto modeは、Claudeが実行しようとする操作を別のモデルで評価する。\n\n危険と判断された操作は拒否され、Claudeは別の方法を試せる。3回連続、または合計20回ブロックされた場合、人間に承認を求める。\n\nAuto modeはリスクを減らすが、完全には排除しない。本番インフラの変更などでは、人間による確認が必要とされている。\n\n■ 古いAllow rulesを整理する\n\n以前、コマンドの実行時に「今後は確認しない」を選択すると、Allow ruleが保存されていた。この設定が残っていると、Auto modeによる安全性評価を通過せずにコマンドが実行される場合がある。\n\n例えば、git pushを広く許可するルールは、Force pushにも一致する可能性がある。\n\nまた、autoMode.classifyAllShellを有効にすると、Shellコマンドをすべて分類器に評価させられる。\n\n■ Auto modeを詳細に設定する\n\nAuto modeには、次の4種類の設定がある。\n\n・environment：信頼できるリポジトリ、ドメイン、保存先など\n・allow：許可してよい操作\n・soft_deny：明示的な依頼がない限り拒否する操作\n・hard_deny：明示的に依頼されても拒否する操作\n\n設定作成には/auto-mode-setup、内容の点検にはclaude auto-mode critiqueを使用叶\n\n■ Deny rulesで取り消せない操作を禁止する\n\nAuto modeはモデルによる判断なので、確実に禁止したい操作にはDeny rulesを使用する。\n\n「一度間違えた場合、元に戻せるか」\n\nという基準のもとに設定すると良い。このような取り消せない操作を中心にDeny rulesを設定する。\n\n・.envの読み取り禁止\n・SSH鍵の読み取り禁止\n・未コミット変更を破棄するGit操作の禁止\n・PRのマージ禁止\n・データ削除の禁止\n・本番デプロイの禁止\n\nただしDeny rulesにも限界がある。BashのDeny rulesは、コマンドの文字列を照合するため、同じ処理を別のコマンドで実行すると、ルールに一致しない場合がある。\n\nまたRead ruleもスクリプトなどを経由した間接的な読み取りを完全には防げない。これらは次のSandboxで対応する\n\n■ Sandboxでコマンドの実行環境を制限する\n\nコマンドの内部で何が実行されるかまでは完全に制御できないケースにおいて、SandboxではOSレベルで次のアクセスを制限する。\n\n・ファイルの読み取り\n・ファイルの書き込み\n・ネットワーク通信\n・SSH鍵などへのアクセス\n\nただしClaudeのファイル操作ツール、MCPサーバー、Hooksは、このShell用Sandboxの外側で動くので注意が必要\n\n■ 長時間の作業はCloud sessionで実行する\n\nローカルSandboxでは、Claudeのセッション全体を隔離できない。そこで、独立したクラウド環境でClaudeを実行する方法も検討するべきである。\n\nCloud sessionのメリット\n・リポジトリを別のマシンに用意する\n・ローカルPCの秘密ファイルを持ち込まない\n・ネットワーク通信先を制限する\n・PCを閉じても作業を継続する\n\n実際の開発タスクを始める前に環境構築だけのセッションを実行し、テスト結果がローカルと一致することを確認すしてからCloud sessionでの作業を始めると良い。\n\n【Part 3：Checking】\n\n■ 実装前にAcceptance Testsを作成する\n\nClaudeが長時間自律的に実装すると、人間は途中の判断をすべて確認できない。同じ指示でも、Claudeが異なる実装を選ぶ可能性がある。\n\n実装前に「完成したと判断できる条件」をテストにする。\n\n推奨される3種類のテスト\n\n・End-to-end：実際のユーザー操作が正常に動くか\n・Property：多様な入力でも必ず守るべき性質が成立するか\n・Differential：旧実装と新実装の結果が一致するか\n\nClaudeに最初にテストを作成させ、人間がそのテストをレビューしてから実装を開始する方法も有効。\n\n承認したAcceptance Testsはコミットし、Claudeが勝手に編集できないようEdit deny ruleで保護する。\n\n■ Verify Skillで実際のアプリケーションを確認する\n\nテストだけでは、実際のアプリケーションの問題をすべて発見できないため、Claudeエージェントにアプリケーションを起動させ、利用者と同じ操作を実行させる検証も有効。\n\n・インストール方法\n・起動方法\n・テストデータの準備\n・変更箇所の操作方法\n・失敗するべきケース\n・実行結果やスクリーンショット\n・クラウド環境での実行手順\n\n上記のような検証内容を伝えることを推奨。\n\n■ Stop Hookでチェックを強制する\n\nClaudeに「終了前にテストする」と指示しても、必ず実行されるとは限らない。長時間のセッションでは、会話の圧縮によって以前の指示が失われる可能性もある。\n\nStop Hookは、Claudeが作業を終了しようとしたタイミングで実行される。Stop Hookのチェックには、例えば次を含める。\n\n・テスト\n・ビルド\n・Lint\n・Acceptance Tests\n\nただし、頻繁に実行されるため、短時間で終わるチェックに限定する。約2分を超えるチェックはCI側に回す。\n\n■ CIで最終的な品質を確認する\n\nHookだけでは、すべての実行環境で同じチェックが行われる保証されないため、すべてのPRに同じCIを適用することを推奨。\n\nたとえばGitHub Actionsでscripts/check.shを実行し、Hookから除外した時間のかかるテストもCIに含める方法もある。\n\nこの際、Passの条件に影響するファイルをCODEOWNER権限で保護する。例えば、\n\n.github/\n.claude/\nscripts/check.sh\nAcceptance Tests\npackage.json\ntsconfig.json\n\nなど。\n\nまたGitHubのBranch protectionやRulesetsで、レビューを必須にする必要がある。\n\n・PR経由での変更を必須にする\n・指定したCIジョブの成功を必須にする\n・Code ownerのレビューを必須にする\n・レビューコメントの解決を必須にする\n・最新のブランチ状態でチェックする\n・新しいコミットが追加されたら承認を無効にする\n・管理者にもルールを適用する\n・Bypass権限を最小化する\n\n■ すべてのPRをClaudeにレビューさせる\n\n独立したClaudeによるコードレビューを組み合わせることも推奨される。\n\nClaude Codeチームでは、コードを書いたセッションとは別のセッションがレビューを行い、発見した問題を別のエージェント群が再確認する。\n\nClaudeを使ったレビューの流れ\n\n・PR作成前：/code-reviewなどで確認\n・PR作成後：Code ReviewまたはGitHub Action\n・セキュリティ：/security-reviewなど\n・指摘の修正：Auto-fixまたは/ship\n・マージ判断：Branch rulesとCode owners \n\nREVIEW.mdを用意することも有効で、以下のような内容を記述する。\n\n・このリポジトリで重大な障害とは何か\n・振る舞いに関する指摘にはファイルと行番号を示す\n・同じ問題が複数箇所にある場合は、その範囲を示す\n・過去に問題が発生した箇所を確認する\n・CIで検出できる問題は重複して指摘しない\n・スタイルや命名の指摘は軽微として扱う\n・軽微な指摘は最大5件程度に制限する\n\n■ 人間によるレビューをリスクに応じて変える\n\n変更のリスクによって必要な人間のレビュー人数を変えている。\n\n新しいエージェントが問題を発見する\n実装担当エージェントが修正する\n事前に定義したルールがマージ可否を決定する\n\n■ PR作成後の作業も自動化する\n\nPRを作成した後にも、CI失敗への対応、レビューコメントへの対応、コンフリクトの解消、再レビューなどが発生する。\n\nこの際、/shipコマンドでローカルのClaude Codeセッションで、PR作成からレビュー、修正までを支援してもらうことが有効（TeamまたはEnterprise向け）\n\n【Part 4：Orchestrating】\n\n■ 1つのセッションから複数のセッションを起動する\n\nこれまでの仕組みでは、人間が各セッションを開始していたが、さらにその作業も自動化する方法も実践すると良い。\n\n有効なのはClaude Code Projectsで、Coordinatorが複数のThreadを管理する。\n\nCoordinatorの役割：\n・人間から大きなタスクを受け取る\n・タスクを分割する\n・Threadを開始する\n・各Threadの結果を受け取る\n・全体の進捗を管理する\n\n各Threadは独立したセッションとして実行される。デフォルトではクラウド上で実行され、それぞれがPRの状態も監視する。人間は、各Threadの細かな作業ではなく、Coordinatorとの会話を通じて進捗を確認する。\n\n■ 実行環境によって引き継がれる設定が異なる\n\nローカル、通常のCloud session、Project threadでは実行環境の設定が異なるので注意。\n\n特に重要なのは、Project threadではリポジトリのDeny rulesとHooksが適用されない。そのため以下が推奨される。\n\n・Project instructionsに完成条件を書く\n・変更禁止のファイルを明示する\n・CIで最終確認する\n・必要な秘密情報と通信先だけを許可する\n・重要な外部操作の前に確認を求める\n\nただし、Project instructionsもモデルへの指示であり、強制的な制約ではないことに注意\n\n■ スケジュールやイベントからセッションを開始する\n\n人間がタスクを開始しない方法としてルーティンを設定する方法もある。\n\n・Scheduled tasks：定期的な作業を自動実行する。\n\n例えば、\n\n定期的なチェック\n夜間ビルド失敗への対応\nAPIからのイベントを契機とする作業\n\nなど。/scheduleから設定可能。\n\n・Claude Tag：SlackのスレッドからClaudeに作業を依頼する仕組み。\n\nTeamとEnterpriseで利用可能\n\n■ セットアップ用プロンプト\n\n最後に、長時間実行に対応したリポジトリを構築するためのプロンプトが掲載されている。\n\nClaudeにすべての設定を無条件に変更させるのではなく、段階的に進めるよう指定されている。\n\nStep 1：既存環境を調査する\n\n・Claude Codeのバージョン\n・CLAUDE.md\n・Rules\n・Skills\n・Hooks\n・権限設定\n・Sandbox\n・テスト\n・CI\n・CODEOWNERS\n・Branch protection\n\n秘密情報を含む可能性があるファイルは不用意に開かない。\n\nStep 2：不足情報を人間に確認する\n\n次の情報を、一度に1つずつ質問する。\n\n・契約プラン\n・取り消せない操作\n・リスクの高いファイル\n・レビュー担当者\n・マージやコメントがデプロイを開始するか\n・最初に自律実行させたいタスク\n・完成条件\n\nStep 3：新しいブランチで設定する\n\n・未コミットの変更がないことを確認する\n・リスクの高い項目から修正する\n・変更内容と保護する対象を説明する\n・Diffを表示する\n・人間の承認後にコミットする\n・Deny rulesは最後に追加する\n\nPushやGitHubの重要設定、個人の設定ファイルは人間に任せる。\n\nStep 4：実際に動作を検証する\n\n新しいクローン環境でチェックする。\n\n特にStop Hookについて、\n\nテスト成功時は終了コード0\nテスト失敗時は終了コード2\n\nになることを確認する。\n\nテスト用の秘密情報には偽物を使用し、実際の公開・Push・デプロイは行わない。\n\nStep 5：残りの作業を整理する\n\n・人間が実行するコマンド\n・GitHub側で必要な設定\n・Cloud environmentの設定値\n・最初のタスク用プロンプト\n・Projectsの設定\n・確認できなかった項目\n\nすべての仕組みを一度に導入することよりも、理解できる小さな構成を作ることを優先する。\n\n■ 最後に\n\nClaudeの自律性が高まるにつれて、人間による逐次的な操作・承認・確認を、モデル、Claude Codeの機能、実行環境、テスト、CIに移していく。\n\nただし、最初の目的設定、重要な制約の決定、設定の承認、最終的なレビューには、引き続き人間が関与する。",
+    "key_points": [
+      "CLAUDE.mdにはコードから読めない情報だけを残す。",
+      "必ず守るルールはDeny rules、Hooks、CIへ移す。"
+    ],
+    "action": "CLAUDE.mdから「Think hard」やディレクトリ説明を削り、テストコマンドを残す。",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HZteW4eaEAAt-nW.png",
+        "alt": "Image attached to the post"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HZteXLMaoAAAmTN.png",
+        "alt": "Image attached to the post"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HZteXbSbwAAWNQA.png",
+        "alt": "Image attached to the post"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HZteXsHacAAgHv-.png",
+        "alt": "Image attached to the post"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HZteX8bbUAA3QDu.png",
+        "alt": "Image attached to the post"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HZteYMcbQAAlfQ2.png",
+        "alt": "Image attached to the post"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HZteYdGbgAA65GY.png",
+        "alt": "Image attached to the post"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HZteYvYa8AAPqcD.png",
+        "alt": "Image attached to the post"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HZteY-naoAAPnnj.png",
+        "alt": "Image attached to the post"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HZteZQLasAAPBFt.png",
+        "alt": "Image attached to the post"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HZteZgNaAAA2QkD.png",
+        "alt": "Image attached to the post"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HZteZwPa8AAiTPg.png",
+        "alt": "Image attached to the post"
+      }
+    ]
+  },
+  {
+    "id": "2133551131062370690",
+    "url": "https://x.com/fgksk/status/2133551131062370690",
+    "author": {
+      "name": "fgksk",
+      "handle": "fgksk"
+    },
+    "posted_at": "2026-12-17T13:13:23.000Z",
+    "saved_at": "2026-12-18T08:30:00+09:00",
+    "topic": "japan-tech",
+    "shelf_life": "evergreen",
+    "tldr": "研究者がAstra 6.3で未解決問題を2つ解いたと報告",
+    "summary": "研究者が、Astra 6.3で応用上重要な未解決問題を1日で2つ解いたが、自分の理解の方がボトルネックになっていると書く。",
+    "text": "Astra 6.3が賢すぎる。6.2で解けなかった。今日だけで応用上重要な未解決問題が2つも解けた。しかし自分の理解の方が完全にボトルネックになっている。\n\n研究者としての敗北感はあまり感じない。自分の研究の興味において、結果そのものが知りたいこと、達成したい地点なので、誰が証明しようが、正しいかそうじゃないか理解できれば楽しい。研究の最前線が広がれば面白い。\n\nまるで自然界を観測して理解するような感じでAIが出してくる結果を理解しようと努力してる。理論研究者というよりも、AI生成自然界の観測者となって実験的研究(結果の理論的な理解)をしてる感じがしてくる今日この頃。これってもしかして落合さんのいう計算機自然の研究的な側面かしら？",
+    "key_points": [
+      "結果の検証と理解が人間側の仕事になりつつある。"
+    ],
+    "action": "",
+    "links": [],
+    "media": []
+  },
+  {
+    "id": "2125187206428176806",
+    "url": "https://x.com/hiroki_daichi/status/2125187206428176806",
+    "author": {
+      "name": "hiroki_daichi",
+      "handle": "hiroki_daichi"
+    },
+    "posted_at": "2026-11-24T11:18:08.000Z",
+    "saved_at": "2026-12-18T08:30:00+09:00",
+    "topic": "japan-tech",
+    "shelf_life": "evergreen",
+    "tldr": "広木大地『ソフトウェアダークファクトリー』が12月17日刊行",
+    "summary": "広木大地氏が、AIに実装を任せる時に仕様やテストに何を残し、どこで人が判断するかを書いた新刊と『エンジニアリング組織論への招待』改訂新版を同時刊行。",
+    "text": "【拡散お願いします】12月17日（木）に、技術評論社から新刊と改訂新版の2冊を同時に出します。\n\n新刊は『ソフトウェアダークファクトリー』です。AIに実装を任せるとき、仕様やテストに何を残し、どこで人が判断するのか。小さなチームで大きなソフトウェアを作り、育てていくための設計と運用について書きました。\n\nもう1冊は『［改訂新版］エンジニアリング組織論への招待』です。初版の本文を見直し、刊行後に現場で学んだことを10本の補講にまとめました。1on1や、先の見えにくいプロジェクトでどう見通しを立てるかといった話を加えています。\n\nもしよろしければ、この投稿をシェアしていただけるととてもありがたいです。職場やお知り合いに、このテーマに関心のありそうな方がいらっしゃれば、ご紹介いただけるとうれしいです。\n\n書籍の詳細と予約先はコメント欄に載せます。どうぞよろしくお願いします。",
+    "key_points": [
+      "AIに実装を任せる時の仕様、テスト、人の判断の設計を扱う。"
+    ],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HX4uI8lasAA4y9n.jpg",
+        "alt": "Image attached to the post"
+      }
+    ]
+  },
+  {
+    "id": "2133494584080744557",
+    "url": "https://x.com/cyber_forecast/status/2133494584080744557",
+    "author": {
+      "name": "国家サイバー統括室(注意・警戒情報)",
+      "handle": "cyber_forecast"
+    },
+    "posted_at": "2026-12-17T09:28:41.000Z",
+    "saved_at": "2026-12-18T08:30:00+09:00",
+    "topic": "japan-tech",
+    "shelf_life": "news",
+    "tldr": "国家サイバー統括室とIPAが年末年始のセキュリティ注意喚起",
+    "summary": "国家サイバー統括室が情報処理推進機構と連名で、年末年始の長期休暇中のセキュリティ対策と脆弱性対応の再確認を呼びかけた。",
+    "text": "【事業者向け】国家サイバー統括室は、年末年始におけるセキュリティに関する注意喚起を情報処理推進機構と連名で発出しました。長期休暇期間においても引き続き警戒いただくとともに、セキュリティ対策や脆弱性への対応等について、今一度確認いただくようお願いいたします。 https://t.co/cCXZCf5lnk",
+    "key_points": [
+      "休暇前にパッチと連絡体制を確認する。"
+    ],
+    "action": "休み前に自宅サーバーやTailscaleノードの更新を済ませる。",
+    "links": [
+      {
+        "title": "国家サイバー統括室: 年末年始の注意喚起",
+        "url": "https://www.cyber.go.jp/pdf/press/261217_nenmatsunenshi.pdf",
+        "short": "https://t.co/cCXZCf5lnk"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2133699815355662747",
+    "url": "https://x.com/BoWang87/status/2133699815355662747",
+    "author": {
+      "name": "Bo Wang",
+      "handle": "BoWang87"
+    },
+    "posted_at": "2026-12-17T23:04:12.000Z",
+    "saved_at": "2026-12-18T08:30:00+09:00",
+    "topic": "science",
+    "shelf_life": "evergreen",
+    "tldr": "Science names AI's transformation of math its Breakthrough of the Year",
+    "summary": "Science named AI in mathematics its 2026 Breakthrough of the Year; the poster argues math went first because Lean gives it a cheap verifier, and biology needs one too.",
+    "text": "@ScienceMagazine just named AI's transformation of mathematics its Breakthrough of the Year.\n\nThe Riemann hypothesis fell to a 17-million-line Lean proof nobody fully understands yet. Navier-Stokes, the exponential time hypothesis, 700+ results in a single year.\n\nBut notice why math went first: math has a verifier. Lean checks every step, so generation could scale without trust collapsing.\n\nBiology has no Lean. Our verifier is the wet lab : slow, expensive, physical. The virtual cell is how we build one: a model that predicts, an experiment that checks, a loop that compounds.\n\nThe breakthrough isn't that AI can prove. It's that fields with cheap verification transform first. Build the verifier, and the rest follows.\n\nLink: https://t.co/ClGlZPzd5Y",
+    "key_points": [
+      "Fields with cheap verification change first.",
+      "The Riemann claim is the poster's summary, not checked here."
+    ],
+    "action": "",
+    "links": [
+      {
+        "title": "Science: Breakthrough of the Year 2026",
+        "url": "https://www.science.org/content/article/breakthrough-2026",
+        "short": "https://t.co/ClGlZPzd5Y"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HZxsrIXXQAABDxb.jpg",
+        "alt": "Image attached to the post"
+      }
+    ]
+  },
+  {
+    "id": "2133324137750003761",
+    "url": "https://x.com/EpochAIResearch/status/2133324137750003761",
+    "author": {
+      "name": "EpochAIResearch",
+      "handle": "EpochAIResearch"
+    },
+    "posted_at": "2026-12-16T22:11:24.000Z",
+    "saved_at": "2026-12-18T08:30:00+09:00",
+    "topic": "science",
+    "shelf_life": "evergreen",
+    "tldr": "More inference spend keeps improving AI on research math",
+    "summary": "Epoch AI gave two models 32x its usual budget on FrontierMath Erdős; two of three scaling methods showed no plateau, and the models solved 6 unpublished Erdős problems.",
+    "text": "Does AI capability keep improving as you spend more on inference? On research math, yes, at least up to $9,600 per problem.\n\nWe gave GPT-6 Astra and GPT-6.2 Astra 32× our usual budget on FrontierMath Erdős to test three ways of scaling AI inference: more attempts, longer runs, and more agents.\n\nTwo of the three showed no plateau in capability gains within our budget.\n\nAlong the way, the models solved 6 Erdős problems that had no previously published solution.",
+    "key_points": [
+      "More attempts, longer runs and more agents were tested.",
+      "Gains held up to $9,600 per problem."
+    ],
+    "action": "",
+    "links": [],
+    "media": []
+  },
+  {
+    "id": "2133641926641668201",
+    "url": "https://x.com/emollick/status/2133641926641668201",
+    "author": {
+      "name": "Ethan Mollick",
+      "handle": "emollick"
+    },
+    "posted_at": "2026-12-17T19:14:11.000Z",
+    "saved_at": "2026-12-18T08:30:00+09:00",
+    "topic": "science",
+    "shelf_life": "evergreen",
+    "tldr": "AI-generated ideas cluster by model family",
+    "summary": "A paper from Ethan Mollick's lab finds AI ideas cluster: GPT and Gemini families form distinct areas, open-weights models resemble Claude, and mixing clusters helps.",
+    "text": "New paper by Dr. Meincke, a PI at my Lab: the kinds of ideas that AIs generate cluster around similar ideas. The GPT family & Gemini family are distinct areas, but open weights AIs have similar ideas to Claude. Combining models of different clusters helps https://t.co/sVT86LdlYJ https://t.co/I9hOvzZFpb",
+    "key_points": [
+      "Using models from different clusters widens the idea pool."
+    ],
+    "action": "When brainstorming with AI, ask models from two different families and merge the lists.",
+    "links": [
+      {
+        "title": "SSRN paper on AI idea clustering",
+        "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7829959",
+        "short": "https://t.co/sVT86LdlYJ"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HZw3_xOWQAAlKKz.png",
+        "alt": "Image attached to the post",
+        "link": "https://t.co/I9hOvzZFpb"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HZw4AihW8AEQ4Tp.png",
+        "alt": "Image attached to the post",
+        "link": "https://t.co/I9hOvzZFpb"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HZw4BOzWwAEFjPN.png",
+        "alt": "Image attached to the post",
+        "link": "https://t.co/I9hOvzZFpb"
+      }
+    ]
+  },
+  {
+    "id": "2133629913743663493",
+    "url": "https://x.com/MistralAI/status/2133629913743663493",
+    "author": {
+      "name": "Mistral",
+      "handle": "MistralAI"
+    },
+    "posted_at": "2026-12-17T18:26:27.000Z",
+    "saved_at": "2026-12-18T08:30:00+09:00",
+    "topic": "models-releases",
+    "shelf_life": "news",
+    "tldr": "Mistral releases open-weight Mistral 5 Nano and Flash",
+    "summary": "Mistral released Mistral 5 Nano (95B, 7B active) and Flash (422B, 24B active) as open weights, pretrained with NVIDIA, and claims best-in-class results for their size.",
+    "text": "As the world debates\nthe fate of open weights,\nwe’re running back the 7B…\nand setting the NemoChonks free.\n\nHello from Mistral 5 Nano and Flash, aka the NemoChonks.\n\nPound for pound (weight-for-weight?), they are the best open models ever released. They might even be the best open OR proprietary models in their weight-class.\n\nNemoChonk Nano (95B / 7B Active) delivers frontier-class intelligence at ~1/10th the size of the average frontier model, with higher intelligence-per-dollar output than any model today, open or closed.\n\nThe larger NemoChonk Flash (422B / 24B Active) matches the performance of the latest models from DeepSeek, GLM, and Qwen while being roughly 33% smaller, and handily outperforms every US-built open model.\n\nThe NemoChonks are jointly pretrained with @NVIDIAAI  as part of the Nemotron Coalition. Together, we’re bringing Europe and the US back to the open frontier.",
+    "key_points": [
+      "Nano: 95B total, 7B active parameters.",
+      "Flash: 422B total, 24B active.",
+      "Performance claims are Mistral's own."
+    ],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2133628019755401216/img/VZfS9Q7Pz4Sskgt4.jpg",
+        "alt": "Image attached to the post"
+      }
+    ]
+  },
+  {
+    "id": "2133699934524461482",
+    "url": "https://x.com/tanechishiki/status/2133699934524461482",
+    "author": {
+      "name": "タネ知識🌱",
+      "handle": "tanechishiki"
+    },
+    "posted_at": "2026-12-17T23:04:41.000Z",
+    "saved_at": "2026-12-18T08:30:00+09:00",
+    "topic": "health",
+    "shelf_life": "evergreen",
+    "tldr": "血液タンパク質でパーキンソン病の兆候を発症10年前に検出",
+    "summary": "京都大などのチームが13種類の血液タンパク質を組み合わせた指標を開発し、診断の約9〜12年前から高い値を示すことを確認した。",
+    "text": "発症9〜12年前の血液から「パーキンソン病」の兆候を検出🌱\n京都大などの研究チームが、異なる測定技術でも結果がそろう13種類の血液タンパク質を組み合わせた指標を開発。診断の約10年前から高い値を示すことを確認した、早期発見をひらく医療のタネです。\nhttps://t.co/ey6LlFShxV",
+    "key_points": [
+      "異なる測定技術でも結果がそろう指標。"
+    ],
+    "action": "",
+    "links": [
+      {
+        "title": "JST プレスリリース",
+        "url": "https://www.jst.go.jp/pr/announce/20261216-2/index.html",
+        "image": "https://pbs.twimg.com/news_img/2133012468075278336/C0oEg_ku?format=png&name=small",
+        "short": "https://t.co/ey6LlFShxV"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2133568957819081148",
+    "url": "https://x.com/latestinspace/status/2133568957819081148",
+    "author": {
+      "name": "Latest in space",
+      "handle": "latestinspace"
+    },
+    "posted_at": "2026-12-17T14:24:13.000Z",
+    "saved_at": "2026-12-18T08:30:00+09:00",
+    "topic": "science",
+    "shelf_life": "news",
+    "tldr": "Voyager 1 is sending engineering data again after a reset",
+    "summary": "Voyager 1 resumed sending engineering data on Dec 8 after engineers reset an onboard computer; science data is on hold while they check the 49-year-old probe.",
+    "text": "NEWS 🚨: NASA's Voyager 1 is sending engineering data back to Earth again, after it stopped transmitting data on Nov 14 📡\n\nThe data resumed on Dec 8 after engineers reset an onboard computer, though science data is on hold while they check the health of the 49-year-old probe https://t.co/PIMirHzUgu",
+    "key_points": [
+      "Transmission stopped on Nov 14.",
+      "Science data is still paused."
+    ],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HZv1pxFWEAAxmVH.jpg",
+        "alt": "Image attached to the post",
+        "link": "https://t.co/PIMirHzUgu"
+      }
+    ]
+  },
+  {
+    "id": "2133552919609778442",
+    "url": "https://x.com/opencode/status/2133552919609778442",
+    "author": {
+      "name": "opencode",
+      "handle": "opencode"
+    },
+    "posted_at": "2026-12-17T13:20:30.000Z",
+    "saved_at": "2026-12-18T08:30:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "news",
+    "tldr": "OpenCode Desktop drops Electron for a native rewrite",
+    "summary": "OpenCode Desktop was rewritten from scratch as a native app for macOS, Windows and Linux, which should feel snappier and use less memory.",
+    "text": "no more electron!\n\nOpenCode Desktop has been rewritten from scratch to be fully native across mac, windows and linux\n\nit should feel noticibly snappier and take up less memory",
+    "key_points": [
+      "Built on Rune, their Rust cross-platform UI library, per dax."
+    ],
+    "action": "",
+    "links": [],
+    "media": []
+  },
+  {
+    "id": "2133372891727077869",
+    "url": "https://x.com/github/status/2133372891727077869",
+    "author": {
+      "name": "GitHub",
+      "handle": "github"
+    },
+    "posted_at": "2026-12-17T01:25:08.000Z",
+    "saved_at": "2026-12-18T08:30:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "news",
+    "tldr": "GitHub PR artifacts enter public preview",
+    "summary": "GitHub pull requests get an Artifacts tab for commit-linked Markdown or interactive HTML, such as visual diffs, performance reports and code tours.",
+    "text": "PR artifacts are now in public preview 🚀 \n\nUse the new Artifacts tab to share commit-linked Markdown or interactive HTML, including visual diffs, performance reports, and code tours.\n\nLearn more ⬇️ \nhttps://t.co/jFxu35nBzE https://t.co/4bDQzDogAu",
+    "key_points": [
+      "Artifacts are tied to a commit in the PR."
+    ],
+    "action": "Have your agent attach a visual diff or perf report as a PR artifact on the next change.",
+    "links": [
+      {
+        "title": "GitHub changelog: PR artifacts public preview",
+        "url": "https://blog.github.com/changelog/2026-12-15-pull-request-artifacts-public-preview/",
+        "image": "https://pbs.twimg.com/news_img/2132868359951618048/gDYQxgx2?format=jpg&name=small",
+        "short": "https://t.co/jFxu35nBzE"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HZtDVryW4AAfeFB.jpg",
+        "alt": "Image attached to the post",
+        "link": "https://t.co/4bDQzDogAu"
+      }
+    ]
+  },
+  {
+    "id": "2133699284000194850",
+    "url": "https://x.com/BrobservationTV/status/2133699284000194850",
+    "author": {
+      "name": "Brobservation",
+      "handle": "BrobservationTV"
+    },
+    "posted_at": "2026-12-17T23:02:06.000Z",
+    "saved_at": "2026-12-18T08:30:00+09:00",
+    "topic": "science",
+    "shelf_life": "evergreen",
+    "tldr": "The Amazon once flowed west until the Andes flipped it",
+    "summary": "A short video explains that the Amazon used to drain west into Andean lakes and north to the Caribbean before the rising Andes reversed it to the east.",
+    "text": "The Amazon used to flow WEST into Andean lakes and north to the Caribbean. Then the rising Andes flipped it east. #geology #amazonriver https://t.co/bpn7P2Q1WG",
+    "key_points": [
+      "Mountain building can reverse a continent's drainage."
+    ],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/ext_tw_video_thumb/2133699264102432768/pu/img/bPZLnxQ7S5nrTJ18.jpg",
+        "alt": "Image attached to the post",
+        "link": "https://t.co/bpn7P2Q1WG"
+      }
+    ]
+  },
+  {
+    "id": "2133700014954430818",
+    "url": "https://x.com/LiteLinguistics/status/2133700014954430818",
+    "author": {
+      "name": "Lite Linguistics",
+      "handle": "LiteLinguistics"
+    },
+    "posted_at": "2026-12-17T23:05:00.000Z",
+    "saved_at": "2026-12-18T08:30:00+09:00",
+    "topic": "culture",
+    "shelf_life": "evergreen",
+    "tldr": "Burrito means little donkey, and nobody knows why",
+    "summary": "A linguistics short traces burrito to burro plus -ito and walks through competing stories for the name, none confirmed.",
+    "text": "So burritos are named after small donkeys, and it might be about eating donkey meat, but we just don’t know. Hello, welcome to lite linguistics. Burrito comes from the Spanish word burro, meaning donkey, plus the ito suffix, meaning little. And we don’t really know why, but that hasn’t stopped people from guessing. One claim is that it looked like a rolled up pack that you would have a donkey carry. Another story goes that merchants would use low-value donkey meat and try to pass it off as higher-quality beef. Supposedly, this was a common enough practice to warrant naming the food after it. Another story goes that there was a man in the early 1900s that traveled around the city on his donkey, selling them on the go. But, burritos got their name before that, so it doesn’t really line up. My favorite take on it, purely for the fun of it, is that burritos can carry lots of things, like donkeys. For some history, a burrito used to just be a regional name for a taco, which was a generic word for tortillas with meat. But over time, the two got distinct culinary identities, and folk etymologies around the burrito popped up to explain it. It’s very common to add legends to the origins of words way after their creation to try to fill in some gaps, whether or not it’s historically accurate. Anyway, hope this video held lots of things for you, and like and follow for more language. \n#language #linguistics #burrito",
+    "key_points": [
+      "The etymology is known; the reason behind it is not."
+    ],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2133688962837368832/img/vfCWd3TW0AH3yfiH.jpg",
+        "alt": "Image attached to the post"
+      }
+    ]
+  },
+  {
+    "id": "2133700050421194854",
+    "url": "https://x.com/leodymarkettech/status/2133700050421194854",
+    "author": {
+      "name": "LEODYMARKETTECH",
+      "handle": "leodymarkettech"
+    },
+    "posted_at": "2026-12-17T23:05:08.000Z",
+    "saved_at": "2026-12-18T08:30:00+09:00",
+    "topic": "history",
+    "shelf_life": "evergreen",
+    "tldr": "A Roman household god holding a dolphin-shaped cup",
+    "summary": "A four-inch Roman bronze Lar at the Met, from the early first century CE, shows the household gods Romans kept at home.",
+    "text": "A dolphin-shaped vessel rises above a figure only four inches tall.\n\nThis Roman bronze, made in the early first century CE, represents a Lar. A shallow offering dish rests in his right hand; his raised left hand holds the dolphin-shaped rhyton.\n\nLares were worshipped as protectors of households and families. Their place in Roman life was not confined to a distant temple: domestic spaces held images, rituals and memories of family occasions.\n\nOne tradition reported in ancient literature had a bride offer a coin to the Lar of her new home. That account, discussed in Newcastle University's research, describes a religious custom—not an event we can attach to this particular bronze.\n\nThe figure survives; its original household's names do not appear in the museum record. The small object nevertheless opens a large question: how did people make a new home feel protected and familiar?\n\nPhoto: The Met, Bronze statuette of a Lar, 19.192.50; Rogers Fund, 1919. Public domain / CC0. 1919 is the acquisition credit, not a verified discovery date.\nObject: https://t.co/2SGAGnDj34\nHistorical context: https://t.co/NuckkI3oDX",
+    "key_points": [
+      "Lares protected households, not distant temples.",
+      "Brides reportedly offered a coin to the Lar of a new home."
+    ],
+    "action": "",
+    "links": [
+      {
+        "title": "The Met: Bronze statuette of a Lar",
+        "url": "https://www.metmuseum.org/art/collection/search/250783",
+        "short": "https://t.co/2SGAGnDj34"
+      },
+      {
+        "title": "Newcastle University: Roman objects",
+        "url": "https://research.ncl.ac.uk/expandedinteriors/projectinformation/romanobjects/",
+        "short": "https://t.co/NuckkI3oDX"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HZxs4JOW8AEKqXq.jpg",
+        "alt": "Museum photograph of a small green-brown Roman bronze Lar in a short flared tunic. His left arm raises a dolphin-shaped vessel; his lowered right hand holds a shallow dish. Early first century CE, height 10.2 cm. The Met, 19.192.50."
+      }
+    ]
+  },
+  {
+    "id": "2133698904843554847",
+    "url": "https://x.com/NoopfaceApp/status/2133698904843554847",
+    "author": {
+      "name": "Noopface",
+      "handle": "NoopfaceApp"
+    },
+    "posted_at": "2026-12-17T23:00:35.000Z",
+    "saved_at": "2026-12-18T08:30:00+09:00",
+    "topic": "history",
+    "shelf_life": "evergreen",
+    "tldr": "The earliest dated watch, from 1530, ran 12 to 16 hours",
+    "summary": "The earliest known dated watch, engraved for Philip Melanchthon in 1530, ran 12 to 16 hours per winding and told time to the nearest half hour.",
+    "text": "The earliest dated watch known is a small spherical table watch engraved 'Philip Melanchthon, to God alone the glory, 1530', now in the Walters Art Museum. A single winding kept it running for 12 to 16 hours, and it told time to within the nearest half hour. Perforations in its case let the owner see the time without opening it. Only two dated watches from before 1550 are known: this one and one from 1548. #horology",
+    "key_points": [
+      "Only two dated watches from before 1550 are known."
+    ],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HZxr2LQXAAAj1eA.jpg",
+        "alt": "Image attached to the post"
+      }
+    ]
+  },
+  {
+    "id": "2133667529038168225",
+    "url": "https://x.com/snowmaker/status/2133667529038168225",
+    "author": {
+      "name": "Jared Friedman",
+      "handle": "snowmaker"
+    },
+    "posted_at": "2026-12-17T20:55:55.000Z",
+    "saved_at": "2026-12-18T08:30:00+09:00",
+    "topic": "history",
+    "shelf_life": "evergreen",
+    "tldr": "San Francisco's 1915 world's fair rebuilt in 3D from old photos",
+    "summary": "Jared Friedman had Astra 6.3 rebuild the demolished 1915 Panama-Pacific fair in 3D from historical photos; only the Palace of Fine Arts still stands.",
+    "text": "In 1915, San Francisco held an epic world's fair.  18M visitors came. We built massive buildings.\n\nIt was all torn down. The only building left there is the Palace of Fine Arts, which is why it looks out of place.\n\nI've long wanted to experience it, so I had Astra 6.3 use the historical photos bring it back in full 3D.",
+    "key_points": [
+      "18 million visitors came; nearly all of it was torn down."
+    ],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2133666577988169728/img/hxT1RMRVkqmOj6PJ.jpg",
+        "alt": "Image attached to the post"
+      }
+    ]
+  },
+  {
+    "id": "2133636394383704317",
+    "url": "https://x.com/ClaudeCodeLog/status/2133636394383704317",
+    "author": {
+      "name": "Claude Code Changelog",
+      "handle": "ClaudeCodeLog"
+    },
+    "posted_at": "2026-12-17T18:52:12.000Z",
+    "saved_at": "2026-12-18T08:30:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "news",
+    "tldr": "Claude Code 2.1.352 adds stacked-branch code review and per-parameter MCP rules",
+    "summary": "Claude Code 2.1.352 ships 112 CLI changes: /code-review --stack across a branch stack, deny and ask rules on a single MCP tool parameter, and auto mode now blocking flagged recursive deletes even under an ask rule.",
+    "text": "Claude Code 2.1.352 is now available.\n\n112 CLI changes, 6 system prompt changes\n\nHighlights:\n• /code-review --stack reviews a whole branch stack in one run and groups findings by branch\n• Auto-mode approval questions end the reply in a separate paragraph with plain names for actions and targets\n• Scheduled work resumes with the exact prompt from its instructions or latest reminder, not the same prompt\n\nFull details in the thread ↓\n\nClaude Code CLI 2.1.352 changelog:\n\nNew features:\n• Added /code-review --stack to review a branch and those it is stacked on in one run, with findings grouped by branch. With --comment, each finding goes to its own branch's pull request\n• Added support in settings files for deny and ask rules on one parameter of an MCP tool, such as mcpgithubcreate_pull_request(repo:acme*)\n• Added pluginRedirects managed setting: organizations can move users from a plugin to a vetted copy in a marketplace they manage, keeping its enabled state and non-secret options\n• Added tabs to /diff for your session's repositories, such as one added with /add-dir, and /diff support for sessions started in a folder that holds several repositories\n• Added https://t.co/zi6O24ci1Q.allowLocalPorts to let sandboxed commands on macOS connect to specific localhost ports\n• Added fast mode (/fast) on Claude Models on Google Cloud (Anthropic managed), except in Claude Desktop, for Opus 5.5 and the newest Fable; it falls back to standard speed if refused\n• Added OTEL_LOG_TOOL_NAMES to log MCP, skill and plugin names, without tool inputs, in OpenTelemetry's tool, skill_activated and plugin_loaded events\n• Added Rust to the /claude-api skill: in Rust projects, Claude now uses the Anthropic SDK for Rust instead of suggesting cURL\n• Added a warning at startup when CLAUDE_CONFIG_DIR starts with ~: it isn't expanded, so each project gets its own config folder\n• Added warnings to /doctor and claude doctor when macOS's file-watching service uses too much memory or your shell is slow to start even without its startup files\n\nFixes:\n• Fixed Claude in Chrome replacing a page you were filling in more often than before when you asked for another website after /compact (regression in 2.1.349)\n• Fixed git commands asking every time below a home folder that is a git repository: the prompt now names a command that lets you trust that repository and end the questions (regression in 2.1.349)\n• Fixed builtin: not found lines in Bash output when CLAUDE_CODE_SHELL is a wrapper script that starts a plain sh (regression in 2.1.348)\n• Fixed Bash commands that set a shell variable, such as X=1; ls, briefly asking for permission (or being refused with -p) early in a session (regression in 2.1.333)\n• Fixed npm updates replacing a working Claude Code with one that doesn't start when the download was cut off\n• Fixed headless, SDK and cloud sessions losing their earlier conversation on resume, for example after an empty message or a background job's report\n• Fixed a message being lost when you sent it after /clear while Claude was working\n• Fixed Claude being told that a command or edit was rejected when you pressed Esc after it had started, which could make it do the work twice\n• Fixed workflow agents starting over from the beginning after a usage limit reset, or when you resumed the workflow; they can now continue from where they stopped\n• Fixed claude -p results holding only the last part of Claude's answer, or nothing when the reply ends in thinking (anthropics/claude-code#117290, anthropics/claude-code#117229)\n• Fixed removing a worktree deleting the files of a disk or folder mounted inside it (Linux and WSL)\n• Fixed claude purge deleting the sessions of another project with a similar path, such as my_app when purging my-app; any memory that the two share is still deleted\n• Fixed moving a session to the background, with ←, /background or the exit dialog, losing a conversation that was never saved to disk; the session now stays open and says why\n• Fixed a background copy made with claude --bg --resume <id> losing its conversation when restarted before its first turn\n• Fixed one very long message making every later message fail with \"Prompt is too long\" on Bedrock, Vertex, Foundry and gateways, and with telemetry off\n• Fixed very long sessions' transcripts growing by gigabytes, and resuming slowly, because every compaction saved another list of all tool calls\n• Fixed Claude Desktop sessions overwriting the signed-in account in ~/.claude.json, which could switch a terminal or VS Code session on the same machine to another account or organization\n• Fixed being signed out when another program starts Claude Code and stops it right after its first answer, while your login is being renewed\n• Fixed skills synced from https://t.co/ldz5BaC3j0 failing with \"Unknown skill\" after another session renewed the login, and synced plugins disappearing on a computer signed in to two accounts or organizations\n• Fixed https://t.co/ldz5BaC3j0 connectors still showing as needing authentication in new sessions after you signed in to them again on https://t.co/ldz5BaC3j0\n• Fixed an expired https://t.co/ldz5BaC3j0 login showing \"This session belongs to another account\" when a Console key or ant auth login profile is also saved\n• Fixed an ended subscription being reported as \"Your organization has disabled Claude subscription access\", or by /model as a raw \"OAuth authentication is currently not allowed\" error\n• Fixed some subscription logins showing as \"Claude API\", and messages blaming your organization for a spend limit or a usage credits setting that is your own\n• Fixed Claude apps gateway sessions defaulting to Opus 4.7 and Sonnet 4.6 instead of the newest Opus and Sonnet that the gateway offers\n• Fixed the Default, opus and sonnet models failing every turn when an ANTHROPIC_BASE_URL gateway refuses the newest model; turns now move to the previous one\n• Fixed claude --agent failing on the Claude API, Bedrock, Vertex and Foundry when the agent's model: opus (or another family) isn't available; it now steps down to an older model\n• Fixed tool calls failing with a missing parameter behind gateways that send a call's whole input at once instead of in pieces (anthropics/claude-code#117301)\n• Fixed CLAUDE_CODE_EXTRA_BODY failing all prompts when it turns thinking off on a model that allows it, and WebFetch and prompt hooks on one that refuses its thinking (anthropics/claude-code#99832)\n• Fixed background subagents in the desktop app, VS Code, claude -p and the SDK not resuming, after their command or Monitor finished, until the main conversation's first turn ended\n• Fixed a subagent refusing to continue after Claude stopped it, because it was told you had rejected its command\n• Fixed programs started by a stopped subagent staying alive, and a subagent's result getting lost after another agent messaged it, on Bedrock, Vertex and Foundry, or with telemetry off\n• Fixed a stopped teammate still running its queued tool calls\n• Fixed sessions still showing as needing input after you answered Claude's question while a background agent was running\n• Fixed cloud sessions starting a turn by themselves right after you press Stop because a notification was waiting; it is now read after your next turn\n• Fixed Remote Control messages going unanswered while the /remote-control dialog was open, and file links in Claude's replies not opening over Remote Control after Claude changed into a subfolder\n• Fixed wake-ups that Claude schedules for itself often running as a /loop that nobody started\n• Fixed /goal running past a turn limit such as \"or stop after 20 turns\", or stopping short of it\n• Fixed plan mode asking you to approve a blank plan when Claude hadn't saved the plan to its file, and losing a picture pasted into the approval prompt when you approved the plan\n• Fixed a plan approved with \"clear context\" starting without Claude being told its working directory, model, tools, agents and skills\n• Fixed the first turn after /goal, a ! command or an MCP prompt starting without plan mode's instructions\n• Fixed /compact and auto-compaction erasing the messages on screen in the classic renderer; they now stay in scrollback, except in screen reader mode\n• Fixed the spinner and elapsed time freezing in fullscreen on macOS and Linux after a file edit or after scrolling away and back\n• Fixed the / menu closing when typing a command or skill name with accented, Japanese, Chinese, Korean or Cyrillic letters\n• Fixed letters going missing after some emoji, and background sessions redrawing the whole pane at every small change, in tmux 3.7\n• Fixed an unknown-command error repeating in a loop after source ~/.zshrc or source ~/.bashrc when mise is set up\n• Fixed Grep on macOS repeating a finished search, and sometimes losing its matches, when a file in the folder is stored only online\n• Fixed built-in tool calls being refused when a PreToolUse hook in managed settings returned updatedInput with a field the tool doesn't have\n• Fixed plugins enabled by server-managed settings loading without their MCP servers, skills or agents in VS Code and the desktop app when those settings weren't cached\n• Fixed server-managed autoCompactWindow being ignored in sessions that start without cached managed settings; running sessions now also follow changes to a managed window\n• Fixed /reload-plugins not restarting a plugin's local MCP server that had failed to start, and mouse clicks not moving the cursor in a plugin's input field (anthropics/claude-code#116701)\n• Fixed /sandbox exclude being refused when --settings turns the sandbox on (anthropics/claude-code#98592), and claude doctor printing nothing when a macOS sandbox blocks the Keychain\n• Fixed Claude repeating a connector's action, such as sending an email, when a new message from you cut it off\n• Fixed Claude still saving memories in a conversation resumed with auto-memory turned off by CLAUDE_CODE_DISABLE_AUTO_MEMORY or --safe-mode\n• Fixed Claude not seeing why a command was flagged after you answer No to a dangerous rm, or to auto mode's prompt after repeated blocks, on Opus 5.5 and later models\n• Fixed claude -p --input-format stream-json failing with \"This model does not support assistant message prefill\" when a user message with empty content followed a reply\n• Fixed claude setup-token printing its token with a line break in narrow terminals, which made a copied token fail to sign in\n• Windows: Fixed conversation history losing messages when antivirus, backup or sync software briefly locked the transcript file\n• Windows: Fixed programs such as tail, grep and dev servers running on after a Monitor or npm run was stopped\n• Windows: Fixed Glob and Grep finding nothing for a pattern such as src/*.ts when searching a folder below the working directory\n• Windows: Fixed rows shifting one column further left on each line after opening a background session, until the window was resized\n• Changed /code-review in claude -p and VS Code, on Opus 5.5 and Fable below max effort, to look for missed bugs and hide minor findings; --include-nits or --include-pre-existing shows them\n• [VSCode] Fixed \"string not found\" after changing a proposed edit of text with direction marks, such as Hebrew or Arabic (regression in 2.1.349)\n\nImprovements:\n• Improved reliability on recent macOS versions, where pasting text into the terminal could make the system end a session\n• Improved /model behind a Claude apps gateway: it now shows the Opus, Sonnet and Haiku versions that the gateway offers\n• Improved /mcp to list a project's .mcp.json servers that are pending approval or were rejected, with what to do about each\n• Improved auto mode on Bedrock, Vertex, Foundry and gateways: the safety check of a subagent's actions now reads your recent messages\n• Improved Node's fetch and https in the macOS and Linux sandbox: when they can't reach an allowed host, Claude is told to retry with NODE_USE_ENV_PROXY=1, which sandbox auto-allow now accepts\n• Windows: Improved Grep and Glob speed by reusing one search process, including on Bedrock, Vertex and Foundry; to opt out, set USE_BUILTIN_RIPGREP=0 with rg on PATH\n\nRemoval:\n• Removed the experimental CLAUDE_CODE_ENABLE_XAA sign-in for MCP servers (claude mcp xaa, --xaa, oauth.xaa, xaaIdp); these servers now use normal OAuth sign-in in /mcp\n\nSecurity/safety change:\n• Changed auto mode to block a recursive delete that its safety check flags even if an ask rule covers it, where you can allow a blocked command; the rule's prompt opens once you allow a retry\n\nOther changes:\n• Updated Claude apps gateway defaults: to stay on an older Opus or Sonnet, set ANTHROPIC_DEFAULT_OPUS_MODEL or ANTHROPIC_DEFAULT_SONNET_MODEL\n• Changed fullscreen scroll acceleration to be off by default in https://t.co/yspUWSrord, Ghostty and Rex; set wheelScrollAccelerationEnabled to true to turn it back on\n• Changed commands over a minute old to move to the background when a subagent has a message, on Bedrock, Vertex and Foundry, or with telemetry off (not in claude -p or on self-hosted runners)\n• Changed PostToolUse hooks to see an empty success, with no output, for a command moved this way; CLAUDE_CODE_DISABLE_BACKGROUND_TASKS=1 avoids this but turns off all background tasks\n• Changed Pro, Max and Ultra sessions with custom certificate or TLS settings: some model requests now use paths under /v1/messages/. Proxy rules should match the /v1/messages prefix\n• Changed soon (January 5, 2027 or later): all paid subscriptions behind a proxy or custom CA will send some requests to paths under /v1/messages/. Proxy rules should match the /v1/messages prefix\n• Changed subscriptions to events from MCP servers to no longer end after 30 minutes in Remote Control, VS Code and Claude Desktop sessions\n• Changed the folder trust question in claude remote-control and claude ultrareview to a menu that starts on No\n• Changed claude plugin list --json to show ＄{user_config.*} placeholders for a plugin's .mcpb or .dxt server, as it does for other plugin servers\n• Changed the Artifact tool to publish pages and files of up to 32 MiB, up from 23 MiB\n• Changed auto-compact in Claude Desktop's Claude tab on third-party providers to a 500K window on Sonnet 5.5 and Haiku 5.5 (was 1M); admins can set autoCompactWindow to change it\n• Self-hosted runner: Added log warnings for a broken managed-mcp.json, invalid managed settings, mcpServers in settings.json (ignored there), and a host's MCP server that fails or needs a sign-in\n• Self-hosted runner: Changed (breaking) log text, so update your alerts. may be severed and NOT reaching the child are gone; look for WARNING lines with NOT delivered or never acked\n• Self-hosted runner: Changed (breaking) EnterWorktree, with workspace trust, to refuse a submodule or a repository the session didn't start with; use cd, or add --add-dir <path> in your wrapper\n• [VSCode] Added a warning in the last 3 days before your sign-in expires, with a link to sign in again\n• [VSCode] Fixed a session leaving Manual mode when reloaded or reopened after another mode was picked in a different session\n• [VSCode] Fixed code typed into a leftover tab of a proposed edit, such as one opened from Search, being lost when you saved it; that tab is now read-only\n• [VSCode] Fixed a proposed edit being rejected and your own changes to it lost when you clicked Claude Code's terminal tab, then closed the diff tab and chose Save\n• [VSCode] Fixed some prompts being lost when the window reloaded while Claude Code was starting, and the \"stopped responding\" notice hiding unsent text\n• [VSCode] Fixed a chat that stopped at the usage limit starting a turn by itself after the window reloaded\n• [VSCode] Fixed chats failing to start with \"toUpperCase is not a function\" when certain other extensions are installed (anthropics/claude-code#116393)\n• [VSCode] Fixed a false \"Diffs didn't load\" warning, and a false plugin warning on tool calls, after a remote window was minimized\n• [Claude Code on the web] Added a warning when the GitHub repository you pick for a cloud session is one your GitHub account may not be able to access or push to\n• [Claude Code on the web] Added a \"Skip for now\" button to the GitHub step of cloud session setup for some Team and Enterprise members, who before couldn't continue without connecting GitHub\n• [Claude Code on the web] Fixed editing a message, Rewind and side chats often failing in cloud sessions that had stopped while idle; they now usually start the session again\n• [Claude Code on the web] Fixed some cloud sessions starting with repositories missing when the first clone was interrupted; the session now usually clones them again\n• [Claude Code on the web] Fixed an MCP server's form, which asks for your input, disappearing when you reload a cloud session's page, or not showing if you open the session while it waits\n• [Claude Code on the web] Fixed some cloud sessions looking idle in the sidebar while Claude waited for a build or test run it had started in the background\n• [Claude Code on the web] Changed scheduled tasks whose model your organization turned off: a Sonnet task, for example, now usually runs on the newest allowed Sonnet instead of switching to Opus\n• [Claude Tag] Added effort control in Slack: mention Claude with !effort and a level, such as !effort xhigh, to set how hard it works in that thread\n• [Claude Tag] Added path patterns to allowed domains in access bundles, so admins can allow only some paths on a domain\n• [Code Review] Fixed some new pull requests never getting a review when Claude didn't receive the notice that they opened; a label, reviewer or edit soon after can now start one\n\nSource: https://t.co/mFVhtjzfpH\n\nClaude Code 2.1.352 system prompt updates\n\nNotable changes:\n1) System prompt, skill list: added “auto mode (\"what does auto mode approve\", \"where do I manage approvals\")” to the update-config description. The claude-code-guide agent prompt repeats the same wording in its project skill list.\n2) System prompt, skill list: added \"Pass --stack when asked to review a whole stack of branches.\" to the code-review description.\n3) System prompt, While auto mode is active: added \"If you ask the user in your message to approve an action, end with that question in a paragraph of its own, so they can see exactly what they would be approving.\" It also says \"Name each action and its target in plain words, without links…\" and \"This changes how you ask, not how often.\"\n4) Read tool description: replaced \"Reads up to 2000 lines by default.\" with \"By default, returns up to 25,000 tokens a call, however many lines that is. A longer file comes as its first page, or as an error that says how to read it.\"\n\nLinks:\n1) https://t.co/m5j44eqWJ8\n2) https://t.co/4qjoxCIupr\n3) https://t.co/h7KwOuHoOC\n4) https://t.co/nhV1weLBa2\n\nClaude Code 2.1.352 further changes\n\nMetadata:\n• Bundle file size: +260.6 kB (+0.9%)\n• Prompt tokens: +151 (+0.3%)\n\nFiles:\n• metadata: https://t.co/ebGDT5aUQQ\n• prompt stats: https://t.co/FNivXIBqTA\n\nOther prompt/string highlights:\n1) Code review findings can now be grouped by branch when requested.\n2) Scheduled work resumes with the input from its instructions or latest reminder instead of reusing the same input every time.\n\nLinks:\n1) https://t.co/ITnHZLM64d\n2) https://t.co/xyaWoVlP6t\n\nMore details: https://t.co/Rv0Mw28TWm",
+    "key_points": [
+      "/code-review --stack reviews a branch and the ones it is stacked on, grouped by branch.",
+      "Settings can deny or ask on one parameter of an MCP tool.",
+      "Fixes npm updates that left a broken install after a cut-off download.",
+      "Proxy rules for paid plans should match the /v1/messages prefix from Jan 5, 2027."
+    ],
+    "action": "Update Claude Code to 2.1.352 and check any proxy allowlist matches the /v1/messages prefix.",
+    "links": [
+      {
+        "title": "Claude Code CHANGELOG",
+        "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md#21352",
+        "short": "https://t.co/mFVhtjzfpH"
+      },
+      {
+        "title": "claude-code-changelog: 2.1.352 diff",
+        "url": "https://github.com/marckrenn/claude-code-changelog/commit/00ef447849ed31344210fc8dc159cf7f0f8dd2a3/cc-prompt.md#diff-b0a16d13c25d701124251a8943c92de0ff67deacae73de1e83107722f5e5d7f1L122-R122",
+        "short": "https://t.co/m5j44eqWJ8"
+      },
+      {
+        "title": "claude-code-changelog: 2.1.352 diff",
+        "url": "https://github.com/marckrenn/claude-code-changelog/commit/00ef447849ed31344210fc8dc159cf7f0f8dd2a3/cc-prompt.md#diff-b0a16d13c25d701124251a8943c92de0ff67deacae73de1e83107722f5e5d7f1L124-R124",
+        "short": "https://t.co/4qjoxCIupr"
+      },
+      {
+        "title": "claude-code-changelog: 2.1.352 diff",
+        "url": "https://github.com/marckrenn/claude-code-changelog/commit/00ef447849ed31344210fc8dc159cf7f0f8dd2a3/cc-prompt.md#diff-b0a16d13c25d701124251a8943c92de0ff67deacae73de1e83107722f5e5d7f1R139",
+        "short": "https://t.co/h7KwOuHoOC"
+      },
+      {
+        "title": "claude-code-changelog: 2.1.352 diff",
+        "url": "https://github.com/marckrenn/claude-code-changelog/commit/00ef447849ed31344210fc8dc159cf7f0f8dd2a3/cc-prompt.md#diff-b0a16d13c25d701124251a8943c92de0ff67deacae73de1e83107722f5e5d7f1L1023-R1025",
+        "short": "https://t.co/nhV1weLBa2"
+      },
+      {
+        "title": "claude-code-changelog: 2.1.352 diff",
+        "url": "https://github.com/marckrenn/claude-code-changelog/commit/60dc07ce83e6cc30f8e7bfa22ed46a959e470aec/meta/metadata.md#diff-a08dfa163baef97ea4f56d29009ac65f5f7dbc46e3a58e80d7aa06a2a2520899L10-R10",
+        "short": "https://t.co/ebGDT5aUQQ"
+      },
+      {
+        "title": "claude-code-changelog: 2.1.352 diff",
+        "url": "https://github.com/marckrenn/claude-code-changelog/commit/60dc07ce83e6cc30f8e7bfa22ed46a959e470aec/meta/prompt-stats.md#diff-fa8e31336ece71d159f37b6fd4ed0c61939849140bd5c08c7ca793b5b2ae7f58L1-R1",
+        "short": "https://t.co/FNivXIBqTA"
+      },
+      {
+        "title": "claude-code-changelog: 2.1.352 diff",
+        "url": "https://github.com/marckrenn/claude-code-changelog/commit/ab3af8b1d47ca2f75cfac6f32eeffa1e8794071e/system-prompts/tool-description-report-findings.md#diff-0e61087477fa18792f3432a0896381784b2606bdeb4fab07ae1bcb3038a6720eR71",
+        "short": "https://t.co/ITnHZLM64d"
+      },
+      {
+        "title": "claude-code-changelog: 2.1.352 diff",
+        "url": "https://github.com/marckrenn/claude-code-changelog/commit/836b8aa5eb32886badd787c513405e3e016ee3bf/system-prompts/tool-description-schedule-wakeup.md#diff-315fda462a5f1f766c485882603964a410b133c07cd26993335e598ece50e25cL60-R58",
+        "short": "https://t.co/xyaWoVlP6t"
+      },
+      {
+        "title": "claude-code-changelog: v2.1.352 release",
+        "url": "https://github.com/marckrenn/claude-code-changelog/releases/tag/v2.1.352",
+        "short": "https://t.co/Rv0Mw28TWm"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/ext_tw_video_thumb/2133636374108553216/pu/img/a1kGG97BaFmg1toE.jpg",
+        "alt": "Video thumbnail for the 2.1.352 release"
+      }
+    ]
   }
 ]
