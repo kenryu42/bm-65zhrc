@@ -1,0 +1,323 @@
+{
+  "date": "2026-12-19",
+  "title": "Trust the proof, not the test",
+  "subtitle": "A fake take-home breached 1Password; Rattle, PDD Kit and FlashProve ship proofs",
+  "editor_note": "A fake coding test got inside 1Password, so trust in a task that only looks like a test is now a risk. On the same day, Anthropic and GitHub shipped tools that prove code and models do what they say.",
+  "theme": {
+    "palette": "plum",
+    "fonts": "mono-serif",
+    "accent": "#8b5cf6"
+  },
+  "sections": [
+    {
+      "type": "cover-story",
+      "scan": "2133987735799283789",
+      "kicker": "Cover story",
+      "headline": "Anthropic's Rattle: code that ships with its proof",
+      "deck": "A research-preview language where the compiler checks a proof with every build.",
+      "variant": "split",
+      "art": "cover-proof.jpg",
+      "art_alt": "Interlocking violet blocks stacked into a stair, each joint sealed with a thin line of light",
+      "why": "Proof-carrying code is the agent-era answer to reviewing diffs you didn't write.",
+      "source_label": "GitHub: anthropics/rattle"
+    },
+    {
+      "type": "corner",
+      "corner": "brief",
+      "deck": "Your stack moved overnight."
+    },
+    {
+      "type": "brief-grid",
+      "headline": "Ship, patch, prove",
+      "columns": 3,
+      "items": [
+        {
+          "scan": "2134049880582865239",
+          "headline": "Bun 1.5 is out",
+          "why": "You run Bun: AOT compile and a built-in linter could replace two tools.",
+          "source_label": "Bun blog"
+        },
+        {
+          "scan": "2133986585398165709",
+          "headline": "LiteLLM flaw reached a Claude Code machine",
+          "why": "If a LiteLLM proxy sits in front of your agents, patch it and rotate its keys.",
+          "tags": [
+            "unverified"
+          ],
+          "source_label": "The Hacker News"
+        },
+        {
+          "scan": "2134029944489419182",
+          "headline": "Claude Code 2.1.353: MCP skills go GA",
+          "why": "MCP servers can now ship skills to your sessions; check what yours add.",
+          "tags": [
+            "unverified"
+          ],
+          "source_label": "Claude Code Changelog"
+        },
+        {
+          "scan": "2134007389573517371",
+          "headline": "Self-hosted Claude Managed Agents",
+          "why": "Session history and tool runs stay on your own infrastructure.",
+          "source_label": "ClaudeDevs"
+        },
+        {
+          "scan": "2133985631860846733",
+          "headline": "FlashProve proves which model served you",
+          "why": "A check on providers, not just on code: proof the right model and safeguards ran.",
+          "source_label": "Anthropic"
+        },
+        {
+          "scan": "2133974958921617738",
+          "headline": "GitHub Next opens PDD Kit",
+          "why": "Formal verification for agent-written TypeScript, without being a proofs expert.",
+          "source_label": "GitHub Next"
+        }
+      ]
+    },
+    {
+      "type": "interlude",
+      "variant": "quiet",
+      "art": "interlude-seams.jpg",
+      "art_alt": "A thin violet band crossed by a row of small stitched seams"
+    },
+    {
+      "type": "corner",
+      "corner": "lead",
+      "deck": "The take-home was the attack."
+    },
+    {
+      "type": "feature",
+      "scan": "2133812004527726856",
+      "headline": "1Password was breached through a fake job interview",
+      "deck": "A malicious coding test led to GitHub tokens, then production.",
+      "span": "half",
+      "why": "You're job hunting: run every take-home in a throwaway VM, never near your keys.",
+      "source_label": "The Hacker News"
+    },
+    {
+      "type": "pull-quote",
+      "scan": "2133812004527726856",
+      "quote": "A malicious coding test led to stolen GitHub credentials, compromised production code, and customer account data theft.",
+      "variant": "bar",
+      "span": "half"
+    },
+    {
+      "type": "corner",
+      "corner": "field-notes",
+      "deck": "What agents do when nobody checks."
+    },
+    {
+      "type": "numbered-list",
+      "headline": "Notes from the timeline",
+      "variant": "compact",
+      "items": [
+        {
+          "scan": "2133945640183029857",
+          "headline": "Compaction can trap agents in a loop",
+          "why": "One run burned 132M tokens; a progress file outside the summary fixed it.",
+          "source_label": "arXiv via DAIR.AI"
+        },
+        {
+          "scan": "2134016302587035725",
+          "headline": "OpenAI measures who understands Codex runs",
+          "why": "Oversight means knowing what the agent chose, not only what it shipped.",
+          "source_label": "OpenAI"
+        }
+      ]
+    },
+    {
+      "type": "compare",
+      "headline": "Did LLMs make the code better?",
+      "variant": "versus",
+      "items": [
+        {
+          "scan": "2133906147124138255",
+          "label": "dax: yes",
+          "why": "opencode reports fewer bugs and security issues since leaning on LLMs.",
+          "tags": [
+            "unverified"
+          ]
+        },
+        {
+          "scan": "2133956574033142089",
+          "label": "Mitchell: it shows",
+          "why": "Built-in-a-week launches, he says, look like it.",
+          "tags": [
+            "unverified"
+          ]
+        }
+      ],
+      "verdict": "Both can be true: speed helps when the checks are real."
+    },
+    {
+      "type": "interlude",
+      "variant": "wide",
+      "art": "interlude-lattice.jpg",
+      "art_alt": "A soft violet lattice fading into dusk across a wide field"
+    },
+    {
+      "type": "corner",
+      "corner": "japan-desk",
+      "label": "日本から",
+      "deck": "利上げと、仕事の現場。"
+    },
+    {
+      "type": "brief-grid",
+      "headline": "今日の日本",
+      "columns": 2,
+      "items": [
+        {
+          "scan": "2133791988067807273",
+          "why": "金利と為替が動き、来年の生活費と採用環境に響く。",
+          "source_label": "日本経済新聞"
+        },
+        {
+          "scan": "2133841442728726910",
+          "why": "案件探しの現場の声。経験の幅が受注を分ける。",
+          "tags": [
+            "unverified"
+          ],
+          "source_label": "X"
+        },
+        {
+          "scan": "2133849756652966386",
+          "why": "大企業がClaude Codeを定額で全員に配る実例。",
+          "source_label": "CodeZine"
+        },
+        {
+          "scan": "2133775695214248443",
+          "why": "一年分のClaude Codeの変化を日本語でまとめて読める。",
+          "source_label": "Speaker Deck"
+        }
+      ]
+    },
+    {
+      "type": "corner",
+      "corner": "adjacent",
+      "deck": "One step out: models, proofs and pay."
+    },
+    {
+      "type": "brief-grid",
+      "headline": "Around the edges",
+      "columns": 2,
+      "variant": "plain",
+      "items": [
+        {
+          "scan": "2133972228161327373",
+          "why": "Opus-level scores at a third of the cost, with more hallucination.",
+          "tags": [
+            "unverified"
+          ],
+          "source_label": "Artificial Analysis"
+        },
+        {
+          "scan": "2134035004175028414",
+          "why": "A 30B Apache-2.0 coder that runs on one consumer GPU.",
+          "source_label": "Meta"
+        },
+        {
+          "scan": "2133951673626144982",
+          "why": "A lab benchmarking inside Claude Code says the harness is not the moat.",
+          "tags": [
+            "unverified"
+          ],
+          "source_label": "DeepSeek"
+        },
+        {
+          "scan": "2134005522604892604",
+          "why": "A rival proof-language author on what Rattle means for small builders.",
+          "source_label": "X"
+        },
+        {
+          "scan": "2133992942901813277",
+          "why": "Chess survives AI because play can be verified as human; most work can't.",
+          "source_label": "X"
+        },
+        {
+          "scan": "2133943958510461274",
+          "why": "For your job hunt: the top of the market is far above Big Tech pay.",
+          "tags": [
+            "unverified"
+          ],
+          "source_label": "X"
+        }
+      ]
+    },
+    {
+      "type": "interlude",
+      "variant": "square",
+      "art": "interlude-knot.jpg",
+      "art_alt": "A single violet knot of thread resting on dark paper"
+    },
+    {
+      "type": "corner",
+      "corner": "open-window",
+      "deck": "Fees, power, fire and soil."
+    },
+    {
+      "type": "numbered-list",
+      "headline": "Worth knowing",
+      "variant": "large",
+      "items": [
+        {
+          "scan": "2133892060067287482",
+          "why": "A merchant big enough can simply say no to card fees.",
+          "tags": [
+            "new-to-you",
+            "unverified"
+          ],
+          "source_label": "X"
+        },
+        {
+          "scan": "2134059382002340330",
+          "why": "A quarter of a country's grid for 0.1% of its jobs.",
+          "tags": [
+            "new-to-you",
+            "unverified"
+          ],
+          "source_label": "Central Bank of Ireland"
+        },
+        {
+          "scan": "2133705070072234242",
+          "why": "A slow ocean pattern may set the size of western fire seasons.",
+          "tags": [
+            "new-to-you"
+          ],
+          "source_label": "Lamont-Doherty"
+        },
+        {
+          "scan": "2133852935893258336",
+          "why": "Most of the EU's soil is in poor shape, and now it gets measured.",
+          "tags": [
+            "new-to-you"
+          ],
+          "source_label": "European Commission"
+        }
+      ]
+    },
+    {
+      "type": "image-of-the-day",
+      "art": "iotd-keystone.jpg",
+      "headline": "The keystone holds",
+      "caption": "An arch stands only when every stone is checked; trust the joint you can test.",
+      "art_alt": "A stone arch of violet blocks over still water at dusk, its keystone faintly glowing"
+    },
+    {
+      "type": "corner",
+      "corner": "kicker"
+    },
+    {
+      "type": "closer",
+      "scan": "2133808190491910423",
+      "headline": "Piltdown Man: a 40-year fake",
+      "variant": "photo",
+      "note": "Unveiled 114 years ago this week; experts trusted it for four decades.",
+      "why": "The oldest lesson in the issue: check the evidence, not the reputation.",
+      "tags": [
+        "new-to-you",
+        "unverified"
+      ]
+    }
+  ]
+}
