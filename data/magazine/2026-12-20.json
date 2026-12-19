@@ -1,0 +1,417 @@
+{
+  "date": "2026-12-20",
+  "title": "Who may climb the ladder",
+  "subtitle": "Anthropic gates LLM research on its next Opus; builders answer with checks and open weights",
+  "editor_note": "Anthropic will block LLM pretraining research on its next Opus, and the backlash filled the timeline. The best answer from builders today: check the work, and keep the ladder open.",
+  "theme": {
+    "palette": "sunset",
+    "fonts": "serif-sans",
+    "accent": "#c2410c"
+  },
+  "sections": [
+    {
+      "type": "cover-story",
+      "scan": "2134118897267728668",
+      "kicker": "Cover story",
+      "headline": "Anthropic will block LLM research on its next Opus",
+      "deck": "Blocked work falls back to an older model; Anthropic's own models stay unlimited.",
+      "variant": "split",
+      "art": "cover-ladder.jpg",
+      "art_alt": "A tall ladder leaning on a sunlit orange wall, its upper rungs behind a closed gate",
+      "why": "You build on Claude daily: expect visible blocks and fallbacks, and false positives.",
+      "source_label": "Sam McCandlish, Anthropic"
+    },
+    {
+      "type": "corner",
+      "corner": "brief",
+      "deck": "Patch, ship, read the fine print."
+    },
+    {
+      "type": "brief-grid",
+      "headline": "Overnight in your stack",
+      "columns": 2,
+      "items": [
+        {
+          "scan": "2134242350163714469",
+          "headline": "A GitHub comment could own vLLM's CI",
+          "why": "Comment-triggered workflows are a real door; check yours.",
+          "source_label": "Vanta via THN"
+        },
+        {
+          "scan": "2134188693586108730",
+          "headline": "Linux 9.8 kernel flaw: MPTCP-off no longer saves you",
+          "why": "Your Linux boxes need the kernel patch, not a workaround.",
+          "source_label": "The Hacker News"
+        },
+        {
+          "scan": "2134227246714179602",
+          "headline": "alwaysdata: all hosted data exposed for 30+ hours",
+          "why": "Another host breach that turns every stored secret into a rotation job.",
+          "source_label": "alwaysdata"
+        },
+        {
+          "scan": "2134305916954833335",
+          "headline": "Bun 1.5 AOT in production: 69% less memory",
+          "why": "First real numbers after yesterday's release; one app, so test your own.",
+          "tags": [
+            "unverified"
+          ],
+          "source_label": "X"
+        },
+        {
+          "scan": "2134049289131147427",
+          "headline": "Guide: ship skills through an MCP server",
+          "why": "Skills over MCP just went GA; this shows the setup.",
+          "source_label": "Medium"
+        },
+        {
+          "scan": "2134060885987471740",
+          "headline": "Vercel Token Pass now from $5",
+          "why": "Cheap tokens with zero retention, usable from any coding agent.",
+          "source_label": "Vercel changelog"
+        },
+        {
+          "scan": "2134404866571399541",
+          "headline": "OpenAI's Skydive agent reaches Windows",
+          "why": "Screen-reading agents spread to more desktops.",
+          "source_label": "Sam Altman"
+        },
+        {
+          "scan": "2134132514877030684",
+          "headline": "T3 Code 0.1.17: 2,500 changes in six days",
+          "why": "An open coding-agent client moving very fast.",
+          "tags": [
+            "unverified"
+          ],
+          "source_label": "X"
+        }
+      ]
+    },
+    {
+      "type": "interlude",
+      "variant": "quiet",
+      "art": "interlude-rungs.jpg",
+      "art_alt": "A row of short amber rungs fading across a dusk strip"
+    },
+    {
+      "type": "corner",
+      "corner": "lead",
+      "deck": "What a block costs on real work."
+    },
+    {
+      "type": "feature",
+      "scan": "2134034224642773475",
+      "headline": "Claude's safeguards pushed a mathematician to a weaker model",
+      "deck": "Levent Alpöge on why his Lean proofs came out a mess.",
+      "span": "half",
+      "art": "lead-locked-proof.jpg",
+      "art_alt": "A long folded paper scroll on a warm desk, its far end held under a small brass clamp",
+      "why": "A preview of tomorrow's false positives, and from someone who still backs the trade.",
+      "source_label": "X"
+    },
+    {
+      "type": "pull-quote",
+      "scan": "2134034224642773475",
+      "quote": "What proved possible was to drop to a weaker model and operate programmatically",
+      "variant": "bar",
+      "span": "half"
+    },
+    {
+      "type": "corner",
+      "corner": "field-notes",
+      "deck": "Pushback, then the better habit."
+    },
+    {
+      "type": "numbered-list",
+      "headline": "How builders took it",
+      "variant": "compact",
+      "items": [
+        {
+          "scan": "2134197705660416199",
+          "why": "No transparency on downgrades is the engineer's complaint.",
+          "source_label": "X"
+        },
+        {
+          "scan": "2134183019128947092",
+          "why": "Blocks already misfire; wider ones raise the stress of every prompt.",
+          "source_label": "X"
+        },
+        {
+          "scan": "2134296969354817942",
+          "why": "A safety researcher is the first to walk.",
+          "tags": [
+            "new-voice"
+          ],
+          "source_label": "X"
+        },
+        {
+          "scan": "2134320626232123636",
+          "why": "The frontier was built on open work.",
+          "tags": [
+            "unverified"
+          ],
+          "source_label": "X"
+        },
+        {
+          "scan": "2134292257842884803",
+          "why": "Hugging Face's co-founder floats a license aimed at one company.",
+          "tags": [
+            "unverified"
+          ],
+          "source_label": "X"
+        }
+      ]
+    },
+    {
+      "type": "numbered-list",
+      "headline": "Check the work instead",
+      "variant": "compact",
+      "items": [
+        {
+          "scan": "2134195032739754184",
+          "why": "A verify skill makes Claude run your real user journey before commits.",
+          "tags": [
+            "unverified"
+          ],
+          "source_label": "X"
+        },
+        {
+          "scan": "2134378237711241729",
+          "why": "TLA+, Lean and UI tests as the place to spend tokens.",
+          "source_label": "YouTube"
+        },
+        {
+          "scan": "2134332946387726563",
+          "why": "Sandboxes, no long-lived secrets, human gates: a checklist for your agents.",
+          "tags": [
+            "unverified"
+          ],
+          "source_label": "X"
+        }
+      ]
+    },
+    {
+      "type": "interlude",
+      "variant": "wide",
+      "art": "interlude-terraces.jpg",
+      "art_alt": "Stepped orange terraces climbing into a pale evening sky"
+    },
+    {
+      "type": "corner",
+      "corner": "japan-desk",
+      "label": "日本から",
+      "deck": "認証、森、外注、そして忘れること。"
+    },
+    {
+      "type": "brief-grid",
+      "headline": "今日の日本",
+      "columns": 2,
+      "items": [
+        {
+          "scan": "2134116531386880258",
+          "why": "顔認証も限度額も破られた。銀行アプリの設定を見直したい。",
+          "tags": [
+            "unverified"
+          ],
+          "source_label": "NewsNews.Today"
+        },
+        {
+          "scan": "2134110533909372962",
+          "why": "AIで先に削られるのは外注。業務委託で働くなら要注意。",
+          "tags": [
+            "unverified"
+          ],
+          "source_label": "Business.com調査"
+        },
+        {
+          "scan": "2134129622724018565",
+          "why": "AIの計算資源が、地域の自然とぶつかり始めた。",
+          "tags": [
+            "unverified"
+          ],
+          "source_label": "X"
+        },
+        {
+          "scan": "2134130278931329359",
+          "why": "全部を管理しない、という設計の話。",
+          "tags": [
+            "unverified"
+          ],
+          "source_label": "X"
+        },
+        {
+          "scan": "2134101422556021052",
+          "why": "抜歯せずに歯を残せるかもしれない再生医療。",
+          "tags": [
+            "unverified"
+          ],
+          "source_label": "X"
+        }
+      ]
+    },
+    {
+      "type": "corner",
+      "corner": "adjacent",
+      "deck": "Safety, open weights and who gets hired."
+    },
+    {
+      "type": "brief-grid",
+      "headline": "One step out",
+      "columns": 2,
+      "variant": "plain",
+      "items": [
+        {
+          "scan": "2134011578966216936",
+          "headline": "Neel Nanda quits Google to buy time",
+          "why": "Google's interpretability lead says safety is behind; the other side of today's debate.",
+          "tags": [
+            "unverified"
+          ],
+          "source_label": "X"
+        },
+        {
+          "scan": "2134306072785563740",
+          "why": "Models shine where answers can be checked, which is why verification matters.",
+          "tags": [
+            "unverified"
+          ],
+          "source_label": "X"
+        },
+        {
+          "scan": "2134148372563185700",
+          "why": "MIT-licensed weights as a reply to closed research.",
+          "tags": [
+            "unverified"
+          ],
+          "source_label": "X"
+        },
+        {
+          "scan": "2134230105627279545",
+          "why": "A big agent shop routing away from Opus on user outcomes.",
+          "tags": [
+            "unverified"
+          ],
+          "source_label": "X"
+        },
+        {
+          "scan": "2134108051481481279",
+          "why": "Agents running a business end to end, with a clear winner.",
+          "tags": [
+            "unverified"
+          ],
+          "source_label": "Andon Labs"
+        },
+        {
+          "scan": "2134315247301272013",
+          "why": "Rare randomized evidence on agents in real work.",
+          "source_label": "arXiv"
+        },
+        {
+          "scan": "2134060291562561814",
+          "why": "Scaling laws for many agents working one problem.",
+          "tags": [
+            "unverified"
+          ],
+          "source_label": "Paradigm"
+        },
+        {
+          "scan": "2134355612456624357",
+          "why": "The JavaScript spec as a Lean proof target.",
+          "source_label": "GitHub"
+        },
+        {
+          "scan": "2134227982709625047",
+          "headline": "Bun's creator: proofs replace unit tests in 2027",
+          "why": "Five lines that set the direction for your runtime.",
+          "tags": [
+            "unverified"
+          ],
+          "source_label": "X"
+        },
+        {
+          "scan": "2134024211408867782",
+          "headline": "Mistral is hiring for its self-improvement team",
+          "why": "For your job hunt: Mistral wants AI scientists for its self-improvement research.",
+          "source_label": "Mistral jobs"
+        },
+        {
+          "scan": "2134036247555289094",
+          "why": "A university preparing for AI-driven attacks the old way: paper.",
+          "source_label": "Bloomberg"
+        }
+      ]
+    },
+    {
+      "type": "interlude",
+      "variant": "square",
+      "art": "interlude-gate.jpg",
+      "art_alt": "A small open gate standing alone in a warm empty field"
+    },
+    {
+      "type": "corner",
+      "corner": "open-window",
+      "deck": "Blood tests, earth birds, old presses, new words."
+    },
+    {
+      "type": "numbered-list",
+      "headline": "Worth knowing",
+      "variant": "large",
+      "items": [
+        {
+          "scan": "2134286650838519892",
+          "why": "A simple blood draw is replacing scans in Alzheimer's diagnosis, fast.",
+          "tags": [
+            "new-to-you"
+          ],
+          "source_label": "Medscape"
+        },
+        {
+          "scan": "2134283507014770736",
+          "why": "Ancient earthworks still hide under forests, found from public laser maps.",
+          "tags": [
+            "new-to-you",
+            "unverified"
+          ],
+          "source_label": "X"
+        },
+        {
+          "scan": "2134312298856538243",
+          "why": "A 124-year-old press still doing its job every December.",
+          "tags": [
+            "new-to-you",
+            "unverified"
+          ],
+          "source_label": "X"
+        },
+        {
+          "scan": "2134350143730098381",
+          "why": "One word's spike in theses shows how fast AI prose spread.",
+          "tags": [
+            "new-to-you",
+            "unverified"
+          ],
+          "source_label": "Daniel Lemire"
+        }
+      ]
+    },
+    {
+      "type": "image-of-the-day",
+      "art": "iotd-ladder-dusk.jpg",
+      "headline": "Many ladders",
+      "caption": "One gate closes on one ladder; across the field, others are already leaning on the wall.",
+      "art_alt": "Several wooden ladders leaning against a long orange wall at dusk, one behind a closed gate"
+    },
+    {
+      "type": "corner",
+      "corner": "kicker"
+    },
+    {
+      "type": "closer",
+      "scan": "2134239317824581743",
+      "headline": "蔡伦宣布：禁止在纸上记录造纸术",
+      "note": "Satire: history's inventors ban using their invention to study it.",
+      "why": "The day's argument, told as a joke from Chinese X.",
+      "source_label": "X"
+    }
+  ]
+}

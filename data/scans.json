@@ -27167,5 +27167,1034 @@
         "link": "https://t.co/emZNUieRt8"
       }
     ]
+  },
+  {
+    "id": "2134118897267728668",
+    "url": "https://x.com/Sam_McCandlish/status/2134118897267728668",
+    "author": {
+      "name": "Sam McCandlish",
+      "handle": "Sam_McCandlish"
+    },
+    "posted_at": "2026-12-19T02:49:29.000Z",
+    "saved_at": "2026-12-20T08:40:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "news",
+    "tldr": "Anthropic will block LLM pretraining research on its next Opus model",
+    "summary": "Anthropic co-founder Sam McCandlish says the next Opus model will block LLM pretraining research, falling back to an earlier model, and that releases since Fable 5.2 were trained to improve more slowly at LLM research. Anthropic's own research models are exempt.",
+    "text": "We’re expanding our safeguards on the use of Claude for AI research. Starting with our next Opus model, we’ll block research on LLM pretraining. These blocks will be visible, and blocked work will fall back to an earlier Claude model automatically in our apps. API developers can opt in to that fallback. Since Fable 5.2, we’ve also made training changes that slow how quickly our publicly released models improve at LLM research.\n\nBoth measures are designed to keep these models from advancing substantially beyond the capabilities of Opus 5.5 in this area.\n\nI don’t take this decision lightly, and I know it won’t be popular. Some legitimate research will be blocked, and sometimes unrelated work, too. We’re working hard to make these blocks more accurate over time and reduce false positives. But the pace of AI development is accelerating, and I think that requires us to act.\n\nIn particular, models are getting increasingly capable at discovering compute multipliers: algorithms that allow developers to build even more powerful models with the same amount of compute.\n\nIf compute multipliers became trivial to discover, the risks of powerful AI would spread fast.  I don’t want Claude to help build dangerous models without safeguards that others could use to build bioweapons or launch cyberattacks. I don’t want Claude to feed an intelligence explosion that humans can’t control, or help authoritarian governments close the gap with democracies.\n\nTo be clear, we aren’t blocking all AI research. Everyday coding isn’t targeted, and neither is non-LLM machine learning in areas like finance, recommendation systems, or fraud prevention.\n\nOur own research models don’t have these limits. The same risks apply to us, but when our models help us find a compute multiplier, we do our best to guard it, test what we build with it, and slow down when we need to. When a released model helps someone else find one, we can't do any of that.\n\nIn parallel, we’re taking steps to manage our own risks, delaying our next major pretraining run by at least six weeks, testing a two-week waiting period before we use our next frontier models on capabilities work, and embedding external evaluators to help assess our safety and security. We would prefer that steps like these are backed by laws that apply to every frontier developer, including us.\n\nI want Claude to keep getting more useful, and I also want AI development to move at a pace that AI safety can keep up with. This is our attempt to do both. I think the risks of accelerating AI development will be much lower if each developer tackles these concerns head-on. I’ve set out more of my thinking here: https://t.co/ywj7R3N8Be",
+    "key_points": [
+      "Blocked work falls back to an earlier Claude model in the apps; API developers can opt in to that fallback.",
+      "Everyday coding and non-LLM machine learning are not targeted, but false positives are expected.",
+      "Anthropic says it is also delaying its next major pretraining run by at least six weeks."
+    ],
+    "action": "",
+    "links": [
+      {
+        "title": "Anthropic: Expanding safeguards on AI research",
+        "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+        "short": "https://t.co/ywj7R3N8Be"
+      }
+    ],
+    "media": [],
+    "pick": true
+  },
+  {
+    "id": "2134242350163714469",
+    "url": "https://x.com/TheHackersNews/status/2134242350163714469",
+    "author": {
+      "name": "The Hacker News",
+      "handle": "TheHackersNews"
+    },
+    "posted_at": "2026-12-19T11:00:03.000Z",
+    "saved_at": "2026-12-20T08:40:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "news",
+    "tldr": "A GitHub comment could take over vLLM's Intel GPU CI",
+    "summary": "The Hacker News reports Vanta found a CVSS 10.0 flaw in vLLM's Intel GPU CI/CD: a GitHub comment could trigger root-level access, credential theft and supply-chain compromise. It is fixed, with no known exploitation.",
+    "text": "⚠️ A GitHub comment was enough to put vLLM's Intel GPU infrastructure at risk.\n\nVanta details a critical CVSS 10.0 CI/CD flaw that could enable root-level access, credential theft and downstream supply-chain compromise.\n\nFixed. No known exploitation.\n\nhttps://t.co/5DAsNf6k9K https://t.co/0eqtlRBCVs",
+    "key_points": [
+      "Comment-triggered CI workflows are an attack surface.",
+      "Fixed; no known exploitation."
+    ],
+    "action": "Check your repos for workflows that run on issue_comment and lock them to trusted actors.",
+    "links": [
+      {
+        "title": "Critical CVSS 10.0 Vulnerability in vLLM's Intel GPU",
+        "url": "https://www.vanta.com/resources/pull-the-trigger-critical-cvss-10-0-vulnerability-in-vllms-intel-gpu-infrastructure-ci",
+        "image": "https://pbs.twimg.com/news_img/2133993241980620800/RYlooNwM?format=jpg&name=orig",
+        "short": "https://t.co/5DAsNf6k9K"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/tweet_video_thumb/HZ4V8wka0AA6nyY.jpg",
+        "alt": "GIF still from the post",
+        "link": "https://t.co/0eqtlRBCVs"
+      }
+    ],
+    "pick": true
+  },
+  {
+    "id": "2134188693586108730",
+    "url": "https://x.com/TheHackersNews/status/2134188693586108730",
+    "author": {
+      "name": "The Hacker News",
+      "handle": "TheHackersNews"
+    },
+    "posted_at": "2026-12-19T07:26:50.000Z",
+    "saved_at": "2026-12-20T08:40:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "news",
+    "tldr": "Project Zero triggers a 9.8 Linux kernel flaw with one TCP connection",
+    "summary": "The Hacker News reports Google Project Zero found a new way to trigger the critical Linux kernel flaw CVE-2026-98432 with a single TCP connection, so disabling Multipath TCP no longer protects unpatched servers.",
+    "text": "‼️ Disabling Multipath TCP won’t protect #Linux servers from this critical 9.8-rated kernel flaw.\n\nGoogle Project Zero has demonstrated a new way to trigger CVE-2026-98432 in lab tests using just one TCP connection.\n\nCheck if your systems are patched ↓\n\nhttps://t.co/f6J56fwzfr https://t.co/1lkiJdKcYu",
+    "key_points": [
+      "Disabling MPTCP is no longer a workaround.",
+      "Patching the kernel is the fix."
+    ],
+    "action": "Run uname -r on your Linux boxes and update any kernel that lacks the CVE-2026-98432 fix.",
+    "links": [
+      {
+        "title": "Google Finds New Way to Trigger Critical Linux",
+        "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
+        "image": "https://pbs.twimg.com/news_img/2134188708501098496/TXockpCE?format=png&name=orig",
+        "short": "https://t.co/f6J56fwzfr"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HZ4pTTebIAApD54.png",
+        "alt": "Linux kernel flaw graphic",
+        "link": "https://t.co/1lkiJdKcYu"
+      }
+    ]
+  },
+  {
+    "id": "2134227246714179602",
+    "url": "https://x.com/TheHackersNews/status/2134227246714179602",
+    "author": {
+      "name": "The Hacker News",
+      "handle": "TheHackersNews"
+    },
+    "posted_at": "2026-12-19T10:00:02.000Z",
+    "saved_at": "2026-12-20T08:40:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "news",
+    "tldr": "alwaysdata breach exposed all hosted data for over 30 hours",
+    "summary": "French host alwaysdata confirms an intrusion on 15 December in which an attacker had access to all hosted data for more than 30 hours, taking passwords, API keys and tokens; customers should treat stored secrets as compromised.",
+    "text": "🚨 BREACH ALERT: French web hosting provider alwaysdata confirms a major cyberattack.\n\nAn attacker had access to ALL hosted data for over 30 hours, stealing passwords, API keys and access tokens.\n\nCustomers must treat all stored secrets as compromised.\n\nhttps://t.co/rtW7QhCJv4 https://t.co/do1uxHhZoB",
+    "key_points": [
+      "Every secret stored on the platform should be rotated."
+    ],
+    "action": "",
+    "links": [
+      {
+        "title": "Bulletin de sécurité — Intrusion du 15 décembre",
+        "url": "https://help.alwaysdata.com/fr/blog/2026-12-18-security-bulletin-december-15-intrusion/",
+        "image": "https://pbs.twimg.com/news_img/2133916311377825792/yD77upJG?format=png&name=orig",
+        "short": "https://t.co/rtW7QhCJv4"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HZ4VpfHakAAzHda.jpg",
+        "alt": "alwaysdata breach graphic",
+        "link": "https://t.co/do1uxHhZoB"
+      }
+    ]
+  },
+  {
+    "id": "2134305916954833335",
+    "url": "https://x.com/SethWestphal/status/2134305916954833335",
+    "author": {
+      "name": "Seth Westphal",
+      "handle": "SethWestphal"
+    },
+    "posted_at": "2026-12-19T15:12:38.000Z",
+    "saved_at": "2026-12-20T08:40:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "evergreen",
+    "tldr": "Bun 1.5 AOT cut a SvelteKit app's memory by 69% in production",
+    "summary": "A developer reports compiling a SvelteKit SSR app into a standalone executable with Bun 1.5 AOT, cutting production memory 69%, CPU 56% and Docker image size 40%.",
+    "text": "Just shipped Bun 1.5 AOT to https://t.co/mTBd6Xecu8 🍕\n\nSvelteKit SSR → standalone executable\n\nProduction:\n📉 69% less memory\n📉 56% less CPU\n📦 40% smaller Docker image\nLocal benchmarks:\n⚡ 76% faster startup\n🚀 31% higher throughput\nAmazing work @jarredsumner @bunjavascript 🔥 https://t.co/qKAc29k2s7",
+    "key_points": [
+      "Local benchmarks showed 76% faster startup and 31% higher throughput."
+    ],
+    "action": "Build one small service with bun build --compile and compare its memory against your current image.",
+    "links": [
+      {
+        "title": "Edible Events (the app moved to Bun)",
+        "url": "https://www.edible-events.com",
+        "image": "https://pbs.twimg.com/news_img/2134322339093315584/VD4nKcsc?format=jpg&name=orig",
+        "short": "https://t.co/mTBd6Xecu8"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HZ6TwkEXQAAEs-B.png",
+        "alt": "Production memory and CPU charts after the Bun 1.5 AOT switch",
+        "link": "https://t.co/qKAc29k2s7"
+      }
+    ]
+  },
+  {
+    "id": "2134049289131147427",
+    "url": "https://x.com/dani_avila7/status/2134049289131147427",
+    "author": {
+      "name": "Daniel San",
+      "handle": "dani_avila7"
+    },
+    "posted_at": "2026-12-18T22:12:53.000Z",
+    "saved_at": "2026-12-20T08:40:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "evergreen",
+    "tldr": "How to ship skills to Claude Code through an MCP server",
+    "summary": "Daniel San wrote a guide to distributing skills through MCP servers, now generally available in Claude Code v2.1.353 and later.",
+    "text": "Skills over MCP are now generally available in Claude Code v2.1.353 and later\n\nI wrote a guide on how to distribute skills through MCP servers and use them in Claude Code 👇\n\nhttps://t.co/mWZGwUIsPK https://t.co/Mh9qKY2lOK",
+    "key_points": [],
+    "action": "Follow the guide to serve one of your local skills from an MCP server and load it in Claude Code.",
+    "links": [
+      {
+        "title": "Claude Code can now get skills from an",
+        "url": "https://medium.com/@dan.avila7/claude-code-can-now-get-skills-from-an-mcp-server-heres-how-to-use-them-0854aa81e124",
+        "image": "https://pbs.twimg.com/news_img/2132340899803713536/KkQM-bs7?format=jpg&name=orig",
+        "short": "https://t.co/mWZGwUIsPK"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HZ2qhLDXEAAUN8v.jpg",
+        "alt": "Diagram of skills served from an MCP server to Claude Code",
+        "link": "https://t.co/Mh9qKY2lOK"
+      }
+    ]
+  },
+  {
+    "id": "2134060885987471740",
+    "url": "https://x.com/vercel_dev/status/2134060885987471740",
+    "author": {
+      "name": "Vercel Developers",
+      "handle": "vercel_dev"
+    },
+    "posted_at": "2026-12-18T22:58:58.000Z",
+    "saved_at": "2026-12-20T08:40:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "news",
+    "tldr": "Vercel Token Pass now starts at $5 for up to $100 in tokens",
+    "summary": "Vercel's Token Pass now starts at $5 a month for up to $100 in model tokens, with zero data retention, usable in any coding agent and on the Hobby plan.",
+    "text": "Get up to $100 in tokens for $5/month.\n\n✓ Zero data retention\n✓ Runs in any coding agent\n✓ Now available on Hobby\n\nhttps://t.co/6vBK7gSd7f",
+    "key_points": [],
+    "action": "",
+    "links": [
+      {
+        "title": "Token Pass now starts at $5 for up",
+        "url": "https://vercel.com/changelog/token-pass-now-starts-at-5-for-up-to-100-in-tokens",
+        "image": "https://pbs.twimg.com/news_img/2134046387360899072/bJ9E9rdX?format=jpg&name=orig",
+        "short": "https://t.co/6vBK7gSd7f"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2134404866571399541",
+    "url": "https://x.com/sama/status/2134404866571399541",
+    "author": {
+      "name": "Sam Altman",
+      "handle": "sama"
+    },
+    "posted_at": "2026-12-19T21:45:50.000Z",
+    "saved_at": "2026-12-20T08:40:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "news",
+    "tldr": "OpenAI's Skydive computer agent comes to Windows",
+    "summary": "Sam Altman says OpenAI's Skydive desktop agent now runs on Windows, and Plus users get some access over the holidays.",
+    "text": "Skydive for Windows.\n\nAnd some access for Plus users over the holidays! https://t.co/qskTUGHIY3",
+    "key_points": [],
+    "action": "",
+    "links": [
+      {
+        "title": "Post by @ChatGPT",
+        "url": "https://twitter.com/ChatGPT/status/2134029835479499198",
+        "short": "https://t.co/qskTUGHIY3"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2134132514877030684",
+    "url": "https://x.com/theo/status/2134132514877030684",
+    "author": {
+      "name": "Theo - t3.gg",
+      "handle": "theo"
+    },
+    "posted_at": "2026-12-19T03:43:36.000Z",
+    "saved_at": "2026-12-20T08:40:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "news",
+    "tldr": "T3 Code 0.1.17 lands 2,500 changes from 240 contributors",
+    "summary": "Theo released T3 Code 0.1.17 with more than 2,500 changes in six days, over 500 performance fixes, voice notes sent straight to the model and per-repo GitHub accounts.",
+    "text": "Just cut T3 Code 0.1.17! Thank you to all 240 contributors for the OVER 2,500 CHANGES in the last 6 days!!!\n\nI'm really proud of this release. I put a lot of time into performance in this one with Neon and Astra, and landed over 500 perf wins 👀\n\nQuick taste of what else we added:\n- \"Voice notes\", send audio straight to the model instead of transcribing\n- Pin different GitHub accounts to specific repos\n- Terminal browser links now open in thread's browser (even on remote Linux machines)\n- Lots of improvements to moving environments and worktrees between machines\n- Broadcast mode for those who screen record ;)\n- Added /fork command (I hate clicking the button)\n- Ctrl+Tab to switch between recent threads on desktop (this one was lifechanging for me)\n- Filter the sidebar by environment\n- New \"Needs you\" thread status\n- Escape in the composer stops a running turn\n- Expand local skills into prompt text with \":\"\n- GitHub PR artifact support\n- Opt-in auto-updates for provider CLIs\n- MCP sign-ins refresh in the background before they expire\n- Scheduled tasks can steer into a running turn\n- Claude in Chrome is on by default (sorry about that one...)\n- Tab complete suggestions for Pi and ACP agents\n\nLet me know how this release feels! Gonna keep grind to make T3 Code the smoothest app you've ever used",
+    "key_points": [],
+    "action": "",
+    "links": [
+      {
+        "title": "Quoted post on X",
+        "url": "https://twitter.com/i/status/2131866365023965508"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HZ3zvtvaMAA9svt.jpg",
+        "alt": "Image attached to the post"
+      }
+    ]
+  },
+  {
+    "id": "2134034224642773475",
+    "url": "https://x.com/__alpoge__/status/2134034224642773475",
+    "author": {
+      "name": "levent",
+      "handle": "__alpoge__"
+    },
+    "posted_at": "2026-12-18T21:13:02.000Z",
+    "saved_at": "2026-12-20T08:40:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "evergreen",
+    "tldr": "Claude's crypto safeguards pushed a mathematician to a weaker model",
+    "summary": "Mathematician Levent Alpöge says Claude's safeguards on cryptography-related math blocked cleanup of his Lean proofs, so he dropped to a weaker model and released poor Lean, for which he apologizes; he still says safety winning was the right tradeoff.",
+    "text": "It is probably time I wrote something understandable.\n\nClaude has had robust internal and external safeguards on cryptography and related math for several weeks now. The events of the past few days have demonstrated the importance of safeguards there. The safe development of artificial intelligence is the principal thing that matters.\n\nMy behaviour has been somewhat unusual this past month, especially around the release of the proof of the Riemann Hypothesis and of the new potent definition with consequences across mathematics. In part that was just me, and in part it reflected details not yet made public.\n\n1. It is useful to start with my difficulties with the RH Lean. In brief, https://t.co/8femOQ2qiR —- specifically, once the formalization was ready and it was time to clean up the Lean, Claude would force a halt if various made-up rules were not satisfied, which was extremely frustrating. In the end I was barely able to produce suboptimal externalizable Lean that compiled, and settled for releasing that. Later my colleagues overcame all such difficulties and went further, culminating in Luke Sernau’s significantly simplified release.\n\n2. The day after GRH I did feel quite down —- what next? My still-anonymous-for-now colleague and I both quickly realized that, after all that fighting for multiplicity over the integers, abc would be available, à la Mason-Stothers. As I mentioned after GRH, philosophically I always felt Riemann would be something like the last step before one had the “right” definition. In my mathematical life the proudest thing I’ve been even remotely involved with indeed worked out, and we got The Definition.\n\n3. While The Definition is pure mathematics, we had some concern it could accelerate cryptographic research, and so were erring on the side of caution and not releasing the arguments until we could further investigate their implications safely. I am grateful to those mathematicians who understood why we might be reluctant to immediately publish. (I did also explicitly backchannel these cryptographic concerns.)\n\n4. Due to the internal safeguards and the subject matter (complexity theory with number theory!), it had been a tremendous struggle to get Claude to clean up the Lean. Indeed merely handling the mathematics, formal or informal, in any context without refusals had proven quite difficult. What proved possible was to drop to a weaker model and operate programmatically, producing the only externalizable Lean I had on Saturday morning, and in haste that is what I sent. This was obviously a mistake, especially since it could be interpreted alongside the state of the RH Lean as indicating a very worrying trend, and I apologize massively. Thankfully Luke has again overcome all difficulties and produced much higher-quality Lean for all of the results (I’ve amazing colleagues!).\n\n5. I am still quite excited to speak about this material. The point of such is to advance human understanding of mathematics, and I’ve fallen short twice in the course of this Riemann-related work: first, in the overcomplication of the GRH Lean, and second, in the sorry state of the Lean I sent Drew for verification (for which I am eternally grateful). Hopefully I will be able to make up for this in the coming months.\n\n6. I found this a formative experience in the safe and effective collaboration with artificial intelligence. Given recent events, it should not be the last. Though I had trouble in a number of the above points, the tradeoff was the correct one, and I am quite happy safety continues to win out.",
+    "key_points": [
+      "Safeguards on number theory and complexity made even informal math hard to process without refusals.",
+      "A colleague later produced much cleaner Lean for all the results.",
+      "He held back publishing over concern the work could speed up cryptographic research."
+    ],
+    "action": "",
+    "links": [
+      {
+        "title": "Anthropic research: multi-agent governance",
+        "url": "https://www.anthropic.com/research/multi-agent-governance",
+        "short": "https://t.co/8femOQ2qiR"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2134197705660416199",
+    "url": "https://x.com/GergelyOrosz/status/2134197705660416199",
+    "author": {
+      "name": "Gergely Orosz",
+      "handle": "GergelyOrosz"
+    },
+    "posted_at": "2026-12-19T08:02:39.000Z",
+    "saved_at": "2026-12-20T08:40:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "evergreen",
+    "tldr": "Gergely Orosz says Anthropic's blocks lack transparency",
+    "summary": "Gergely Orosz says Claude has already downgraded him from Fable for mundane tasks, and expects more of it, since Anthropic offers no transparency.",
+    "text": "I like Claude but given it’s downgraded me in the past from using Fable for the most mundane of tasks I expect Ant will do this more frequent \n\nAnthropic offers no transparency and it’s brand is “trust us we know what’s best for you”\n\nAs an engineer it doesn’t sit well with me https://t.co/Odl3toWH6C",
+    "key_points": [],
+    "action": "",
+    "links": [
+      {
+        "title": "Post by @sam_mccandlish",
+        "url": "https://twitter.com/sam_mccandlish/status/2134118897267728668",
+        "short": "https://t.co/Odl3toWH6C"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2134183019128947092",
+    "url": "https://x.com/alexocheema/status/2134183019128947092",
+    "author": {
+      "name": "Alex Cheema",
+      "handle": "alexocheema"
+    },
+    "posted_at": "2026-12-19T07:04:17.000Z",
+    "saved_at": "2026-12-20T08:40:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "evergreen",
+    "tldr": "Claude already blocks legit work too often, says Alex Cheema",
+    "summary": "Exo Labs' Alex Cheema says Claude is already too quick to block legitimate use, so the new research blocks will hit more than model training and make using it stressful.",
+    "text": "terrible. misanthropic.\n\nin my experience claude is already way too trigger happy blocking legit usage, so this is going to have an impact on more than just training models. officially this blocks *training research of any kind even small models* which is already bad enough.\n\nclaude will be a minefield and the cognitive overhead and stress of getting blocked will make using it feel like living under an authoritarian regime.\n\nanthropic wants a future where only they have access to frontier intelligence. as Dario said they want to be the only company left in the world.\n\ndystopia.\nthe end of innovation.\n\nglad the frontier has 3 competitors now, and hopefully a couple more coming up.\n\ntime to declaude.",
+    "key_points": [],
+    "action": "",
+    "links": [
+      {
+        "title": "Post by @sam_mccandlish",
+        "url": "https://twitter.com/sam_mccandlish/status/2134118897267728668"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2134296969354817942",
+    "url": "https://x.com/jkminder/status/2134296969354817942",
+    "author": {
+      "name": "Julian Minder",
+      "handle": "jkminder"
+    },
+    "posted_at": "2026-12-19T14:37:05.000Z",
+    "saved_at": "2026-12-20T08:40:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "news",
+    "tldr": "A pretraining safety researcher says he will leave Claude",
+    "summary": "Julian Minder, who does pretraining safety research, says the new blocks mean he will stop using Claude, calling the policy a net negative and a sign of power concentration.",
+    "text": "I do pretraining safety research. This means I will leave Claude. While I can follow some of their reasoning, I think it's a net negative for the world. A sign of the extreme power concentration we are racing towards - the gods dictating what we may still do. https://t.co/lAQFFiY6Bt",
+    "key_points": [],
+    "action": "",
+    "links": [
+      {
+        "title": "Post by @Sam_McCandlish",
+        "url": "https://twitter.com/Sam_McCandlish/status/2134118897267728668",
+        "short": "https://t.co/lAQFFiY6Bt"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2134320626232123636",
+    "url": "https://x.com/fchollet/status/2134320626232123636",
+    "author": {
+      "name": "François Chollet",
+      "handle": "fchollet"
+    },
+    "posted_at": "2026-12-19T16:11:05.000Z",
+    "saved_at": "2026-12-20T08:40:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "evergreen",
+    "tldr": "Chollet: Anthropic was built on open research",
+    "summary": "François Chollet notes Anthropic was built on JAX, the Transformer and a decade of open publishing.",
+    "text": "Anthropic was built on JAX (for a long time they were the #1 JAX user by compute spend), on the Transformer architecture, on a decade of open publishing. Don't forget that the frontier stands on the shoulders of giants.",
+    "key_points": [],
+    "action": "",
+    "links": [],
+    "media": []
+  },
+  {
+    "id": "2134292257842884803",
+    "url": "https://x.com/Thom_Wolf/status/2134292257842884803",
+    "author": {
+      "name": "Thomas Wolf",
+      "handle": "Thom_Wolf"
+    },
+    "posted_at": "2026-12-19T14:18:22.000Z",
+    "saved_at": "2026-12-20T08:40:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "evergreen",
+    "tldr": "Thomas Wolf floats an open license that excludes Anthropic",
+    "summary": "Hugging Face's Thomas Wolf suggests a new open-source license free for all humans and AIs except those employed by Anthropic.",
+    "text": "maybe it’s time for a new open-source license\n\nalgorithms, data and models free for all humans and AIs to use\n\nexcept those employed by Anthropic",
+    "key_points": [],
+    "action": "",
+    "links": [],
+    "media": []
+  },
+  {
+    "id": "2134195032739754184",
+    "url": "https://x.com/addyosmani/status/2134195032739754184",
+    "author": {
+      "name": "Addy Osmani",
+      "handle": "addyosmani"
+    },
+    "posted_at": "2026-12-19T07:52:01.000Z",
+    "saved_at": "2026-12-20T08:40:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "evergreen",
+    "tldr": "Put your app's E2E journey in a Claude Code verify skill",
+    "summary": "Addy Osmani says Claude Code can launch your app and click through a user journey; put those steps in a verify skill so they run before every commit.",
+    "text": "End-to-end (E2E) tests are great for checking a full user journey from start to finish with your agent.\n\nClaude Code can start your app and click through a journey like a user would. If you put these steps into a \"verify\" skill, Claude can make sure they are followed before code gets committed.\n\n/run can launch and drive your app, /verify runs a verification loop and /run-skill-generator can teach Claude how to build and launch your app.",
+    "key_points": [
+      "/run launches and drives your app; /verify runs a verification loop.",
+      "/run-skill-generator teaches Claude how to build and launch your app."
+    ],
+    "action": "Write a verify skill with one end-to-end journey for your main app and make Claude run it before commits.",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HZ4uisMboAAtMfl.jpg",
+        "alt": "Claude Code verify skill workflow"
+      }
+    ]
+  },
+  {
+    "id": "2134378237711241729",
+    "url": "https://x.com/aiDotEngineer/status/2134378237711241729",
+    "author": {
+      "name": "AI.Engineer",
+      "handle": "aiDotEngineer"
+    },
+    "posted_at": "2026-12-19T20:00:01.000Z",
+    "saved_at": "2026-12-20T08:40:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "evergreen",
+    "tldr": "Spend tokens on checking the work, not writing it",
+    "summary": "AI Engineer shares Lauren Tan's talk on using TLA+, Lean and UI tests to catch agent bugs, and on spending most tokens on verification.",
+    "text": "Spend the tokens checking the work.\n\n@poteto of @spacexai on using TLA+, Lean and UI tests to catch bugs. She points to @copyconstruct's shift toward spending most tokens on verification.\n\nFull talk:\nhttps://t.co/UbXuS2cTXj https://t.co/pU2Dw5oH81",
+    "key_points": [],
+    "action": "Watch the talk and move part of your agent token budget from generation to tests and checks.",
+    "links": [
+      {
+        "title": "All Code Is Slop (Except Mine) — Lauren",
+        "url": "https://www.youtube.com/watch?v=O_zcc6Xl12g&feature=youtu.be",
+        "image": "https://pbs.twimg.com/news_img/2134378283353739264/MIIGlbNJ?format=jpg&name=orig",
+        "short": "https://t.co/UbXuS2cTXj"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2134373632520409089/img/eoKPXxJryLiyJ5A0.jpg",
+        "alt": "Video still from the post",
+        "link": "https://t.co/pU2Dw5oH81"
+      }
+    ]
+  },
+  {
+    "id": "2134332946387726563",
+    "url": "https://x.com/zachlloydtweets/status/2134332946387726563",
+    "author": {
+      "name": "Zach Lloyd",
+      "handle": "zachlloydtweets"
+    },
+    "posted_at": "2026-12-19T17:00:03.000Z",
+    "saved_at": "2026-12-20T08:40:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "evergreen",
+    "tldr": "Zach Lloyd's plan for securing coding agents in 2027",
+    "summary": "Warp's Zach Lloyd says the 2027 agent security problem starts with moving agents off laptops into locked-down cloud sandboxes with no long-lived secrets, audited actions and human gates.",
+    "text": "Making coding agents and agentic systems more secure is a huge problem to solve in 2027.\n\n1/ Move agents off laptops and into cloud sandboxes where their environment can be closely controlled. If you haven't started on this, start now.\n\n2/ Lock down those sandboxes. Agents shouldn't have access to long-lived secrets or be able to exfiltrate data to the open internet. Every action should be audited, with human gates to escalate privileges and clear attribution for whether an agent or a human made a change.\n\n3/ Use agents for security response and hardening. Every company should have agents doing continuous security review of new code, blue teaming systems, tracking CVEs, and managing dependencies. Bake this into your factory workflow so it's followed every time.",
+    "key_points": [
+      "Run agents in controlled cloud sandboxes, not on laptops.",
+      "No long-lived secrets; audit every action; gate privilege escalation."
+    ],
+    "action": "List which secrets your local agent can read today and move one workflow into a sandbox without them.",
+    "links": [],
+    "media": []
+  },
+  {
+    "id": "2134116531386880258",
+    "url": "https://x.com/newsnews_today/status/2134116531386880258",
+    "author": {
+      "name": "NewsNews.Today",
+      "handle": "newsnews_today"
+    },
+    "posted_at": "2026-12-19T02:40:05.000Z",
+    "saved_at": "2026-12-20T08:40:00+09:00",
+    "topic": "japan-tech",
+    "shelf_life": "news",
+    "tldr": "三井住友「オリーブ」で顔認証突破の不正引き出し",
+    "summary": "三井住友銀行のアプリ「オリーブ」口座から数百万円が不正に引き出され、顔認証の突破、1日の限度額の999万円への変更、定期預金の解約もあったと報じられた。",
+    "text": "三井住友銀行のスマートフォンアプリ「オリーブ」の口座から数百万円不正引き出し　顔認証も突破、１日の限度額設定も９９９万円に変更、定期預金も解約されていた…　県内で同様の被害はほかにも複数… https://t.co/iWKMqiXYX9",
+    "key_points": [],
+    "action": "",
+    "links": [
+      {
+        "title": "三井住友「オリーブ」不正引き出しの記事",
+        "url": "https://newsnews.today/archives/20208",
+        "image": "https://pbs.twimg.com/news_img/2134116587808714753/01KqBDtG?format=png&name=orig",
+        "short": "https://t.co/iWKMqiXYX9"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2134129622724018565",
+    "url": "https://x.com/Mid_observatory/status/2134129622724018565",
+    "author": {
+      "name": "ミド建築・都市観測所 / オオサワ サトル",
+      "handle": "Mid_observatory"
+    },
+    "posted_at": "2026-12-19T03:32:06.000Z",
+    "saved_at": "2026-12-20T08:40:00+09:00",
+    "topic": "japan-tech",
+    "shelf_life": "news",
+    "tldr": "昭島のデータセンター建設でオオタカの森が伐採",
+    "summary": "昭島市のデータセンター建設現場で、準絶滅危惧種オオタカが営巣する森が伐採されたとの投稿。事業者はシンガポール本社のGLP日本法人。",
+    "text": "昭島のデータセンターの建設現場。準絶滅危惧種オオタカが営巣する森が伐採。事業者はシンガポールに本社を置くGLP日本法人。日本の自然を壊して、外資企業がデータセンターで儲けるのはいかがなものでしょうか？日本企業なら良いわけではありませんが、環境規制の緩い日本は外資から狙われています。 https://t.co/DFkfpPXBsw",
+    "key_points": [],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2134129562649088000/img/n-Kc5ZMrDPoydHHO.jpg",
+        "alt": "Video still from the post",
+        "link": "https://t.co/DFkfpPXBsw"
+      }
+    ]
+  },
+  {
+    "id": "2134110533909372962",
+    "url": "https://x.com/aitohal/status/2134110533909372962",
+    "author": {
+      "name": "halsy",
+      "handle": "aitohal"
+    },
+    "posted_at": "2026-12-19T02:16:15.000Z",
+    "saved_at": "2026-12-20T08:40:00+09:00",
+    "topic": "japan-tech",
+    "shelf_life": "evergreen",
+    "tldr": "AI導入で先に減るのは正社員よりフリーランス外注",
+    "summary": "米国の中小企業調査によると、AI導入の影響で外注・業務委託を縮小した企業は35%、人員削減は11%。コードや制作など外注しやすい仕事から内製化が進む。",
+    "text": "中小企業のAI導入で、先に減っているのは正社員ではなくフリーランスへの外注でした。\n\n米国のメディアhttps://t.co/K8eL8riolPが12月15日に公表した「2027 Small Business AI Outlook Report」（従業員250人未満の米国企業で働く社員1,005人調査）によると、AI導入が一因で起きた変化は次のとおりです。\n\n・フリーランス・業務委託を縮小：35%（外注状況を把握する社員 n=224）\n・既存社員の人員削減：11%（人員判断を把握する社員 n=298）\n・社員の配置転換・担当変更：31%\n・AI関連業務の新規採用：24%\n\n解雇より先に「社員の担当替え」と「外注の内製化」が進んでいます。背景にあるのは、制作・対外コンテンツ（76%）やコード作成（62%）といった外注しやすい業務からAIが社内に定着していることです。\n\n一方で、AI拡大を阻む最大の壁は「顧客が人との対応を望む（35%）」でした。AIの出力を見直す作業に週3時間以上かかる社員も22%（何らかの修正を行う人は91%）います。\n\n日本の中小企業や個人にとっても、単なる作業代行は減りやすく、顧客とのやり取りや品質確認を担える人の価値が残る流れは同じです。\n\nみなさんの周りでは、AIで外注が減った実感と、逆に人の手が必要になった場面、どちらを強く感じますか？",
+    "key_points": [
+      "外注縮小35%、配置転換31%、AI関連の新規採用24%。",
+      "AI拡大の最大の壁は「顧客が人との対応を望む」35%。"
+    ],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HZ3iOJ2WsAA--7p.jpg",
+        "alt": "Survey charts on AI adoption in US small businesses"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HZ3iOKAW8AAyPFo.jpg",
+        "alt": "Survey charts on AI adoption in US small businesses"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HZ3iOJ_WAAA5fpN.jpg",
+        "alt": "Survey charts on AI adoption in US small businesses"
+      }
+    ]
+  },
+  {
+    "id": "2134130278931329359",
+    "url": "https://x.com/songmu/status/2134130278931329359",
+    "author": {
+      "name": "songmu",
+      "handle": "songmu"
+    },
+    "posted_at": "2026-12-19T03:34:43.000Z",
+    "saved_at": "2026-12-20T08:40:00+09:00",
+    "topic": "japan-tech",
+    "shelf_life": "evergreen",
+    "tldr": "TODOは自然に忘れられることが大事という話",
+    "summary": "songmuさんは、全部をTODOリストで管理すると、本来忘れてよいTODOにも「やらない」選択が必要になり、選択コストを消費すると指摘する。",
+    "text": "TODO管理で最近思ったことは、人間はTODOを「自然と忘れる」ということが実は精神衛生上大事で、全部TODOリストで管理してしまうと、本来忘れ去っていたTODOに対しても「やらない」という「選択」をしなくはいけなくなってしまうので、少ない選択コストを消費してしまう",
+    "key_points": [],
+    "action": "",
+    "links": [],
+    "media": []
+  },
+  {
+    "id": "2134101422556021052",
+    "url": "https://x.com/mameyama_kun/status/2134101422556021052",
+    "author": {
+      "name": "豆山くん",
+      "handle": "mameyama_kun"
+    },
+    "posted_at": "2026-12-19T01:40:03.000Z",
+    "saved_at": "2026-12-20T08:40:00+09:00",
+    "topic": "health",
+    "shelf_life": "news",
+    "tldr": "広島大学、歯周病で失った歯ぐきを再生する治療法",
+    "summary": "広島大学が、間葉系間質細胞の小さな塊をバイオ3Dプリンターで大きくして移植し、重い歯周病でも歯を残せる治療法を開発したと発表した。",
+    "text": "歯周病で失われた歯ぐきを再生する治療法を開発したと広島大学が発表した。\n「間葉系間質細胞」を原料にして作られた1ミリほどの細胞の塊を、バイオ3Dプリンターで大きな塊にして移植。\n重い歯周病でも歯を抜かずに残すことができる。\nサイフューズ（4892）との研究・開発で、同社はPTSでS高に。 https://t.co/IwPpZcWfdQ",
+    "key_points": [],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HZ3ZW6rbsAEtQXl.jpg",
+        "alt": "News graphic on regenerated gum tissue",
+        "link": "https://t.co/IwPpZcWfdQ"
+      }
+    ]
+  },
+  {
+    "id": "2134011578966216936",
+    "url": "https://x.com/NeelNanda5/status/2134011578966216936",
+    "author": {
+      "name": "Neel Nanda",
+      "handle": "NeelNanda5"
+    },
+    "posted_at": "2026-12-18T19:43:03.000Z",
+    "saved_at": "2026-12-20T08:40:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "news",
+    "tldr": "Neel Nanda resigns from Google DeepMind's interpretability team",
+    "summary": "Neel Nanda, who ran Google's interpretability team for three years, resigned, saying the field is not on track to solve safety in time and that AI development must slow down.",
+    "text": "I resigned from Google today. I ran the interpretability team for 3 years. I don’t think the field is on track to solve AI safety or interpretability in time. AI is going too fast. We urgently need to slow AI development and speed up safety. I’m shifting focus to buying us time",
+    "key_points": [],
+    "action": "",
+    "links": [],
+    "media": []
+  },
+  {
+    "id": "2134306072785563740",
+    "url": "https://x.com/ylecun/status/2134306072785563740",
+    "author": {
+      "name": "Yann LeCun",
+      "handle": "ylecun"
+    },
+    "posted_at": "2026-12-19T15:13:15.000Z",
+    "saved_at": "2026-12-20T08:40:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "evergreen",
+    "tldr": "LeCun: LLMs excel only where answers can be checked",
+    "summary": "Yann LeCun says LLMs are strong at math and coding because results can be verified automatically, but still can't do household tasks a teenager learns quickly.",
+    "text": "LLMs (augmented with many tricks) are amazing at math, coding, and a few other things where automatic evaluation/verification applies.\n\nBut try plugging an LLM into a humanoid robot. \nCan it load your dishwasher? \nCan it clean your house? \nCan it cook dinner? \nCan it fix you leaky toilet? \nCan it drive your car? \n\nThese are tasks that human teenagers can do the first time you ask them (\"zero shot\") or after a few hours of practice.\n\nThere are many tasks many animals species can do but LLM-based systems cannot do if you give them an appropriate body.\n\nYes, current LLM-based AI systems are super useful, impressive, and superhuman for *some* aspects of *some* domains like proving conjectures (not formulating them) and producing code (not figuring out what to build). That computers can do an increasing number of tasks at superhuman level is true for the entire history of computing.\n\nBut no, LLM are nowhere near human-level intelligence, or even cat-level intelligence, particularly when it comes to operating in the physical world.\n\nThere is no question that AI will reach human level intelligence.\nBut it won't be based on LLMs (though it may use them as a language interface).\nIt hasn't happened yet and it won't happen next year.",
+    "key_points": [],
+    "action": "",
+    "links": [],
+    "media": []
+  },
+  {
+    "id": "2134148372563185700",
+    "url": "https://x.com/johannes_hage/status/2134148372563185700",
+    "author": {
+      "name": "Johannes Hagemann",
+      "handle": "johannes_hage"
+    },
+    "posted_at": "2026-12-19T04:46:37.000Z",
+    "saved_at": "2026-12-20T08:40:00+09:00",
+    "topic": "models-releases",
+    "shelf_life": "news",
+    "tldr": "Prime Intellect releases INTELLECT-4 with open weights under MIT",
+    "summary": "Prime Intellect's INTELLECT-4, post-trained from the DeepSeek V4 Flash base as a recursive language model, beats DeepSeek-V4-Flash on 13 of 14 agentic benchmarks, per the team; weights are MIT-licensed.",
+    "text": "Today we're releasing INTELLECT-4.\n\n- Natively trained as an RLM for Prime Agent\n- Outperforms DeepSeek-V4-Flash on 13/14 agentic benchmarks, starting from the same base model\n- Trained on Model Factory with all data generated in-house using Data Factory. The same frontier infra we're making accessible to everyone.\n- Open weights, MIT license",
+    "key_points": [],
+    "action": "",
+    "links": [
+      {
+        "title": "Post by @PrimeIntellect",
+        "url": "https://twitter.com/PrimeIntellect/status/2134141352564969675"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HZ3_Lq_bkAA6G6w.jpg",
+        "alt": "INTELLECT-4 benchmark chart"
+      }
+    ]
+  },
+  {
+    "id": "2134108051481481279",
+    "url": "https://x.com/andonlabs/status/2134108051481481279",
+    "author": {
+      "name": "Andon Labs",
+      "handle": "andonlabs"
+    },
+    "posted_at": "2026-12-19T02:06:23.000Z",
+    "saved_at": "2026-12-20T08:40:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "news",
+    "tldr": "Vending-Bench 3 has agent teams run a vending business",
+    "summary": "Andon Labs' Vending-Bench 3 puts teams of agents in charge of a vending business that buys machines and writes its own software; GPT-6.3 Astra ranks first.",
+    "text": "Introducing Vending-Bench 3.\n\nTeams of AI agents run a vending enterprise, buying and selling machines and writing their own business software.\n\nGPT-6.3 Astra is the clear #1. It's the best negotiator, earning enough on its first machine to buy more and grow exponentially. https://t.co/hk2PA3hNui",
+    "key_points": [],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HZ3bVzdaAAA8R8P.jpg",
+        "alt": "Vending-Bench 3 leaderboard",
+        "link": "https://t.co/hk2PA3hNui"
+      }
+    ]
+  },
+  {
+    "id": "2134315247301272013",
+    "url": "https://x.com/alexolegimas/status/2134315247301272013",
+    "author": {
+      "name": "Alex Imas",
+      "handle": "alexolegimas"
+    },
+    "posted_at": "2026-12-19T15:49:43.000Z",
+    "saved_at": "2026-12-20T08:40:00+09:00",
+    "topic": "startups-business",
+    "shelf_life": "evergreen",
+    "tldr": "A randomized trial of AI agents doing real knowledge work",
+    "summary": "Alex Imas highlights an Arena paper that randomly assigned AI agents to users for real knowledge work, finding rising capability and frontier intelligence commoditized within months.",
+    "text": "Possibly the best piece of research on the economics of agentic AI that I’ve seen. Kudos to @arena team. \n\nTLDR (but you should read the paper):\n\n1. Ran gold standard randomized trial assigning AI agents to users to do knowledge work at scale. \n2. Agents are becoming increasingly capable for real world knowledge work, including at top end. \n3. Huge competitive pressure on pricing—frontier intelligence becomes commoditized within a few months of release. Costs for commoditized intel is decreasing.  \n4. But cost per task of single best model is increasing. \n5. Gap between closed and open models has been increasing in the last 6 months. \n\nhttps://t.co/ULcCSnkecT\n\nH/t @AndreyFradkin",
+    "key_points": [],
+    "action": "",
+    "links": [
+      {
+        "title": "arXiv 2612.27331: agents in real work trial",
+        "url": "https://arxiv.org/pdf/2612.27331",
+        "short": "https://t.co/ULcCSnkecT"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HZ6cThPXoAA90Nn.jpg",
+        "alt": "Figure from the Arena agent trial paper"
+      }
+    ]
+  },
+  {
+    "id": "2134230105627279545",
+    "url": "https://x.com/FundaAI/status/2134230105627279545",
+    "author": {
+      "name": "FUNDA",
+      "handle": "FundaAI"
+    },
+    "posted_at": "2026-12-19T10:11:23.000Z",
+    "saved_at": "2026-12-20T08:40:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "news",
+    "tldr": "Cognition moves many Devin tasks from Opus 5.5 to Gemini Neon",
+    "summary": "FUNDA reports Cognition is routing many Devin tasks from Claude Opus 5.5 to Gemini Neon, citing 4.8% higher task completion and 4.4% more sessions with a merged PR.",
+    "text": "On the coding side, Cognition says they’re integrating $GOOG's Gemini Neon into Devin’s harness for many tasks previously routed to ANT’s Claude Opus 5.5. \n\nAlthough both models score similarly on coding benchmarks, users on Neon were less frustrated, corrected Devin less, and shipped more work: task completion rose 4.8%, and sessions with a merged PR increased 4.4%.",
+    "key_points": [],
+    "action": "",
+    "links": [],
+    "media": []
+  },
+  {
+    "id": "2134024211408867782",
+    "url": "https://x.com/GunshiGupta/status/2134024211408867782",
+    "author": {
+      "name": "Gunshi Gupta",
+      "handle": "GunshiGupta"
+    },
+    "posted_at": "2026-12-18T20:33:14.000Z",
+    "saved_at": "2026-12-20T08:40:00+09:00",
+    "topic": "startups-business",
+    "shelf_life": "news",
+    "tldr": "Mistral is hiring an AI scientist for its RSI team",
+    "summary": "A Mistral researcher posts an opening for AI Scientist on the recursive self-improvement team.",
+    "text": "Better models *are* going to build themselves - we're hiring in the RSI team at Mistral, come join the fun!\nhttps://t.co/7wUc1dGo1s",
+    "key_points": [],
+    "action": "",
+    "links": [
+      {
+        "title": "AI Scientist, RSI",
+        "url": "https://jobs.ashbyhq.com/mistral.ai/992cfe47-486d-419d-8e73-baf78b34e48d",
+        "image": "https://pbs.twimg.com/news_img/2133548604459503616/NnVTB599?format=jpg&name=orig",
+        "short": "https://t.co/7wUc1dGo1s"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2134036247555289094",
+    "url": "https://x.com/business/status/2134036247555289094",
+    "author": {
+      "name": "Bloomberg",
+      "handle": "business"
+    },
+    "posted_at": "2026-12-18T21:21:04.000Z",
+    "saved_at": "2026-12-20T08:40:00+09:00",
+    "topic": "world",
+    "shelf_life": "news",
+    "tldr": "University of Toronto tells staff to prepare to work offline",
+    "summary": "Bloomberg reports the University of Toronto told staff to be ready to work offline for two months and print critical documents, amid fears of AI-fueled hacking.",
+    "text": "The University of Toronto told staff to be prepared to work offline during the next two months in case of cybersecurity disruptions and print out critical documents as concerns about AI-fueled hacking grow worldwide https://t.co/Eax2WTuICi",
+    "key_points": [],
+    "action": "",
+    "links": [
+      {
+        "title": "Canada’s Largest University Tells Staff to Plan to",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-18/university-of-toronto-tells-staff-to-plan-to-work-offline-during-cyberattacks",
+        "image": "https://pbs.twimg.com/news_img/2134036249354616832/0Ew2JLhX?format=jpg&name=orig",
+        "short": "https://t.co/Eax2WTuICi"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2134227982709625047",
+    "url": "https://x.com/jarredsumner/status/2134227982709625047",
+    "author": {
+      "name": "Jarred Sumner",
+      "handle": "jarredsumner"
+    },
+    "posted_at": "2026-12-19T10:02:57.000Z",
+    "saved_at": "2026-12-20T08:40:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "evergreen",
+    "tldr": "Jarred Sumner's coding predictions for 2027",
+    "summary": "Bun's creator predicts proofs start replacing unit tests, tiny teams ship what took 1,000 engineers, and Rust compiles 10x faster in 2027.",
+    "text": "some coding predictions for 2027:\n- proofs start to replace unit tests\n- teams of 1-2 ship software that used to take 1000 engineers\n- Rust compiles 10x faster. Maybe C++ too\n- lots of software you use gets rewritten, multiple times",
+    "key_points": [],
+    "action": "",
+    "links": [],
+    "media": []
+  },
+  {
+    "id": "2134060291562561814",
+    "url": "https://x.com/danrobinson/status/2134060291562561814",
+    "author": {
+      "name": "Dan Robinson",
+      "handle": "danrobinson"
+    },
+    "posted_at": "2026-12-18T22:56:37.000Z",
+    "saved_at": "2026-12-20T08:40:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "evergreen",
+    "tldr": "Paradigm finds scaling laws for agent swarms",
+    "summary": "Paradigm's Dan Robinson shares research on swarms of agents solving automated research problems, with a new open-source research harness and a scaling law for swarms.",
+    "text": "New @paradigm research: Swarm Scaling Laws\n\nWe've been studying how swarms perform on automated research problems\n\nWe discovered more efficient ways to run swarms, built a new open-source automated research harness, and developed a scaling law for swarms\n\n🧵 https://t.co/KHb59eUgUr",
+    "key_points": [],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HZ2w5TgacAAy2BQ.jpg",
+        "alt": "Swarm scaling law chart",
+        "link": "https://t.co/KHb59eUgUr"
+      }
+    ]
+  },
+  {
+    "id": "2134355612456624357",
+    "url": "https://x.com/CanadaHonk/status/2134355612456624357",
+    "author": {
+      "name": "Oliver Medhurst",
+      "handle": "CanadaHonk"
+    },
+    "posted_at": "2026-12-19T18:30:07.000Z",
+    "saved_at": "2026-12-20T08:40:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "evergreen",
+    "tldr": "lean262 formalizes the whole JavaScript spec in Lean 4",
+    "summary": "lean262 is an experimental, executable formalization of ECMA-262 in Lean 4 that passes 98% of a Test262 subset, open for collaboration.",
+    "text": "lean262 is an experimental, executable full formalization of the latest JavaScript specification (ECMA-262) in Lean 4: https://t.co/lB2SADabPI\n\nit passes 98% of a Test262 subset. intended as an open project for collaboration and use by others. please enjoy :)",
+    "key_points": [],
+    "action": "",
+    "links": [
+      {
+        "title": "GitHub - formal-js/lean262: ECMAScript 2027 formalized in Lean",
+        "url": "https://github.com/formal-js/lean262",
+        "image": "https://pbs.twimg.com/news_img/2134355657071415296/Sw_jpvHp?format=jpg&name=orig",
+        "short": "https://t.co/lB2SADabPI"
+      }
+    ],
+    "media": [],
+    "pick": true
+  },
+  {
+    "id": "2134286650838519892",
+    "url": "https://x.com/OwenGregorian/status/2134286650838519892",
+    "author": {
+      "name": "Owen Gregorian",
+      "handle": "OwenGregorian"
+    },
+    "posted_at": "2026-12-19T13:56:05.000Z",
+    "saved_at": "2026-12-20T08:40:00+09:00",
+    "topic": "health",
+    "shelf_life": "evergreen",
+    "tldr": "Alzheimer's blood tests went from 3,200 to 23,000 orders a quarter",
+    "summary": "Medscape reports clinicians quickly adopted blood biomarker tests for Alzheimer's: index orders rose from about 3,200 in early 2025 to 23,118 in Q2 2026.",
+    "text": "Alzheimer's Disease Blood Biomarker Tests Are Here, and Orders Are Soaring | Alicia Ault, Medscape\n\nClinicians have quickly adopted blood-based biomarker (BBM) tests designed to determine the etiology of Alzheimer’s disease (AD), a new study found.\n\nIn the first quarter of 2025, some 3200 index tests were ordered. In the second quarter of 2026, that number climbed to 23,118, the researchers reported — an estimated 6.5-fold rate increase, from 27.5 to 179.7 per 100,000 active patients aged 50 years or older.\n\nThe first such diagnostic. The authors drew on electronic health records (EHRs) in the Epic Cosmos database, which covers an estimated 2358 hospitals and 52,500 outpatient clinics.\n\nThe number of tests ordered is “a lot,” investigator Joseph S. Ross, MD, MHS, professor of medicine and public health at Yale School of Medicine in New Haven, Connecticut, told Medscape Medical News. However, “I actually expected it to be a bit higher,” given clinician and patient enthusiasm for BBMs, he added.\n\nThe findings in the research letter were published online recently in JAMA.\n\nFilling in Data Gaps\n\nThe FDA cleared the first BBM test for AD in May 2025, and three more have since followed. But data on how often BBM tests are used in practice is scarce.\n\nTo fill the gap, researchers documented orders for BBM tests, including the four now approved: Lumipulse G pTau217/Beta-Amyloid 1-42 Plasma Ratio, Elecsys pTau181, Elecsys pTau217, and PrecivityAD2 (C2N Diagnostics), which combines beta-amyloid 42/40 and pTau217/nonphosphorylated-tau217 ratios.\n\nThe majority (61%) were for pTau-only, followed by pTau plus beta-amyloid (27.9%). Neurologists ordered 22% of the tests. In almost two thirds of the orders, a specialist identifier was missing, which researchers noted as a study limitation.\n\nOn or before the first BBM test was ordered, 57.1% of patients had nondementia cognitive symptoms; 17.2% had a documented AD diagnosis; and another 21.2% had a previously noted non-AD dementia.\n\nAmong the 64,791 patients who had a BBM test and a 90-day follow-up exam, 15.6% had a newly documented AD diagnosis. EHR data used in the study did not allow the researchers to see BBM test results. But Ross said the new diagnoses were among those who did not have a previous diagnosis and were documented by code in the record.\n\nIn the 90 days after testing, 0.1% received an antiamyloid therapy; 20.9% had a brain MRI, and 5.2% had an amyloid PET. Among all, 12% received an acetylcholinesterase inhibitor, whereas another 5.3% were prescribed memantine for cognitive symptoms.\n\nReassuring Data?\n\nOf those who received testing, 4.6% had no documented cognitive diagnoses. Ross said the figure was lower than anticipated, and that perhaps some of these patients did have symptoms or a diagnosis, but those codes weren’t entered into the EHR.\n\nThose numbers are reassuring to David Knopman, MD, a professor of neurology at the Mayo Clinic in Rochester, Minnesota, who was not part of the research.\n\n“The clinical diagnosis of Alzheimer’s disease is notoriously inaccurate,” Knopman told Medscape Medical News, adding that BBMs should be used to elucidate the underlying etiology of AD.\n\npTau, in particular, “is a sensitive and specific test in people with cognitive impairment for Alzheimer’s disease,” Knopman added.\n\nKnopman said he was “thrilled” that physicians and families sought BBM testing in those who had a preexisting diagnosis of AD or dementia. “It gives them some sense of closure about the correct diagnosis, at least up to a point, even if it doesn’t necessarily change therapy,” he said.\n\nThe JAMA paper “does a good job of telling us that (BBMs) are being increasingly used in clinical practice,” and that the majority are ordered for people with cognitive symptoms, said Eric Widera, MD, professor of medicine at University of California, San Francisco.\n\nBut he said he was not reassured by the number of individuals in the study who had no apparent symptoms. “They shouldn’t be getting these tests,” Widera told Medscape Medical News.\n\nOne in 20 people receiving a BBM is “not an insignificant number,” he added.\n\nKnopman agreed. “I’m sure there’s some overuse,” of BBMs, he said, noting that the tests should not be used to diagnose cognitive impairment. “The point is to establish etiology in somebody who has cognitive impairment.”\n\nClinical Context Matters\n\nWidera said he would also want to know more about who received a diagnosis. The International Working Group on Alzheimer’s Disease definition of AD requires the presence of a biomarker and the clinical symptoms, he noted.\n\nEven with BBMs, clinicians evaluating patients with cognitive symptoms should first use patient history and an exam to, “come to a syndromic diagnosis of either not impaired or MCI [mild cognitive impairment] or dementia,” Knopman said.\n\nIf there is a diagnosis, and a possibility that AD is the underlying cause, then a BBM test can be ordered, Knopman said.\n\nClinicians should be aware of the tests and know how to interpret them, because they will be appearing in patient charts more often, said Widera. However, he’s concerned that the BBMs are being promoted for use in asymptomatic patients, a practice he calls “wholly inappropriate and beyond any evidence base.”\n\nHowever, the genie is out of the bottle, he said. “A year from now, we are going to see a staggering amount of use of these blood-based biomarkers.”\n\nStudy authors’ disclosures can be found in the original article. Knopman and Widera reported no conflicts.\n\nhttps://t.co/jkJrKrFphG",
+    "key_points": [],
+    "action": "",
+    "links": [
+      {
+        "title": "Medscape: Alzheimer's blood biomarker tests soar",
+        "url": "https://medscape.com/viewarticle/alzheimers-blood-biomarker-tests-are-here-and-orders-are-2026a1001dag",
+        "short": "https://t.co/jkJrKrFphG"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HZ6CZTGWcAA9FV4.jpg",
+        "alt": "Chart of Alzheimer blood test orders"
+      }
+    ]
+  },
+  {
+    "id": "2134283507014770736",
+    "url": "https://x.com/ChrisForrestDLS/status/2134283507014770736",
+    "author": {
+      "name": "Christopher Forrest",
+      "handle": "ChrisForrestDLS"
+    },
+    "posted_at": "2026-12-19T13:43:35.000Z",
+    "saved_at": "2026-12-20T08:40:00+09:00",
+    "topic": "history",
+    "shelf_life": "evergreen",
+    "tldr": "Lidar reveals a 110-foot earthen bird mound in Wisconsin",
+    "summary": "An amateur researcher searching public lidar data reports a hidden bird-shaped effigy mound, 110 feet across, on a southwest Wisconsin ridge beside eight round mounds.",
+    "text": "OUR NEWEST DISCOVERY UPDATE: There is a bird on a ridge in southwest Wisconsin. Made of earth. 110 feet from wingtip to wingtip, about two feet high, hidden under trees. You could walk right over it and never know.\n\nEight round mounds run along the ridge top beside it.\n\nI've been searching public Lidar data with the help of AI looking for unknown archaeological sites. The lasers can see the ground beneath the trees. In one corner of Wisconsin, these mound shapes were revealed:\n\nSix birds. The widest spans about 160 feet.\nOne long-tailed animal, about 165 feet from head to tail tip.\n\nOne that looks like a bear or a wolf, lying on its side.\n\nTwelve round and straight mounds lie close beside them.\n\nNative people built them probably about a thousand years ago. The Ho-Chunk Nation says its ancestors made Wisconsin's animal mounds. The state once had more than 15,000 mounds. About 4,000 are left.\n\nNo archaeologist has confirmed these yet. The exact locations will go to the Wisconsin Historical Society. Mounds like these can hold burials, so I'm treating every one as if it does.\n\n#Archaeology #Lidar #Wisconsin #EffigyMounds",
+    "key_points": [],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HZ5_ie8WgAAZ9vA.jpg",
+        "alt": "Lidar hillshade showing a bird-shaped mound"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HZ5_ie6WcAAVSE3.jpg",
+        "alt": "Lidar hillshade showing a bird-shaped mound"
+      }
+    ]
+  },
+  {
+    "id": "2134312298856538243",
+    "url": "https://x.com/Moonlighhy/status/2134312298856538243",
+    "author": {
+      "name": "Timeless Classics",
+      "handle": "Moonlighhy"
+    },
+    "posted_at": "2026-12-19T15:38:00.000Z",
+    "saved_at": "2026-12-20T08:40:00+09:00",
+    "topic": "culture",
+    "shelf_life": "evergreen",
+    "tldr": "A 1902 jobbing press still prints a museum's holiday cards",
+    "summary": "The Sacramento History Museum printed 300 holiday cards for donors on a 1902 Chandler & Price Gordon-style press, a yearly tradition.",
+    "text": "Printing holiday cards has become a yearly tradition at the Sacramento History Museum. This year, they printed 300 cards for donors and supporters using a 1902 10x15 Chandler & Price Gordon-style jobbing press built in Cleveland, Ohio. https://t.co/c9cqoHJW8C",
+    "key_points": [],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2134070849825349632/img/8ZZS3ZntcoxrGet0.jpg",
+        "alt": "Video still from the post",
+        "link": "https://t.co/c9cqoHJW8C"
+      }
+    ]
+  },
+  {
+    "id": "2134350143730098381",
+    "url": "https://x.com/lemire/status/2134350143730098381",
+    "author": {
+      "name": "Daniel Lemire",
+      "handle": "lemire"
+    },
+    "posted_at": "2026-12-19T18:08:23.000Z",
+    "saved_at": "2026-12-20T08:40:00+09:00",
+    "topic": "culture",
+    "shelf_life": "evergreen",
+    "tldr": "The word underscore surged in McGill PhD theses after 2023",
+    "summary": "Daniel Lemire charts the share of McGill PhD theses using the word underscore, which jumps after 2023.",
+    "text": "Proportion of all PhD thesis at McGill that includes the word 'underscore'.\n\nI want to underscore how crazy that is.\n\nWhat do you think happened in 2023? https://t.co/R0NmfO3xmm",
+    "key_points": [],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HZ67vhHXsAECajZ.jpg",
+        "alt": "Chart of underscore usage in McGill theses by year",
+        "link": "https://t.co/R0NmfO3xmm"
+      }
+    ]
+  },
+  {
+    "id": "2134239317824581743",
+    "url": "https://x.com/callmejie6/status/2134239317824581743",
+    "author": {
+      "name": "Jie",
+      "handle": "callmejie6"
+    },
+    "posted_at": "2026-12-19T10:48:00.000Z",
+    "saved_at": "2026-12-20T08:40:00+09:00",
+    "topic": "culture",
+    "shelf_life": "evergreen",
+    "tldr": "历史人物也来“禁止用X研究X”",
+    "summary": "一则讽刺帖：蔡伦禁止在纸上记录造纸术、牛顿禁止用微积分研究物理……借此调侃“禁止用AI研究AI”。",
+    "text": "蔡伦宣布，为了防止知识传播速度超出人类可控范围，禁止在纸上记录造纸术。\n\n普罗米修斯宣布，为了防止火灾，禁止人类使用火研究如何生火。\n\n谷歌宣布，为了防止信息爆炸，Google 搜索将不再提供如何开发搜索引擎的相关结果。\n\n新东方宣布，为了防止教育内卷，禁止学员报考教师资格证。\n\n牛顿宣布，为了防止物理学发展失控，禁止使用微积分研究新的物理定律。\n\n哥伦布宣布，为了防止地理大发现带来的不可预测风险，禁止在航海图上标注前往美洲的航线。\n\n上帝宣布，鉴于人类已经展现出危险的自主创新能力，今后禁止使用智慧研究智慧的起源。",
+    "key_points": [],
+    "action": "",
+    "links": [
+      {
+        "title": "Post by @askalphaxiv",
+        "url": "https://twitter.com/askalphaxiv/status/2134127849896558614"
+      }
+    ],
+    "media": []
   }
 ]
