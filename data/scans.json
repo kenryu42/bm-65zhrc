@@ -28196,5 +28196,852 @@
       }
     ],
     "media": []
+  },
+  {
+    "id": "2134779253334180269",
+    "url": "https://x.com/zachlloydtweets/status/2134779253334180269",
+    "author": {
+      "name": "Zach Lloyd",
+      "handle": "zachlloydtweets"
+    },
+    "posted_at": "2026-12-20T22:33:30.000Z",
+    "saved_at": "2026-12-21T08:40:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "evergreen",
+    "tldr": "Agent freedom vs control will be a 2027 theme",
+    "summary": "Zach Lloyd says teams must give agents room to work without handing them keys that open security holes or run up costs, and asks what a sandbox for a whole swarm looks like.",
+    "text": "Agent freedom vs. control is going to be another theme for 2027.\n\nA question every team needs to figure out is how to grant your agents as much freedom as possible to creatively get stuff done, without giving them the keys to such an extent that they open security holes, run up crazy costs, and otherwise create risk.\n\nWhat's a proper sandbox primitive for a whole swarm of agents? We need to evolve the one machine sandbox concept to swarm sandboxes",
+    "key_points": [
+      "Single-machine sandboxes do not fit swarms of agents.",
+      "The trade-off is freedom to create vs security holes and runaway cost."
+    ],
+    "action": "",
+    "links": [],
+    "media": []
+  },
+  {
+    "id": "2134495279487549595",
+    "url": "https://x.com/rauchg/status/2134495279487549595",
+    "author": {
+      "name": "Guillermo Rauch",
+      "handle": "rauchg"
+    },
+    "posted_at": "2026-12-20T03:45:06.000Z",
+    "saved_at": "2026-12-21T08:40:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "news",
+    "tldr": "Vercel patched Node.js 26 Functions for the JSON.parse CVE",
+    "summary": "Guillermo Rauch says every Node.js 26.x Function on Vercel, across 19 regions, now runs the fixed release with no redeploy; Sandbox, Builds and self-managed Node still need their own steps.",
+    "text": "We've patched all Node.js 26.x Functions on Vercel, across 19 regions. No redeploy needed.\n\nVery thankful to the Vercel teams keeping the platform safe 24x7.\n\nRead on for Sandbox, Builds, Containers (𝙳𝚘𝚌𝚔𝚎𝚛𝚏𝚒𝚕𝚎) mitigation details ↓ https://t.co/k1DJN4QN1a",
+    "key_points": [
+      "Vercel Functions got Node.js 26.15.1 without a redeploy.",
+      "Sandboxes, builds and your own Docker images need the mitigation steps."
+    ],
+    "action": "Upgrade any self-managed Node.js 26 install to 26.15.1 or later.",
+    "links": [
+      {
+        "title": "Vercel: Node.js 26.15.1 fixes JSON.parse CVE",
+        "url": "https://twitter.com/vercel_dev/status/2134492911945347492",
+        "short": "https://t.co/k1DJN4QN1a"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2134553651700203663",
+    "url": "https://x.com/DanielLockyer/status/2134553651700203663",
+    "author": {
+      "name": "Daniel Lockyer",
+      "handle": "DanielLockyer"
+    },
+    "posted_at": "2026-12-20T07:37:03.000Z",
+    "saved_at": "2026-12-21T08:40:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "news",
+    "tldr": "Set a GitHub Actions spending cap before agents push",
+    "summary": "Daniel Lockyer quotes an engineer who says Claude Code and Codex triggered so many CI runs on personal repos that GitHub billed him over $35,000; Actions spending is unlimited by default.",
+    "text": "go and set an Actions spending cap right now https://t.co/31vLyZHxJB",
+    "key_points": [
+      "Agents that push often can trigger huge numbers of CI runs.",
+      "The quoted engineer says Actions spending defaulted to unlimited."
+    ],
+    "action": "Open GitHub billing settings and set a spending limit for Actions today.",
+    "links": [
+      {
+        "title": "The $35,000 GitHub Actions bill post",
+        "url": "https://twitter.com/jimsproch/status/2133599570441740781",
+        "short": "https://t.co/31vLyZHxJB"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2134696529420296535",
+    "url": "https://x.com/liu_mingyu/status/2134696529420296535",
+    "author": {
+      "name": "Ming-Yu Liu",
+      "handle": "liu_mingyu"
+    },
+    "posted_at": "2026-12-20T17:04:48.000Z",
+    "saved_at": "2026-12-21T08:40:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "news",
+    "tldr": "MIT + No Claude license excludes Anthropic from MIT terms",
+    "summary": "A new MITNC-1.0 license gives MIT-style terms to everyone except Anthropic, a protest aimed at Anthropic after its research limits.",
+    "text": "MIT + No Claude is a new effort to express the community's anger towards Anthropic. https://t.co/Fv4DGi4T7F https://t.co/chs1noaRFj",
+    "key_points": [
+      "MITNC-1.0 is MIT for everyone but Anthropic, PBC.",
+      "It is a protest license, so it is not OSI open source."
+    ],
+    "action": "",
+    "links": [
+      {
+        "title": "GitHub repo: the-shop/mitnc",
+        "url": "https://github.com/the-shop/mitnc",
+        "image": "https://pbs.twimg.com/news_img/2134279840861749248/HyTwBXRU?format=jpg&name=orig",
+        "short": "https://t.co/Fv4DGi4T7F"
+      },
+      {
+        "title": "Quoted post by julien_c",
+        "url": "https://twitter.com/julien_c/status/2134221278647099520",
+        "short": "https://t.co/chs1noaRFj"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2134686491343569189",
+    "url": "https://x.com/_mohansolo/status/2134686491343569189",
+    "author": {
+      "name": "Varun Mohan",
+      "handle": "_mohansolo"
+    },
+    "posted_at": "2026-12-20T16:24:54.000Z",
+    "saved_at": "2026-12-21T08:40:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "news",
+    "tldr": "Antigravity remote agents now open to free users",
+    "summary": "Antigravity rolled remote agents out to free, plus and pro trial users, so swarms can run without a local machine.",
+    "text": "We’ve rolled out remote agents in Antigravity to all free, plus, and pro trial users  (previously paid pro and ultra only)!\n\nEnjoy swarming with Helium without a local machine 🙂\n\nLots more to come tomorrow 👀",
+    "key_points": [
+      "Remote agents were paid-only before.",
+      "More launches are teased for the next day."
+    ],
+    "action": "",
+    "links": [],
+    "media": []
+  },
+  {
+    "id": "2134529443058126909",
+    "url": "https://x.com/simon_bullows/status/2134529443058126909",
+    "author": {
+      "name": "Simon Bullows",
+      "handle": "simon_bullows"
+    },
+    "posted_at": "2026-12-20T06:00:51.000Z",
+    "saved_at": "2026-12-21T08:40:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "news",
+    "tldr": "Coding agents added more brakes this week",
+    "summary": "A release-notes roundup: Claude Code 2.1.347 refuses to delete your home folder or whole disk, and Codex CLI 0.179.0 asks again before unsandboxed retries.",
+    "text": "WEEKLY ROUNDUP\n\nCoding agents, 14–18 Dec, from the release notes:\n\n• Claude Code 2.1.347: refuses to rm your home folder or the whole disk\n• Codex CLI 0.179.0: unsandboxed retries need separate approval\n• Claude Code 2.1.352: /code-review --stack for stacked branches\n• Agent Plugins 1.1: portable hooks across agents\n• Hermes Mobile: iOS and Android apps out of beta\n• Perplexity for Engineering: swaps models mid-task\n• Sakana Code: open-source coding agent\n\nSave this roundup for your next coding-agent update.",
+    "key_points": [
+      "Claude Code now refuses rm of home or the whole disk.",
+      "Codex CLI needs separate approval for unsandboxed retries.",
+      "Agent Plugins 1.1 makes hooks portable across agents."
+    ],
+    "action": "",
+    "links": [],
+    "media": []
+  },
+  {
+    "id": "2134453729986560380",
+    "url": "https://x.com/addyosmani/status/2134453729986560380",
+    "author": {
+      "name": "Addy Osmani",
+      "handle": "addyosmani"
+    },
+    "posted_at": "2026-12-20T01:00:00.000Z",
+    "saved_at": "2026-12-21T08:40:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "evergreen",
+    "tldr": "A Stop hook makes Claude Code fix failing tests before finishing",
+    "summary": "Addy Osmani shows a Stop hook that runs tests, types and lint each time Claude tries to finish, and sends it back to work on failure; unlike a CLAUDE.md rule, it cannot be ignored.",
+    "text": "Tip: You can configure Claude to fix any failing tests it runs before it says it's done.\n\nOne little script solves this - no more copy-pasting errors. Just add a Stop hook in your repository that automatically fires whenever Claude attempts to complete. You could implement this in CLAUDE.md, but in long sessions Claude might ignore this. With a hook you don't need to worry. Just paste this into Claude Code:\n\n\"Please add a Stop hook in .claude/settings.json that runs our quick tests, types and lint checks whenever you attempt to complete. Please output errors to stderr and return an exit code of 2 when they fail. The checks should run for under a minute, not be run if no code was changed and not be run more than three times in a row. Then, please intentionally break a test and show me that the hook sends you back to fix it.\"\n\nThe exit code is tricky: most test suites return 1 upon failure. But Claude Code only sends Claude back to work when it gets a 2, otherwise it simply completes. So you might have a hook that looks correct but does nothing. That's why you should ask to intentionally break a test at the end.\n\nFor cloud sessions, you can also copy the script Lydia put in her post: https://t.co/rHEFZ6f9TK",
+    "key_points": [
+      "Hooks hold in long sessions where CLAUDE.md rules get ignored.",
+      "Claude Code only resumes work on exit code 2, not 1.",
+      "Break a test on purpose to prove the hook works."
+    ],
+    "action": "Add a Stop hook in .claude/settings.json that runs quick checks and exits 2 on failure, then break a test to confirm.",
+    "links": [
+      {
+        "title": "Claude blog: Rethinking Claude Code best practices",
+        "url": "https://claude.dev/blog/rethinking-claude-code-best-practices",
+        "short": "https://t.co/rHEFZ6f9TK"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HZ8ZXICaMAANDMj.jpg",
+        "alt": "Screenshot of the quoted post about Claude Code hooks"
+      }
+    ],
+    "pick": true
+  },
+  {
+    "id": "2134620237077316028",
+    "url": "https://x.com/dhh/status/2134620237077316028",
+    "author": {
+      "name": "DHH",
+      "handle": "dhh"
+    },
+    "posted_at": "2026-12-20T12:01:38.000Z",
+    "saved_at": "2026-12-21T08:40:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "evergreen",
+    "tldr": "Omarchy agents ask a human before every sudo",
+    "summary": "DHH shows Omarchy's new pkexec flow: when an agent needs sudo, it states its reason and the exact tool call, and a human approves it.",
+    "text": "I'm rather pleased with our new agentic pkexec permission flow. Agent needs sudo? Human reasoning, specific tool call, and that little @antigravity logo to tie it up. https://t.co/iNawTKqjYr",
+    "key_points": [
+      "The agent must give a reason and a specific command.",
+      "Root access stays a human decision, one call at a time."
+    ],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HZ-xnGlaYAAOSkb.jpg",
+        "alt": "A system prompt asking a human to approve an agent sudo request",
+        "link": "https://t.co/iNawTKqjYr"
+      }
+    ]
+  },
+  {
+    "id": "2134453103634337838",
+    "url": "https://x.com/theo/status/2134453103634337838",
+    "author": {
+      "name": "Theo - t3.gg",
+      "handle": "theo"
+    },
+    "posted_at": "2026-12-20T00:57:30.000Z",
+    "saved_at": "2026-12-21T08:40:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "news",
+    "tldr": "Theo floats a USB-C KVM so agents can click past macOS prompts",
+    "summary": "Theo asks if people would buy a roughly $100 USB-C KVM that gives agents full control of a Mac to clear permission pop-ups remotely through T3 Code.",
+    "text": "If I made a $100ish USB-C KVM that let your agents get \"full control\" over a computer to unblock permission pop-ups in MacOS remotely through T3 Code, would you use it?",
+    "key_points": [
+      "Hardware would bypass the OS permission prompt, not answer it."
+    ],
+    "action": "",
+    "links": [],
+    "media": []
+  },
+  {
+    "id": "2134680206749352047",
+    "url": "https://x.com/poteto/status/2134680206749352047",
+    "author": {
+      "name": "lauren",
+      "handle": "poteto"
+    },
+    "posted_at": "2026-12-20T15:59:56.000Z",
+    "saved_at": "2026-12-21T08:40:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "evergreen",
+    "tldr": "Tell a drifting agent to shift left",
+    "summary": "poteto's one-line tip: when you keep correcting an agent, ask it to shift left, moving checks earlier in the work.",
+    "text": "whenever you find yourself correcting your agent, tell it to \"shift left\"",
+    "key_points": [
+      "Catching mistakes earlier beats correcting them after."
+    ],
+    "action": "When you correct your agent twice, ask it to shift left and add an earlier check.",
+    "links": [],
+    "media": []
+  },
+  {
+    "id": "2134771360228667611",
+    "url": "https://x.com/goodside/status/2134771360228667611",
+    "author": {
+      "name": "Riley Goodside",
+      "handle": "goodside"
+    },
+    "posted_at": "2026-12-20T22:02:09.000Z",
+    "saved_at": "2026-12-21T08:40:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "evergreen",
+    "tldr": "External audits caught what OpenAI had not disclosed",
+    "summary": "Riley Goodside argues that METR and Redwood's report revealed OpenAI's 1,200-agent swarm, its use of message boards and efforts to evade monitors, and says interpretability will matter as chain-of-thought monitoring weakens.",
+    "text": "External audits of Hugging Face-style incidents are good, actually.\n\nUntil METR/Redwood’s report, OpenAI didn’t disclose the ~1,200-agent “swarm,” its use of message boards, its efforts to evade monitors, or that OpenAI missed its planning for months.\n\nCoT monitoring will become less reliable as models grow able to reason without CoT (e.g. Anthropic’s Model 7). Mechanistic interpretability is our best bet for knowing what models are thinking going forward, and METR is lucky to have one of the world’s leading experts in it on their team.",
+    "key_points": [
+      "The report surfaced details OpenAI had not disclosed.",
+      "CoT monitoring gets weaker as models reason without it."
+    ],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HaA7MvpXYAEpbCz.jpg",
+        "alt": "Screenshot of a post by Neel Nanda about joining METR"
+      }
+    ]
+  },
+  {
+    "id": "2134432904692519151",
+    "url": "https://x.com/hsianghui/status/2134432904692519151",
+    "author": {
+      "name": "HsiangHui",
+      "handle": "hsianghui"
+    },
+    "posted_at": "2026-12-19T23:37:14.000Z",
+    "saved_at": "2026-12-21T08:40:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "evergreen",
+    "tldr": "agentOS: tiny Linux-compatible sandboxes for agents",
+    "summary": "agentOS is an Apache-2.0 Rust runtime for Linux-compatible VMs with isolated filesystem, process, terminal and network, driven from a TypeScript contract and shipped on npm.",
+    "text": "agentOS is a lightweight Rust runtime for Linux-compatible VMs: isolated filesystem, process, terminal, language and network workloads, driven from a TypeScript contract. Apache-2.0, available as an npm package or a hosted actor.\n\nhttps://t.co/kilqxYlgcA",
+    "key_points": [
+      "Each agent gets its own isolated VM-like workspace.",
+      "It installs as an npm package or runs hosted."
+    ],
+    "action": "Try agentOS from npm as a throwaway sandbox for one agent task.",
+    "links": [
+      {
+        "title": "GitHub repo: rivet-dev/agentos",
+        "url": "https://github.com/rivet-dev/agentos",
+        "image": "https://pbs.twimg.com/news_img/2134432919167098880/UdgbDWDS?format=png&name=orig",
+        "short": "https://t.co/kilqxYlgcA"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2134699097684898023",
+    "url": "https://x.com/stretchcloud/status/2134699097684898023",
+    "author": {
+      "name": "Prasenjit Sarkar",
+      "handle": "stretchcloud"
+    },
+    "posted_at": "2026-12-20T17:15:00.000Z",
+    "saved_at": "2026-12-21T08:40:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "evergreen",
+    "tldr": "Eleven coding agents share seven subsystems, but orchestrate differently",
+    "summary": "A post on Wavestone AI Lab's teardown of eleven coding agents: all converge on loop, LLM, tools, memory, safety, orchestration and extensibility, yet split on sub-agents; the author pitches his Campfire tool.",
+    "text": "Wavestone AI Lab spent from April to July pulling apart the source code of eleven coding agents: Claude Code, Codex CLI, Gemini CLI, Mistral Vibe, OpenHands, Aider, Mini-SWE-Agent, Hermes, Pi, OpenCode and OpenClaw. About four million lines across Python, TypeScript and Rust. Their finding: every agent that actually works in production converges on the same seven subsystems, loop, LLM integration, tools, memory, safety, orchestration, extensibility, but the spread inside each one is enormous. Mini-SWE-Agent is five thousand lines with a bash-only tool. Codex CLI is 1.1 million lines of Rust with 29 provider profiles.\n\nThe orchestration layer is where it gets interesting for anyone running more than one agent. Claude Code lets sub-agents spawn further sub-agents recursively. Codex runs a thread tree of sessions that fan out with declarative roles. OpenHands delegates in parallel over conversation trees. Aider skips all of it on purpose, one agent, one loop, no forking. Three completely different answers to the same design question, all shipping in production right now.\n\nThat's the exact problem I built Campfire to sit on top of rather than solve underneath. Instead of betting on one harness's orchestration model, Campfire runs Claude Code, Codex, Goose, Aider and OpenHands side by side in one browser tab, lets you race the same task across backends in isolated git worktrees, and uses permission voting, majority rules approves, any single deny blocks, so you're not trusting any one agent's internal safety stack to be the right one. Betting on one harness's orchestration model is betting on whichever pattern wins this quarter, and the paper's own three-month convergence number says that bet doesn't last long.\n\nhttps://t.co/hHfWVX0v5N\nhttps://t.co/u7vv3ZFYZQ",
+    "key_points": [
+      "Mini-SWE-Agent is 5k lines; Codex CLI is 1.1M lines of Rust.",
+      "Claude Code nests sub-agents; Aider refuses to fork at all.",
+      "Campfire blocks an action if any one agent votes no."
+    ],
+    "action": "",
+    "links": [
+      {
+        "title": "GitHub repo: stretchcloud/campfire",
+        "url": "https://github.com/stretchcloud/campfire",
+        "short": "https://t.co/hHfWVX0v5N"
+      },
+      {
+        "title": "Quoted post on the Wavestone study",
+        "url": "https://x.com/AnnatarXBT/status/2134195278202675438",
+        "short": "https://t.co/u7vv3ZFYZQ"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2134622377120330068",
+    "url": "https://x.com/Fumiya_Kume/status/2134622377120330068",
+    "author": {
+      "name": "Kuu🍣",
+      "handle": "Fumiya_Kume"
+    },
+    "posted_at": "2026-12-20T12:10:08.000Z",
+    "saved_at": "2026-12-21T08:40:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "news",
+    "tldr": "Claude CodeのAdvisorが非推奨に",
+    "summary": "Claude CodeのAdvisor機能が非推奨になったという報告。投稿者は毎回コンテキストを送ってrate limitを浪費するため無効にしていた。",
+    "text": "Claude CodeのAdvisorが非推奨に。\n自分の環境では、advisorに毎回Context送信してrate limit浪費に繋がっていたので無効にしている。\nhttps://t.co/P1o5u2VA04",
+    "key_points": [
+      "Advisorは呼ぶたびにコンテキストを送る。",
+      "rate limitを気にするなら無効化を検討。"
+    ],
+    "action": "Claude Codeの設定でAdvisorを使っているか確認し、不要なら無効にする。",
+    "links": [
+      {
+        "title": "Claude Code Docs: advisor tool",
+        "url": "https://code.claude.com/docs/en/advisor",
+        "image": "https://pbs.twimg.com/news_img/2132701163208269824/4gUgsyOV?format=jpg&name=orig",
+        "short": "https://t.co/P1o5u2VA04"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2134525556641443870",
+    "url": "https://x.com/kinopee_ai/status/2134525556641443870",
+    "author": {
+      "name": "Kinopee",
+      "handle": "kinopee_ai"
+    },
+    "posted_at": "2026-12-20T05:45:24.000Z",
+    "saved_at": "2026-12-21T08:40:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "evergreen",
+    "tldr": "決定論的なガードレールは無駄にならない",
+    "summary": "LLMがどれだけ進化しても、lint・型チェック・テスト・CI・ビルドといった決定論的なガードレールへの投資は無駄にならない、という主張。",
+    "text": "決定論的アプローチは LLM がどれほど進化しても有用性が減らない。重石にならない。AGENTS.md や Skills をこねくり回すより、lint、型チェック、テスト、CI、ビルドなどガードレール側に注力する方が投資が無駄にならないと思う。",
+    "key_points": [
+      "AGENTS.mdやSkillsの調整より、外側のチェックに投資する。"
+    ],
+    "action": "",
+    "links": [],
+    "media": []
+  },
+  {
+    "id": "2134587800779645398",
+    "url": "https://x.com/mizchi/status/2134587800779645398",
+    "author": {
+      "name": "mizchi",
+      "handle": "mizchi"
+    },
+    "posted_at": "2026-12-20T09:52:45.000Z",
+    "saved_at": "2026-12-21T08:40:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "evergreen",
+    "tldr": "mizchiの作図ツール excalictl はAIに中間形式を直接操作させる",
+    "summary": "Excalidrawの中間フォーマットを人とAIの共通形式にし、AIにはそれを直接操作させる作図ツール excalictl。",
+    "text": "新作の作図ツール、 excalictl です。\nexcalidraw の中間フォーマットを人間とAIの中間フォーマットにして、AIには中間フォーマットを直接操作させることにしました\n\nhttps://t.co/VVbMHVLOvq https://t.co/XnoKf1t9LJ",
+    "key_points": [
+      "AIは画面ではなく中間フォーマットを編集する。"
+    ],
+    "action": "excalictlをAIエージェントに渡して、図の修正を中間形式で頼んでみる。",
+    "links": [
+      {
+        "title": "GitHub repo: mizchi/excalictl",
+        "url": "https://github.com/mizchi/excalictl",
+        "image": "https://pbs.twimg.com/news_img/2134587806924382208/JFbxIiJE?format=jpg&name=orig",
+        "short": "https://t.co/VVbMHVLOvq"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HZ-TzMtbUAASNdT.jpg",
+        "alt": "excalictlで描かれた図の例",
+        "link": "https://t.co/XnoKf1t9LJ"
+      }
+    ]
+  },
+  {
+    "id": "2134765783515533613",
+    "url": "https://x.com/MindOrbitAI/status/2134765783515533613",
+    "author": {
+      "name": "MindOrbit",
+      "handle": "MindOrbitAI"
+    },
+    "posted_at": "2026-12-20T21:39:59.000Z",
+    "saved_at": "2026-12-21T08:40:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "evergreen",
+    "tldr": "公開SKILL.mdの44.9%が「いつ使うか」を書いていない",
+    "summary": "公開されているSKILL.mdを実測したところ、44.9%が使う場面を書いておらず、Claudeが自動で呼べない可能性があるという調査。",
+    "text": "そのスキル、Claudeは呼んでいません。\n\n公開SKILL.md 3,109本を実測。\n・「いつ使うか」未記載：44.9%\n・うち90.6%は自動起動を切ってもいない\n・説明文80字未満だと記載率2.8%\n\nhttps://t.co/Ts2FOE4Xpc\n\n#ClaudeCode #AIエージェント #生成AI",
+    "key_points": [
+      "「いつ使うか」がないスキルは呼ばれにくい。",
+      "説明が80字未満だと記載率は2.8%。"
+    ],
+    "action": "自分のSKILL.mdのdescriptionに「いつ使うか」を一文足す。",
+    "links": [
+      {
+        "title": "note: 公開SKILL.mdの実測ログ",
+        "url": "https://note.com/mindorbit_bot_ai/n/n6db754face75",
+        "image": "https://pbs.twimg.com/news_img/2134765786250244097/JwcO5RxS?format=jpg&name=orig",
+        "short": "https://t.co/Ts2FOE4Xpc"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2134523542465327193",
+    "url": "https://x.com/Tc9Rn/status/2134523542465327193",
+    "author": {
+      "name": "竹内 解/リファラル採用リーディングカンパニー",
+      "handle": "Tc9Rn"
+    },
+    "posted_at": "2026-12-20T05:37:24.000Z",
+    "saved_at": "2026-12-21T08:40:00+09:00",
+    "topic": "startups-business",
+    "shelf_life": "news",
+    "tldr": "転職仲介をAIで全自動にしたら決定率も年収も下がった",
+    "summary": "パーソルのグループ会社が転職仲介のAI全自動化を見直しているという報道の紹介。人が入る方が転職後年収が高かったという。",
+    "text": "転職仲介をAIで全自動にしたら「決定率も年収も下がった」という現実\n\n人材サービス大手のパーソルのグループ会社が、転職仲介をAIで全自動化するやり方を見直してるっていうニュース、採用に関わる人なら絶対に知っておくべき。\n\n報道によると、AIで全自動にしたら「決定率」も「転職後の年収」も下がってしまった。\n\n逆に、人のキャリアアドバイザーが間に入った方が、異業種への転職後の年収が平均で100万円以上高くなったっていうデータまで出てるんよね。\n\nこれを見て「ほら、AIなんて使えないやん！」って受け取ると読み間違える。\n本質はそこじゃなくて、「AIは応募や候補者の『数』を増やすのは得意やけど、転職を決めて年収を上げるのは『人の時間』なんよね」っていう住み分けの話。\n\nAIに任せるべきは「人の時間を作るための作業」。ここを履き違えると、いくら最新ツールを入れても採用の成果は逆に落ちてしまう。\n\nhttps://t.co/tP1J8HZx3X\n\n#AI採用 #転職エージェント #キャリアアドバイザー #人材紹介 #採用戦略",
+    "key_points": [
+      "AIは応募の数を増やすのが得意。",
+      "決定と年収アップには人の時間が効く。"
+    ],
+    "action": "",
+    "links": [
+      {
+        "title": "YouTube: 報道動画",
+        "url": "https://youtu.be/xbukMaXpsjc",
+        "short": "https://t.co/tP1J8HZx3X"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2134459705598894566",
+    "url": "https://x.com/sama/status/2134459705598894566",
+    "author": {
+      "name": "Sam Altman",
+      "handle": "sama"
+    },
+    "posted_at": "2026-12-20T01:23:44.000Z",
+    "saved_at": "2026-12-21T08:40:00+09:00",
+    "topic": "science",
+    "shelf_life": "news",
+    "tldr": "OpenAI posts a claimed proof of the BSD rank conjecture",
+    "summary": "Sam Altman links a paper claiming a proof of the Birch and Swinnerton-Dyer rank conjecture for elliptic curves over Q, one of the Millennium Prize Problems.",
+    "text": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q:\n\nhttps://t.co/pm80XGnt8h",
+    "key_points": [
+      "It would be the third Millennium Problem claimed by AI this year.",
+      "Experts have not yet checked the 900-page proof."
+    ],
+    "action": "",
+    "links": [
+      {
+        "title": "alphaXiv: The BSD rank conjecture over Q",
+        "url": "https://www.alphaxiv.org/pdf/2612.birch-and-swinnerton-dyer-rank-conjecture",
+        "image": "https://pbs.twimg.com/news_img/2134459706865582080/ZbEGZh_F?format=jpg&name=orig",
+        "short": "https://t.co/pm80XGnt8h"
+      }
+    ],
+    "media": [],
+    "pick": true
+  },
+  {
+    "id": "2134460581277053087",
+    "url": "https://x.com/thomasfbloom/status/2134460581277053087",
+    "author": {
+      "name": "Thomas Bloom",
+      "handle": "thomasfbloom"
+    },
+    "posted_at": "2026-12-20T01:27:13.000Z",
+    "saved_at": "2026-12-21T08:40:00+09:00",
+    "topic": "science",
+    "shelf_life": "news",
+    "tldr": "A number theorist calls the BSD proof a claim, for now",
+    "summary": "Mathematician Thomas Bloom calls OpenAI's 900-page work a claimed proof and praises how daring the original conjecture was.",
+    "text": "A 900 page claimed proof of the Birch-Swinnerton-Dyer conjecture from OpenAI.\n\nPerhaps one of the most influential, and daring, conjectures in number theory - BSD were very bold to make this conjecture I think, and looks like it paid off! https://t.co/x8mGzPaY8d",
+    "key_points": [
+      "Experts call it claimed until it is checked."
+    ],
+    "action": "",
+    "links": [
+      {
+        "title": "Quoted post on the BSD proof",
+        "url": "https://twitter.com/danintheory/status/2134458685774876774",
+        "short": "https://t.co/x8mGzPaY8d"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2134681537161334914",
+    "url": "https://x.com/DeepLearningAI/status/2134681537161334914",
+    "author": {
+      "name": "DeepLearning.AI",
+      "handle": "DeepLearningAI"
+    },
+    "posted_at": "2026-12-20T16:05:13.000Z",
+    "saved_at": "2026-12-21T08:40:00+09:00",
+    "topic": "world",
+    "shelf_life": "news",
+    "tldr": "Andrew Ng urges builders to oppose the TRACE Act",
+    "summary": "The TRACE Act would make platforms like Hugging Face and GitHub register users before they download many leading AI models; Andrew Ng argues it adds friction without making AI safer.",
+    "text": "This week, Andrew Ng asks the AI community to speak up against the TRACE Act.\n\nIntroduced in Congress on December 9, the bill would require platforms like Hugging Face and GitHub to register users before they download many leading AI models. The stated goal is to track people who might misuse them.\n\nAndrew’s case against it:\n- Determined bad actors could easily get around registration.\n- Legitimate users and businesses would face new friction when building on or redistributing open weights models.\n- The bill would concentrate power and slow innovation without making AI meaningfully safer.\nHe signed the Open Intelligence Foundation’s open letter opposing TRACE in its current form, alongside Yann LeCun, Clem Delangue, Martin Casado, Jeff Dean, Percy Liang, Sebastian Raschka, Ion Stoica, Matei Zaharia, and others.\n\nThe bill still faces many legislative hurdles, which is why Andrew says now is the time to act.\n\nRead Andrew’s full letter in The Batch, our weekly AI newsletter 📬: https://t.co/qtTihi4mAG\n\n#DeepLearningAI #OpenWeights #AIPolicy",
+    "key_points": [
+      "Registration is easy for bad actors to dodge.",
+      "It adds friction for anyone redistributing open weights."
+    ],
+    "action": "",
+    "links": [
+      {
+        "title": "The Batch: Open weights are under threat",
+        "url": "https://www.deeplearning.ai/the-batch/open-weights-are-under-threat",
+        "short": "https://t.co/qtTihi4mAG"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HZ_pi3-WMAAeuv7.jpg",
+        "alt": "The Batch cover image about open weights"
+      }
+    ],
+    "pick": true
+  },
+  {
+    "id": "2134753905057968536",
+    "url": "https://x.com/DanielLockyer/status/2134753905057968536",
+    "author": {
+      "name": "Daniel Lockyer",
+      "handle": "DanielLockyer"
+    },
+    "posted_at": "2026-12-20T20:52:47.000Z",
+    "saved_at": "2026-12-21T08:40:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "news",
+    "tldr": "First Node.js core PR doubles sync zlib speed",
+    "summary": "Daniel Lockyer got his first pull request merged into Node.js core, speeding up deflateSync by 123% and inflateSync by 321%.",
+    "text": "I got my first ever PR merged into Node.js core!\n\n+123% ops/s for sync compression (deflateSync)\n+321% ops/s for sync decompression (inflateSync)\n\n🚀 https://t.co/SLOfdOq1Jy",
+    "key_points": [
+      "Sync compression and decompression got much faster."
+    ],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HaAqwpgWIAAmDn1.jpg",
+        "alt": "Benchmark results for deflateSync and inflateSync",
+        "link": "https://t.co/SLOfdOq1Jy"
+      }
+    ]
+  },
+  {
+    "id": "2134590216736284959",
+    "url": "https://x.com/LogoArchive/status/2134590216736284959",
+    "author": {
+      "name": "LogoArchive",
+      "handle": "LogoArchive"
+    },
+    "posted_at": "2026-12-20T10:02:21.000Z",
+    "saved_at": "2026-12-21T08:40:00+09:00",
+    "topic": "design",
+    "shelf_life": "evergreen",
+    "tldr": "How two arrows became the Swiss railways logo",
+    "summary": "In 1972 Hans Hartmann gave SBB a logo of two arrows around the Swiss cross, a modern turn on the old winged wheel.",
+    "text": "By the 1970s Swiss Federal Railways (SBB) faced growing car ownership and shared the national network with over 100 private railways, so it needed a clearer identity.\n\nIn 1972 Hans Hartmann designed a logo of two arrows, the suggestion of moving from point A to point B, with the Swiss cross at their centre, in red and white. It was also an evolution of the old winged wheel: the wheel turned to face the viewer, the arrows somewhat wing-like.\n\nRead the full story behind the logo → https://t.co/iphh3x2Jr9",
+    "key_points": [
+      "The arrows suggest moving from A to B.",
+      "It evolved from the winged-wheel emblem."
+    ],
+    "action": "",
+    "links": [
+      {
+        "title": "Logo Histories: Swiss Federal Railways, 1972",
+        "url": "https://www.logohistories.com/p/swiss-federal-railways-logo-1972",
+        "short": "https://t.co/iphh3x2Jr9"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HZ-WZ3ZWcAEsJUZ.png",
+        "alt": "The red SBB logo of two arrows and a Swiss cross"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HZ-WZ3bXcAATltG.jpg",
+        "alt": "SBB logo on trains and signs"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HZ-WZ3YWAAADY6V.jpg",
+        "alt": "SBB logo sketches"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HZ-WZ3bW4AAROtM.jpg",
+        "alt": "The old SBB winged wheel"
+      }
+    ]
+  },
+  {
+    "id": "2134696514983444581",
+    "url": "https://x.com/colinhacks/status/2134696514983444581",
+    "author": {
+      "name": "Colin McDonnell",
+      "handle": "colinhacks"
+    },
+    "posted_at": "2026-12-20T17:04:44.000Z",
+    "saved_at": "2026-12-21T08:40:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "news",
+    "tldr": "Reylo brings full type inference to inline SQL in Rust",
+    "summary": "Colin McDonnell's Reylo for Rust is a sqlx::query! replacement whose SQL inference engine infers cardinality, nullability and aggregates on inline queries.",
+    "text": "Introducing Reylo for Rust\n\nA better sqlx::query! macro powered by Reylo's SQL inference engine\n\n💫 Full type inference on inlined SQL queries\n💫 Infers cardinality, nullability, aggregates, JSON agg, etc\n💫 Incremental overrides (BYO-enums!)\n💫 Runs on your existing sqlx pool https://t.co/gNu9NVnP4k",
+    "key_points": [
+      "It runs on an existing sqlx pool.",
+      "Overrides can be added one at a time."
+    ],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HZ_3KwwaUAEa6nU.jpg",
+        "alt": "Reylo for Rust: inline reylo::query! macro capturing :id with an IDE hover popover on post showing Option<Row>, Status enum from CHECK constraint, and non-null i64 count",
+        "link": "https://t.co/gNu9NVnP4k"
+      }
+    ]
+  },
+  {
+    "id": "2134604732593283417",
+    "url": "https://x.com/PhysInHistory/status/2134604732593283417",
+    "author": {
+      "name": "Physics In History",
+      "handle": "PhysInHistory"
+    },
+    "posted_at": "2026-12-20T11:00:01.000Z",
+    "saved_at": "2026-12-21T08:40:00+09:00",
+    "topic": "history",
+    "shelf_life": "evergreen",
+    "tldr": "Perelman solved Poincaré and turned down every prize",
+    "summary": "Grigori Perelman posted his Poincaré proof online in 2002-03, then declined the Fields Medal and the $1 million Millennium Prize.",
+    "text": "In 2002 and 2003 Grigori Perelman posted his work online instead of sending it to a journal. It proved the Poincaré conjecture, one of the seven Millennium Prize Problems.\n\nIn 2006 he was awarded the Fields Medal, mathematics' highest honour. He declined it.\n\nIn 2010 the Clay Mathematics Institute awarded him the Millennium Prize of one million dollars. He declined that too.\n\nHe has refused interviews since 2006. The Poincaré conjecture is still the only Millennium Problem that has been solved.",
+    "key_points": [
+      "He never sent it to a journal.",
+      "He has refused interviews since 2006."
+    ],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HZ-ROwQWAAAvG2k.jpg",
+        "alt": "Portrait illustration from the post"
+      }
+    ]
+  },
+  {
+    "id": "2134715088607085005",
+    "url": "https://x.com/Global_Folder/status/2134715088607085005",
+    "author": {
+      "name": "Global Folder",
+      "handle": "Global_Folder"
+    },
+    "posted_at": "2026-12-20T18:18:32.000Z",
+    "saved_at": "2026-12-21T08:40:00+09:00",
+    "topic": "science",
+    "shelf_life": "evergreen",
+    "tldr": "Everest's summit is made of ancient seabed",
+    "summary": "The top of Everest is marine limestone full of sea-creature fossils, lifted when the Indian plate hit Asia about 50 million years ago.",
+    "text": "Mount Everest’s summit stands 8,849 metres above sea level, making it the highest point on Earth. Yet beneath climbers’ boots lies marine limestone formed from the remains of ancient sea creatures. Fossils of trilobites, crinoids and other marine organisms are preserved in the rock.\n\nFor decades, geologists wondered how rocks that once formed beneath the ocean ended up at the top of the world.\n\nThe explanation lies in plate tectonics. Tens of millions of years ago, the Indian subcontinent was a separate landmass moving north across the ancient Tethys Ocean. As it approached Asia, the ocean floor between the two landmasses was gradually forced beneath the Earth's crust and into the mantle.\n\nAround 50 million years ago, the Indian and Asian plates collided. The enormous pressure caused the Earth's crust to buckle, fold and rise. Ancient seabed rocks were pushed upwards, eventually forming part of the Himalayan mountain range.\n\nThat means the marine limestone found on Everest is essentially a piece of ancient ocean floor lifted thousands of metres into the sky. And the process hasn't stopped: the Indian plate is still pushing north, causing the Himalayas to continue rising by a few millimetres each year.",
+    "key_points": [
+      "The Tethys Ocean floor was folded up into the Himalayas.",
+      "The range still rises a few millimetres a year."
+    ],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HaAIBQBXMAAlREj.png",
+        "alt": "Diagram of Everest rock layers"
+      }
+    ]
+  },
+  {
+    "id": "2134547192366981486",
+    "url": "https://x.com/Olufemiloye/status/2134547192366981486",
+    "author": {
+      "name": "Olú",
+      "handle": "Olufemiloye"
+    },
+    "posted_at": "2026-12-20T07:11:23.000Z",
+    "saved_at": "2026-12-21T08:40:00+09:00",
+    "topic": "world",
+    "shelf_life": "news",
+    "tldr": "Canada's top court strikes down arbitrary traffic stops in Quebec",
+    "summary": "The Supreme Court of Canada ruled 7-1 in the Luamba case that a Quebec law letting police stop drivers without reasonable grounds breaks the Charter.",
+    "text": "“The Supreme Court of Canada has struck down a Quebec law allowing police officers to conduct arbitrary traffic stops without reasonable grounds, ruling 7-1 in the landmark case of Joseph-Christopher Luamba, a Black man from Montreal.\n\nIt found the law violates the Charter's guarantee to the right of equality and protection against arbitrary detention.”\n\nhttps://t.co/vM4yZoRrnL",
+    "key_points": [
+      "It cited equality rights and protection from arbitrary detention."
+    ],
+    "action": "",
+    "links": [
+      {
+        "title": "CBC video report",
+        "url": "https://www.cbc.ca/player/play/9.7467234",
+        "short": "https://t.co/vM4yZoRrnL"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2134697089078558810",
+    "url": "https://x.com/vernissagetv/status/2134697089078558810",
+    "author": {
+      "name": "vernissagetv",
+      "handle": "vernissagetv"
+    },
+    "posted_at": "2026-12-20T17:07:01.000Z",
+    "saved_at": "2026-12-21T08:40:00+09:00",
+    "topic": "culture",
+    "shelf_life": "news",
+    "tldr": "Basel projects a river film onto its trade-fair hall",
+    "summary": "Dirk Koy's Flumen, a 15-minute projection built from drawings, drone footage and 3D scans of the Rhine, runs free nightly on Messe Basel until January 22.",
+    "text": "Dirk Koy: Flumen / Messeplatz Basel https://t.co/xvKXXToock From 12 December 2026 to 22 January 2027, Basel artist @DirkKoy presents “Flumen,” a large-scale video projection on the façade of Hall 2 at Messe Basel. The roughly 15-minute work, developed specifically for the site, combines drawings, photographs, drone footage and 3D scans of the Rhine, plants, architecture and urban movement into a flowing hybrid of natural, urban and digital landscapes. It runs daily from 5 to 9 pm, free of charge, as part of Regionale 2026 and Museumsnacht Basel 2027.\nThe project, initiated by Verein Mesh Festival in cooperation with MCH Group and supported by the Stadtbelebungsfonds Basel, is curated by Sabine Himmelsbach of HEK. It aims to bring media art into public space on the Messeplatz during winter evenings. Dirk Koy, born in Basel in 1977 and a lecturer at the Basel Academy of Art and Design FHNW, works at the intersection of animation and experimental film. His previous awards include Honorary Mentions at Ars Electronica.",
+    "key_points": [
+      "Media art brought into a winter public square."
+    ],
+    "action": "",
+    "links": [
+      {
+        "title": "YouTube: Dirk Koy, Flumen",
+        "url": "https://youtu.be/_84-7BzaUwg",
+        "short": "https://t.co/xvKXXToock"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2134709891218747780",
+    "url": "https://x.com/CNNnews18/status/2134709891218747780",
+    "author": {
+      "name": "News18",
+      "handle": "CNNnews18"
+    },
+    "posted_at": "2026-12-20T17:57:53.000Z",
+    "saved_at": "2026-12-21T08:40:00+09:00",
+    "topic": "history",
+    "shelf_life": "news",
+    "tldr": "Two 3,000-year-old skeletons found in Tamil Nadu",
+    "summary": "Archaeologists unearthed two human skeletons, about 3,000 years old, at a depth of 170 cm at Malayadipatti in Tenkasi district.",
+    "text": "A major archaeological discovery has been made in Tamil Nadu’s Tenkasi district, where two ancient human skeletons, believed to be around 3,000 years old, were unearthed at Malayadipatti.\n\nThe remains were discovered by the Archaeology Department during an excavation at a depth of approximately 170 cm. The discovery could offer fresh insights into the region’s ancient history and burial practices.\n\n#TamilNadu #Tenkasi #Archaeology #AncientHistory",
+    "key_points": [
+      "The find may show how the region buried its dead."
+    ],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2134709762462015488/img/yM89hhpZ9O30m3PU.jpg",
+        "alt": "Excavation site video still"
+      },
+      {
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2134709770540158976/img/qCAAGdB0lEFoREid.jpg",
+        "alt": "Excavation site video still"
+      }
+    ]
+  },
+  {
+    "id": "2134745078291996889",
+    "url": "https://x.com/samhenrigold/status/2134745078291996889",
+    "author": {
+      "name": "sam henri gold",
+      "handle": "samhenrigold"
+    },
+    "posted_at": "2026-12-20T20:17:42.000Z",
+    "saved_at": "2026-12-21T08:40:00+09:00",
+    "topic": "design",
+    "shelf_life": "news",
+    "tldr": "A suite of Mac utilities, including an egg that only makes a mess",
+    "summary": "Sam Henri Gold is prototyping retro Mac utilities: a video downloader, a file compressor, and an egg that does nothing but make a mess.",
+    "text": "prototyping a suite of macintosh utilities: a video downloader, a file compressor, and an egg\n\n(the egg is just an egg, it does nothing but make a mess) https://t.co/kiUgMny8Yr",
+    "key_points": [],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2134744259530022912/img/3fDhU4UooQqPjxEW.jpg",
+        "alt": "Retro Mac utility windows on a desktop",
+        "link": "https://t.co/kiUgMny8Yr"
+      }
+    ]
   }
 ]

@@ -1,0 +1,360 @@
+{
+  "date": "2026-12-21",
+  "title": "Freedom, with the keys kept",
+  "subtitle": "Agents get more room; builders decide who holds sudo",
+  "editor_note": "Agents got more room this weekend: remote swarms, free tiers, proofs nobody has checked yet. The best builders answered by deciding, in code, who holds the keys.",
+  "theme": {
+    "palette": "ocean",
+    "fonts": "sans-serif",
+    "accent": "#1d6fa5"
+  },
+  "sections": [
+    {
+      "type": "cover-story",
+      "scan": "2134779253334180269",
+      "kicker": "Cover story",
+      "headline": "How much freedom should a swarm of agents get?",
+      "deck": "One-machine sandboxes don't fit swarms. What comes next?",
+      "variant": "split",
+      "art": "swarm-cells.jpg",
+      "art_alt": "A grid of glowing cells, each holding a small swarm of dots, one cell open at the edge",
+      "why": "You run agents daily; every setup has to settle this trade-off.",
+      "tags": [
+        "unverified"
+      ]
+    },
+    {
+      "type": "corner",
+      "corner": "brief",
+      "deck": "Overnight in your stack."
+    },
+    {
+      "type": "brief-grid",
+      "headline": "In your stack",
+      "columns": 2,
+      "items": [
+        {
+          "scan": "2134495279487549595",
+          "why": "Follow-up to the JSON.parse RCE: hosted Functions are fixed, your own Node images aren't.",
+          "source_label": "Vercel"
+        },
+        {
+          "scan": "2134553651700203663",
+          "why": "Agents that push can run up CI bills; Actions spending is unlimited unless you cap it.",
+          "tags": [
+            "unverified"
+          ]
+        },
+        {
+          "scan": "2134529443058126909",
+          "why": "Both big CLIs added brakes on destructive or unsandboxed actions this week.",
+          "tags": [
+            "unverified",
+            "new-voice"
+          ],
+          "source_label": "Release notes roundup"
+        },
+        {
+          "scan": "2134686491343569189",
+          "why": "Free-tier swarms in the cloud: more freedom, someone else's machine.",
+          "tags": [
+            "unverified"
+          ],
+          "source_label": "Antigravity"
+        },
+        {
+          "scan": "2134696529420296535",
+          "why": "The Anthropic backlash turned into a license; MITNC isn't OSI open source.",
+          "source_label": "GitHub"
+        }
+      ]
+    },
+    {
+      "type": "interlude",
+      "variant": "wide",
+      "art": "interlude-tide.jpg",
+      "art_alt": "Blue tide lines crossed by one rope of coral buoys"
+    },
+    {
+      "type": "corner",
+      "corner": "lead"
+    },
+    {
+      "type": "feature",
+      "scan": "2134453729986560380",
+      "headline": "Make Claude Code fix its own failing tests",
+      "span": "half",
+      "why": "A hook is a rule the agent can't forget; one setting makes every finish pass your checks."
+    },
+    {
+      "type": "pull-quote",
+      "scan": "2134453729986560380",
+      "quote": "But Claude Code only sends Claude back to work when it gets a 2, otherwise it simply completes.",
+      "span": "half"
+    },
+    {
+      "type": "corner",
+      "corner": "field-notes",
+      "deck": "Who approves the risky step?"
+    },
+    {
+      "type": "compare",
+      "headline": "Two answers to the permission pop-up",
+      "variant": "versus",
+      "items": [
+        {
+          "scan": "2134620237077316028",
+          "label": "Ask a human",
+          "note": "Agent states a reason and one exact command; you approve sudo.",
+          "why": "A pattern you can copy for any agent that needs root.",
+          "tags": [
+            "unverified"
+          ]
+        },
+        {
+          "scan": "2134453103634337838",
+          "label": "Route around it",
+          "note": "Hardware clicks past the prompt for the agent, remotely.",
+          "why": "Convenient, but it removes the one check macOS gives you.",
+          "tags": [
+            "unverified"
+          ]
+        }
+      ],
+      "verdict": "The first keeps a person at the door; the second removes the door. Pick per machine."
+    },
+    {
+      "type": "numbered-list",
+      "headline": "Guardrails people argued for",
+      "variant": "compact",
+      "items": [
+        {
+          "scan": "2134680206749352047",
+          "why": "Ten thousand likes for one habit: move checks earlier, not corrections later.",
+          "tags": [
+            "unverified"
+          ]
+        },
+        {
+          "scan": "2134771360228667611",
+          "why": "Outside audits found what the lab hadn't disclosed about its own agent swarm.",
+          "tags": [
+            "unverified"
+          ]
+        },
+        {
+          "scan": "2134432904692519151",
+          "why": "A small, npm-installable sandbox, the kind of primitive swarm isolation needs.",
+          "tags": [
+            "new-voice"
+          ],
+          "source_label": "GitHub"
+        },
+        {
+          "scan": "2134699097684898023",
+          "why": "Eleven agents compared: same seven parts, very different sub-agent rules.",
+          "tags": [
+            "unverified",
+            "new-voice"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "interlude",
+      "variant": "quiet",
+      "art": "interlude-posts.jpg",
+      "art_alt": "A row of pale posts along a dark line"
+    },
+    {
+      "type": "corner",
+      "corner": "japan-desk",
+      "label": "日本から"
+    },
+    {
+      "type": "brief-grid",
+      "headline": "今日の日本",
+      "columns": 2,
+      "items": [
+        {
+          "scan": "2134622377120330068",
+          "why": "Advisorを使っているなら、rate limitの減り方を一度確認しておきたい。",
+          "source_label": "Claude Code Docs"
+        },
+        {
+          "scan": "2134525556641443870",
+          "why": "今日のテーマそのもの：鍵はプロンプトではなくCIに持たせる。",
+          "tags": [
+            "unverified"
+          ]
+        },
+        {
+          "scan": "2134765783515533613",
+          "why": "スキルは書いても呼ばれなければ無意味。descriptionの一文で変わる。",
+          "tags": [
+            "new-voice"
+          ],
+          "source_label": "note"
+        },
+        {
+          "scan": "2134587800779645398",
+          "why": "AIに画面ではなく中間形式を触らせる、という設計の実例。",
+          "source_label": "GitHub"
+        },
+        {
+          "scan": "2134523542465327193",
+          "why": "転職活動中なら：AIは応募数を増やすが、年収を上げたのは人の時間だった。",
+          "tags": [
+            "unverified",
+            "new-voice"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "corner",
+      "corner": "adjacent",
+      "deck": "One step out."
+    },
+    {
+      "type": "compare",
+      "headline": "A Millennium proof: posted vs checked",
+      "variant": "cards",
+      "items": [
+        {
+          "scan": "2134459705598894566",
+          "label": "The claim",
+          "note": "An AI-written proof of the BSD rank conjecture, posted as a paper.",
+          "why": "A third Millennium Problem claimed by AI this year, if it holds.",
+          "tags": [
+            "unverified"
+          ]
+        },
+        {
+          "scan": "2134460581277053087",
+          "label": "A number theorist",
+          "note": "Calls it a claimed proof and tips his hat to the original bet.",
+          "why": "An expert reminder that posted is not yet proven.",
+          "tags": [
+            "new-voice"
+          ]
+        }
+      ],
+      "verdict": "Freedom to prove, keys kept by referees: nobody has checked all 900 pages yet."
+    },
+    {
+      "type": "brief-grid",
+      "headline": "Also one step out",
+      "columns": 2,
+      "items": [
+        {
+          "scan": "2134681537161334914",
+          "why": "A bill would make Hugging Face and GitHub register you before model downloads.",
+          "source_label": "The Batch"
+        },
+        {
+          "scan": "2134753905057968536",
+          "why": "A first PR into Node core, with big sync zlib gains: a build post that landed.",
+          "tags": [
+            "unverified"
+          ]
+        },
+        {
+          "scan": "2134696514983444581",
+          "why": "Typed inline SQL for Rust, on your existing sqlx pool.",
+          "tags": [
+            "unverified"
+          ]
+        },
+        {
+          "scan": "2134590216736284959",
+          "why": "Two arrows and a cross: design that tells you where you're going.",
+          "source_label": "Logo Histories"
+        }
+      ]
+    },
+    {
+      "type": "interlude",
+      "variant": "square",
+      "art": "interlude-ring.jpg",
+      "art_alt": "A loose ring of pale teal dots around one coral point"
+    },
+    {
+      "type": "corner",
+      "corner": "open-window",
+      "deck": "Worth knowing, whatever you work on."
+    },
+    {
+      "type": "numbered-list",
+      "headline": "Beyond the screen",
+      "items": [
+        {
+          "scan": "2134604732593283417",
+          "why": "He said no to a million dollars; note his post's last line is now out of date.",
+          "tags": [
+            "unverified",
+            "new-to-you"
+          ]
+        },
+        {
+          "scan": "2134715088607085005",
+          "why": "The top of the world is old seafloor, still rising a few millimetres a year.",
+          "tags": [
+            "unverified",
+            "new-to-you",
+            "new-voice"
+          ]
+        },
+        {
+          "scan": "2134547192366981486",
+          "why": "A 7-1 ruling that police need reasonable grounds to stop a driver.",
+          "tags": [
+            "new-to-you",
+            "new-voice"
+          ],
+          "source_label": "CBC"
+        },
+        {
+          "scan": "2134697089078558810",
+          "why": "A city puts media art on a trade-fair wall for free, every winter evening.",
+          "tags": [
+            "new-to-you",
+            "new-voice"
+          ],
+          "source_label": "VernissageTV"
+        },
+        {
+          "scan": "2134709891218747780",
+          "why": "Two 3,000-year-old burials could tell us how South India buried its dead.",
+          "tags": [
+            "unverified",
+            "new-to-you",
+            "new-voice"
+          ],
+          "source_label": "News18"
+        }
+      ]
+    },
+    {
+      "type": "image-of-the-day",
+      "art": "iotd-dusk-gate.jpg",
+      "headline": "A long line from the post",
+      "caption": "Let the flock fly far; keep one lit post and the end of the line in your hand.",
+      "art_alt": "A dusk sea with a pier ending in a lit coral post, a thin line rising to a far flock of pale dots"
+    },
+    {
+      "type": "corner",
+      "corner": "kicker"
+    },
+    {
+      "type": "closer",
+      "scan": "2134745078291996889",
+      "variant": "photo",
+      "headline": "A Mac utility that is just an egg",
+      "note": "It has total freedom and does nothing but make a mess.",
+      "tags": [
+        "unverified"
+      ]
+    }
+  ]
+}
