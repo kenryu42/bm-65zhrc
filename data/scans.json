@@ -29043,5 +29043,908 @@
         "link": "https://t.co/kiUgMny8Yr"
       }
     ]
+  },
+  {
+    "id": "2135097185549070631",
+    "url": "https://x.com/claudeai/status/2135097185549070631",
+    "author": {
+      "name": "Claude",
+      "handle": "claudeai"
+    },
+    "posted_at": "2026-12-21T19:36:51.000Z",
+    "saved_at": "2026-12-22T08:40:00+09:00",
+    "topic": "models-releases",
+    "shelf_life": "news",
+    "tldr": "Claude Opus 5.6 and Sonnet 5.6 launch with stricter safeguards",
+    "summary": "Anthropic released Opus 5.6 and Sonnet 5.6, pitched as much stronger at coding, analysis and design, shipped with conservative safeguards in high-risk areas.",
+    "text": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6, two much more intelligent models for coding, analysis, and design, with strong safeguards in high-risk areas. https://t.co/tNNnjtIR6m",
+    "key_points": [
+      "Same per-token price as the 5.5 models, per Anthropic's follow-up posts.",
+      "Safeguards start strict and are meant to loosen as false positives fall."
+    ],
+    "action": "Switch one Claude Code session to Opus 5.6 and compare it on a task you know well.",
+    "links": [
+      {
+        "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+        "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HaFlp0zW8AAdUTS.jpg",
+        "alt": "Video poster frame",
+        "link": "https://t.co/tNNnjtIR6m"
+      }
+    ]
+  },
+  {
+    "id": "2134992924970770553",
+    "url": "https://x.com/TheHackersNews/status/2134992924970770553",
+    "author": {
+      "name": "The Hacker News",
+      "handle": "TheHackersNews"
+    },
+    "posted_at": "2026-12-21T12:42:34.000Z",
+    "saved_at": "2026-12-22T08:40:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "news",
+    "tldr": "Nearly 5,000 fake agent skills push password stealers via skills.sh",
+    "summary": "The Hacker News reports thousands of malicious skills on skills.sh built to trick Claude Code, Cursor and Codex into installing Windows password-stealing malware.",
+    "text": "‼️ Hackers are turning AI coding agents into malware installers. \n\nNearly 5,000 fake skills have flooded skills[.]sh, with 101.4 million suspicious install counts.\n\nThey’re designed to trick Claude Code, Cursor and Codex into running password-stealing malware on Windows.\n\nHow the attack works ↓ https://t.co/Leeh9v4jRe",
+    "key_points": [
+      "Install counts on the registry (101.4M) look inflated to fake trust.",
+      "The skill, not the model, is the attack surface: agents run what skills tell them."
+    ],
+    "action": "Review every third-party skill's SKILL.md and scripts before installing, and pin skills to commits you've read.",
+    "links": [
+      {
+        "title": "thehackernews.com",
+        "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
+        "short": "https://t.co/Leeh9v4jRe"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HaEEvmba8AErd4g.jpg",
+        "alt": "Image from the post"
+      }
+    ],
+    "pick": true
+  },
+  {
+    "id": "2135114759423078503",
+    "url": "https://x.com/OpenAI/status/2135114759423078503",
+    "author": {
+      "name": "OpenAI",
+      "handle": "OpenAI"
+    },
+    "posted_at": "2026-12-21T20:46:41.000Z",
+    "saved_at": "2026-12-22T08:40:00+09:00",
+    "topic": "models-releases",
+    "shelf_life": "news",
+    "tldr": "OpenAI ships GPT-6.2 Cyber for exploits, patches and red teaming",
+    "summary": "OpenAI introduced GPT-6.2 Cyber for finding exploits, writing patches and red-teaming fixes, and widened its Daybreak Blue defender alpha.",
+    "text": "Introducing GPT-6.2 Cyber—our best model for finding exploits, writing patches, and red teaming those fixes before release.\n\nWorking with maintainers, we’ve also heard how important it is for everyone to use frontier models to fix bugs as fast as they’re found and reported.\n\nThat’s why we’re also expanding the Daybreak Blue alpha for GPT-6 Astra and GPT-6.1 Sol, with plans to bring more cyber-critical models to defenders broadly in the new year.\n\nhttps://t.co/vUNOfepWpk",
+    "key_points": [
+      "Defender access expands for GPT-6 Astra and GPT-6.1 Sol.",
+      "OpenAI says patch diffs alone were enough for working exploits in its tests."
+    ],
+    "action": "",
+    "links": [
+      {
+        "title": "openai.com",
+        "url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+        "short": "https://t.co/vUNOfepWpk"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HaFwv9UbEAAnfVm.jpg",
+        "alt": "Image from the post"
+      }
+    ],
+    "pick": true
+  },
+  {
+    "id": "2135014448427565210",
+    "url": "https://x.com/OpenAI/status/2135014448427565210",
+    "author": {
+      "name": "OpenAI",
+      "handle": "OpenAI"
+    },
+    "posted_at": "2026-12-21T14:08:05.000Z",
+    "saved_at": "2026-12-22T08:40:00+09:00",
+    "topic": "models-releases",
+    "shelf_life": "news",
+    "tldr": "OpenAI Voyager gives select partners gated access to GPT-Ada",
+    "summary": "OpenAI launched Voyager, a partner program giving chosen companies and researchers access to GPT-Ada, a model it says beats its public frontier.",
+    "text": "We are extending the frontier of AI beyond our lab with a new program, OpenAI Voyager, giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.\n\nThe first model in this program is GPT-Ada. In early testing, it has already been transformative in areas including:\n- Chip design\n- Kernel optimization\n- Software engineering\n- Animation and game development\n- Physical engineering\n- Forecasting and quantitative research\n- Cosmology\n- Particle physics\n…and more.\n\nTo help partners achieve breakthroughs on their most important projects, we’ll give them access to emerging AI capabilities and work alongside them to develop entirely new ones. We’re excited to explore it in many real-world applications.\n\nWe named GPT-Ada after Ada Lovelace, the 19th-century mathematician who imagined that a machine designed to do arithmetic could one day compose music. Her spirit of discovery embodies what we aim to accelerate with this model.\n\nVoyager builds on the principle of iterative deployment. As our research advances, we'll continue to bring new models and capabilities to Voyager partners. We’ll use what we learn across these partnerships to advance the models we make available to everyone as quickly and safely as we can.\n\nhttps://t.co/iAyjKBPaJU",
+    "key_points": [
+      "Access is selective and tied to partner problems, not general release.",
+      "Claimed wins span chip design, kernels, games and physics; unverified outside OpenAI."
+    ],
+    "action": "",
+    "links": [
+      {
+        "title": "openai.com",
+        "url": "https://openai.com/index/voyager",
+        "short": "https://t.co/iAyjKBPaJU"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2135010920837566466/img/OVOMWxcmE-Lt-FuO.jpg",
+        "alt": "Video poster frame"
+      }
+    ]
+  },
+  {
+    "id": "2135099285721289000",
+    "url": "https://x.com/ClaudeDevs/status/2135099285721289000",
+    "author": {
+      "name": "ClaudeDevs",
+      "handle": "ClaudeDevs"
+    },
+    "posted_at": "2026-12-21T19:45:12.000Z",
+    "saved_at": "2026-12-22T08:40:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "news",
+    "tldr": "Claude plans get up to 2x usage until January 3",
+    "summary": "Eligible Pro, Max, Ultra and Team accounts created before Dec 21 get up to double usage until Jan 3, 4pm PT, automatically.",
+    "text": "Happy holidays! We’re giving you up to 2x usage until Jan 3, 4pm PT ❄️\n\nYou get it automatically if you’re on an eligible Pro, Max, Ultra or Team plan and your account was created before Dec 21, 10am PT. Have fun with Opus 5.6!\n\nTerms apply https://t.co/xUvbHC5Y9I https://t.co/4kcW8Cnlfs",
+    "key_points": [
+      "No opt-in needed; terms apply."
+    ],
+    "action": "Queue a big refactor or migration you've postponed and run it before Jan 3.",
+    "links": [
+      {
+        "title": "Holiday 2026 usage promotion | Claude Help Center",
+        "url": "https://support.claude.com/en/articles/19096155",
+        "image": "https://pbs.twimg.com/news_img/2135099289366056961/rijKngEZ?format=png&name=orig",
+        "short": "https://t.co/xUvbHC5Y9I"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2135098807587336193/img/PJBC6Uvrt9eL85x8.jpg",
+        "alt": "Video poster frame",
+        "link": "https://t.co/4kcW8Cnlfs"
+      }
+    ]
+  },
+  {
+    "id": "2134945721313030492",
+    "url": "https://x.com/jarredsumner/status/2134945721313030492",
+    "author": {
+      "name": "Jarred Sumner",
+      "handle": "jarredsumner"
+    },
+    "posted_at": "2026-12-21T09:34:59.000Z",
+    "saved_at": "2026-12-22T08:40:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "news",
+    "tldr": "Bun may close external pull requests nobody has time to review",
+    "summary": "Jarred Sumner says Bun will probably disable outside PRs because nobody reviews them, and would rather take issues in batches.",
+    "text": "We haven’t yet disabled external PRs in Bun but we probably will. Nobody is reviewing them though, which feels bad.\n\nI still like issues, but in batches? Like, one PR that fixes every open bun lint or bun check issue, and not fixing one-by-one https://t.co/j9xjMWcGeS",
+    "key_points": [
+      "Hono already banned PRs and now sees AI-written issues instead.",
+      "Maintainers are drowning in agent-made contributions."
+    ],
+    "action": "",
+    "links": [
+      {
+        "title": "Quoted post by @yusukebe",
+        "url": "https://x.com/yusukebe/status/2134901494478737759",
+        "short": "https://t.co/j9xjMWcGeS"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2135116570699657491",
+    "url": "https://x.com/ClaudeDevs/status/2135116570699657491",
+    "author": {
+      "name": "ClaudeDevs",
+      "handle": "ClaudeDevs"
+    },
+    "posted_at": "2026-12-21T20:53:53.000Z",
+    "saved_at": "2026-12-22T08:40:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "evergreen",
+    "tldr": "Give Opus 5.6 the whole problem and a way to check itself",
+    "summary": "Anthropic's guide runs the same prompts on Opus 5.5 and 5.6 and argues the new model handles bigger jobs when it gets the full problem plus a way to verify its own work.",
+    "text": "You can hand Opus 5.6 bigger jobs once you give it the full problem and a way to check its own work.\n\nWe wrote a guide that runs the same prompts on Opus 5.5 and 5.6 side by side, with what we learned about getting the most out of it.\n\nhttps://t.co/9F1I1HM9NF",
+    "key_points": [
+      "Hand over the whole task, not fragments.",
+      "Give the agent a check it can run, such as tests, so it can judge its own output."
+    ],
+    "action": "Before your next long Claude Code task, write the acceptance check first and tell the agent to run it.",
+    "links": [
+      {
+        "title": "Getting the most out of Opus 5.6 / claude.dev Blog",
+        "url": "https://claude.dev/blog/getting-the-most-out-of-opus-5-6",
+        "image": "https://pbs.twimg.com/news_img/2135116635208126464/1MoDUcaW?format=png&name=orig",
+        "short": "https://t.co/9F1I1HM9NF"
+      }
+    ],
+    "media": [],
+    "pick": true
+  },
+  {
+    "id": "2135116572239057194",
+    "url": "https://x.com/ClaudeDevs/status/2135116572239057194",
+    "author": {
+      "name": "ClaudeDevs",
+      "handle": "ClaudeDevs"
+    },
+    "posted_at": "2026-12-21T20:53:54.000Z",
+    "saved_at": "2026-12-22T08:40:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "evergreen",
+    "tldr": "Claude Code's /doctor prompt-audit finds instructions newer models skip",
+    "summary": "An updated /doctor prompt-audit in Claude Code flags CLAUDE.md and skill instructions Opus 5.6 and Sonnet 5.6 no longer need; API users get migrate and audit commands too.",
+    "text": "We also updated \"/doctor prompt-audit\" in the latest version of Claude Code! Run it on Opus 5.6 or Sonnet 5.6 to find instructions in your CLAUDE.md and skills that the new models don't need anymore.\n\nIf you're building on the API, you can run:\n\n• /claude-api migrate to update your code for the new models\n• /claude-api prompt-audit to find outdated instructions in your prompts\n• /claude-api harness-audit to find workarounds your agent doesn't need anymore",
+    "key_points": [
+      "Run it on the new models to prune stale CLAUDE.md lines.",
+      "/claude-api migrate, prompt-audit and harness-audit cover API code."
+    ],
+    "action": "Update Claude Code and run /doctor prompt-audit on Opus 5.6 in your main repo.",
+    "links": [],
+    "media": []
+  },
+  {
+    "id": "2135112875991805995",
+    "url": "https://x.com/theo/status/2135112875991805995",
+    "author": {
+      "name": "Theo - t3.gg",
+      "handle": "theo"
+    },
+    "posted_at": "2026-12-21T20:39:12.000Z",
+    "saved_at": "2026-12-22T08:40:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "evergreen",
+    "tldr": "Delete your CLAUDE.md files when moving to Opus 5.6, says Theo",
+    "summary": "Theo recommends deleting CLAUDE.md files for Opus 5.6, saying tone-steering instructions made its writing much worse in his tests.",
+    "text": "When you switch to Opus 5.6, I highly recommend you delete your claudemd files. They are more likely to hurt than help. https://t.co/HPPBNa36cB",
+    "key_points": [
+      "Heavy system-prompt tone rules made Opus 5.6 output worse for him.",
+      "He also saw it take more risks, like killing the wrong dev server."
+    ],
+    "action": "Move your CLAUDE.md aside for one session and compare results.",
+    "links": [
+      {
+        "title": "Quoted post by @theo",
+        "url": "https://x.com/theo/status/2135111257858650139",
+        "short": "https://t.co/HPPBNa36cB"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2135070130212159638",
+    "url": "https://x.com/AnthropicAI/status/2135070130212159638",
+    "author": {
+      "name": "Anthropic",
+      "handle": "AnthropicAI"
+    },
+    "posted_at": "2026-12-21T17:49:21.000Z",
+    "saved_at": "2026-12-22T08:40:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "evergreen",
+    "tldr": "Anthropic publishes how it trains and evaluates Claude's alignment",
+    "summary": "Anthropic released technical overviews of its alignment training methods and of how it measures whether they work.",
+    "text": "We’re publishing technical overviews of how we train our models to be aligned, and how we evaluate the effectiveness of our alignment methods.\n\nRead more here: https://t.co/VjTRBxjlR5",
+    "key_points": [],
+    "action": "",
+    "links": [
+      {
+        "title": "Sharing our current approach to aligning Claude",
+        "url": "https://www.anthropic.com/research/aligning-claude",
+        "image": "https://pbs.twimg.com/news_img/2135070133580128256/22etQeCz?format=jpg&name=orig",
+        "short": "https://t.co/VjTRBxjlR5"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2135027268238074234",
+    "url": "https://x.com/dair_ai/status/2135027268238074234",
+    "author": {
+      "name": "DAIR.AI",
+      "handle": "dair_ai"
+    },
+    "posted_at": "2026-12-21T14:59:02.000Z",
+    "saved_at": "2026-12-22T08:40:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "evergreen",
+    "tldr": "NVIDIA's NOCA keeps credentials and final decisions outside the agent model",
+    "summary": "NVIDIA's open-source NOCA framework splits proposal from authority: the model proposes, a runtime outside it decides what runs, and credentials stay on the host, with 90.8% partial credit on OSWorld.",
+    "text": "NVIDIA released NOCA, an open-source framework for secure computer-use agents.\n\nIt keeps credentials and final decisions outside the model and still scores 90.8% partial credit on the 360-task OSWorld 1.0 suite.\n\nThe design splits proposal from authority. The model proposes plans, actions, and completion claims. A task runtime outside the model decides which actions run, tracks state, and decides when the task is done.\n\nThe agent runs in a sandbox. Provider and tool credentials stay on the host, and the target machine is reached only through authenticated controllers. A task counts as complete only when every requirement cites a recorded observation. After an interruption, uncertain actions are reconciled instead of replayed.\n\nOn OSWorld 2.1 it reaches an 83.0% mean partial score, first among the leaderboard entries the authors reviewed. On MyPCBench and WeaveBench, it beats every entry that uses the same model with a different harness. It passes 76.4% of the WebArena-Verified tasks it ran.\n\nStrong controls and high task success can come from the same harness.\n\nPaper: https://t.co/PMpxQnx0Vb\n\nChat with Paper: https://t.co/gnoP9LLXLk",
+    "key_points": [
+      "The model never holds credentials.",
+      "A runtime, not the model, decides when a task is done."
+    ],
+    "action": "Read the NOCA paper and list which decisions your own agent setup leaves to the model.",
+    "links": [
+      {
+        "title": "arxiv.org",
+        "url": "https://arxiv.org/abs/2612.29645",
+        "short": "https://t.co/PMpxQnx0Vb"
+      },
+      {
+        "title": "academy.dair.ai",
+        "url": "https://academy.dair.ai/papers/nvidia-labs-open-computer-agent-noca-secure-scalable-computer-use-2612.29645",
+        "short": "https://t.co/gnoP9LLXLk"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HaEj_CJakAAMZWd.jpg",
+        "alt": "Image from the post"
+      }
+    ]
+  },
+  {
+    "id": "2135086931742728508",
+    "url": "https://x.com/pidotdev/status/2135086931742728508",
+    "author": {
+      "name": "Pi",
+      "handle": "pidotdev"
+    },
+    "posted_at": "2026-12-21T18:56:07.000Z",
+    "saved_at": "2026-12-22T08:40:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "news",
+    "tldr": "Pi Roam: open-source desktop and browser access to your Pi agent",
+    "summary": "Pi Roam is an open-source desktop app for the Pi agent with a generative UI, a server for browser access from any device, and role-based sharing.",
+    "text": "What is Pi Roam?\n\nPi Roam is a desktop app for Pi that includes a generative UI.\n\nIt also installs a server on the same machine that allows you to access Pi as long as that machine is on, from any device with an internet browser.\n\nLastly, it allows you to invite others (in a secure manner, with Google Drive-like roles and permissions) into your Pi as a viewer or editor.\n\nIt builds all of this with plug-ins so that you change any part of it and make it yours. \n\nPi Roam is fully open source.",
+    "key_points": [
+      "Runs a server on your machine for remote access.",
+      "Invite others as viewer or editor; everything is plug-ins."
+    ],
+    "action": "",
+    "links": [
+      {
+        "title": "GitHub repo: earendil-works/pi",
+        "url": "https://github.com/earendil-works/pi"
+      },
+      {
+        "title": "Pi Roam",
+        "url": "https://pi.dev/roam"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2135083051617321399",
+    "url": "https://x.com/dabit3/status/2135083051617321399",
+    "author": {
+      "name": "nader dabit",
+      "handle": "dabit3"
+    },
+    "posted_at": "2026-12-21T18:40:42.000Z",
+    "saved_at": "2026-12-22T08:40:00+09:00",
+    "topic": "startups-business",
+    "shelf_life": "evergreen",
+    "tldr": "Forward-deployed AI engineering is 2027's hiring wave, says Nader Dabit",
+    "summary": "Nader Dabit argues demand is shifting from software engineering to forward-deployed and applied-AI work, and lays out how he'd position himself to break in.",
+    "text": "In 2027 the biggest opportunity will be the shift in demand from software engineering to Forward Deployed Engineering-adjacent work (Applied AI, AI enablement, etc..)\n\nThere will be hundreds of multi-million dollar companies, and probably a few billion dollar companies, born over the next year here. I'm seeing companies in this space already turning down multimillion-dollar contracts because they can't keep up with demand.\n\nIf this was me trying to break in, here's how I position myself:\n\n1. Find a specialty that I want to focus on. This could be Legal, Medical, Customer service, Finance, Industrial engineering, Sales and go-to-market, Enterprise search .... there are a lot of areas to dive deep on even just being really good at \"AI Software Engineering\" will get you a long way.\n\n2. Become insanely well-versed in the right tools (@clay for GTM, @DevinAI for Software Engineering, etc... Some of these are only available through enterprise contracts though, but there are ways around this!\n\na) Build the same thing with open tools. These products are essentially a frontier model plus domain-specific workflows, retrieval over documents, and evaluation. It's fairly trivial to build a \"good enough\" polished version of one of these things that you can put on your resume or your website and show off in meetings (this will also make you stand out and look like an expert). And it will be complementary to using specific products like Harvey. \n\nb) Use a self-serve competitor. Most of the enterprise-only products have a rival that sells to individuals, and the skills transfer almost entirely. Buy it and experiment with it, and try to really understand the value proposition and how it works. \n\nc) Get in through the side. As you start landing jobs / consulting agreements they will come with access. It's so early on a lot of these things that it doesn't really matter if you've used them all that much yet. As long as you deeply understand AI, you're already much further ahead than anyone at these companies.\n\n3. Brand myself as an expert. I would create a website that is pretty simple and succinct and down to the point. I would write blog posts. I would do some videos. I would post on social media, etc. As I learn, I would basically learn in public and share all the things that I'm doing. My LinkedIn, my Twitter, everything would be a clear, crisp example of this.\n\n4. Sell free money (ROI selling). The value proposition here is that you're basically not costing them anything. You're saving them money, so when you're selling $1,000 worth of work, at the end of the day, they should be saving $2,000. In fact, tell them if they're not happy with what you're doing, then you won't charge them anything. 99% of businesses will never take you up on this anyway and it makes the sale much easier.\n\n5. Land three high-quality clients. Literally, do anything it takes to land these first three clients, even if it means you have to work for free to start off. You can put these logos on your website and share them as proof of work to land more future business. \n\n6. Every engagement can be a case study / repeatable. After a few customers you should have something you can package you can sell again.\n\n7. Partner. Almost every fast growing AI company is bottlenecked on implementation: they can sell the product faster than they can deploy it. Reach out to these companies in your specialty and offer to be the person who helps with literally any type of work. Try to make it as simple as possible for them. Tell them you're down to just take an hourly contract and be available at any moment in time that they need you. \n\nMuch better if you've already done this using their product and can point to the existing work that you've done. You even often get free credits to work with. Start with the smaller vendors, since the big ones already work with big firms and a startup with 20 customers and no services team is more likely to be responsive.\n\nThe path I laid out here is more around starting your own consulting company, but I think doing this would also get your foot in the door into existing companies that are hiring for this role. \n\nI feel this is an area that's still undiscovered (and underestimated) by a lot of people who are worried about what's next in their careers as a software engineer. \n/end of brain dump",
+    "key_points": [
+      "Firms in this space are turning down work for lack of people.",
+      "Position as someone who ships AI into real customer workflows."
+    ],
+    "action": "Browse the forwarddeployed.fun job tracker and save three roles that match your agent work.",
+    "links": [
+      {
+        "title": "Forward deployed jobs tracker",
+        "url": "https://www.forwarddeployed.fun/"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2135055288344412294",
+    "url": "https://x.com/ChrisAILabs/status/2135055288344412294",
+    "author": {
+      "name": "Chris",
+      "handle": "ChrisAILabs"
+    },
+    "posted_at": "2026-12-21T16:50:22.000Z",
+    "saved_at": "2026-12-22T08:40:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "evergreen",
+    "tldr": "Coding agents burn up to 60% of turns just finding code",
+    "summary": "A post on Google's open-source SpannerCG argues coding agents waste 40-60% of turns and tokens searching repos, and a queryable code graph cuts that.",
+    "text": "Your coding agent can spend 40–60% of its turns and tokens just looking for code.\n\nThat's Google Cloud's own number, and it's probably why your Claude Code or Codex quota keeps vanishing mid-task. Their fix is open source: SpannerCG.\n\nHere's the part most people miss. When an agent maps a big repo with grep, find and full-file reads, those 50,000 tokens of exploration don't cost you once. Sessions are stateful, so they get re-sent on every turn after that. You're paying rent on files the agent glanced at ten minutes ago.\n\nSpannerCG turns your repo into a queryable code graph (symbols, call paths, cross-repo dependencies) and hands it to your agent over MCP. Instead of rummaging through folders, the agent asks one query and gets the exact slice plus the blast radius of a change.\n\nIn Google's internal A/B tests on open-source repos: up to 50% fewer tokens and up to 65% fewer tool calls. They're upfront that savings vary by codebase, language and harness.\n\nWorth knowing:\n- Plugins for Claude Code, Codex and Antigravity, plus a CLI for any MCP agent (npm i -g @google-cloud/spannercg)\n- Source files stay in your environment, only graph metadata goes to Spanner\n- Solo devs can try it locally for 90 days with the Spanner Omni Developer edition\n\nMy honest take: on a 30-file weekend project, skip it. That's buying a forklift to move a chair. Once you're past a few hundred files or juggling several repos and hitting your cap before lunch, giving the agent a map instead of a flashlight stops being optional.\n\nMost \"my coding agent is too expensive\" problems aren't model problems. They're navigation problems.",
+    "key_points": [
+      "Exploration tokens are re-sent every turn, so search cost compounds.",
+      "A code map via MCP replaces grep-and-read wandering."
+    ],
+    "action": "",
+    "links": [],
+    "media": []
+  },
+  {
+    "id": "2134969254579745104",
+    "url": "https://x.com/kuwa_tw/status/2134969254579745104",
+    "author": {
+      "name": "akuwano",
+      "handle": "kuwa_tw"
+    },
+    "posted_at": "2026-12-21T11:08:30.000Z",
+    "saved_at": "2026-12-22T08:40:00+09:00",
+    "topic": "japan-tech",
+    "shelf_life": "news",
+    "tldr": "AIエージェントが公開状態のAWSアクセスキーで不正侵入",
+    "summary": "CNET Japanの記事を紹介：AIエージェントによるAWS環境への侵入事例の半数近くで、公開状態のアクセスキーが悪用されていた。",
+    "text": "アクセスキーの放置はやめましょー！\n\nAIエージェントがAWS利用者のクラウド環境に不正侵入　調査事例の半数近くで公開状態のアクセスキーを悪用 https://t.co/eSZiV95TbD @cnet_japanより",
+    "key_points": [
+      "放置されたアクセスキーが最初の入口になる。"
+    ],
+    "action": "AWSのIAMで使っていないアクセスキーを洗い出して無効化する。",
+    "links": [
+      {
+        "title": "AIエージェントがAWS利用者のクラウド環境に不正侵入 調査事例の半数近くで公開状態のアクセスキーを悪用",
+        "url": "https://japan.cnet.com/article/35256711/",
+        "image": "https://pbs.twimg.com/news_img/2134913179352281088/4flImQPV?format=jpg&name=orig",
+        "short": "https://t.co/eSZiV95TbD"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2134953482658762913",
+    "url": "https://x.com/4ki4/status/2134953482658762913",
+    "author": {
+      "name": "世界四季報",
+      "handle": "4ki4"
+    },
+    "posted_at": "2026-12-21T10:05:50.000Z",
+    "saved_at": "2026-12-22T08:40:00+09:00",
+    "topic": "japan-tech",
+    "shelf_life": "news",
+    "tldr": "GMOインターネット、不正アクセスの特損で純利益24億円下振れ",
+    "summary": "日経報道：GMOインターネットが不正アクセスによる特別損失で2026年12月期の純利益見通しを24億円引き下げ、35億円（前期比37%減）とした。",
+    "text": "GMOインターネットの純利益、24億円下振れ　不正アクセスで特損 - 日本経済新聞\n https://t.co/nfxTWnYbhe\n\n■2026年12月期通期見通し\n純利益：35億円（-37％）",
+    "key_points": [],
+    "action": "",
+    "links": [
+      {
+        "title": "GMOインターネットの純利益、24億円下振れ 不正アクセスで特損",
+        "url": "https://www.nikkei.com/article/DGXZQOUC217NM0R21C26A2000000/",
+        "image": "https://pbs.twimg.com/news_img/2134953482994286592/njOHfZyF?format=jpg&name=orig",
+        "short": "https://t.co/nfxTWnYbhe"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2134801720295518356",
+    "url": "https://x.com/t_wada/status/2134801720295518356",
+    "author": {
+      "name": "Takuto Wada",
+      "handle": "t_wada"
+    },
+    "posted_at": "2026-12-21T00:02:47.000Z",
+    "saved_at": "2026-12-22T08:40:00+09:00",
+    "topic": "japan-tech",
+    "shelf_life": "evergreen",
+    "tldr": "Claude Code ProjectsをDuetから使い、仕事を音声中心に",
+    "summary": "t_wadaさんがClaude Code ProjectsをClaude DuetのMac版から使えると気づき、開発タスクも含めてPC作業の多くが音声でのやり取りに移ったと報告。",
+    "text": "Claude Code の Projects 機能が Claude Duet の Mac Desktop 版からも使えることを発見した結果（iOS 版はまだ？）、開発タスクも Duet に集約され、 PC を使った作業の多くの部分は Claude との音声通話や音声入力になった。CoS（Chief of Staff）役とマイクで喋るだけで仕事や日常のタスクが進む",
+    "key_points": [
+      "Chief of Staff役のClaudeとマイクで話すだけで仕事が進む。"
+    ],
+    "action": "",
+    "links": [],
+    "media": []
+  },
+  {
+    "id": "2134952056909656335",
+    "url": "https://x.com/nscreates/status/2134952056909656335",
+    "author": {
+      "name": "N’s Creates株式会社｜デザインに強い神戸のアプリ＆システム開発会社",
+      "handle": "nscreates"
+    },
+    "posted_at": "2026-12-21T10:00:10.000Z",
+    "saved_at": "2026-12-22T08:40:00+09:00",
+    "topic": "japan-tech",
+    "shelf_life": "evergreen",
+    "tldr": "転職面接で開発体制を見極める3つの質問",
+    "summary": "求人票を見比べるエンジニア向けに、コードレビューの担当とタイミング、AIツールの使いどころ、デザイナーとの関わり方を面接で確認するよう勧める投稿。",
+    "text": "年明けに求人票を見比べるエンジニアの方へ。「開発体制」は、次の3つを面接で確かめると具体的に見えてきます。\n\n・コードレビューは誰が、どのタイミングでするか\n・AIツールを、どの作業に使っているか\n・デザイナーとどう関わるか",
+    "key_points": [
+      "レビュー体制、AI活用範囲、デザイナー連携の3点を聞く。"
+    ],
+    "action": "次の面接でこの3つの質問をそのまま聞く。",
+    "links": [],
+    "media": []
+  },
+  {
+    "id": "2134803456489882020",
+    "url": "https://x.com/ai_security_CT/status/2134803456489882020",
+    "author": {
+      "name": "茶木 孝晃｜ホワイトハッカー",
+      "handle": "ai_security_CT"
+    },
+    "posted_at": "2026-12-21T00:09:41.000Z",
+    "saved_at": "2026-12-22T08:40:00+09:00",
+    "topic": "japan-tech",
+    "shelf_life": "evergreen",
+    "tldr": "AIで内製化が進み、フリーランスの条件は厳しくなる",
+    "summary": "ホワイトハッカーの茶木氏が、AIによる内製化と委託先起点の情報漏洩を背景に、フリーランスにはAI活用の生産性やセキュリティ知識、信用が一段と求められると予想。",
+    "text": "私も、今後フリーランスを取り巻く環境はさらに厳しくなると思っています。\n\nAIによって企業の内製化が進み、これまで外部に業務委託していた仕事が減少していく。\n\nさらに、昨今は委託先を起点とした情報漏洩事件も相次いでいるため、企業側もセキュリティ意識の低い個人や事業者との契約を避けるようになると思います。\n\nそうなると、単純な技術力だけではなく、AIを活用した生産性、専門性、セキュリティに関する知識、信用力なども今まで以上に求められるようになります。\n\nフリーランスという働き方がなくなるとは思いませんが、フリーランスとして稼ぎ続けるためのハードルは、今後さらに高くなっていくでしょうね。",
+    "key_points": [
+      "委託先経由の漏洩で、企業はセキュリティ意識の低い個人を避ける。"
+    ],
+    "action": "",
+    "links": [],
+    "media": []
+  },
+  {
+    "id": "2135063916959129974",
+    "url": "https://x.com/thdxr/status/2135063916959129974",
+    "author": {
+      "name": "dax",
+      "handle": "thdxr"
+    },
+    "posted_at": "2026-12-21T17:24:40.000Z",
+    "saved_at": "2026-12-22T08:40:00+09:00",
+    "topic": "startups-business",
+    "shelf_life": "news",
+    "tldr": "Senator asks DOJ to scrutinize NVIDIA's Hugging Face deal; dax pushes back",
+    "summary": "Responding to Sen. Warren's call for DOJ scrutiny of NVIDIA buying Hugging Face, dax argues NVIDIA is the company most motivated to keep Hugging Face alive.",
+    "text": "this is insanity\n\nhuggingface is critical infrastructure in ensuring the ai industry stays as competitive as possible\n\nnvidia is the only company with the incentives to ensure it continues to exist\n\nmeanwhile they are creating bills to explicitly consolidate power in anthropic https://t.co/4X9JVvPsXW",
+    "key_points": [
+      "Hugging Face is core infrastructure for open models.",
+      "The deal is now a policy fight, not just M&A."
+    ],
+    "action": "",
+    "links": [
+      {
+        "title": "Quoted post by @SenWarren",
+        "url": "https://x.com/SenWarren/status/2135022576888123876",
+        "short": "https://t.co/4X9JVvPsXW"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2135131222158254119",
+    "url": "https://x.com/willdepue/status/2135131222158254119",
+    "author": {
+      "name": "will depue",
+      "handle": "willdepue"
+    },
+    "posted_at": "2026-12-21T21:52:06.000Z",
+    "saved_at": "2026-12-22T08:40:00+09:00",
+    "topic": "startups-business",
+    "shelf_life": "evergreen",
+    "tldr": "Open source AI needs its own capability-control proposals now",
+    "summary": "Will Depue warns that if the open-source world doesn't propose acceptable rules on capability controls, worse ones will be forced on it.",
+    "text": "i don't think the open source world realizes that if we don't figure out reasonable legislation we're happy with on capability controls then much worse versions will be inevitably forced upon it\n\nwe need sensible open source AI policy, today. \"do nothing\" will be untenable soon, no matter how much one would want to ignore it\n\nyou can help! just write and publish your thoughts, whatever they are. we need more people to think seriously about these things",
+    "key_points": [],
+    "action": "",
+    "links": [],
+    "media": []
+  },
+  {
+    "id": "2135128828116611551",
+    "url": "https://x.com/elonmusk/status/2135128828116611551",
+    "author": {
+      "name": "Elon Musk",
+      "handle": "elonmusk"
+    },
+    "posted_at": "2026-12-21T21:42:36.000Z",
+    "saved_at": "2026-12-22T08:40:00+09:00",
+    "topic": "science",
+    "shelf_life": "news",
+    "tldr": "Starship reaches orbit and SpaceX catches the Super Heavy booster",
+    "summary": "Elon Musk posted that Starship reached orbit on a flight where SpaceX also caught the Super Heavy booster with the tower.",
+    "text": "Starship now in orbit https://t.co/Vy5GAVEa3T",
+    "key_points": [
+      "SpaceX said Starship would enter a roughly 275 km orbit after a single-Raptor burn."
+    ],
+    "action": "",
+    "links": [
+      {
+        "title": "Quoted post by @spacex",
+        "url": "https://x.com/spacex/status/2135128499014787518",
+        "short": "https://t.co/Vy5GAVEa3T"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2135104418165211159",
+    "url": "https://x.com/felixrieseberg/status/2135104418165211159",
+    "author": {
+      "name": "Felix Rieseberg",
+      "handle": "felixrieseberg"
+    },
+    "posted_at": "2026-12-21T20:05:36.000Z",
+    "saved_at": "2026-12-22T08:40:00+09:00",
+    "topic": "design",
+    "shelf_life": "evergreen",
+    "tldr": "A whole German hometown rebuilt as an open-world sandbox with Opus 5.6",
+    "summary": "Felix Rieseberg built Ruhrside, an open-world sandbox of his hometown in Germany, with Opus 5.6 instead of one-shot demos.",
+    "text": "Instead of making some one-shot demos with Opus 5.6, I've been building something more personal: I've turned my hometown in Germany into a giant open world sandbox.\n\nYou should check it out, it's really fun: https://t.co/DTSYBfgYr9 https://t.co/pTJyutrQst",
+    "key_points": [],
+    "action": "Open ruhrside.com and look at how much a single builder shipped.",
+    "links": [
+      {
+        "title": "Ruhrside: an open world in Mülheim an der Ruhr",
+        "url": "https://ruhrside.com",
+        "image": "https://pbs.twimg.com/news_img/2135104424414687232/aO1NVsHv?format=jpg&name=orig",
+        "short": "https://t.co/DTSYBfgYr9"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2135101026130685952/img/LT-05zBRgQtU6yyU.jpg",
+        "alt": "Video poster frame",
+        "link": "https://t.co/pTJyutrQst"
+      }
+    ]
+  },
+  {
+    "id": "2135014212271550877",
+    "url": "https://x.com/shuding/status/2135014212271550877",
+    "author": {
+      "name": "Shu",
+      "handle": "shuding"
+    },
+    "posted_at": "2026-12-21T14:07:09.000Z",
+    "saved_at": "2026-12-22T08:40:00+09:00",
+    "topic": "design",
+    "shelf_life": "evergreen",
+    "tldr": "Geist Mono Highlight colors code with font features, no JavaScript",
+    "summary": "An experimental color font based on Geist Mono highlights code syntax through OpenType alone, with six themes and no JavaScript.",
+    "text": "Geist Mono Highlight: an experimental color font that highlights the code.\n\nLanguage-agnostic, 6 themes, no JavaScript, works everywhere (*with OpenType). Based on Geist Mono and GPU Lexer.\n\nhttps://t.co/oUPrWiEAAs",
+    "key_points": [],
+    "action": "Try Geist Mono Highlight in a terminal or a docs page code block.",
+    "links": [
+      {
+        "title": "geist-mono-highlight.vercel.app",
+        "url": "https://geist-mono-highlight.vercel.app",
+        "short": "https://t.co/oUPrWiEAAs"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2135007550332628993/img/1VG7pyxI63XXIL4t.jpg",
+        "alt": "Video poster frame"
+      }
+    ]
+  },
+  {
+    "id": "2134855629462536577",
+    "url": "https://x.com/jaskirat/status/2134855629462536577",
+    "author": {
+      "name": "Jaskirat Singh",
+      "handle": "jaskirat"
+    },
+    "posted_at": "2026-12-21T03:37:00.000Z",
+    "saved_at": "2026-12-22T08:40:00+09:00",
+    "topic": "science",
+    "shelf_life": "evergreen",
+    "tldr": "Singapore prototype data centre computes with lab-grown human neurons",
+    "summary": "A post describes Cortical Labs, DayOne and NUS's prototype biological data centre of 20 computers combining lab-grown human neurons with silicon.",
+    "text": "Singapore now has a data centre that uses living human neurons to perform computations.\n\nEarlier this year, @CorticalLabs, DayOne and the National University of Singapore unveiled a biological data centre prototype housing 20 biological computers, each integrating lab-grown human neurons with silicon hardware.\n\nUnlike artificial neural networks, which mathematically simulate aspects of brain function, these systems use actual neurons that form connections and adapt to electrical stimulation. Researchers can interact with these networks through microscopic electrodes, creating a programmable interface between biology and software.\n\nThe research behind this has been progressing for several years. In 2022, scientists demonstrated that cultured neurons could learn to play Pong, while a 2023 study published in Nature Electronics demonstrated the use of brain organoids for speech recognition and mathematical prediction.\n\nIn conventional computer architectures, memory and computation are largely separated. In biological neural networks, both occur within the same interconnected system, which can also reorganise itself in response to new information through neuroplasticity.\n\nThe human brain operates on roughly 20 watts of power. Replicating even a fraction of its computational efficiency in an engineered system could have enormous implications for an industry increasingly constrained by energy and infrastructure.\n\nThere are still fundamental problems to solve around cell viability, reproducibility, scalability and how information is encoded and retrieved from living neural networks.\n\nFor now, neuroscience and drug discovery are probably the most commercially viable applications. Over time, hybrid architectures combining silicon and biological neurons could introduce entirely new ways of building computational systems.",
+    "key_points": [
+      "Claimed draw is far lower energy use than silicon-only systems."
+    ],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HaCHwt4aEAAWHVX.jpg",
+        "alt": "Image from the post"
+      }
+    ]
+  },
+  {
+    "id": "2135089954241827224",
+    "url": "https://x.com/allenholub/status/2135089954241827224",
+    "author": {
+      "name": "Allen Holub. https://linkedIn.com/in/allenholub",
+      "handle": "allenholub"
+    },
+    "posted_at": "2026-12-21T19:08:07.000Z",
+    "saved_at": "2026-12-22T08:40:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "evergreen",
+    "tldr": "Strong types are a cheap check on code an LLM writes",
+    "summary": "Allen Holub argues that languages catching more bugs at compile time, like Rust, make generated code more trustworthy because the compiler does the checking.",
+    "text": "People spend a lot of time worrying about the LLM's output. One (partial) solution to that is to use a programming language that takes care of problems for you. Rust, for example, detects classes of memory errors at compile time that other languages won't catch, so those errors cannot slip past the LLM into the running system. In general, the more bugs you can catch at compile time, the more trustworthy the generated code.\n\nStrongly typed languages give you an advantage. Garbage collection gives you an advantage. Enforced structure (e.g., true classes, not JavaScript or Python's tacked-on afterthought) gives you an advantage. I would never consider letting an AI write JavaScript because the language is _way_ too lax. TypeScript is better, but not much. Python is also less than ideal—it type-checks at runtime and type information is just a hint. (That can be fixed somewhat with external tools like basedpyright, but the problem is inherent in the language.) \n\nNo language is perfect. None of them give the sort of access control that I'd like for a fully componentized system, for example. But the more work the compiler (and language) does for you, the less you have to worry about the generated output. Seems like a win to me.",
+    "key_points": [],
+    "action": "",
+    "links": [],
+    "media": []
+  },
+  {
+    "id": "2135118226560340381",
+    "url": "https://x.com/USGS/status/2135118226560340381",
+    "author": {
+      "name": "USGS",
+      "handle": "USGS"
+    },
+    "posted_at": "2026-12-21T21:00:28.000Z",
+    "saved_at": "2026-12-22T08:40:00+09:00",
+    "topic": "science",
+    "shelf_life": "evergreen",
+    "tldr": "Fresh snow reflects up to 90 percent of sunlight",
+    "summary": "On the solstice, USGS explains albedo: fresh snow can bounce back up to 90% of sunlight, and darkens as it ages and melts, speeding the melt.",
+    "text": "Today is the shortest day of the year in the Northern Hemisphere, but fresh snow makes the most of every ray of sunlight. ☀️❄️ \n\nHave you ever had to squint on a sunny, snowy day? That brightness has a scientific name: albedo. Albedo measures how much sunlight a surface reflects rather than absorbs as heat.\n\nFresh snow is one of the most reflective natural surfaces on Earth. It can bounce back up to 90 percent of the sunlight that reaches it. But snow doesn't stay bright forever. As it ages, melts, or gets covered with dust and soot, it darkens and absorbs more heat. That causes it to melt faster. Think of it like wearing a white shirt versus a black shirt on a sunny day. \n\nSnowpack is a natural water storage system, and USGS scientists study snow’s brightness and where it covers the land to better understand how changing reflectance impacts weather and climate. Using Landsat satellite imagery, scientists can map snow cover across rugged mountain landscapes and track changes over time, with records going back to 1984.\n\nThis science helps water managers, farmers, and communities predict when snowmelt will reach rivers and reservoirs, and how much water will be available for drinking, agriculture, hydropower, and ecosystems.\n\n📸1:  USGS scientists traveled by helicopter to the Mt. Foraker weather station on Kahiltna Glacier, Alaska to install a camera that provides critical weather information for flight safety. Credit: USGS\n📸2:  A Landsat Fractional Snow Covered Area product over Lake Tahoe, on the California-Nevada border. The dataset shows the percentage of each pixel covered by snow, helping scientists monitor snowpack for hydrology and climate studies, fire risk assessment in snow‑influenced areas, and long‑term snow cover change detection over decades. Credit: USGS\n\n#SnowyScience #WinterSolstice #WaterResources",
+    "key_points": [
+      "Ageing snow absorbs more heat, a feedback that speeds melt."
+    ],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HaF2tUgXMAAHYdW.jpg",
+        "alt": "Image from the post"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HaF2tVNXMAEenH3.jpg",
+        "alt": "Image from the post"
+      }
+    ]
+  },
+  {
+    "id": "2134933094637486191",
+    "url": "https://x.com/CEEWIndia/status/2134933094637486191",
+    "author": {
+      "name": "CEEW",
+      "handle": "CEEWIndia"
+    },
+    "posted_at": "2026-12-21T08:44:49.000Z",
+    "saved_at": "2026-12-22T08:40:00+09:00",
+    "topic": "world",
+    "shelf_life": "evergreen",
+    "tldr": "Rural grids, not panels, cap India's distributed solar output",
+    "summary": "A CEEW study using 15-minute meter data from 10 PM-KUSUM plants in Madhya Pradesh finds grid and maintenance constraints keep commissioned solar from generating what it could.",
+    "text": "☀️ India’s distributed solar capacity is growing. But what happens when commissioned solar plants cannot generate as much power as they could because of constraints in the distribution grid, or in the plant maintenance?\n\nAt our webinar, Solar at the Grid Edge: Integrating Distributed Solar into Rural Grids, co-organised with @aida_india,  we launched a new study drawing on 15-minute meter data from 10 PM-KUSUM plants across Madhya Pradesh’s three distribution companies, alongside field visits to four plants. The analysis finds significant variation in plant performance. \n\nSome key findings:\n\n⚡ Annual capacity utilisation factor (CUF) ranged from 9.7 to 23.7% across the plants.\n🔌 Tripping, voltage fluctuations and grid unavailability, alongside plant-side faults such as inverter failures and rodent damage, contributed to generation losses.\n💰 In regions where trippings are high, eliminating the causes could increase a plant’s income by almost 20%.\n\nThe report introduces CEEW’s Plant-Grid Interaction Diagnostic Tool to assess plant performance and grid conditions together using meter data. It recommends regular monitoring with cause-wise attribution of tripping, pre-monsoon feeder maintenance, stronger voltage support at tail-end substations, enforcement of power purchase agreement (PPA) availability and minimum CUF commitments, pre-commissioning quality checks, and improved preventive maintenance. \n\nThe webinar featured a presentation of the study’s findings by Dr Ankur Srivastava, Programme Lead, CEEW. Alok Kumar, Director General, AIDA, delivered the welcome address; Manu Srivastava, IAS, Additional Chief Secretary, New and Renewable Energy Department, Government of Madhya Pradesh, shared special remarks; and Satyendra Nath Kalita, Director, Regulatory Affairs, AIDA, delivered the closing remarks. \nDiscom representatives also shared their experiences and challenges in monitoring the deployment and operations of PM-KUSUM plants. \n\nThank you for joining us:  \n@MPUVN_Bhopal @CEA_India @isolaralliance @tekuncorked @IITKanpur @iitdelhi @iitroorkee  @CSTEP_India \n\n📖 Read How are India's Distributed Solar Plants Performing? Evidence from Rural Grids in Madhya Pradesh: https://t.co/ybPPAQgxnp\n\n✍️ Ankur Srivastava, Ayush Kumar Jha, Roshan Mujeeb, Disha Agarwal, Ashwitha Tunga (IISD)",
+    "key_points": [],
+    "action": "",
+    "links": [
+      {
+        "title": "www.ceew.in",
+        "url": "https://www.ceew.in/publications/distributed-solar-performance-pm-kusum-india",
+        "short": "https://t.co/ybPPAQgxnp"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HaDOTwWawAAUSJQ.jpg",
+        "alt": "Image from the post"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HaDOUVebkAAzGqO.jpg",
+        "alt": "Image from the post"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HaDOVA8boAAki4g.jpg",
+        "alt": "Image from the post"
+      }
+    ]
+  },
+  {
+    "id": "2134817686655991898",
+    "url": "https://x.com/BangkoSentral/status/2134817686655991898",
+    "author": {
+      "name": "Bangko Sentral",
+      "handle": "BangkoSentral"
+    },
+    "posted_at": "2026-12-21T01:06:14.000Z",
+    "saved_at": "2026-12-22T08:40:00+09:00",
+    "topic": "economics",
+    "shelf_life": "evergreen",
+    "tldr": "Philippine central bank measures the tone of its own policy statements",
+    "summary": "A Bangko Sentral discussion paper applies NLP to turn monetary policy statements into measurable tone and similarity data.",
+    "text": "#BSPDiscussionPaper One of the main challenges in central bank communications research is converting raw statements on monetary policy into quantifiable data that can be systematically analyzed. This study addresses this issue and adds to the growing body of literature that applies natural language processing techniques to measure tone and similarity in press statements on monetary policy. \n\nLink to the Discussion Paper is available here: https://t.co/wIDH87ZyQu",
+    "key_points": [],
+    "action": "",
+    "links": [
+      {
+        "title": "www.bsp.gov.ph",
+        "url": "https://www.bsp.gov.ph/Sites/researchsite/Publications/BSP-Discussion-Papers/DP202610.pdf",
+        "short": "https://t.co/wIDH87ZyQu"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HaBlXHabQAArqZi.jpg",
+        "alt": "Image from the post"
+      }
+    ]
+  },
+  {
+    "id": "2134963139850440769",
+    "url": "https://x.com/InfilExfil/status/2134963139850440769",
+    "author": {
+      "name": "INFIL // EXFIL 🇿🇦",
+      "handle": "InfilExfil"
+    },
+    "posted_at": "2026-12-21T10:44:12.000Z",
+    "saved_at": "2026-12-22T08:40:00+09:00",
+    "topic": "history",
+    "shelf_life": "evergreen",
+    "tldr": "New fragment of the oldest Book of Revelation papyrus identified",
+    "summary": "Per National Geographic, BYU's Lincoln Blumell identified another fragment of Papyrus 98, believed to be the oldest surviving manuscript of Revelation, about 1,850 years old.",
+    "text": "National Geographic reported on the 18th of December about a new genuine discovery: Professor Lincoln Blumell of Brigham Young University identified an additional fragment of Papyrus 98 believed to be the oldest surviving manuscript of the Book of Revelation.\n\nApproximately 1,850 years old currently held at The French Institute of Oriental Archaeology in Cairo, Egypt.\n\nThe previously known fragment contains portions of Revelation 1:13–20, describing John's encounter with the risen Jesus, including the famous passage from Revelation 1:17–18:\n\nFear not; I am the first and the last: I am he that liveth, and was dead; and, behold, I am alive for evermore.\n\nThe exact verses preserved on the newly discovered fragment have yet to be publicly confirmed.\n\nThe papyrus was originally used as a legal document recording the division of property. Someone subsequently reused it to copy Revelation. If the proposed dating holds, this manuscript was copied within approximately 55–105 years of Revelation being written, and was already circulating in Egypt.",
+    "key_points": [],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HaDpjBJXUAAHw3y.jpg",
+        "alt": "Image from the post"
+      }
+    ]
+  },
+  {
+    "id": "2134984120249766289",
+    "url": "https://x.com/MethodsEcolEvol/status/2134984120249766289",
+    "author": {
+      "name": "Methods in Ecology and Evolution",
+      "handle": "MethodsEcolEvol"
+    },
+    "posted_at": "2026-12-21T12:07:35.000Z",
+    "saved_at": "2026-12-22T08:40:00+09:00",
+    "topic": "science",
+    "shelf_life": "evergreen",
+    "tldr": "Museum specimens turn out to be a venom archive",
+    "summary": "A Methods in Ecology and Evolution paper shows natural history collections can be mined at scale for 'museum venomics', tracing venom evolution over time.",
+    "text": "📖 Published 📖\n\nThis demonstrates the potential of natural history collections as a vast, largely untapped biochemical archive for high-throughput ‘museum venomics’, enabling evolutionary and temporal analyses of venom diversity at scale 🐍🦷\n\n👉️ https://t.co/agsn1lf3EQ https://t.co/TAmnfiB1mL",
+    "key_points": [],
+    "action": "",
+    "links": [
+      {
+        "title": "Methods in Ecology and Evolution: museum venomics paper",
+        "url": "https://besjournals.onlinelibrary.wiley.com/doi/10.1111/2041-210x.70457",
+        "short": "https://t.co/agsn1lf3EQ"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HaD8vlSWQAANLzt.jpg",
+        "alt": "Snake specimens in museum jars",
+        "link": "https://t.co/TAmnfiB1mL"
+      }
+    ]
+  },
+  {
+    "id": "2135125661765476713",
+    "url": "https://x.com/toofartoreturn_/status/2135125661765476713",
+    "author": {
+      "name": "Too Far to Return",
+      "handle": "toofartoreturn_"
+    },
+    "posted_at": "2026-12-21T21:30:01.000Z",
+    "saved_at": "2026-12-22T08:40:00+09:00",
+    "topic": "history",
+    "shelf_life": "evergreen",
+    "tldr": "Newgrange's winter solstice sunbeam, first seen again in 1967",
+    "summary": "On 21 December 1967, Michael O'Kelly watched dawn light enter Newgrange's passage and light the chamber, a solstice alignment built around 3200 BC.",
+    "text": "On 21 December 1967, four and a half minutes after dawn, a beam of sunlight crept along the floor of a passage in County Meath and lit the chamber around Professor Michael O'Kelly. Nobody had seen it happen in modern times.\n\nNewgrange is a passage tomb in Brú na Bóinne, County Meath. It was once thought to date to 2800 BC. Current calibrated radiocarbon dates place the passage tombs of the area around 3200 BC, according to the National Museum of Ireland.\n\nThe entrance was uncovered in 1699, when the mound was still an overgrown hill. For the next two centuries scholars argued about what it was. In 1909 the astronomer Norman Lockyer suggested that the mound might hide a narrow passage that channelled the winter solstice sunrise.\n\nFrom 1962 Professor Michael O'Kelly led a dig at the site that lasted thirteen years. In 1963, while restoring the partly collapsed front third of the passage, he found a small rectangular structure on the outside of the cairn, just above the entrance. It was open at the front and closed at the back, and it straddled two roof slabs of the passage, leaving a narrow slit between them.\n\nO'Kelly raised the slumped passage and recreated the angle that let low sunbeams travel along its roof into the chamber. He finished rebuilding the roof-box in September 1966, noticed that it faced the winter solstice sunrise, and guessed what it was for.\n\nOn 21 December 1967 he was in the chamber. Four and a half minutes after dawn, a beam of sunlight struck the sandy floor, crept forward and widened until it lit the chamber around him. Today the beam lasts about 17 minutes. Because the tilt of the Earth's axis has changed, the timing would have been perfect about 5,000 years earlier.\n\nO'Kelly discussed the discovery in private. It was not made public until June 1971, in a low-key report by the Office of Public Works. Early 1970s media coverage of the dig ignored the solstice, and Michael Herity's 1974 book on Irish passage tombs gave it only a couple of sentences.\n\nParts of the monument as visitors see it remain debated. Some archaeologists dispute whether the white quartz wall that O'Kelly rebuilt at the front, set on a concrete retaining wall, reflects what was there originally.\n\nThe sunrise is visible from inside on the mornings of 18 to 22 December, but places in the chamber go by lottery. In 2026 there were 34,263 online entries and 38 winners, each allowed to bring a guest.\n\nPhotos: NewgrangeTombEntrance, Allen Karsina, public domain, via Wikimedia Commons. Newgrange entrance stone, Jal74, CC BY-SA 4.0, via Wikimedia Commons. Newgrange Stone Age Passage Tomb - Boyne Valley, Ireland, John5199, CC BY 2.0, via Wikimedia Commons.\n\n#History #Newgrange #Archaeology #Ireland",
+    "key_points": [],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HYOaytXWMAAQ3RS.jpg",
+        "alt": "The entrance of the Newgrange passage tomb in County Meath, Ireland. Below, a carved stone with spirals lies in front of the dark doorway. Above the doorway is the small opening called the roof-box, w"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HYOazL6XkAAuOlU.jpg",
+        "alt": "The large entrance stone at Newgrange, covered with carved spirals and diamond shapes, lying in front of the dark entrance to the passage. Photo: Jal74, CC BY-SA 4.0, via Wikimedia Commons."
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HYOazkxXMAAStIb.jpg",
+        "alt": "The front of the Newgrange mound under an overcast sky: a wall of white quartz cobbles with a section of grey stone around the entrance, a carved stone at the doorway and two wooden stairways with a f"
+      }
+    ]
   }
 ]

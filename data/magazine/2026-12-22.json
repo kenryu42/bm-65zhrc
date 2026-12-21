@@ -1,0 +1,132 @@
+{
+  "date": "2026-12-22",
+  "title": "After the longest night",
+  "subtitle": "Opus 5.6 arrives on the solstice; check what you let in",
+  "editor_note": "On the longest night, new models arrived bright and fake skills arrived quietly. More light helps only if you still check what it shows.",
+  "theme": { "palette": "plum", "fonts": "serif-sans", "accent": "#b5832a" },
+  "sections": [
+    {
+      "type": "cover-story",
+      "scan": "2135097185549070631",
+      "kicker": "Cover story",
+      "headline": "Opus 5.6 lands on the longest night",
+      "deck": "Smarter at code and design, with safeguards set strict on purpose.",
+      "variant": "overlay",
+      "why": "Your daily driver just changed; same price, new habits needed.",
+      "source_label": "Claude"
+    },
+    { "type": "corner", "corner": "brief", "deck": "Overnight in your stack." },
+    {
+      "type": "brief-grid",
+      "headline": "In your stack",
+      "columns": 2,
+      "items": [
+        { "scan": "2134992924970770553", "why": "Skills run with your agent's power; a fake one is malware you invited in.", "source_label": "The Hacker News" },
+        { "scan": "2135114759423078503", "why": "Exploit-from-patch is now fast, so the gap between fix and attack shrinks.", "source_label": "OpenAI" },
+        { "scan": "2135014448427565210", "why": "OpenAI's best model stays behind a gate; what's public is no longer the frontier.", "tags": ["unverified"], "source_label": "OpenAI" },
+        { "scan": "2135099285721289000", "why": "Double usage until Jan 3: room for the long job you've been putting off.", "source_label": "Claude support" },
+        { "scan": "2134945721313030492", "why": "Bun, which you run, may stop taking outside PRs; agent spam is the reason." }
+      ]
+    },
+    { "type": "interlude", "variant": "wide", "art": "interlude-dusk.jpg", "art_alt": "Plum dusk bands over a dark horizon with one gold seam" },
+    { "type": "corner", "corner": "lead" },
+    {
+      "type": "feature",
+      "scan": "2135116570699657491",
+      "headline": "Hand Opus 5.6 the whole job, plus a way to check it",
+      "art": "lead-beam.jpg",
+      "art_alt": "A single gold beam crossing a dark plum field toward a small square target",
+      "span": "half",
+      "why": "Write the check before the prompt; the model does better when it can grade itself.",
+      "source_label": "claude.dev"
+    },
+    {
+      "type": "pull-quote",
+      "scan": "2135116570699657491",
+      "quote": "You can hand Opus 5.6 bigger jobs once you give it the full problem and a way to check its own work.",
+      "span": "half"
+    },
+    { "type": "corner", "corner": "field-notes", "deck": "Old instructions, new model." },
+    {
+      "type": "compare",
+      "headline": "Your CLAUDE.md after the upgrade",
+      "variant": "versus",
+      "items": [
+        { "scan": "2135116572239057194", "label": "Audit it", "note": "/doctor prompt-audit flags lines the new models don't need.", "why": "A one-command cleanup for the repos you already run.", "tags": ["unverified"] },
+        { "scan": "2135112875991805995", "label": "Delete it", "note": "Theo says tone rules made Opus 5.6 write worse.", "why": "One tester's result; try a session without it before you purge." }
+      ],
+      "verdict": "Both say the same thing: yesterday's workarounds now get in the way."
+    },
+    {
+      "type": "numbered-list",
+      "headline": "Keys, maps, and jobs",
+      "variant": "compact",
+      "items": [
+        { "scan": "2135027268238074234", "why": "Model proposes, runtime decides: a pattern you can copy for your own agents.", "source_label": "arXiv" },
+        { "scan": "2135070130212159638", "why": "How the lab checks its own models, in its own words.", "source_label": "Anthropic" },
+        { "scan": "2135086931742728508", "why": "An open-source agent you can reach from any browser, with roles.", "source_label": "GitHub" },
+        { "scan": "2135055288344412294", "why": "If your quota vanishes mid-task, search may be the cost, not the model.", "tags": ["unverified", "new-voice"] },
+        { "scan": "2135083051617321399", "why": "For your job hunt: a named role, a reason it's hot, and a job tracker.", "source_label": "Job tracker" }
+      ]
+    },
+    { "type": "interlude", "variant": "quiet", "art": "interlude-seam.jpg", "art_alt": "A thin gold seam across dark plum" },
+    { "type": "corner", "corner": "japan-desk", "label": "日本から" },
+    {
+      "type": "brief-grid",
+      "headline": "今日の日本",
+      "columns": 2,
+      "items": [
+        { "scan": "2134969254579745104", "why": "AIエージェントの侵入口は高度な技ではなく、放置されたキーだった。", "source_label": "CNET Japan" },
+        { "scan": "2134953482658762913", "why": "不正アクセスの代償が決算の数字になって表れた例。", "source_label": "日本経済新聞" },
+        { "scan": "2134801720295518356", "why": "キーボードより声：Claude Codeの使い方がもう一段変わる。", "tags": ["unverified"] },
+        { "scan": "2134952056909656335", "why": "年明けの転職活動用。面接でそのまま使える3つの質問。", "tags": ["unverified", "new-voice"] },
+        { "scan": "2134803456489882020", "why": "業務委託を探すなら、技術力に加えてセキュリティと信用も見られる。", "tags": ["unverified", "new-voice"] }
+      ]
+    },
+    { "type": "corner", "corner": "adjacent", "deck": "One step out." },
+    {
+      "type": "brief-grid",
+      "headline": "Also on the move",
+      "columns": 2,
+      "items": [
+        { "scan": "2135063916959129974", "why": "Where open models live may depend on an antitrust call.", "source_label": "Quoting Sen. Warren" },
+        { "scan": "2135131222158254119", "why": "An insider's case that open source must write its own rules first.", "tags": ["unverified"] },
+        { "scan": "2135128828116611551", "why": "Orbit plus a caught booster: reuse gets closer to routine.", "source_label": "Via SpaceX" },
+        { "scan": "2135104418165211159", "why": "A build post that landed: one person, one model, one whole town.", "source_label": "ruhrside.com" },
+        { "scan": "2135014212271550877", "why": "Syntax highlighting done by the font itself, no script needed.", "source_label": "Vercel" },
+        { "scan": "2135089954241827224", "why": "Let the compiler review what the agent wrote.", "tags": ["unverified", "new-voice"] },
+        { "scan": "2134855629462536577", "why": "Computing on living neurons, now in a data centre prototype.", "tags": ["unverified", "new-voice"] }
+      ]
+    },
+    { "type": "interlude", "variant": "square", "art": "interlude-ring.jpg", "art_alt": "Concentric plum rings around one small gold point" },
+    { "type": "corner", "corner": "open-window", "deck": "Worth knowing, whatever you work on." },
+    {
+      "type": "numbered-list",
+      "headline": "Beyond the screen",
+      "items": [
+        { "scan": "2135118226560340381", "why": "Why snowy days blind you, and why old snow melts faster.", "tags": ["new-to-you", "unverified"], "source_label": "USGS" },
+        { "scan": "2134933094637486191", "why": "Panels are the easy part; village grids decide what solar delivers.", "tags": ["new-to-you"], "source_label": "CEEW" },
+        { "scan": "2134817686655991898", "why": "Central banks now read their own words as data.", "tags": ["new-to-you", "new-voice"], "source_label": "Bangko Sentral" },
+        { "scan": "2134963139850440769", "why": "A scrap of papyrus that may sit within a century of the text it copies.", "tags": ["new-to-you", "unverified"], "source_label": "Via National Geographic" },
+        { "scan": "2134984120249766289", "why": "Old jars on museum shelves still hold the chemistry of evolution.", "tags": ["new-to-you"], "source_label": "Methods Ecol Evol" }
+      ]
+    },
+    {
+      "type": "image-of-the-day",
+      "art": "iotd-solstice.jpg",
+      "art_alt": "A dark stone passage opening onto a low gold sunrise, one beam running along the floor",
+      "headline": "The light comes back in",
+      "caption": "On the darkest morning, one beam reaches the far wall. Check what it lights up."
+    },
+    { "type": "corner", "corner": "kicker" },
+    {
+      "type": "closer",
+      "scan": "2135125661765476713",
+      "headline": "A 5,000-year-old tomb built for one sunrise",
+      "note": "Newgrange was aimed at the solstice dawn long before anyone wrote.",
+      "variant": "photo",
+      "why": "Today's sunrise, the one it was built to catch.",
+      "tags": ["new-to-you", "unverified"]
+    }
+  ]
+}
