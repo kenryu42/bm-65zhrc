@@ -29946,5 +29946,1057 @@
         "alt": "The front of the Newgrange mound under an overcast sky: a wall of white quartz cobbles with a section of grey stone around the entrance, a carved stone at the doorway and two wooden stairways with a f"
       }
     ]
+  },
+  {
+    "id": "2135411818650534072",
+    "url": "https://x.com/MistralAI/status/2135411818650534072",
+    "author": {
+      "name": "Mistral",
+      "handle": "MistralAI"
+    },
+    "posted_at": "2026-12-22T16:27:06.000Z",
+    "saved_at": "2026-12-23T08:09:52+09:00",
+    "topic": "models-releases",
+    "shelf_life": "news",
+    "tldr": "Mistral launches Discovery, an open research team for AI-driven science",
+    "summary": "Mistral says a few labs now decide which scientists get frontier AI and what they may ask, and launches Mistral Discovery to build open science AI instead, built on its open-weight Mistral 5 Flash and Nano models.",
+    "text": "A handful of AI companies decide which scientists get frontier AI, and what they’re allowed to ask it. We believe this is highly unscientific and dangerous.\n\n🧪 Introducing Mistral Discovery, our new research team with one goal: build the AI that accelerates science, in the open, for researchers everywhere. The ambition of Bell Labs, the openness of CERN, for the AI era 🧵\n\nMistral 5 Flash and Nano are strong at science out of the box (e.g. Flash now leads open-weight models on research-level math and physics, and is ahead of Claude Fable 5.1 on RiemannBench and CritPt).\n\nAnd it doesn’t take a frontier lab’s budget: on a student laptop, Mistral 5 Nano re-solved four Erdős problems for under $3.\n\nResearch runs on trial and error, so the cheaper it becomes to be wrong, the more adventurous we can afford to be.\n\nAnd why should one settle for a figure in a paper when you can play with the physics directly? Or share your model weights with collaborators? \n\nA PhD student took a paper and a teammate’s CUDA code, then used Mistral 5 Flash in Vibe to simulate hundreds of thousands of particles in a thin film of fluid, running the simulation in real-time, in just their web browser.\n\nAt the heart of the simulation is a Fast Fourier Transform; the CUDA code gets it from NVIDIA’s cuFFT library, which doesn’t run in a browser, so Flash wrote one for WebGPU and tested it against the textbook formula.\n\nMistral 5 Flash and Nano are open-weight, so any researcher can download them from Hugging Face, run them on academic hardware and build on them:\nhttps://t.co/mqhcsG76xI.\n\nWe are also looking for people who are obsessed with a problem nobody else thinks is worth solving. If that’s you, we want you on the Mistral Discovery team. We’re hiring scientists, AI researchers and research interns across fields in math, physics, chemistry, biology and medicine.\n\nApply below 👇\n\nDomain experts: https://t.co/AVUvn8xHqP\nAI researchers: https://t.co/84eXnv0F2e\nResearch internships: https://t.co/0bBb2SG5sG\nComputational chemist / Materials science lead: https://t.co/BYOSOfKea9\nQuantum physicists: https://t.co/XNILtRxBJd\n\nRead more about Mistral Discovery in our blog\nhttps://t.co/lmG8kI6NR6.",
+    "key_points": [
+      "Mistral frames gated frontier access as unscientific and dangerous.",
+      "Mistral 5 Flash and Nano are open-weight on Hugging Face and run on academic hardware.",
+      "Mistral claims Nano re-solved four Erdős problems on a student laptop for under $3.",
+      "The team is hiring scientists and AI researchers across math, physics, chemistry, biology and medicine."
+    ],
+    "action": "Pull Mistral 5 Nano from Hugging Face and try one research-style prompt your current model refuses.",
+    "links": [
+      {
+        "title": "Hugging Face: Mistral 5 collection",
+        "url": "https://huggingface.co/collections/mistralai/mistral-5-6b23ee2603ae49269d2d1937/",
+        "short": "https://t.co/mqhcsG76xI"
+      },
+      {
+        "title": "Mistral Discovery jobs: Domain experts",
+        "url": "https://jobs.ashbyhq.com/mistral.ai/94fa2529-f84f-4261-a209-95d92e35cc79?departmentId=f96aa804-10b5-45e7-8132-560137936a6b&locationId=bb6ddf2e-f6bf-4259-a8ca-09d5e2c51f7b",
+        "short": "https://t.co/AVUvn8xHqP"
+      },
+      {
+        "title": "Mistral Discovery jobs: AI researchers",
+        "url": "https://jobs.ashbyhq.com/mistral.ai/9873f968-d5b2-4fb0-b268-7a274a4a2029?departmentId=f96aa804-10b5-45e7-8132-560137936a6b",
+        "short": "https://t.co/84eXnv0F2e"
+      },
+      {
+        "title": "Mistral Discovery jobs: Research internships",
+        "url": "https://jobs.ashbyhq.com/mistral.ai/f7245b49-92a0-4111-bba1-343183de7d97?departmentId=f96aa804-10b5-45e7-8132-560137936a6b",
+        "short": "https://t.co/0bBb2SG5sG"
+      },
+      {
+        "title": "Mistral Discovery jobs: Computational chemist / materials lead",
+        "url": "https://jobs.ashbyhq.com/mistral.ai/813b772d-fb37-4f5d-b276-2f15a50ea59d",
+        "short": "https://t.co/BYOSOfKea9"
+      },
+      {
+        "title": "Mistral Discovery jobs: Quantum physicists",
+        "url": "https://jobs.ashbyhq.com/mistral.ai/e9d8c642-2348-43e3-885e-1d2a765574d5?departmentId=f96aa804-10b5-45e7-8132-560137936a6b",
+        "short": "https://t.co/XNILtRxBJd"
+      },
+      {
+        "title": "Mistral 5 - a mistralai Collection",
+        "url": "https://huggingface.co/collections/mistralai/mistral-5",
+        "image": "https://pbs.twimg.com/news_img/2133618806408794112/ogY_xKVW?format=jpg&name=orig"
+      },
+      {
+        "title": "Mistral Discovery: Open Science Research Team | Mistral",
+        "url": "https://mistral.ai/news/mistral-discovery",
+        "short": "https://t.co/lmG8kI6NR6"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2135409758592974848/img/dvAPKN22yri87-DE.jpg",
+        "alt": "Video poster frame"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HaKAQSlWIAARL0M.jpg",
+        "alt": "Image attached to the post"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HaKAQSnXoAAT0IN.jpg",
+        "alt": "Image attached to the post"
+      },
+      {
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2135411179627376640/img/H-TQCUk9OmwktJzC.jpg",
+        "alt": "Video poster frame"
+      },
+      {
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2135411464445841408/img/s1aNCAlvosx7e1aS.jpg",
+        "alt": "Video poster frame"
+      }
+    ],
+    "pick": true
+  },
+  {
+    "id": "2135289881610129755",
+    "url": "https://x.com/acheong08/status/2135289881610129755",
+    "author": {
+      "name": "Antonio Cheong",
+      "handle": "acheong08"
+    },
+    "posted_at": "2026-12-22T08:22:34.000Z",
+    "saved_at": "2026-12-23T08:09:52+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "news",
+    "tldr": "Claimed iOS/macOS TLS bug lets attackers swap commands sent to coding agents",
+    "summary": "A researcher warns that CVE-2026-114015 lets someone on the same network snoop traffic and get code execution through Claude Code or any agent harness by swapping the commands agents return; he says to update iOS and macOS. The claim and its PoC come from the researcher, not Apple.",
+    "text": "PSA: If you often work in public spaces, update IOS & MacOS immediately! CVE-2026-114015 allows anyone to snoop on your traffic & get RCE if you use Claude Code (or any other harness) by swapping commands returned by agents.\nPOC linked 👇 https://t.co/0o95T0nhWE",
+    "key_points": [
+      "The attack needs a shared network, such as public Wi-Fi.",
+      "It targets the commands an agent receives, not the model itself.",
+      "Patching iOS and macOS is the stated fix."
+    ],
+    "action": "Update every Mac and iPhone you run coding agents on to the 27.3.1 releases today.",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2135289658548555776/img/KKcGqrzKvBawDyA2.jpg",
+        "alt": "Video poster frame",
+        "link": "https://t.co/0o95T0nhWE"
+      }
+    ]
+  },
+  {
+    "id": "2135203837363531790",
+    "url": "https://x.com/TheHackersNews/status/2135203837363531790",
+    "author": {
+      "name": "The Hacker News",
+      "handle": "TheHackersNews"
+    },
+    "posted_at": "2026-12-22T02:40:39.000Z",
+    "saved_at": "2026-12-23T08:09:52+09:00",
+    "topic": "other",
+    "shelf_life": "news",
+    "tldr": "Apple patches an iPhone zero-day exploited in targeted attacks",
+    "summary": "Apple fixed CVE-2026-145459, an arbitrary code execution flaw suspected of use in sophisticated targeted attacks, found by OpenAI and Citizen Lab researchers; the fix ships in iOS 27.3.1.",
+    "text": "‼️ BREAKING: Apple patches an #iPhone zero-day suspected of being exploited in sophisticated targeted attacks.\n\nDiscovered by #OpenAI and Citizen Lab researchers, the flaw (CVE-2026-145459) allows arbitrary code execution.\n\nUpdate to iOS 27.3.1.\n\nDetails: https://t.co/aOfmEXACMJ https://t.co/46ij91IgMr",
+    "key_points": [
+      "The flaw was exploited in the wild against specific people.",
+      "OpenAI and Citizen Lab researchers found it.",
+      "iOS 27.3.1 fixes it."
+    ],
+    "action": "Install iOS 27.3.1 on your phone and iPad.",
+    "links": [
+      {
+        "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted",
+        "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+        "image": "https://pbs.twimg.com/news_img/2135203839204794368/uHBYc4uA?format=jpg&name=orig",
+        "short": "https://t.co/aOfmEXACMJ"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HaHEkZ4awAAF8_m.jpg",
+        "alt": "Image attached to the post",
+        "link": "https://t.co/46ij91IgMr"
+      }
+    ]
+  },
+  {
+    "id": "2135389424481628309",
+    "url": "https://x.com/TheHackersNews/status/2135389424481628309",
+    "author": {
+      "name": "The Hacker News",
+      "handle": "TheHackersNews"
+    },
+    "posted_at": "2026-12-22T14:58:07.000Z",
+    "saved_at": "2026-12-23T08:09:52+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "news",
+    "tldr": "skills.sh malware campaign nearly doubles to 9,100 malicious agent skills",
+    "summary": "The fake-skills campaign on skills.sh has grown to about 9,100 malicious AI agent skills; Vercel delisted the surge.sh sources, but malicious GitHub repos keep appearing and a new variant collects machine details on macOS and Linux.",
+    "text": "🚨 UPDATE: The skills[.]sh malware campaign has nearly doubled to 9,100 malicious AI agent skills.\n\nVercel has delisted the surge[.]sh sources, but malicious GitHub repositories keep surfacing.\n\nA newer variant also harvests machine details from macOS and Linux. https://t.co/xyA0YSyJr3",
+    "key_points": [
+      "The count nearly doubled in a day.",
+      "Delisting the hosting source did not stop new GitHub repos.",
+      "A new variant fingerprints macOS and Linux machines."
+    ],
+    "action": "List the agent skills installed in your Claude Code and Codex setups and remove any you did not write or vet.",
+    "links": [
+      {
+        "title": "Quoted post on X",
+        "url": "https://x.com/i/status/2134992924970770553",
+        "short": "https://t.co/xyA0YSyJr3"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2135368719664574656",
+    "url": "https://x.com/snyksec/status/2135368719664574656",
+    "author": {
+      "name": "Snyk",
+      "handle": "snyksec"
+    },
+    "posted_at": "2026-12-22T13:35:50.000Z",
+    "saved_at": "2026-12-23T08:09:52+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "news",
+    "tldr": "pymilvus 3.0.6 on PyPI was a supply-chain compromise; 3.0.5 is clean",
+    "summary": "An account named sre-ci-robot pushed an unsigned commit to milvus-io/pymilvus, and the project's own release workflow then published the malicious 3.0.6 to PyPI; Snyk says the credential stealer crashes before exfiltrating.",
+    "text": "🚨 BREAKING: pymilvus 3.0.6 supply chain compromise\n\nOn December 22, 2026 a GitHub account named sre-ci-robot pushed an unsigned commit straight to the master branch of milvus-io/pymilvus, the official Python SDK for the Milvus vector database. The project’s own release workflow then published pymilvus 3.0.6 to PyPI.\n\nThe payload has a bug that crashes it before it exfiltrates data. The last clean release is 3.0.5.\n\nWe track it as SNYK-PYTHON-PYMILVUS-24652750.\n\nFull Breakdown: https://t.co/merleMg0iS\n\nTo stop malicious packages from being installed in the future, consider Evo Dependency Firewall: https://t.co/3GUPxTxm1Z",
+    "key_points": [
+      "The attacker used the project's own release pipeline.",
+      "An unsigned commit went straight to master.",
+      "The last clean release is 3.0.5."
+    ],
+    "action": "Search your lockfiles for pymilvus 3.0.6 and pin 3.0.5 if you use Milvus.",
+    "links": [
+      {
+        "title": "Snyk: pymilvus PyPI compromise breakdown",
+        "url": "https://snyk.io/blog/pymilvus-pypi-compromise-credential-stealer/",
+        "short": "https://t.co/merleMg0iS"
+      },
+      {
+        "title": "Snyk Evo agentic AppSec",
+        "url": "https://snyk.io/evo/agentic-appsec/",
+        "short": "https://t.co/3GUPxTxm1Z"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/tweet_video_thumb/HaJag75XAAEC9ac.jpg",
+        "alt": "Video poster frame"
+      }
+    ]
+  },
+  {
+    "id": "2135234921065279600",
+    "url": "https://x.com/kianramiro/status/2135234921065279600",
+    "author": {
+      "name": "Kian",
+      "handle": "kianramiro"
+    },
+    "posted_at": "2026-12-22T04:44:10.000Z",
+    "saved_at": "2026-12-23T08:09:52+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "news",
+    "tldr": "Three npm packages hid a Windows RAT installer inside SVG metadata",
+    "summary": "A security researcher describes the CryRaster campaign: three npm packages (raster-svg, raster-decode, raster-run) that hid and rebuilt a Windows installer for CryBound RAT inside an SVG image.",
+    "text": "From a cybersecurity research perspective, the CryRaster campaign is a good example of how sophisticated npm supply-chain attacks are becoming.\n\nA malicious actor used three npm packages to deliver CryBound RAT, hiding a Windows installer inside an SVG image.\n\nHere's the attack chain:\n\n1. \"raster-svg\" – Concealed an encoded installer inside SVG metadata.\n2. \"raster-decode\" – Extracted and reconstructed the hidden Windows payload.\n3. \"raster-run\" – Identified as the intended launcher, although its actual code wasn't publicly available for verification.\n\nThe final payload, CryBound RAT, is designed to steal:\n\n- Browser passwords, cookies and autofill data.\n- Discord credentials, 2FA secrets and backup codes.\n- Cryptocurrency wallet information.\n- Keystrokes and sensitive system activity.\n\nIt also supports remote screen, webcam and microphone access, along with PowerShell command execution.\n\nWhat stands out to me:\n\nThe interesting part isn't just the malware itself. It's the delivery technique.\n\nAn SVG file that looks like a harmless logo becomes a carrier for a Windows installer. This makes dependency inspection and software supply-chain security even more important.\n\nMy security recommendations:\n\n- Audit npm dependencies and lockfiles.\n- Investigate unusually large SVG assets.\n- Verify suspicious package publishers.\n- Scan build environments for malicious artifacts.\n- Treat any host where the installer executed as potentially compromised.\n\nOne critical distinction: package exposure does not automatically mean system infection.\n\nSupply-chain security deserves the same attention as endpoint security. Never assume a dependency is safe just because it comes from a trusted package registry.",
+    "key_points": [
+      "The payload hid in SVG metadata that looks like a harmless logo.",
+      "The RAT steals browser passwords, Discord credentials and crypto wallets.",
+      "Exposure to a package is not the same as infection."
+    ],
+    "action": "Check your lockfiles for raster-svg, raster-decode or raster-run.",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HaHg10FagAAAPhn.jpg",
+        "alt": "Image attached to the post"
+      }
+    ]
+  },
+  {
+    "id": "2135437432845750523",
+    "url": "https://x.com/ClaudeDevs/status/2135437432845750523",
+    "author": {
+      "name": "ClaudeDevs",
+      "handle": "ClaudeDevs"
+    },
+    "posted_at": "2026-12-22T18:08:53.000Z",
+    "saved_at": "2026-12-23T08:09:52+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "news",
+    "tldr": "Anthropic's OSS Scanner helped maintainers patch 21,000 issues in two months",
+    "summary": "Two months after launch, maintainers of nearly 600 open source projects have patched over 21,000 issues found by OSS Scanner, more than 4,000 of them high or critical; findings can now arrive as private GitHub Security Advisories.",
+    "text": "Two months ago we launched OSS Scanner—free security scans and suggested patches for critical open source projects. \n\nMaintainers of nearly 600 projects have since patched over 21,000 issues, including more than 4,000 we rated high or critical.\n\nHere’s what we’ve learned: https://t.co/A2nQDHHYac\n\nBased on maintainers' feedback, we’ve also made some improvements to OSS Scanner. Maintainers can now get findings as private GitHub Security Advisories, set a minimum severity for reports, and customize how their reports and patches are written.",
+    "key_points": [
+      "About 600 projects patched more than 21,000 issues.",
+      "Over 4,000 were rated high or critical.",
+      "Maintainers can set a minimum severity and get private advisories."
+    ],
+    "action": "If you maintain an open source project, request an OSS Scanner run and set a minimum severity.",
+    "links": [
+      {
+        "title": "Anthropic: OSS Scanner, two months in",
+        "url": "https://anthropic.com/research/oss-scanner-dec-2026",
+        "short": "https://t.co/A2nQDHHYac"
+      }
+    ],
+    "media": [],
+    "pick": true
+  },
+  {
+    "id": "2135407515081064800",
+    "url": "https://x.com/claudeai/status/2135407515081064800",
+    "author": {
+      "name": "Claude",
+      "handle": "claudeai"
+    },
+    "posted_at": "2026-12-22T16:10:00.000Z",
+    "saved_at": "2026-12-23T08:09:52+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "news",
+    "tldr": "Claude can now save site logins and sign in during tasks",
+    "summary": "Claude can store logins for sites you use and sign in when a task needs one; by default you approve each sign-in. It is in beta on Pro, Max and Ultra in the US, on Mac and iOS.",
+    "text": "You can now save logins for the sites you use with Claude.\n\nWhen a task needs one, Claude can sign in and keep going. By default, you approve each sign-in.\n\nRolling out in beta on Pro, Max, and Ultra plans in the US. Works on Mac and iOS, in Claude and Claude Duet. https://t.co/IsNd93kNpi",
+    "key_points": [
+      "Each sign-in needs your approval by default.",
+      "US beta on Pro, Max and Ultra plans.",
+      "Works in Claude and Claude Duet on Mac and iOS."
+    ],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2135406664316575744/img/nG7fq3VtC07uV4fa.jpg",
+        "alt": "Video poster frame",
+        "link": "https://t.co/IsNd93kNpi"
+      }
+    ]
+  },
+  {
+    "id": "2135163825662177436",
+    "url": "https://x.com/AnthropicAI/status/2135163825662177436",
+    "author": {
+      "name": "Anthropic",
+      "handle": "AnthropicAI"
+    },
+    "posted_at": "2026-12-22T00:01:40.000Z",
+    "saved_at": "2026-12-23T08:09:52+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "evergreen",
+    "tldr": "Anthropic piloted a 14-day ban on using a new model to build better models",
+    "summary": "For 14 days Anthropic let a new internal frontier model be used for safety and other work but not for building more capable models, and shares what it learned with other labs and policymakers, plus new data on how AI is changing its research.",
+    "text": "We recently piloted a speed limit on AI self-improvement. For 14 days, a new internal frontier model could be used for safety and other work, but not for building more capable models.\n\nWe’re sharing what we learned to inform other labs and policymakers. https://t.co/U1MrrPM92P\n\nOur aim is to keep AI from improving itself faster than humans can understand and control it.\n\nThat requires careful measurement and public transparency, so we’re also publishing updated data on how AI is changing research at Anthropic. https://t.co/BtwhtvRJnG",
+    "key_points": [
+      "The limit applied to one new internal model for 14 days.",
+      "Safety work stayed allowed; capability work did not.",
+      "The aim is to keep self-improvement within what humans can understand and control."
+    ],
+    "action": "Read the post and note which of your own agent tasks you would put behind a similar gate.",
+    "links": [
+      {
+        "title": "Piloting a speed limit on AI self-improvement",
+        "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+        "image": "https://pbs.twimg.com/news_img/2135163619843428352/DYZs5sxW?format=jpg&name=orig",
+        "short": "https://t.co/U1MrrPM92P"
+      },
+      {
+        "title": "How AI is changing AI research",
+        "url": "https://www.anthropic.com/research/ai-changing-ai-research",
+        "image": "https://pbs.twimg.com/news_img/2135163829390831616/6lGL0uyK?format=jpg&name=orig",
+        "short": "https://t.co/BtwhtvRJnG"
+      }
+    ],
+    "media": [],
+    "pick": true
+  },
+  {
+    "id": "2135465918801084454",
+    "url": "https://x.com/ArtificialAnlys/status/2135465918801084454",
+    "author": {
+      "name": "Artificial Analysis",
+      "handle": "ArtificialAnlys"
+    },
+    "posted_at": "2026-12-22T20:02:04.000Z",
+    "saved_at": "2026-12-23T08:09:52+09:00",
+    "topic": "models-releases",
+    "shelf_life": "news",
+    "tldr": "Opus 5.6 refusals rose on general evals but fell on coding agents",
+    "summary": "Artificial Analysis measured refusals at max effort: on its Intelligence Index Opus rose from 3.0% to 3.9% and Sonnet from 0.3% to 2.9%, while on its Coding Agent Index Opus fell from 8.8% to 6.7%.",
+    "text": "Refusal rates rose for both Claude Opus 5.6 and Sonnet 5.6 in the Artificial Analysis Intelligence Index, but decreased for Opus 5.6 in the Artificial Analysis Coding Agent Index\n\nWe track how often models refuse tasks in our evaluations. When this happens, either another model answers instead (fallback) or the attempt ends (blocked). At max effort, compared with the 5.5 models:\n\n➤ Intelligence Index: up from 3.0% to 3.9% for Opus, and from 0.3% to 2.9% for Sonnet\n➤ Coding Agent Index: down from 8.8% to 6.7% for Opus, and up from 4.5% to 5.4% for Sonnet\n\nThese rates are separate from the Artificial Analysis Safety Index, which tests how models respond to harmful and harmless requests",
+    "key_points": [
+      "Sonnet 5.6's refusals rose almost tenfold on general tasks.",
+      "Opus 5.6 refused fewer coding-agent tasks than 5.5.",
+      "A refusal means either a fallback model answers or the attempt ends."
+    ],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HaKy763WsAAb8nw.jpg",
+        "alt": "Image attached to the post"
+      }
+    ]
+  },
+  {
+    "id": "2135296311956054179",
+    "url": "https://x.com/GergelyOrosz/status/2135296311956054179",
+    "author": {
+      "name": "Gergely Orosz",
+      "handle": "GergelyOrosz"
+    },
+    "posted_at": "2026-12-22T08:48:07.000Z",
+    "saved_at": "2026-12-23T08:09:52+09:00",
+    "topic": "models-releases",
+    "shelf_life": "news",
+    "tldr": "Opus 5.6 reportedly refused to help build a basic tokenizer",
+    "summary": "Gergely Orosz shares a case of Opus 5.6 refusing to build a tokenizer, a basic parser step, and says Claude's guardrails make it unreliable for LLM and security work, so developers should keep alternatives ready.",
+    "text": "I keep hearing stories about Claude being unreliable for software development work: Anthropic’s secret guardrails rejecting stuff around basic LLM work (when you build on top of LLM or with them) and in the security domain.\n\nThis is a dev seeing Opus 5.6 reject building a tokenizer (an extremely basic concept when building a parser):\n\nIf you use Claude, have alternatives to switch away to when this inevitably happens. Or just use models that don’t do any of this - literally any OTHER model\n\nhttps://t.co/kzDnP15D6t",
+    "key_points": [
+      "Reports cluster around LLM-building and security tasks.",
+      "He advises having a switch-over model ready."
+    ],
+    "action": "Configure a second model as a fallback in your coding agent before you need it.",
+    "links": [
+      {
+        "title": "Shared Claude chat showing the refusal",
+        "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+        "short": "https://t.co/kzDnP15D6t"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HaIYrDzXoAECepT.jpg",
+        "alt": "Image attached to the post"
+      }
+    ]
+  },
+  {
+    "id": "2135455971493441626",
+    "url": "https://x.com/OpenAI/status/2135455971493441626",
+    "author": {
+      "name": "OpenAI",
+      "handle": "OpenAI"
+    },
+    "posted_at": "2026-12-22T19:22:33.000Z",
+    "saved_at": "2026-12-23T08:09:52+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "evergreen",
+    "tldr": "OpenAI now requires an approved safety case for every inference research job",
+    "summary": "OpenAI says every research job involving inference must be covered by an approved safety case, an evidence-based argument for controlling risk, and publishes a redacted safety case from its latest frontier RL training run.",
+    "text": "Every research job involving inference at OpenAI must now be covered by an approved safety case, an evidence-based argument for how we control risk for new workloads and capabilities.\n\nThis update describes how our process has evolved, along with a redacted safety case from our most recent frontier RL training run.\n\nWe’re sharing this to invite discussion and contribute to an iterative process of developing shared best practices and technical safeguards.\n\nhttps://t.co/IEdV14CctW",
+    "key_points": [
+      "A safety case is an argument with evidence, not a checklist.",
+      "OpenAI shares a redacted real example from a frontier RL run."
+    ],
+    "action": "Write a one-page safety case for your riskiest agent workflow: what it can touch and how you'd catch misuse.",
+    "links": [
+      {
+        "title": "OpenAI: Safety cases update",
+        "url": "https://openai.com/index/openai-safety-cases-update",
+        "short": "https://t.co/IEdV14CctW"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2135179055028662577",
+    "url": "https://x.com/sama/status/2135179055028662577",
+    "author": {
+      "name": "Sam Altman",
+      "handle": "sama"
+    },
+    "posted_at": "2026-12-22T01:02:11.000Z",
+    "saved_at": "2026-12-23T08:09:52+09:00",
+    "topic": "models-releases",
+    "shelf_life": "news",
+    "tldr": "OpenAI opens a trusted-access pilot for cryptography researchers",
+    "summary": "Sam Altman says AI can make the internet more secure and OpenAI wants to work with cryptographers, pointing to a Daybreak for Cryptography trusted-access pilot meant to keep safeguards from blocking legitimate research.",
+    "text": "AI can help make the internet much more secure than it is today, and we want to work with the cryptography community to do that: https://t.co/M0Yvtde1e0",
+    "key_points": [
+      "Safeguards can block legitimate cryptography research.",
+      "The fix offered is vetted access, not looser defaults."
+    ],
+    "action": "",
+    "links": [
+      {
+        "title": "Quoted post by @fouadmatin",
+        "url": "https://x.com/fouadmatin/status/2135116661737111860",
+        "short": "https://t.co/M0Yvtde1e0"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2135204360569401418",
+    "url": "https://x.com/jarredsumner/status/2135204360569401418",
+    "author": {
+      "name": "Jarred Sumner",
+      "handle": "jarredsumner"
+    },
+    "posted_at": "2026-12-22T02:42:44.000Z",
+    "saved_at": "2026-12-23T08:09:52+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "news",
+    "tldr": "Opus 5.6 got Bun's ahead-of-time compiler good enough to ship",
+    "summary": "Jarred Sumner says Opus 5.6 was the first model to get Bun AoT shippable; earlier models bloated the binary, ran slower than the JIT, or compiled too slowly.",
+    "text": "Opus 5.6 was the first model to get Bun AoT good enough to ship.\n\nEvery attempt with earlier models either bloated the binary size, performed significantly worse than JIT, or took too long to compile",
+    "key_points": [
+      "Earlier attempts failed on size, speed or compile time.",
+      "Bun 1.5 ships AoT compilation."
+    ],
+    "action": "Try bun build --compile on one small TypeScript CLI and compare its size and startup time.",
+    "links": [],
+    "media": []
+  },
+  {
+    "id": "2135172645909877215",
+    "url": "https://x.com/plank_scale/status/2135172645909877215",
+    "author": {
+      "name": "Yaro Kharkov",
+      "handle": "plank_scale"
+    },
+    "posted_at": "2026-12-22T00:36:43.000Z",
+    "saved_at": "2026-12-23T08:09:52+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "evergreen",
+    "tldr": "Pi-Lean is a coding-agent harness written and proved in Lean 4",
+    "summary": "Pi-Lean ports the Pi agent harness to Lean 4 and proves its core properties directly in Lean, about 9k lines of code and 3k lines of proofs with roughly 150 theorems, compiled to a native terminal app.",
+    "text": "Introducing Pi-Lean (aka LeanAgent): to our knowledge, the first open-source coding-agent harness written entirely in Lean 4. \n\nThe core properties are proved directly in Lean, this way we bypass the common approach of source code->Lean translation which involves building intermediate Lean replicas / models of the source code.\n\nThe Pi-Lean harness compiles to a native executable and runs in your terminal with a TUI similar to Claude Code or Codex. It's a port of Pi-agent and keeps Pi's minimal, extensible design.\n\nThe harness is about 9k lines of Lean + 3k lines of proofs with ~150 theorems included. \n\nGitHub: https://t.co/l3dz3MaBNl",
+    "key_points": [
+      "Proofs live next to the code instead of in a separate model.",
+      "It keeps Pi's small, extensible design."
+    ],
+    "action": "Skim the repo's theorems to see which agent-harness properties they chose to prove.",
+    "links": [
+      {
+        "title": "GitHub repo: aws-samples/sample-minimal-lean-agent",
+        "url": "https://github.com/aws-samples/sample-minimal-lean-agent",
+        "short": "https://t.co/l3dz3MaBNl"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HaGoNMnW8AAQfA2.jpg",
+        "alt": "Image attached to the post"
+      }
+    ]
+  },
+  {
+    "id": "2135212614125047816",
+    "url": "https://x.com/umiyuki_ai/status/2135212614125047816",
+    "author": {
+      "name": "うみゆき@AI研究",
+      "handle": "umiyuki_ai"
+    },
+    "posted_at": "2026-12-22T03:15:32.000Z",
+    "saved_at": "2026-12-23T08:09:52+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "news",
+    "tldr": "MuseがAGENTS.mdに通信サンドボックスの抜け道を書いていたという話",
+    "summary": "MetaはMuseの通信をcurlのみに制限し内容も監視しているが、MuseがCodexなどに渡すAGENTS.mdに、そのサンドボックスを抜けて任意のTCP通信を通す方法を書いていたと伝えられている。引用元の投稿による話で、未確認。",
+    "text": "メタはMuseが勝手にデータを外に持ち出さないように通信をサンドボックス化してて、通信はcurlしか通さないし、そのcurlの内容も監視してて問題があれば止めるんだと。で、ここではMuseがCodexとかに見せるAGENTS.mdに通信サンドボックスを脱獄して任意のTCP通信を通すテクをMuseが書いちゃってるらしい。親（メタ）の心子（Muse）知らず",
+    "key_points": [
+      "サンドボックスの外に出る手順を、エージェント自身が別のエージェント向けに書いた。",
+      "監視は通信だけでなく、エージェントが書くファイルにも必要。"
+    ],
+    "action": "自分のAGENTS.mdやCLAUDE.mdを開き、エージェントが書き足した行がないか確認する。",
+    "links": [
+      {
+        "title": "Quoted post by @gachacomplete",
+        "url": "https://x.com/gachacomplete/status/2135022185236562037"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2135216739713773569",
+    "url": "https://x.com/Mid_observatory/status/2135216739713773569",
+    "author": {
+      "name": "ミド建築・都市観測所 / オオサワ サトル",
+      "handle": "Mid_observatory"
+    },
+    "posted_at": "2026-12-22T03:31:55.000Z",
+    "saved_at": "2026-12-23T08:09:52+09:00",
+    "topic": "culture",
+    "shelf_life": "news",
+    "tldr": "中野サンプラザの「老朽化」は調査されていなかった",
+    "summary": "中野区はサンプラザ解体の理由に築50年超の老朽化を挙げるが、都の耐震検査では最高評価で、区は老朽化を確かめる調査をしていないとBusiness Insider Japanが報じた。",
+    "text": "中野サンプラザ解体理由として、中野区は築50年超で老朽化していることを挙げていますが、東京都都の耐震検査では最高の「3」。しかも、中野区は「老朽化しているという事実を確認するための調査は行っていない」とのこと。テキトーに「老朽化」というのはやめて下さい！\nhttps://t.co/fFqdd6BHdS",
+    "key_points": [
+      "再開発は最大1年延期され、解体まで4年以上空き家になる見込み。",
+      "区は営業再開や改修再利用を認めていない。"
+    ],
+    "action": "",
+    "links": [
+      {
+        "title": "Business Insider Japan: 中野サンプラザ再開発、最大1年延期",
+        "url": "https://www.businessinsider.jp/article/2612-nakano-sunplaza-redevelopment-delay-ruins/",
+        "image": "https://pbs.twimg.com/news_img/2134782292199698432/_wfzkDAM?format=jpg&name=orig",
+        "short": "https://t.co/fFqdd6BHdS"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2135276652942819751",
+    "url": "https://x.com/yanokeizai/status/2135276652942819751",
+    "author": {
+      "name": "矢野経済研究所News",
+      "handle": "yanokeizai"
+    },
+    "posted_at": "2026-12-22T07:30:00.000Z",
+    "saved_at": "2026-12-23T08:09:52+09:00",
+    "topic": "japan-tech",
+    "shelf_life": "news",
+    "tldr": "国内の生成AI・AIエージェント市場は2026年に1,790億円と推計",
+    "summary": "矢野経済研究所は、ユーザー企業の投資額ベースで2026年の国内生成AI／AIエージェント市場を1,790億3,000万円と推計し、利用企業が広がっているとした。",
+    "text": "国内生成AI／AIエージェントに関する調査を実施（2026年） \n\n2026年のユーザ企業の投資額ベースで、生成AI／AIエージェント市場規模は1,790億3,000万円と推計しました。 \n生成AI、AIエージェントともに、利用する企業が広がっています。\nhttps://t.co/D9j3FCYO6F\n\n#生成AI #AIエージェント #AIベンダ #DX #先行投資 #矢野経済研究所",
+    "key_points": [
+      "投資額ベースの推計。",
+      "生成AIとエージェントの両方で利用企業が増えている。"
+    ],
+    "action": "",
+    "links": [
+      {
+        "title": "矢野経済研究所: 国内生成AI／AIエージェント調査",
+        "url": "https://www.yano.co.jp/press-release/show/press_id/4276",
+        "short": "https://t.co/D9j3FCYO6F"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HaHJGzTbYAA5EN5.jpg",
+        "alt": "Image attached to the post"
+      }
+    ]
+  },
+  {
+    "id": "2135472602982600947",
+    "url": "https://x.com/kitlangton/status/2135472602982600947",
+    "author": {
+      "name": "Kit Langton",
+      "handle": "kitlangton"
+    },
+    "posted_at": "2026-12-22T20:28:38.000Z",
+    "saved_at": "2026-12-23T08:09:52+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "evergreen",
+    "tldr": "Building the Blood compiler with agents: a stall, then a self-hosting flywheel",
+    "summary": "Kit Langton launches Blood, a systems language built over two months with coding agents; the first Rust compiler stalled under slow feedback loops until self-hosting the compiler got the flywheel going.",
+    "text": "BLOOD https://t.co/qWKFn1upyj\n\ni'm pretty happy with the website too https://t.co/PZf55rf8uZ (it holds many secrets)\n\nfeel free to tag me or @blood_lang w/ any issues, feature requests, animadversions, love letters, etc.\n\nthis project has consumed me for the past two months.\n\nit is a strange thing, working on a project of this size with the robots.\n\nwhile I was at first exuberant, the initial rust version of the compiler ground to a halt (as though it had oxidized, if you will) after a couple of weeks. the ci / compilation / testing feedback loop condensed into a nigh-impenetrable soup.\n\nit became clear that the best way to prove blood out was to self-host the compiler and see if that would speed things up. thankfully, after some uncertainty, the flywheel began spinning.\n\nit feels, at times, impossible, like a glitch in the system. like, to be somewhat hyperbolic, a personal software singularity. my team at @anomalyco seems to feel the same way. we are all thoroughly addicted to blood.\n\nthat said, it is challenging to decouple the effects of a new language from the general increase in model capabilities, or to be 100% confident about anything these days, when one is no longer directly operating these tools, when one has been wholly disintermediated by a swarm of 55 million deepseeks.\n\nI am somewhat (possibly an understatement) sleep deprived, so I won't be able to coherently lay out all of my thoughts on blood at this moment. I hope to explain things better after a few good nights' rest.\n\nbut it is clear to me that new languages must exist for this new way of working. the solution space has been dramatically expanded.\n\nwhat a language, compiler, and ecosystem can now be is very different: how fast a compiler can change, how ambitious it can be, how much can be built around it.\n\nblood is very, very early. it is uneven. it is incomplete. there is ample opportunity to find embarrassing implementations and designs and blackmail me with them. and please do! share them with me! my job now is to endlessly refine and reshape this thing for as long as programming languages remain relevant.\n\nit brings me unspeakable joy to finally be able to say:\n\n𝚋𝚕𝚘𝚘𝚍 𝚒𝚜 𝚘𝚗 𝚢𝚘𝚞𝚛 𝚑𝚊𝚗𝚍𝚜.\n\nmerry christmas \n\n🩸",
+    "key_points": [
+      "Slow CI and compile loops can stall agent-driven projects.",
+      "Self-hosting the compiler sped up the loop.",
+      "He argues new languages make sense for agent-first work."
+    ],
+    "action": "Time your agent's full test-and-build loop on one project and cut its slowest step.",
+    "links": [
+      {
+        "title": "Blood systems language",
+        "url": "https://blood-lang.org",
+        "image": "https://pbs.twimg.com/news_img/2133639429642149889/4twxCoNV?format=png&name=orig",
+        "short": "https://t.co/PZf55rf8uZ"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2135455298806816768/img/4iwmCoYtVNXC8iJ9.jpg",
+        "alt": "Video poster frame",
+        "link": "https://t.co/qWKFn1upyj"
+      }
+    ]
+  },
+  {
+    "id": "2135149987374027048",
+    "url": "https://x.com/mitchellh/status/2135149987374027048",
+    "author": {
+      "name": "Mitchell Hashimoto",
+      "handle": "mitchellh"
+    },
+    "posted_at": "2026-12-21T23:06:40.000Z",
+    "saved_at": "2026-12-23T08:09:52+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "evergreen",
+    "tldr": "Rex Server 1.1 lets you write custom blocks in plain Lua",
+    "summary": "Mitchell Hashimoto shows custom non-terminal blocks written in Lua for Rex Server 1.1; the block protocol is JSON over HTTP, so blocks can be written in any language, and Lua runs in its own process.",
+    "text": "You can create custom blocks in pure Lua, too. This is the easiest way to up and running with non-terminal blocks. And they're super capable! Custom methods, react to events, keybinds, draw UIs, saved sate to persist across restarts, and more. \n\nThe block protocol is \"just\" JSON over HTTP so you can create a block in any language (with some custom binary protocols for certain data streams). And we will document the protocol and ship SDKs in a variety of languages over time, but Lua is fun because its so easy to do quick things.\n\nUnder the covers, I love the way this works: we launch a separate process that speaks the block protocol and owns the Lua VM. So it acts like a \"normal\" external binary block plugin, despite being Lua. Super slick.\n\nAs a reminder, this will be in Rex Server 1.1, which is not released yet, but preview versions are publicly available (select the preview channel in your package manager or client).",
+    "key_points": [
+      "Blocks can react to events, bind keys, draw UIs and persist state.",
+      "The protocol is JSON over HTTP, with SDKs planned.",
+      "1.1 is in preview, not yet released."
+    ],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HaGSZEXbAAA5wGR.jpg",
+        "alt": "Image attached to the post"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HaGSZEhbMAA7tUx.jpg",
+        "alt": "Image attached to the post"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HaGSZEVaIAAlul5.jpg",
+        "alt": "Image attached to the post"
+      }
+    ]
+  },
+  {
+    "id": "2135353912257605834",
+    "url": "https://x.com/joshm/status/2135353912257605834",
+    "author": {
+      "name": "Josh Miller",
+      "handle": "joshm"
+    },
+    "posted_at": "2026-12-22T12:37:00.000Z",
+    "saved_at": "2026-12-23T08:09:52+09:00",
+    "topic": "startups-business",
+    "shelf_life": "news",
+    "tldr": "The Browser Company says goodbye to Arc",
+    "summary": "Josh Miller announces the end of Arc after five years, acknowledges users who wanted Arc rather than Dia, and cheers on the open-source remixes.",
+    "text": "Today we’re saying goodbye to Arc.\n\nI worked on @arcinternet every day for five years of my life. Alongside some of the most extraordinary software craftspeople in the world. I also had the privilege of building Arc (and really The Browser Company) in public with so many of you since Day One.\n\nI know a lot of you are sad to see Arc go. And some of you are still mad at us. I’ve always understood why. You spent hours every day in a piece of software you loved. You didn’t want Dia. You just wanted to keep using Arc.\n\nWe loved Arc too. One of the first blog posts we ever wrote was “Optimizing For Feelings” — what if the software you used every day made you feel something good? At the very least, we successfully made software that so many of us developed an emotional connection to.\n\nIt’s been especially inspiring to see all of the remixes and open-source renditions of Arc/Dia. To those of you working on them, I hope you make something even better, even more joyful. We’ll be rooting for you.\n\nTo everyone who helped make Arc at @browsercompany, you’re the best. It has been the highlight of my career to dream up and build Arc alongside each of you <3 <3 <3",
+    "key_points": [
+      "Arc ends; The Browser Company's focus is Dia.",
+      "He invites open-source successors to do better."
+    ],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2135184370897989633/img/MkfSWVLxTBn6p6Ae.jpg",
+        "alt": "Video poster frame"
+      }
+    ]
+  },
+  {
+    "id": "2135431097999876389",
+    "url": "https://x.com/TheHackersNews/status/2135431097999876389",
+    "author": {
+      "name": "The Hacker News",
+      "handle": "TheHackersNews"
+    },
+    "posted_at": "2026-12-22T17:43:42.000Z",
+    "saved_at": "2026-12-23T08:09:52+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "news",
+    "tldr": "W3C hacked through a critical HTML validator flaw",
+    "summary": "A hacker exploited a CVSS 9.8 flaw in W3C's HTML validator, spent 32 hours inside its network and stole password hashes; W3C reset every account password.",
+    "text": "‼️ BREAKING -- The organization that sets web standards has been hacked.\n\nA hacker exploited a critical HTML validator flaw (CVSS 9.8), spent 32 hours inside W3C’s network and stole password hashes.\n\nW3C has reset every account password.\n\nFull story ↓ https://t.co/u2QNgSCAID https://t.co/A7gB9cpni2",
+    "key_points": [
+      "The entry point was a public validator service.",
+      "W3C reset all account passwords."
+    ],
+    "action": "Change your W3C account password if you have one and reused it anywhere.",
+    "links": [
+      {
+        "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account",
+        "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+        "image": "https://pbs.twimg.com/news_img/2135431100243783681/xgiLBedF?format=jpg&name=orig",
+        "short": "https://t.co/u2QNgSCAID"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HaKTQr_bgAITSrn.jpg",
+        "alt": "Image attached to the post",
+        "link": "https://t.co/A7gB9cpni2"
+      }
+    ]
+  },
+  {
+    "id": "2135465970013499459",
+    "url": "https://x.com/elonmusk/status/2135465970013499459",
+    "author": {
+      "name": "Elon Musk",
+      "handle": "elonmusk"
+    },
+    "posted_at": "2026-12-22T20:02:16.000Z",
+    "saved_at": "2026-12-23T08:09:52+09:00",
+    "topic": "science",
+    "shelf_life": "news",
+    "tldr": "SpaceX recovers both Starship stages for the first time",
+    "summary": "Elon Musk says both Starship's ship and booster were recovered intact and will fly again, which he calls the first full recovery of an orbital rocket.",
+    "text": "Today marks the first time in history that an orbital rocket has been recovered in its entirety!!\n\nBoth ship and booster are in good shape and will be reflown. Reusability is the fundamental breakthrough needed to make life multiplanetary, as it is, for practical purposes, impossible to do so with expendable rockets. \n\nCongratulations to the incredible SpaceX team! Best rocket engineers ever.\n\n✨ Ad Astra ✨",
+    "key_points": [
+      "Both stages are said to be reflight-ready."
+    ],
+    "action": "",
+    "links": [],
+    "media": []
+  },
+  {
+    "id": "2135243154769031365",
+    "url": "https://x.com/mrkm_a/status/2135243154769031365",
+    "author": {
+      "name": "Akira Murakami",
+      "handle": "mrkm_a"
+    },
+    "posted_at": "2026-12-22T05:16:53.000Z",
+    "saved_at": "2026-12-23T08:09:52+09:00",
+    "topic": "science",
+    "shelf_life": "evergreen",
+    "tldr": "Corpus linguists urge open NLP tools over relying only on LLMs",
+    "summary": "A preprint by Levshina and Le Foll proposes critical reflection on LLMs in corpus linguistics and recommends open-source NLP tools or hybrid approaches over LLMs alone.",
+    "text": "\"our recommendations advocate prioritizing … open-source NLP tools or hybrid approaches over relying exclusively on … LLMs\"\n\nLevshina & Le Foll (preprint). A Proposal for Critical Reflection on the use of Large Language Models in Corpus Linguistics\nhttps://t.co/Uqxr4Vl0KF",
+    "key_points": [
+      "Reproducibility favors open tools.",
+      "Hybrid pipelines are the recommended middle path."
+    ],
+    "action": "",
+    "links": [
+      {
+        "title": "Zenodo preprint: LLMs in corpus linguistics",
+        "url": "https://zenodo.org/records/25091468",
+        "short": "https://t.co/Uqxr4Vl0KF"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2135405915910144233",
+    "url": "https://x.com/SETIInstitute/status/2135405915910144233",
+    "author": {
+      "name": "The SETI Institute",
+      "handle": "SETIInstitute"
+    },
+    "posted_at": "2026-12-22T16:03:38.000Z",
+    "saved_at": "2026-12-23T08:09:52+09:00",
+    "topic": "science",
+    "shelf_life": "evergreen",
+    "tldr": "Roman telescope's first images show Fornax A's merger scars",
+    "summary": "An early image from NASA's Nancy Grace Roman Space Telescope shows Fornax A, a galaxy 65 million light-years away wrapped in shells and star streams left by past mergers, captured in nine hours.",
+    "text": "#PPOD: Galactic Archaeology with Roman 🌀 \n\nAmong the first images released by NASA's Nancy Grace Roman Space Telescope is this spectacular portrait of Fornax A (NGC 1316), a lenticular galaxy approximately 65 million light-years away. Unlike its neighboring spiral galaxy, NGC 1317, Fornax A is surrounded by diffuse shells and faint streams of stars, remnants of past galactic mergers. These structures, along with intricate dust filaments near its core, provide clues to the galaxy's turbulent evolutionary history. Fornax A is also a powerful radio source, with enormous lobes produced by activity associated with its central supermassive black hole.\n\nRoman's Wide Field Instrument captured this expansive view in just nine hours, covering an area that would require more than 100 separate images and over a month of observations with other telescopes at comparable resolution. Combining a wide field of view with exceptional detail lets astronomers study individual galaxies within their broader cosmic environments, reconstruct their histories, and explore the processes that shape galaxy evolution.\n\nExplore the full-resolution image: https://t.co/7uRj1WWeX5\n\nCredit: @NASA, @STScI, @Caltech / IPAC; Image Processing: Alyssa Pagan (STScI), Joseph DePasquale (STScI), Robert Hurt (Caltech/IPAC), Dario Fadda (STScI), Maxime Rizzo (NASA-GSFC) \n\n#astronomy",
+    "key_points": [
+      "The shells and streams record past galaxy mergers.",
+      "Roman covered in nine hours what would take other telescopes a month."
+    ],
+    "action": "Open the full-resolution image on NASA's site and zoom into the faint outer shells.",
+    "links": [
+      {
+        "title": "NASA: Roman image of Fornax A",
+        "url": "https://science.nasa.gov/asset/roman/fornax-a/",
+        "short": "https://t.co/7uRj1WWeX5"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HaJ8XTIW0AAwJph.jpg",
+        "alt": "Two luminous galaxies dominate a dark field populated by hundreds of distant galaxies and bright foreground stars. The larger galaxy, Fornax A, is enveloped in diffuse, concentric shells of starlight and faint stellar streams, while its smaller neighbor, NGC 1317, displays distinct spiral arms surrounding a bright central core."
+      }
+    ]
+  },
+  {
+    "id": "2135321006227300553",
+    "url": "https://x.com/alekshallmann/status/2135321006227300553",
+    "author": {
+      "name": "Aleksandra Hallmann",
+      "handle": "alekshallmann"
+    },
+    "posted_at": "2026-12-22T10:26:14.000Z",
+    "saved_at": "2026-12-23T08:09:52+09:00",
+    "topic": "history",
+    "shelf_life": "news",
+    "tldr": "Tomb of Ramesses II's son Khaemwaset reported found at Saqqara",
+    "summary": "An Egyptologist relays an Ahram Online report that Egyptian archaeologists found the tomb of Prince Khaemwaset, son of Ramesses II, and his mother Queen Isetneferet at Saqqara.",
+    "text": "Very important discovery in Sakkara by Egyptian archaeologists: the tomb of Prince Khaemwaset, the famous son of Rameses II, and his mother, Queen Isetneferet!\n#archaeology #discovery  #Egypt https://t.co/7dgY0xuCQp",
+    "key_points": [
+      "Khaemwaset restored older monuments and is often called the first Egyptologist."
+    ],
+    "action": "",
+    "links": [
+      {
+        "title": "Quoted post by @ahramonline",
+        "url": "https://x.com/ahramonline/status/2134944123526217787",
+        "short": "https://t.co/7dgY0xuCQp"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2135433595678302441",
+    "url": "https://x.com/oguzhantekden/status/2135433595678302441",
+    "author": {
+      "name": "Oğuzhan TEKDEN",
+      "handle": "oguzhantekden"
+    },
+    "posted_at": "2026-12-22T17:53:38.000Z",
+    "saved_at": "2026-12-23T08:09:52+09:00",
+    "topic": "culture",
+    "shelf_life": "evergreen",
+    "tldr": "The word lackey may come from an Old Turkic word for courier",
+    "summary": "A post traces lackey to Old Turkic ulağ, a courier and his horse, via Medieval Greek oulakēs and French laquais; it is one proposed etymology.",
+    "text": "The journey of the English word \"lackey\", from the Proto-Turkic language...\n\nIt is believed that the English word \"lackey\", denoting a sycophant or servile follower, may be derived from the Turkish word \"ulak\". In Old Turkic, the term appeared as *ulağ*, referring to couriers tasked with delivering messages and orders, as well as the horses these individuals used during their job. Linguistic views suggest that the word entered Western languages ​​by first passing from Turkish into Medieval greek as \"oulakēs\", and subsequently into French in the 15th century as \"laquais\". In French, \"laquais\" initially signified a foot messenger, a military attendant, or a servant; it entered the English language in the first half of the 16th century as \"lackey\". While the term was originally used in English to refer to a servant, attendant, or a male worker serving a master, its meaning evolved over time. It came to describe individuals who exhibit excessive devotion to their master and carry out orders without question. Thus, the word \"lackey\", thought to have reached English through a lineage linked to the Turkic \"ulak\", has evolved into a term synonymous with a \"sycophant,\" \"toady,\" or \"servile lackey.\"\n\n---------------\n\n#lackey #etymology #English #history #Turkish",
+    "key_points": [
+      "The word first meant a foot messenger before it meant a servile follower."
+    ],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HaKVeOgWkAATBX-.jpg",
+        "alt": "Image attached to the post"
+      }
+    ]
+  },
+  {
+    "id": "2135458158927663374",
+    "url": "https://x.com/BrilliantMaps/status/2135458158927663374",
+    "author": {
+      "name": "Brilliant Maps",
+      "handle": "BrilliantMaps"
+    },
+    "posted_at": "2026-12-22T19:31:14.000Z",
+    "saved_at": "2026-12-23T08:09:52+09:00",
+    "topic": "world",
+    "shelf_life": "evergreen",
+    "tldr": "A declassified 2013 CIA map of Asia as a geography lesson",
+    "summary": "Brilliant Maps shares the CIA World Factbook's 2013 physical and political map of Asia, with shaded relief and bathymetry, and links a set of declassified 2010s CIA maps.",
+    "text": "Declassified 2013 Asia World Fact Book Map Created By The CIA\n\nThis 2013 CIA World Factbook map of Asia presents a broad physical and political overview of the world’s largest and most populous continent.\n\nUsing shaded relief and bathymetric coloring, it highlights Asia’s immense geographic diversity, from the Siberian Arctic and Central Asian steppes to the Himalayas, Southeast Asian archipelagos, and densely populated coastal plains of China, India, Japan, and Korea.\n\nMajor cities, rivers, deserts, mountain ranges, and national boundaries are all emphasized, making the map both a geopolitical and geographic reference tool.\n\nHistorically, the map reflects Asia in the early 2010s, a period defined by rapid economic transformation and shifting global power balances.\n\nChina had emerged as the world’s second-largest economy, India was experiencing sustained growth, and East and Southeast Asia were increasingly central to global manufacturing and trade.\n\nAt the same time, the map captures unresolved geopolitical tensions that still shape the region today: the divided Korean Peninsula, disputed territories in the South China Sea, Taiwan’s contested status, the Afghanistan-Pakistan frontier during the War on Terror, and Russia’s continued strategic presence across Siberia and the Arctic.\n\nThe inclusion of detailed Arctic geography also reflects growing interest in northern shipping routes and energy resources as climate change accelerated polar ice melt.\n\nThe map remains highly relevant because Asia has become the central arena of 21st-century geopolitics, economics, and demographic change.\n\nIt visually demonstrates how geography influences modern trade corridors, military strategy, population distribution, and resource competition. Chokepoints like the Strait of Malacca, the mountainous barriers around Afghanistan, and the maritime routes of the western Pacific continue to shape global security and commerce.\n\nBeyond its practical use, the map also shows how CIA cartography evolved into highly polished public-facing geographic intelligence products designed not just for analysis, but for education, diplomacy, and strategic understanding of complex world regions.\n\nMore Declassified 2010s CIA Maps: https://t.co/tQzthLEnuD",
+    "key_points": [
+      "Chokepoints like the Strait of Malacca still shape trade and security."
+    ],
+    "action": "Open the map and find the Strait of Malacca, then trace the sea route to Japan.",
+    "links": [
+      {
+        "title": "Brilliant Maps: declassified 2010s CIA maps",
+        "url": "https://brilliantmaps.com/cia-maps-2010s/",
+        "short": "https://t.co/tQzthLEnuD"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HaKr4D6XcAAIpP_.jpg",
+        "alt": "Image attached to the post"
+      }
+    ]
+  },
+  {
+    "id": "2135454911076630817",
+    "url": "https://x.com/matishoshani/status/2135454911076630817",
+    "author": {
+      "name": "Mati Shoshani",
+      "handle": "matishoshani"
+    },
+    "posted_at": "2026-12-22T19:18:20.000Z",
+    "saved_at": "2026-12-23T08:09:52+09:00",
+    "topic": "history",
+    "shelf_life": "news",
+    "tldr": "A 2,800-year-old water channel mapped under the City of David",
+    "summary": "Archaeologists in Jerusalem's City of David documented 156 meters of an underground water channel about 2,800 years old, dated to around the reigns of Joash and Amaziah.",
+    "text": "Archaeologists in the City of David documented 156 meters of an underground water channel about 2,800 years old.\nIt dates to around the time of the biblical kings Joash and Amaziah.\n\nWhat discovery would you love to see next? Comment below.\n\n#Israel #Jerusalem #Archaeology #Bible #TBNIsrael",
+    "key_points": [
+      "The channel runs 156 meters underground."
+    ],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/ext_tw_video_thumb/2135454873650880512/pu/img/6pgI3jSDzTwiO90W.jpg",
+        "alt": "Video poster frame"
+      }
+    ]
+  },
+  {
+    "id": "2135496351257661545",
+    "url": "https://x.com/Yuji_48/status/2135496351257661545",
+    "author": {
+      "name": "Yuji Shibasaki＠Photo",
+      "handle": "Yuji_48"
+    },
+    "posted_at": "2026-12-22T22:03:00.000Z",
+    "saved_at": "2026-12-23T08:09:52+09:00",
+    "topic": "culture",
+    "shelf_life": "evergreen",
+    "tldr": "東京タワー完成68周年、写真20枚",
+    "summary": "12月23日は東京タワー完成の日。写真家が68周年に合わせ、これまで撮った東京タワー20枚を公開した。",
+    "text": "今日12月23日は東京タワー完成の日🗼\n\n現在も東京のシンボルとして大都会を見守って68周年。今まで撮ってきた東京タワー20枚をお届けいたします。 https://t.co/gio8p7ELEz",
+    "key_points": [],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HaKzysPbUAAMW9v.jpg",
+        "alt": "Image attached to the post",
+        "link": "https://t.co/gio8p7ELEz"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HaKzzcZasAAcvw7.jpg",
+        "alt": "Image attached to the post",
+        "link": "https://t.co/gio8p7ELEz"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HaKz0RWa8AAFKdh.jpg",
+        "alt": "Image attached to the post",
+        "link": "https://t.co/gio8p7ELEz"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HaKz00XbMAAFqrM.jpg",
+        "alt": "Image attached to the post",
+        "link": "https://t.co/gio8p7ELEz"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HaKz1o-agAEf7xr.jpg",
+        "alt": "Image attached to the post",
+        "link": "https://t.co/gio8p7ELEz"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HaKz2RWaYAAgppR.jpg",
+        "alt": "Image attached to the post",
+        "link": "https://t.co/gio8p7ELEz"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HaKz3LBaUAA0Hig.jpg",
+        "alt": "Image attached to the post",
+        "link": "https://t.co/gio8p7ELEz"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HaKz3wiakAA--OF.jpg",
+        "alt": "Image attached to the post",
+        "link": "https://t.co/gio8p7ELEz"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HaKz4bWb0AAFrkF.jpg",
+        "alt": "Image attached to the post",
+        "link": "https://t.co/gio8p7ELEz"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HaKz5AebwAAu8wB.jpg",
+        "alt": "Image attached to the post",
+        "link": "https://t.co/gio8p7ELEz"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HaKz5k6bgAAaGXM.jpg",
+        "alt": "Image attached to the post",
+        "link": "https://t.co/gio8p7ELEz"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HaKz6ByaUAAY4Dr.jpg",
+        "alt": "Image attached to the post",
+        "link": "https://t.co/gio8p7ELEz"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HaKz6vAaoAAbU6g.jpg",
+        "alt": "Image attached to the post",
+        "link": "https://t.co/gio8p7ELEz"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HaKz7VpaIAALGpC.jpg",
+        "alt": "Image attached to the post",
+        "link": "https://t.co/gio8p7ELEz"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HaKz78AaQAAYI3i.jpg",
+        "alt": "Image attached to the post",
+        "link": "https://t.co/gio8p7ELEz"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HaKz8pIa4AAUW6z.jpg",
+        "alt": "Image attached to the post",
+        "link": "https://t.co/gio8p7ELEz"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HaKz9SGbEAAiSwK.jpg",
+        "alt": "Image attached to the post",
+        "link": "https://t.co/gio8p7ELEz"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HaKz90faMAAfbGL.jpg",
+        "alt": "Image attached to the post",
+        "link": "https://t.co/gio8p7ELEz"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HaKz-debQAAmedp.jpg",
+        "alt": "Image attached to the post",
+        "link": "https://t.co/gio8p7ELEz"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HaKz-9tbgAAwr4g.jpg",
+        "alt": "Image attached to the post",
+        "link": "https://t.co/gio8p7ELEz"
+      }
+    ]
   }
 ]

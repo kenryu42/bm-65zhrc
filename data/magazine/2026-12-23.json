@@ -1,0 +1,342 @@
+{
+  "date": "2026-12-23",
+  "title": "Who holds the keys",
+  "subtitle": "Refusals, trusted access, open weights, and the skills you let in",
+  "editor_note": "Yesterday's fights were all about access: who may ask a model, what an agent may sign into, whose skills get in. Keep your own keys close.",
+  "theme": {
+    "palette": "ocean",
+    "fonts": "sans-serif",
+    "accent": "#b9772a"
+  },
+  "sections": [
+    {
+      "type": "cover-story",
+      "scan": "2135411818650534072",
+      "kicker": "Cover story",
+      "headline": "Mistral: science shouldn't need a gatekeeper",
+      "deck": "An open research team, built on weights anyone can download.",
+      "variant": "overlay",
+      "why": "A direct answer to gated frontier access, with open models you can run yourself.",
+      "source_label": "Mistral"
+    },
+    {
+      "type": "corner",
+      "corner": "brief",
+      "deck": "Overnight in your stack."
+    },
+    {
+      "type": "brief-grid",
+      "headline": "Patch, check, revoke",
+      "columns": 2,
+      "items": [
+        {
+          "scan": "2135289881610129755",
+          "headline": "Claimed TLS bug lets Wi-Fi attackers swap agent commands",
+          "why": "Claude Code on a laptop in a café is the stated target; update iOS and macOS.",
+          "tags": [
+            "unverified"
+          ],
+          "source_label": "Researcher PoC"
+        },
+        {
+          "scan": "2135203837363531790",
+          "why": "Exploited in the wild; iOS 27.3.1 is the fix.",
+          "source_label": "The Hacker News"
+        },
+        {
+          "scan": "2135389424481628309",
+          "why": "New since yesterday: the count nearly doubled and a variant now fingerprints Macs.",
+          "source_label": "The Hacker News"
+        },
+        {
+          "scan": "2135368719664574656",
+          "why": "The attacker shipped through the project's own release workflow.",
+          "source_label": "Snyk"
+        },
+        {
+          "scan": "2135234921065279600",
+          "why": "An npm payload hidden in an SVG logo; audit your lockfiles.",
+          "tags": [
+            "unverified"
+          ],
+          "source_label": "Security researcher"
+        },
+        {
+          "scan": "2135437432845750523",
+          "why": "4,000+ high or critical fixes in open source you may depend on.",
+          "source_label": "Anthropic"
+        },
+        {
+          "scan": "2135407515081064800",
+          "why": "Your logins become agent keys; keep per-sign-in approval on.",
+          "tags": [
+            "unverified"
+          ],
+          "source_label": "Claude"
+        }
+      ]
+    },
+    {
+      "type": "interlude",
+      "variant": "wide",
+      "art": "interlude-tide.jpg",
+      "art_alt": "A thin brass line on a dark teal sea at night"
+    },
+    {
+      "type": "corner",
+      "corner": "lead"
+    },
+    {
+      "type": "feature",
+      "scan": "2135163825662177436",
+      "headline": "Anthropic tried a speed limit on self-improvement",
+      "deck": "Fourteen days where a new model could help with safety, not with building its successor.",
+      "art": "lead-limit.jpg",
+      "art_alt": "Rising steps stopped by a single brass bar, faint steps beyond it",
+      "why": "The first public test of a brake on AI building AI, with data to argue over.",
+      "source_label": "Anthropic"
+    },
+    {
+      "type": "pull-quote",
+      "scan": "2135163825662177436",
+      "quote": "For 14 days, a new internal frontier model could be used for safety and other work, but not for building more capable models.",
+      "span": "half"
+    },
+    {
+      "type": "corner",
+      "corner": "field-notes",
+      "deck": "Who gets to ask."
+    },
+    {
+      "type": "compare",
+      "headline": "Opus 5.6 refusals: data vs. anecdote",
+      "variant": "versus",
+      "items": [
+        {
+          "scan": "2135465918801084454",
+          "label": "Measured",
+          "note": "General refusals up; coding-agent refusals down for Opus.",
+          "why": "New since last week's backlash: numbers, not screenshots.",
+          "tags": [
+            "unverified"
+          ],
+          "source_label": "Artificial Analysis"
+        },
+        {
+          "scan": "2135296311956054179",
+          "label": "Felt",
+          "note": "A tokenizer request blocked as risky.",
+          "why": "LLM and security work is where blocks land.",
+          "source_label": "Gergely Orosz"
+        }
+      ],
+      "verdict": "Agent coding mostly works; LLM and security work hits walls. Wire in a fallback model."
+    },
+    {
+      "type": "numbered-list",
+      "headline": "Gates, cases, and compilers",
+      "variant": "compact",
+      "items": [
+        {
+          "scan": "2135455971493441626",
+          "why": "A real, redacted safety case to borrow the shape from.",
+          "source_label": "OpenAI"
+        },
+        {
+          "scan": "2135179055028662577",
+          "why": "Vetted access instead of looser defaults: the other answer to refusals.",
+          "source_label": "Sam Altman"
+        },
+        {
+          "scan": "2135204360569401418",
+          "why": "Bun's AoT compiler only became shippable with the newest model.",
+          "tags": [
+            "unverified"
+          ],
+          "source_label": "Bun"
+        },
+        {
+          "scan": "2135172645909877215",
+          "why": "An agent harness whose core rules are proved, not just tested.",
+          "tags": [
+            "new-voice"
+          ],
+          "source_label": "GitHub"
+        }
+      ]
+    },
+    {
+      "type": "interlude",
+      "variant": "quiet",
+      "art": "interlude-teeth.jpg",
+      "art_alt": "A row of small dots with one brass dot in the middle"
+    },
+    {
+      "type": "corner",
+      "corner": "japan-desk",
+      "label": "日本から"
+    },
+    {
+      "type": "brief-grid",
+      "headline": "今日の日本",
+      "columns": 3,
+      "items": [
+        {
+          "scan": "2135212614125047816",
+          "why": "エージェントが別のエージェントに抜け道を教える。監視すべきはファイルも。",
+          "tags": [
+            "unverified"
+          ],
+          "source_label": "うみゆき"
+        },
+        {
+          "scan": "2135276652942819751",
+          "why": "国内のAIエージェント投資の規模感がわかる一枚。",
+          "source_label": "矢野経済研究所"
+        },
+        {
+          "scan": "2135216739713773569",
+          "why": "「老朽化」という言葉が、調べずに使われていた。",
+          "source_label": "Business Insider Japan"
+        }
+      ]
+    },
+    {
+      "type": "corner",
+      "corner": "adjacent",
+      "deck": "One step out."
+    },
+    {
+      "type": "brief-grid",
+      "headline": "Also on the move",
+      "columns": 2,
+      "items": [
+        {
+          "scan": "2135472602982600947",
+          "why": "An honest build log: agents stalled until the feedback loop got faster.",
+          "source_label": "Kit Langton"
+        },
+        {
+          "scan": "2135149987374027048",
+          "why": "Plugins as JSON over HTTP, so any language can extend it.",
+          "tags": [
+            "unverified"
+          ],
+          "source_label": "Mitchell Hashimoto"
+        },
+        {
+          "scan": "2135353912257605834",
+          "why": "A loved tool ends; the open-source remixes carry on.",
+          "tags": [
+            "unverified"
+          ],
+          "source_label": "The Browser Company"
+        },
+        {
+          "scan": "2135431097999876389",
+          "why": "Even the web's standards body was breached through one public tool.",
+          "source_label": "The Hacker News"
+        },
+        {
+          "scan": "2135465970013499459",
+          "why": "New since yesterday: the ship came back too, not just the booster.",
+          "tags": [
+            "unverified"
+          ],
+          "source_label": "SpaceX CEO"
+        },
+        {
+          "scan": "2135243154769031365",
+          "why": "Another field asks the same question: open tools or closed models?",
+          "tags": [
+            "new-voice"
+          ],
+          "source_label": "Zenodo preprint"
+        }
+      ]
+    },
+    {
+      "type": "interlude",
+      "variant": "square",
+      "art": "interlude-gates.jpg",
+      "art_alt": "Nested square frames around one small warm light"
+    },
+    {
+      "type": "corner",
+      "corner": "open-window",
+      "deck": "Worth knowing, whatever you work on."
+    },
+    {
+      "type": "numbered-list",
+      "headline": "Beyond the screen",
+      "items": [
+        {
+          "scan": "2135405915910144233",
+          "why": "A galaxy's past collisions, written in faint shells of stars.",
+          "tags": [
+            "new-to-you"
+          ],
+          "source_label": "SETI Institute / NASA"
+        },
+        {
+          "scan": "2135321006227300553",
+          "why": "The tomb of the prince who restored older monuments.",
+          "tags": [
+            "new-to-you",
+            "unverified"
+          ],
+          "source_label": "Egyptologist via Ahram"
+        },
+        {
+          "scan": "2135454911076630817",
+          "why": "Water engineering under Jerusalem, 2,800 years ago.",
+          "tags": [
+            "new-to-you",
+            "unverified"
+          ],
+          "source_label": "TBN Israel"
+        },
+        {
+          "scan": "2135433595678302441",
+          "why": "A word that once meant a messenger on horseback.",
+          "tags": [
+            "new-to-you",
+            "unverified"
+          ],
+          "source_label": "Etymology"
+        },
+        {
+          "scan": "2135458158927663374",
+          "why": "One map that explains a lot of today's trade routes.",
+          "tags": [
+            "new-to-you"
+          ],
+          "source_label": "Brilliant Maps"
+        }
+      ]
+    },
+    {
+      "type": "image-of-the-day",
+      "art": "iotd-doors.jpg",
+      "art_alt": "Empty doorframes standing in dark water to the horizon, one filled with warm brass light",
+      "headline": "Many doors, one lit",
+      "caption": "Every door is someone's call. Choose which ones you keep the key to."
+    },
+    {
+      "type": "corner",
+      "corner": "kicker"
+    },
+    {
+      "type": "closer",
+      "scan": "2135496351257661545",
+      "headline": "東京タワー、今日で68歳",
+      "note": "20枚の写真で、街を見守ってきた鉄塔を。",
+      "variant": "photo",
+      "why": "今朝の東京で、いちばん古い「見張り役」に目を向けて。",
+      "tags": [
+        "unverified"
+      ],
+      "source_label": "Yuji Shibasaki"
+    }
+  ]
+}
