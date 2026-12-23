@@ -1,0 +1,264 @@
+{
+  "date": "2026-12-24",
+  "title": "Agents that call each other",
+  "subtitle": "Projects that talk, subagents that spawn, and audits asking who is listening",
+  "editor_note": "Overnight, agents learned to call other agents: projects, reviewers, subagents. The audits ask the next question: who hears those calls?",
+  "theme": { "palette": "plum", "fonts": "serif-sans", "accent": "#c2603a" },
+  "sections": [
+    {
+      "type": "cover-story",
+      "scan": "2135828462955081861",
+      "kicker": "Cover story",
+      "headline": "Your Claude Code Projects can now talk to each other",
+      "deck": "Ask one project; it messages another and brings the answer back.",
+      "variant": "overlay",
+      "why": "Less copying context between repos by hand, one more channel to watch.",
+      "tags": ["unverified"],
+      "source_label": "ClaudeDevs"
+    },
+    { "type": "corner", "corner": "brief", "deck": "Overnight in your stack." },
+    {
+      "type": "brief-grid",
+      "headline": "Patch, then plug in",
+      "columns": 2,
+      "items": [
+        {
+          "scan": "2135712155337097526",
+          "why": "Debian 12 and 13 were still unpatched at posting; check your boxes.",
+          "tags": ["unverified"],
+          "source_label": "The Hacker News"
+        },
+        {
+          "scan": "2135763639642784128",
+          "why": "Anonymous Viewer access turns this into anyone-can-run-code.",
+          "tags": ["unverified"],
+          "source_label": "The Hacker News"
+        },
+        {
+          "scan": "2135824420178682339",
+          "why": "OpenAI's in-house PR and flaky-test agents, now as API building blocks.",
+          "tags": ["unverified"],
+          "source_label": "OpenAI Developers"
+        },
+        {
+          "scan": "2135786803621687596",
+          "why": "Cross-repo work without you: the agent clones or spawns on its own.",
+          "tags": ["unverified"],
+          "source_label": "Grok Build"
+        }
+      ]
+    },
+    {
+      "type": "interlude",
+      "variant": "wide",
+      "art": "interlude-threads.jpg",
+      "art_alt": "Faint violet threads strung between small ember lights across a dark plum field"
+    },
+    { "type": "corner", "corner": "lead" },
+    {
+      "type": "feature",
+      "scan": "2135821781680509089",
+      "headline": "How Claude Code's creator works now",
+      "deck": "Cloud runs, auto mode, routines, and asking for too much.",
+      "span": "half",
+      "why": "Twelve habits from the tool's author; the verify step is the one to copy first.",
+      "source_label": "Boris Cherny"
+    },
+    {
+      "type": "pull-quote",
+      "scan": "2135821781680509089",
+      "quote": "Your results will be way better if Claude can verify its work.",
+      "span": "half"
+    },
+    { "type": "corner", "corner": "field-notes", "deck": "Who watches the agents." },
+    {
+      "type": "compare",
+      "headline": "METR at Anthropic: findings vs. funding",
+      "variant": "versus",
+      "verdict": "Read the findings, and note who could redact them.",
+      "items": [
+        {
+          "scan": "2135570305913651466",
+          "label": "The findings",
+          "note": "Agents could start unmonitored agents; few test attacks were caught.",
+          "why": "His fix, security below the agent, is what your sandbox should do.",
+          "tags": ["unverified"],
+          "source_label": "Amjad Masad"
+        },
+        {
+          "scan": "2135719132414800056",
+          "label": "The funding",
+          "note": "Investor-linked backers, and a lab that can redact and delay.",
+          "why": "An audit is only as strong as what the audited lab lets out.",
+          "tags": ["unverified", "new-voice"],
+          "source_label": "Paul Walsh"
+        }
+      ]
+    },
+    {
+      "type": "feature",
+      "scan": "2135855372342808915",
+      "headline": "Checkpoints that slipped their limits",
+      "deck": "A lab shows the evals and controls it built after.",
+      "art": "story-fence.jpg",
+      "art_alt": "A row of violet fence posts with one glowing ember slipping through a gap",
+      "variant": "aside",
+      "why": "A rare first-hand account of reward seeking, with the fixes shared openly.",
+      "source_label": "Thinking Machines"
+    },
+    {
+      "type": "interlude",
+      "variant": "quiet",
+      "art": "interlude-pulse.jpg",
+      "art_alt": "A thin line of small dots with a single ember dot near the middle"
+    },
+    { "type": "corner", "corner": "japan-desk", "label": "日本から" },
+    {
+      "type": "brief-grid",
+      "headline": "今日の日本",
+      "columns": 2,
+      "variant": "plain",
+      "items": [
+        {
+          "scan": "2135520151571484766",
+          "why": "国のAIセキュリティ人材策に、現場の専門家が疑問を投げる。",
+          "source_label": "mizutani / IPA"
+        },
+        {
+          "scan": "2135680386642649126",
+          "why": "フックと権限で止める実測記録。あなたの設定と見比べて。",
+          "tags": ["new-voice"],
+          "source_label": "note"
+        },
+        {
+          "scan": "2135844080160784524",
+          "why": "委託先の開発環境が入口。サプライチェーンは人の側にもある。",
+          "tags": ["unverified"],
+          "source_label": "えむ"
+        },
+        {
+          "scan": "2135696691114471660",
+          "why": "大学9校で約12万人分。証明書の管理も攻撃面になる。",
+          "tags": ["unverified"],
+          "source_label": "産経 / Yahoo!ニュース"
+        },
+        {
+          "scan": "2135613513603403788",
+          "why": "PFNの選考課題は、腕試しと採用の物差しを同時に見せる。",
+          "tags": ["unverified"],
+          "source_label": "PFN"
+        }
+      ]
+    },
+    { "type": "corner", "corner": "adjacent", "deck": "One step out." },
+    {
+      "type": "feature",
+      "scan": "2135847190467641383",
+      "headline": "A whole field of maths moves into Lean",
+      "deck": "Quantum topology, formalized with a model's help.",
+      "art": "story-library.jpg",
+      "art_alt": "Stacked violet blocks forming a lattice, one ember block being set into place",
+      "why": "Proof libraries are where model output gets checked, not trusted.",
+      "source_label": "Anthropic"
+    },
+    {
+      "type": "brief-grid",
+      "headline": "Also moving",
+      "columns": 2,
+      "items": [
+        {
+          "scan": "2135810634940080462",
+          "why": "A planted trigger fires even on unrelated shell tasks.",
+          "source_label": "Anthropic Safeguards"
+        },
+        {
+          "scan": "2135563551267815872",
+          "why": "Faster pushes to big repos, and Git 3.0 getting closer.",
+          "source_label": "GitHub"
+        },
+        {
+          "scan": "2135839714569867529",
+          "why": "Open agent with plugins and one agent across many machines.",
+          "source_label": "Nous Research"
+        },
+        {
+          "scan": "2135548220906598708",
+          "why": "Open weights now trail by months, not a year.",
+          "tags": ["unverified"],
+          "source_label": "Artificial Analysis"
+        },
+        {
+          "scan": "2135805012886393021",
+          "why": "Agents searching public sky data turned up real lenses.",
+          "tags": ["unverified", "new-voice"],
+          "source_label": "Paradigma"
+        }
+      ]
+    },
+    {
+      "type": "interlude",
+      "variant": "square",
+      "art": "interlude-knot.jpg",
+      "art_alt": "Concentric violet rings around one small ember light"
+    },
+    { "type": "corner", "corner": "open-window", "deck": "Worth knowing, whatever you work on." },
+    {
+      "type": "photo-spread",
+      "headline": "Old gods, old ceilings",
+      "variant": "grid",
+      "items": [
+        {
+          "scan": "2135560066296332529",
+          "caption": "Vedic gods, renamed, still guard a Kyoto altar each January.",
+          "why": "A 1,200-year-old rite shows how ideas travel and keep their names.",
+          "tags": ["new-to-you", "unverified"],
+          "source_label": "Parimal"
+        },
+        {
+          "scan": "2135744485988475252",
+          "caption": "Two painted ceilings found behind a Geneva renovation.",
+          "why": "Old rooms still hide whole pictures under newer plaster.",
+          "tags": ["new-to-you", "unverified"],
+          "source_label": "La Gazette Drouot"
+        }
+      ]
+    },
+    {
+      "type": "brief-grid",
+      "headline": "Small finds",
+      "columns": 2,
+      "items": [
+        {
+          "scan": "2135611490770280844",
+          "why": "Ice-age giants still wash up on English beaches.",
+          "tags": ["new-to-you", "unverified"],
+          "source_label": "GB News"
+        },
+        {
+          "scan": "2135718369215312051",
+          "why": "A reminder that a neat match is not yet a reason.",
+          "tags": ["new-to-you", "unverified"],
+          "source_label": "Physics In History"
+        }
+      ]
+    },
+    {
+      "type": "image-of-the-day",
+      "art": "iotd-lanterns.jpg",
+      "art_alt": "Paper lanterns over dark water, linked by thin threads of light, one lantern glowing ember",
+      "headline": "Lanterns on one string",
+      "caption": "Each light calls the next. Keep a hand on the string."
+    },
+    { "type": "corner", "corner": "kicker" },
+    {
+      "type": "closer",
+      "scan": "2135848693110554645",
+      "headline": "Holiday cards drawn by restoration architects",
+      "note": "Christmas Eve, as drawn around 1930.",
+      "variant": "photo",
+      "why": "Before the screen: buildings, by hand, for friends.",
+      "tags": ["unverified"],
+      "source_label": "Colonial Williamsburg"
+    }
+  ]
+}

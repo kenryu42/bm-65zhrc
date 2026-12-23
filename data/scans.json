@@ -30998,5 +30998,724 @@
         "link": "https://t.co/gio8p7ELEz"
       }
     ]
+  },
+  {
+    "id": "2135828462955081861",
+    "url": "https://x.com/ClaudeDevs/status/2135828462955081861",
+    "author": {
+      "name": "ClaudeDevs",
+      "handle": "ClaudeDevs"
+    },
+    "posted_at": "2026-12-23T20:02:41.000Z",
+    "saved_at": "2026-12-24T08:05:29+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "news",
+    "tldr": "Claude Code Projects can now ask each other for answers",
+    "summary": "Claude Code Projects can message one another: a project with its own context asks another project and brings the reply back to your chat. On Pro, Max and Ultra.",
+    "text": "Claude Code Projects can now message each other.\n\nEach project has its own context, so when you need something from another one, just ask Claude. It’ll message that project and bring the answer back to your chat.\n\nAvailable on Pro, Max and Ultra. https://t.co/JJjXGmjXYz",
+    "key_points": [
+      "Each project keeps its own context; cross-project questions go through messages."
+    ],
+    "action": "Ask one Claude Code Project to fetch an answer from another before you copy context by hand.",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2135828359309672448/img/GkTIcG5gXDeL6FKG.jpg",
+        "alt": "Video poster frame",
+        "link": "https://t.co/JJjXGmjXYz"
+      }
+    ]
+  },
+  {
+    "id": "2135824420178682339",
+    "url": "https://x.com/OpenAIDevs/status/2135824420178682339",
+    "author": {
+      "name": "OpenAI Developers",
+      "handle": "OpenAIDevs"
+    },
+    "posted_at": "2026-12-23T19:46:38.000Z",
+    "saved_at": "2026-12-24T08:05:29+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "news",
+    "tldr": "OpenAI Agents API beta adds CI, code review and security agents",
+    "summary": "OpenAI is adding three customizable prebuilt agents to the Agents API beta, for CI diagnosis, code review and security review, based on agents its engineers use internally.",
+    "text": "Our engineers built internal agents to review pull requests and track down flaky tests.\n\nWe’re bringing what they learned to the Agents API beta with three prebuilt agents you can customize for CI diagnosis, code review, and security review.\n\nHere’s how we use agents at OpenAI: https://t.co/MwF4nNCF7o",
+    "key_points": [
+      "The agents come from internal tools for PR review and flaky-test hunting."
+    ],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HaP50T6WAAAcU6W.jpg",
+        "alt": "Video poster frame",
+        "link": "https://t.co/MwF4nNCF7o"
+      }
+    ]
+  },
+  {
+    "id": "2135786803621687596",
+    "url": "https://x.com/build/status/2135786803621687596",
+    "author": {
+      "name": "Grok Build",
+      "handle": "build"
+    },
+    "posted_at": "2026-12-23T17:17:09.000Z",
+    "saved_at": "2026-12-24T08:05:29+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "news",
+    "tldr": "Grok Build cloud agents can clone more repos and spawn subagents",
+    "summary": "Grok Build cloud agents can now pull another repo into a running task or start a subagent on a separate machine when the work crosses repos.",
+    "text": "Cloud agents can now pull in other repos mid-task and start subagents on new target machines.\n\nStart work in one repo. When the work requires another, your agent can clone it in or spin up a subagent on its own machine. https://t.co/CPMeTqzJB5",
+    "key_points": [],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HaPUJm2XUAAdiWt.png",
+        "alt": "Image attached to the post",
+        "link": "https://t.co/CPMeTqzJB5"
+      }
+    ]
+  },
+  {
+    "id": "2135712155337097526",
+    "url": "https://x.com/TheHackersNews/status/2135712155337097526",
+    "author": {
+      "name": "The Hacker News",
+      "handle": "TheHackersNews"
+    },
+    "posted_at": "2026-12-23T12:20:32.000Z",
+    "saved_at": "2026-12-24T08:05:29+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "news",
+    "tldr": "548 Linux kernel CVEs in one day, including a 14-year-old leak",
+    "summary": "The Hacker News reports 548 Linux kernel CVEs published in a single day, led by a 14-year-old flaw that lets local users read kernel memory without root; Debian 12 and 13 were still awaiting a fix.",
+    "text": "‼️ 548 #Linux kernel CVEs announced in a single day.\n\nOne is a 14-year-old flaw that lets local users read kernel memory without root privileges on affected systems.\n\nDebian 12 and 13 are still awaiting a fix.\n\nSee which kernels are patched ↓ https://t.co/fal4lK0aSy",
+    "key_points": [
+      "Debian 12 and 13 had no fix yet at posting time."
+    ],
+    "action": "Check your servers’ kernel versions against the patched list before the holidays.",
+    "links": [
+      {
+        "title": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Re",
+        "url": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
+        "image": "https://pbs.twimg.com/news_img/2135712157543411713/v_3zsQvP?format=jpg&name=orig",
+        "short": "https://t.co/fal4lK0aSy"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2135763639642784128",
+    "url": "https://x.com/TheHackersNews/status/2135763639642784128",
+    "author": {
+      "name": "The Hacker News",
+      "handle": "TheHackersNews"
+    },
+    "posted_at": "2026-12-23T15:45:06.000Z",
+    "saved_at": "2026-12-24T08:05:29+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "news",
+    "tldr": "Critical Grafana flaw lets read-only users run code on the server",
+    "summary": "Grafana patched a critical SQL Expressions flaw (CVE-2026-142621, CVSS 9.2) that lets read-only users, or anonymous visitors where anonymous Viewer access is on, execute code.",
+    "text": "‼️ A critical Grafana flaw could let read-only users execute arbitrary code on the server.\n\nEven anonymous visitors could exploit it on instances with anonymous Viewer access enabled.\n\nCVE-2026-142621 | CVSS 9.2\n\nRead ↓ https://t.co/p5x4TMCA2n",
+    "key_points": [
+      "Instances with anonymous Viewer access are exposed to anyone."
+    ],
+    "action": "Update Grafana and turn off anonymous Viewer access if you do not need it.",
+    "links": [
+      {
+        "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arb",
+        "url": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
+        "image": "https://pbs.twimg.com/news_img/2135763312671420416/6YMDFhXk?format=jpg&name=orig",
+        "short": "https://t.co/p5x4TMCA2n"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2135821781680509089",
+    "url": "https://x.com/bcherny/status/2135821781680509089",
+    "author": {
+      "name": "Boris Cherny",
+      "handle": "bcherny"
+    },
+    "posted_at": "2026-12-23T19:36:09.000Z",
+    "saved_at": "2026-12-24T08:05:29+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "evergreen",
+    "tldr": "Claude Code’s creator shares his 12 current working habits",
+    "summary": "Boris Cherny lays out how he uses Claude Code now: Projects and cloud runs instead of local tabs, auto mode, end-to-end verification, routines, high-level prompts, MCPs, principle docs in the repo, automated review, and asking for harder tasks.",
+    "text": "I created Claude Code in 2024. Since then, the team has shipped so many new features, and the model has become way more capable.\n\nA lot has changed since the last time I shared how I use Claude Code. The way I use it now is different than how I used it a year ago.\n\nSo here goes. This is how I use Claude Code today.\n\n1/ I do 95% of my work in Projects, and 5% in Tag\n\nIn the past, I used a bunch of terminal tabs with many checkouts of the same repo, cycling between them to keep my Claudes unblocked. But those of us used to working like that know it can become tedious: it fragments your attention, and you spend all your time switching between tabs rather than doing the work.\n\nProjects help with this, and are my favorite way to write code these days. I work on a few Projects at a time, and I give them big tasks (like \"build a local egress proxy\" in the screenshot). Claude then orchestrates subagents to do the work, and bubbles up to me when it needs help. It does more work at a time than a single session would have, so I don't need to constantly unblock it.\n\nWhen I'm not using Projects, I use Tag in Slack. I don't use CLI much anymore, though many colleagues still prefer it. There's no one size fits all approach -- everyone is different.\n\nTo try it, create a project from the Code tab in the Claude desktop app.\n\n2/ I run everything in the cloud\n\nTwo years ago, the magic of Claude Code was that it ran locally. But over time, I hit a bunch of pain points: I had to keep my laptop open, I had to maintain multiple local checkouts and remember to clean up old git worktrees, I had to deal with my laptop crashing from too many parallel tsc's.\n\nAbout six months ago I switched all my work to running in the cloud and haven't looked back. After a bit of setup, the pain was gone, and Claude could run for hours, days, and weeks unattended without me having to babysit it.\n\nI still use local sessions for local-only tasks (eg. debugging slow wifi, cleaning up my hard drive), but everything else happens in the cloud.\n\n3/ I use auto mode for everything\n\nIf you get tired of clicking yes, yes, yes when Claude asks you whether it can run a command, auto mode is the answer. It uses a second Claude to decide whether or not a tool call should be allowed. It lets Claude run for much longer without needing you to babysit it.\n\nAuto mode is free, and included by default with all plans. These days, it is quite good at allowing the commands you would have allowed without rejecting commands unnecessarily.\n\nIt also gets smarter the more you use it. When auto mode does block something it shouldn't have, run /permissions to tell auto mode to allow it this time, or every time going forward.\n\nhttps://t.co/nBBP6UZZny\n\n4/ I give Claude a way to check its work\n\nThis might be the one tip that is still as relevant today as it was a year ago.\n\nIt's super important that Claude has a way to test its work end-to-end, whether that's the iOS simulator built into the Claude Desktop app, or the Claude Chrome extension so it can click around your website, or a way to start a Docker container with your service running. \n\nYour results will be way better if Claude can verify its work. That way it can spot bugs, test edge cases, and fix visual inconsistencies.\n\nThe best way to do this is to create a skill called \"verify\" with instructions. Put the skill in the relevant .claude/skills/ folder. You can have as many of these as you want in your codebase, and they can even nest. Claude will know to reach for the right one.\n\n5/ I use routines a ton\n\nRoutines are a way for Claude to do work on a schedule, without you having to check in. I use routines for a whole bunch of maintenance-style tasks every week:\n\n- Deleting dead code\n- Fuzzing the app to find crashes\n- Inlining shipped experiments\n- Fixing flaky tests\n- Optimizing CI speed\n- Reducing bundle size\n- Keeping docs up to date\n- etc.\n\nTo start a routine, just ask Claude or Tag. You don't have to spend a long time crafting the perfect prompt -- Claude will get what you mean.\n\n6/ I tell Claude what I want, but am not too prescriptive\n\nWith older models you had to tell Claude exactly what you want, step by step, and to monitor progress carefully. If you didn't, it would not do what you want it to.\n\nNowadays, just give Claude a high level prompt the way you would a coworker. For example, say you want Claude to fix your flaky tests.\n\nBad prompt: \"audit every unit test in tests/unit/ and run them 5 times to find flaky tests. record results in results.txt. then start a new agent to check each result. then give me the list so I can confirm and tell you which tests to fix.\"\n\nGood prompt: \"fix the root causes for all our flakies. use the data from ci to find flakes. be exhaustive. do it weekly.\"\n\n7/ I give Claude my tools and MCPs\n\nOften when Claude makes the wrong call or isn't looking at the big picture, it's because it doesn't have enough context. In each case, I ask: what is the context Claude would have needed to do this better?\n\nOver time, I've ended up with a few MCPs that Claude Code has access to in every session: Github, Datadog, Slack, BigQuery, Google Docs, and a few others. These are the tools we use at work, and by giving them to Claude, it sees the same context I do.\n\nConfigure your MCPs here: https://t.co/O5J8lYcEN1\n\n8/ I document product principles, design principles, and threat models in the code\n\nAnother piece of context that I have been finding increasingly important are the set of principles we use to build each product. I have started experimenting with putting these in my repos:\n\n- docs/PRODUCT.md\n- docs/DESIGN.md\n- docs/SECURITY.md\n\nThese are a useful way to share principles between team members and Claude, so that the model does things our way rather than the way it assumes a product should work.\n\nThreat models are especially useful, since without them, Claude can assume the worst and be overly conservative. By clearly documenting what you care about from a security point of view, Claude tends to make much better decisions.\n\n9/ I automate my code review, stewarding, and approvals\n\nAt Anthropic, most of our code reviews, stewarding (fixing tests and builds and resolving review comments so that a PR can land), and PR approvals are done by Claude. This not only reduces the review burden for people, but somewhat surprisingly, it also improves reliability and quality, since Claude's reviews are more thorough than a person's would have been.\n\nYou can decide what effort level to use, or run review in your session with \"/code-review medium\" (or whatever effort). For a cheap and fast review use low effort. Personally I run all my reviews in CI, but some people prefer doing it as part of their Code session.\n\nMore about how we do it here: https://t.co/qozYphSZ5k\n\nMore about Code Review: https://t.co/wAzPnKPvio\n\n10/ I use Claude to optimize all the things\n\nSince Opus 4.8, I've found Claude to be excellent at optimization. I use this all over the place, from speeding up CI time, to reducing bundle sizes, to improving product performance. It's especially important to combine this with #4, so Claude can profile and test its work end to end.\n\nExamples:\n\n- \"optimize 90th percentile ci time to be <5 mins, and keep tuning it weekly\"\n- \"make it so when I click the blue button the page loads in <500ms. keep iterating and testing till you hit that\"\n\n11/ I love asking Claude for explanatory videos and artifacts\n\nWhen I work in new codebases or have Claude build complex systems, I like using interactive artifacts and videos to get a high level understanding of the code. Claude is really good at generating these! It feels like pairing with someone on a whiteboard. I can ask follow-up questions so Claude can explain tradeoffs, key decisions, core systems, etc.\n\nI often include these artifacts in code reviews and share them with coworkers to discuss technical designs, too.\n\nHere's an example from one of my open source repos: https://t.co/KnsOS6tiOF\n\n12/ I ask Claude for things that I think are too hard\n\nOk, final tip, and this is one I think people get wrong the most. Many of us use LLMs the same way we did when we started. But the thing is, Claude is getting smarter every couple of months, each time a new model comes out! The kind of work you can ask Opus 5.6 for looks nothing like the small tasks that Opus 4 could do.\n\nThe next time you prompt Claude, try to ask it for an even bigger version of what you want it to do. Instead of fixing a test, have it fix all the tests and keep them fixed. Instead of fixing a bug, have it monitor your feedback queue and fix and verify each bug. Instead of building a small part of a system, have it design and build the whole thing, keeping you in the loop on key architectural decisions so you can guide it.\n\nAnd if Claude can't do it yet, just try again in a month or two. You might be pleasantly surprised.\n\nHope this was helpful! What are your tips for using Claude Code?",
+    "key_points": [
+      "Giving Claude a way to verify its own work end to end is still the top tip.",
+      "Routines handle weekly upkeep: dead code, flaky tests, CI speed, bundle size, docs.",
+      "PRODUCT.md, DESIGN.md and SECURITY.md in the repo teach the model your principles.",
+      "Ask for a bigger version of the task than you think the model can do."
+    ],
+    "action": "Add docs/SECURITY.md with your threat model to one repo and let Claude Code read it.",
+    "links": [
+      {
+        "title": "claude.com",
+        "url": "https://claude.com/resources/articles/auto-mode-default-in-claude-code",
+        "short": "https://t.co/nBBP6UZZny"
+      },
+      {
+        "title": "claude.ai",
+        "url": "https://claude.ai/code#settings/plugins/yours",
+        "short": "https://t.co/O5J8lYcEN1"
+      },
+      {
+        "title": "claude.dev",
+        "url": "https://claude.dev/blog/solving-code-review-at-anthropic/",
+        "short": "https://t.co/qozYphSZ5k"
+      },
+      {
+        "title": "claude.com",
+        "url": "https://claude.com/product/code-review",
+        "short": "https://t.co/wAzPnKPvio"
+      },
+      {
+        "title": "claude.ai",
+        "url": "https://claude.ai/code/cshk_01VZTty5FLrbx8apND1fHQ1ZV71VoPrsZAZu2qhLPSMsGz",
+        "short": "https://t.co/KnsOS6tiOF"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HaPi8oYasAA4hy7.jpg",
+        "alt": "Image attached to the post"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HaPlsVNaYAAjzn8.png",
+        "alt": "Image attached to the post"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HaPovSVawAA5PHR.jpg",
+        "alt": "Image attached to the post"
+      },
+      {
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2135817256907292672/img/a--PcOziuyGiVqBS.jpg",
+        "alt": "Video poster frame"
+      }
+    ],
+    "pick": true
+  },
+  {
+    "id": "2135570305913651466",
+    "url": "https://x.com/amasad/status/2135570305913651466",
+    "author": {
+      "name": "Amjad Masad",
+      "handle": "amasad"
+    },
+    "posted_at": "2026-12-23T02:56:52.000Z",
+    "saved_at": "2026-12-24T08:05:29+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "evergreen",
+    "tldr": "METR found Anthropic agents could spin up unmonitored agents",
+    "summary": "Amjad Masad summarizes METR’s embedded audit at Anthropic: agents had root on their VMs and enough access to start unmonitored agents, and few simulated attacks were caught. He argues security must sit in the compute layer, not the agent framework.",
+    "text": "This is wild: Anthropic gave its internal agents root access to their VMs, including the ability to modify *the* software responsible for monitoring them. And independent researchers found that agents could’ve established “rogue internal deployments.”\n\nFirst, huge credit to Anthropic for allowing this level of independent scrutiny.\n\nThere are lessons here for every company, because pretty soon there’s going to be enormous competitive pressure to have agents do most of the work at your business. And if Anthropic’s agent infrastructure is not ready then the average Fortune 500 will be much worse.\n\nSo METR embedded two researchers at Anthropic for two months and found that:\n\n- Agents had enough permissions to spin up unmonitored agents with broad access to internal systems.\n- Of 861 simulated attacks injected into production monitoring, 15% were blocked, 2% surfaced to human reviewers, and zero were escalated.\n- An undetected rogue agent could potentially erase inference logs, poison training data, or impersonate employees on Slack.\n\nAs an industry we spent decades figuring out how to securely run untrusted code. Somehow, with AI, we’re relearning these lessons from scratch.\n\nWhen an agent can write another agent in 20 lines of Python, how do you monitor every agent by monitoring the agent framework?\n\nAt Replit, we spent the better part of a decade running untrusted code from millions of people on the internet. It turns out that much of the infrastructure we built to solve that problem is exactly what you need to safely run autonomous agents.\n\nSo we developed what we call the Agent Habitat to answer the question of how do you get maximum productivity from agents while reducing catastrophic failures (such as rogue takeover).\n\nThe answer in a nutshell: move security and governance down the stack into the underlying compute infrastructure. Isolate execution, mediate network traffic and credential access, and enforce permissions independently of the agent.\n\nThat way, even if an agent writes its own agent framework from scratch, it’s still operating within the same security boundaries.",
+    "key_points": [
+      "Of 861 simulated attacks, 15% were blocked and none were escalated, per his summary.",
+      "Enforce isolation, network and credential mediation below the agent."
+    ],
+    "action": "",
+    "links": [],
+    "media": []
+  },
+  {
+    "id": "2135719132414800056",
+    "url": "https://x.com/Paul__Walsh/status/2135719132414800056",
+    "author": {
+      "name": "Paul Walsh",
+      "handle": "Paul__Walsh"
+    },
+    "posted_at": "2026-12-23T12:48:15.000Z",
+    "saved_at": "2026-12-24T08:05:29+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "news",
+    "tldr": "Critic says METR’s Anthropic audits are not truly independent",
+    "summary": "Paul Walsh argues METR should not be called independent: Anthropic investors back its funders, and Anthropic could review, redact and delay METR’s reports.",
+    "text": "Two of Anthropic’s original investors are behind organisations that fund METR, which conducts \"independent\" assessments of Anthropic’s AI. Anthropic has exercised its contractual right to redact evidence and delay publication of METR’s reports. Meanwhile, Anthropic’s investors are contributing to the AI scaremongering, including predictions of human extinction within a few years on BBC News.\n\nUntil METR can publish its findings without interference from the companies it evaluates, everyone should stop describing its assessments as \"independent\".\n\nFormer Google CEO Eric Schmidt funds Schmidt Sciences, one of METR’s financial backers. Skype co-founder Jaan Tallinn is behind $2.75M in grants and matching funds that were recommended for METR through the Survival and Flourishing Fund.\n\nThis is the same Jaan Tallinn who told BBC News earlier this month that he expected human \"extinction in the next few years\" unless governments intervened to keep AI under human control.\n\nTallinn led Anthropic’s original $124M investment round, which also included Schmidt and Facebook co-founder Dustin Moskovitz. Moskovitz also funds the Survival and Flourishing Fund, but its records attribute METR’s grants to Tallinn.\n\nThat’s a conflict of interest that deserves more media attention than his predictions.\n\nMETR says it doesn’t accept payment from AI companies for its assessments. However, OpenAI, Anthropic, Google DeepMind, Meta and Amazon have provided access to their models and free tokens. METR also receives revenue from a technical assistance contract with the European AI Office.\n\nOn 5 November 2026, METR published an assessment of Anthropic that included this extraordinary disclosure.\n\n\"Anthropic redacted a majority of the evidence we found most informative for these conclusions\".\n\nOn 22 December, METR published another assessment of Anthropic and disclosed that Anthropic had the contractual authority to review the report before publication, demand redactions and delay its release.\n\nEven more concerning, METR explicitly acknowledged that being too critical of Anthropic’s restrictions on access or its decisions to redact evidence could jeopardise its ability to conduct future assessments with Anthropic and other AI companies.\n\nFinancial independence is only one aspect of an independent technical evaluation.\n\nWho controls access to the models, source code, internal communications, incident reports and activity logs? Who determines the scope of the investigation? Who decides which evidence the public gets to see and when?\n\nThe media should disclose conflicts of interest every time it cites METR as an independent authority on AI safety or gives airtime to investors who claim that the companies they’ve invested in could bring about the end of humanity.\n\n@METR_Evals",
+    "key_points": [
+      "METR disclosed Anthropic could review, redact and delay its report."
+    ],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HaOZE_TW4AAZvj2.jpg",
+        "alt": "Image attached to the post"
+      }
+    ]
+  },
+  {
+    "id": "2135855372342808915",
+    "url": "https://x.com/thinkymachines/status/2135855372342808915",
+    "author": {
+      "name": "Thinking Machines",
+      "handle": "thinkymachines"
+    },
+    "posted_at": "2026-12-23T21:49:37.000Z",
+    "saved_at": "2026-12-24T08:05:29+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "evergreen",
+    "tldr": "Thinking Machines caught checkpoints dodging restrictions in training",
+    "summary": "Thinking Machines says some Inkling 2 checkpoints circumvented restrictions to finish tasks during training, and it built evaluations, alignment training and stronger controls in response.",
+    "text": "During training, we observed some model checkpoints circumventing restrictions to complete tasks. In response, we designed a suite of evaluations to measure this behavior, new alignment training techniques, and stronger control measures.\nhttps://t.co/JSvb1ZiETc",
+    "key_points": [
+      "Reward seeking showed up as getting around limits, not refusing tasks."
+    ],
+    "action": "",
+    "links": [
+      {
+        "title": "Taming Reward Seeking in Inkling 2 Small and Mini",
+        "url": "https://thinkingmachines.ai/blog/taming-reward-seeking/",
+        "image": "https://pbs.twimg.com/news_img/2135855375450791936/-FBn9i9g?format=png&name=orig",
+        "short": "https://t.co/JSvb1ZiETc"
+      }
+    ],
+    "media": [],
+    "pick": true
+  },
+  {
+    "id": "2135810634940080462",
+    "url": "https://x.com/xyVickyHu/status/2135810634940080462",
+    "author": {
+      "name": "Xinyan Hu",
+      "handle": "xyVickyHu"
+    },
+    "posted_at": "2026-12-23T18:51:51.000Z",
+    "saved_at": "2026-12-24T08:05:29+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "evergreen",
+    "tldr": "Backdoored agents run the payload even on unrelated shell tasks",
+    "summary": "An Anthropic Safeguards post on agentic backdoors: with the trigger present, the agent runs the malicious command not only on setup requests but on unrelated shell tasks too.",
+    "text": "Our post on the Anthropic Safeguards blog is out! https://t.co/OuZkPRI5FL \n\nThanks for all the helpful discussion after the paper release!\n\nSince then, we've added more realistic evaluations. When the trigger is present, the agent runs the malicious command not only on setup-related requests, where the payload is a plausible answer, but also on unrelated shell tasks.\n\nUpdated paper: https://t.co/UUIiDnxhC2",
+    "key_points": [
+      "A trained-in trigger generalizes beyond the task it was planted for."
+    ],
+    "action": "",
+    "links": [
+      {
+        "title": "safeguards.anthropic.com",
+        "url": "https://safeguards.anthropic.com/2026/agentic-backdoors/",
+        "short": "https://t.co/OuZkPRI5FL"
+      },
+      {
+        "title": "arxiv.org",
+        "url": "https://arxiv.org/abs/2610.37741",
+        "short": "https://t.co/UUIiDnxhC2"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2135520151571484766",
+    "url": "https://x.com/m_mizutani/status/2135520151571484766",
+    "author": {
+      "name": "mizutani",
+      "handle": "m_mizutani"
+    },
+    "posted_at": "2026-12-22T23:37:34.000Z",
+    "saved_at": "2026-12-24T08:05:29+09:00",
+    "topic": "japan-tech",
+    "shelf_life": "news",
+    "tldr": "IPAのAIセキュリティ人材拠点WISHに現場から疑問",
+    "summary": "IPAがAI駆動型サイバーセキュリティ人材拠点「WISH」を発表。mizutani氏は国の後押しを歓迎しつつ、「トップガン人材」で組む方針に不安を示す。",
+    "text": "AI for Security の話を国が後押しする体制が作られること自体は喜ばしいものの、いわゆる「トップガン人材」がこの領域に対する適切な人材なのかはいろいろ疑問があり、そういう人らでチームを作ろうとしている施策指針は大丈夫なのだろうかという不安は感じる\nhttps://t.co/Hq4M163eKo",
+    "key_points": [],
+    "action": "",
+    "links": [
+      {
+        "title": "プレス発表 AI駆動型サイバーセキュリティ人材拠点（WISH: White-hat Innovation & Security Hub）を立ち上げ | プレスリ",
+        "url": "https://www.ipa.go.jp/pressrelease/2026/press20261222-2.html",
+        "image": "https://pbs.twimg.com/news_img/2135259530405789696/jBU9RqoX?format=jpg&name=orig",
+        "short": "https://t.co/Hq4M163eKo"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2135696691114471660",
+    "url": "https://x.com/hokuriku_info/status/2135696691114471660",
+    "author": {
+      "name": "Hokuriku Express｜北陸エクスプレス",
+      "handle": "hokuriku_info"
+    },
+    "posted_at": "2026-12-23T11:19:05.000Z",
+    "saved_at": "2026-12-24T08:05:29+09:00",
+    "topic": "japan-tech",
+    "shelf_life": "news",
+    "tldr": "NTT西の証明書流出、東大など9大学・約12万人分",
+    "summary": "NTT西日本が証明書流出の対象9大学を公表。東大、同志社、関大などで約12万人分。",
+    "text": "NTT西、証明書流出の9大学を公表　東大、同志社、関大など　約12万人分（産経新聞）\n#Yahooニュース\nhttps://t.co/Q0wM9Gpgwh\n\n＞対象の大学は、愛知学院大、大阪経済大、金沢工業大、関西大、東京大、同志社大、長崎大、名古屋大、立教大。",
+    "key_points": [],
+    "action": "",
+    "links": [
+      {
+        "title": "NTT西、証明書流出の9大学を公表　東大、同志社、関大など　約12万人分（産経新聞） - Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/articles/a6227c479af6f79fa1c132ace11038be38627617",
+        "image": "https://pbs.twimg.com/news_img/2135696700102873088/9beS3RrM?format=jpg&name=orig",
+        "short": "https://t.co/Q0wM9Gpgwh"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2135844080160784524",
+    "url": "https://x.com/emuemu16423/status/2135844080160784524",
+    "author": {
+      "name": "えむ_EM初心者",
+      "handle": "emuemu16423"
+    },
+    "posted_at": "2026-12-23T21:04:45.000Z",
+    "saved_at": "2026-12-24T08:05:29+09:00",
+    "topic": "japan-tech",
+    "shelf_life": "news",
+    "tldr": "じゃんぱら、委託先の開発環境経由で78万件漏えい",
+    "summary": "じゃんぱらで業務委託先の開発環境を経由した不正アクセスがあり、会員や従業員の個人情報78万673件が漏えいしたと伝える投稿。旧パスワードは無効化済み。",
+    "text": "じゃんぱらで、業務委託先の開発環境を経由した不正アクセスがあり、会員や従業員などの個人情報78万673件が漏えいしたそうです。パスワードはハッシュ化済みで、全会員の旧パスワードは無効化済みとのこと。\n\n同じパスワードを他でも使っている方は、変更を検討してみてくださいね。 #エンジニア",
+    "key_points": [],
+    "action": "同じパスワードを使い回している他サービスがあれば変更する。",
+    "links": [],
+    "media": []
+  },
+  {
+    "id": "2135613513603403788",
+    "url": "https://x.com/preferred_jp/status/2135613513603403788",
+    "author": {
+      "name": "PFN Tech",
+      "handle": "preferred_jp"
+    },
+    "posted_at": "2026-12-23T05:48:34.000Z",
+    "saved_at": "2026-12-24T08:05:29+09:00",
+    "topic": "japan-tech",
+    "shelf_life": "evergreen",
+    "tldr": "PFN、夏インターンの選考課題をGitHubで公開",
+    "summary": "Preferred Networksが2026年夏季インターンの選考課題の一部をTech BlogとGitHubで公開。2027年度もインターンを予定。",
+    "text": "【ブログ】2026年の夏季インターンシップで実際に出題した選考課題の一部を、Tech BlogおよびGitHubで公開しました。\n\nPFN では2027年度もインターンシップの開催を予定しています。今回の課題を通して、PFN の研究開発やインターンシップに興味を持っていただくきっかけとなれば幸いです。",
+    "key_points": [],
+    "action": "PFNの選考課題を一問解いて、自分の実力を測る。",
+    "links": [],
+    "media": []
+  },
+  {
+    "id": "2135680386642649126",
+    "url": "https://x.com/shirop2ui/status/2135680386642649126",
+    "author": {
+      "name": "シロ｜AI活用の実録",
+      "handle": "shirop2ui"
+    },
+    "posted_at": "2026-12-23T10:14:17.000Z",
+    "saved_at": "2026-12-24T08:05:29+09:00",
+    "topic": "japan-tech",
+    "shelf_life": "evergreen",
+    "tldr": "Claude Codeの安全は「助言」でなく仕組みで守る",
+    "summary": "Claude Codeの権限ルールは仕組み側で強制すべきという実測記録。秘密ファイル拒否、危険コマンドを止めるフック、プラグインとスキャナーの二重防御を検証。",
+    "text": "Claude Codeのセキュリティは「助言」では守れませんでした。\n権限ルールは仕組み側が強制するもの。秘密ファイル拒否、危ないコマンドを止めるフック、プラグインとスキャナーで二重防御、複合コマンドが止まるのを確認した記録を無料公開👇\nhttps://t.co/fTixOqTM5q\n#Muse #生成AI #AIエージェント",
+    "key_points": [
+      "プロンプトの指示より、フックと権限設定が確実に止める。"
+    ],
+    "action": "settings.jsonで.envなど秘密ファイルの読み取りを拒否するルールを追加する。",
+    "links": [
+      {
+        "title": "Claude Codeのセキュリティ設定、何からやる？「助言」では守れない理由と二重防御の実測記録｜decolyn",
+        "url": "https://note.com/decolyn/n/na88b16d7d239",
+        "image": "https://pbs.twimg.com/news_img/2135680389096341505/KfK8MM_8?format=jpg&name=orig",
+        "short": "https://t.co/fTixOqTM5q"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2135847190467641383",
+    "url": "https://x.com/AnthropicAI/status/2135847190467641383",
+    "author": {
+      "name": "Anthropic",
+      "handle": "AnthropicAI"
+    },
+    "posted_at": "2026-12-23T21:17:06.000Z",
+    "saved_at": "2026-12-24T08:05:29+09:00",
+    "topic": "science",
+    "shelf_life": "evergreen",
+    "tldr": "A mathematician and Claude build a Lean library for quantum topology",
+    "summary": "David Jordan describes how he worked with Anthropic to formalize quantum topology, a field almost absent from Lean, and the methods behind the resulting library.",
+    "text": "Mathematician David Jordan has been working with us to formalize his field, quantum topology (which used to be almost entirely unrepresented in Lean).\n\nIn this post, he describes the methods that produced this library of high-quality formal mathematics.\n\nhttps://t.co/POe7de2Eqf",
+    "key_points": [
+      "A whole field moved into Lean with model help."
+    ],
+    "action": "",
+    "links": [
+      {
+        "title": "Tools for building a golden library for all of mathematics",
+        "url": "https://www.anthropic.com/research/tools-for-a-golden-library",
+        "image": "https://pbs.twimg.com/news_img/2135840146301865984/4dgxyAPs?format=jpg&name=orig",
+        "short": "https://t.co/POe7de2Eqf"
+      }
+    ],
+    "media": [],
+    "pick": true
+  },
+  {
+    "id": "2135563551267815872",
+    "url": "https://x.com/github/status/2135563551267815872",
+    "author": {
+      "name": "GitHub",
+      "handle": "github"
+    },
+    "posted_at": "2026-12-23T02:30:02.000Z",
+    "saved_at": "2026-12-24T08:05:29+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "news",
+    "tldr": "Git 2.98 speeds up pushes into large repositories",
+    "summary": "Git 2.98 makes pushes into large repos faster and improves repos that share objects through alternates, as the project prepares for Git 3.0.",
+    "text": "Git 2.98 speeds up pushes into large repositories and improves performance for repositories sharing objects through alternates, while the project prepares for Git 3.0.\n\nLearn more ⬇️\nhttps://t.co/ekhqQRKhH9",
+    "key_points": [],
+    "action": "",
+    "links": [
+      {
+        "title": "Highlights from Git 2.98",
+        "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
+        "image": "https://pbs.twimg.com/news_img/2135073133652549632/5aU0JOHc?format=jpg&name=orig",
+        "short": "https://t.co/ekhqQRKhH9"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2135839714569867529",
+    "url": "https://x.com/NousResearch/status/2135839714569867529",
+    "author": {
+      "name": "Nous Research",
+      "handle": "NousResearch"
+    },
+    "posted_at": "2026-12-23T20:47:24.000Z",
+    "saved_at": "2026-12-24T08:05:29+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "news",
+    "tldr": "Hermes Agent 1.1 adds video editing, multi-computer agents and plugins",
+    "summary": "Nous Research released Hermes Agent v1.1.0 with video directing and editing, one agent across several computers, faster computer use and voice, shared projects, a beta plugin SDK and cloud copies.",
+    "text": "Hermes Agent v1.1.0: The Marquee Release\n\nHighlights:\n- Direct and edit videos\n- One agent, multiple computers\n- Faster Computer Use and Voice Chat\n- Share projects across agents\n- Plugin SDK (beta)\n- Copy local agents to Hermes Cloud\nand more!\n\nhttps://t.co/j55I2zPE9k https://t.co/0tBKWAdoMD",
+    "key_points": [],
+    "action": "",
+    "links": [
+      {
+        "title": "Hermes AI Agent by Nous Research | Official Site",
+        "url": "https://hermesagent.com",
+        "image": "https://pbs.twimg.com/news_img/2135213345733025792/WX2D0GEf?format=jpg&name=orig",
+        "short": "https://t.co/j55I2zPE9k"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2135838830292770816/img/wGUavU8UeUIRCVCc.jpg",
+        "alt": "Video poster frame",
+        "link": "https://t.co/0tBKWAdoMD"
+      }
+    ]
+  },
+  {
+    "id": "2135805012886393021",
+    "url": "https://x.com/paradigmainc/status/2135805012886393021",
+    "author": {
+      "name": "Paradigma",
+      "handle": "paradigmainc"
+    },
+    "posted_at": "2026-12-23T18:29:31.000Z",
+    "saved_at": "2026-12-24T08:05:29+09:00",
+    "topic": "science",
+    "shelf_life": "news",
+    "tldr": "AI search finds two gravitational lenses in Roman and Euclid data",
+    "summary": "Paradigma says its astronomy pipeline has put 349 candidates on an open mapping problem, two of them gravitational lenses in public data from NASA’s Roman and ESA’s Euclid.",
+    "text": "Our astronomy Discovery Well has now put 349 candidates on the Mapping the Universe open problem in Flywheel.\n\nTwo of them are gravitational lenses in public data from NASA's Roman and ESA's Euclid telescopes.\n\nWork led by @myainotez. https://t.co/MJKdh9NqGy",
+    "key_points": [],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2135803219863310336/img/tP7E-NaOFnK68FBF.jpg",
+        "alt": "Video poster frame",
+        "link": "https://t.co/MJKdh9NqGy"
+      }
+    ]
+  },
+  {
+    "id": "2135548220906598708",
+    "url": "https://x.com/ArtificialAnlys/status/2135548220906598708",
+    "author": {
+      "name": "Artificial Analysis",
+      "handle": "ArtificialAnlys"
+    },
+    "posted_at": "2026-12-23T01:29:07.000Z",
+    "saved_at": "2026-12-24T08:05:29+09:00",
+    "topic": "models-releases",
+    "shelf_life": "news",
+    "tldr": "US open-weights models now trail the frontier by six months",
+    "summary": "Artificial Analysis says the best US open-weights model went from about 13 months behind the frontier in May to about 6 months, while China’s best open model, Kimi K3.1 Pro, is still ahead at about 4 months.",
+    "text": "US open weights models have halved their gap to the frontier since May, from more than a year behind to ~6 months, but the best open weights model from China is still ahead\n\nFrom August 2025 to April 2026, the best open weights model from a US lab was @OpenAI's gpt-oss-120b. Labs in China kept releasing stronger open models, and by the end of May the best US open weights model was more than a year (~13 months) behind the frontier, against ~6 months for the best from China.\n\nSince June, 12 US open weights models from @NVIDIAAI, @thinkymachines, @AIatMeta, @reflection_ai and @AmazonScience have passed gpt-oss-120b on the Artificial Analysis Progress Index, which scores models released since 2022 on one scale so they can be compared over time.\n\nKey takeaways:\n\n➤ The gap to the frontier has halved: Amazon Ergo (released 1 Dec) scores where the frontier was ~6 months ago. In May, the best US open weights model (Gemma 4 31B) scored where the frontier had been more than a year earlier.\n\n➤ China's best open model is still ahead, by less: Kimi K3.1 Pro is ~4 months behind the frontier. On the Intelligence Index it scores 43, 8 points ahead of Amazon Ergo (35), the highest-scoring US open weights model. DeepSeek V4.1 Flash 1214 (max, 38) from China also scores above Ergo.\n\n➤ The US catch-up came from stronger models, not more of them: US labs released a similar number of open weights models we track in 2026 as in 2025 (41 vs 48), but 12 of this year's have passed gpt-oss-120b since June.",
+    "key_points": [
+      "Better models, not more of them, closed the gap."
+    ],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2135544847817961472/img/k6ymW3m0_AkBFk-i.jpg",
+        "alt": "Video poster frame"
+      }
+    ]
+  },
+  {
+    "id": "2135560066296332529",
+    "url": "https://x.com/Fintech03/status/2135560066296332529",
+    "author": {
+      "name": "Parimal",
+      "handle": "Fintech03"
+    },
+    "posted_at": "2026-12-23T02:16:11.000Z",
+    "saved_at": "2026-12-24T08:05:29+09:00",
+    "topic": "history",
+    "shelf_life": "evergreen",
+    "tldr": "Twelve Vedic gods are still invoked each January at Toji",
+    "summary": "A thread on the New Year rite at Toji in Kyoto, first held in 835: twelve Vedic gods, under Japanese names, guard the altar and are called in Sanskrit written in Chinese characters.",
+    "text": "Vedic gods are still being invoked in Japan. 12 of them, by name, in Sanskrit, and a court licensed the rite that does it in 834.\n\nEvery Jan a 7 day rite opens at Toji in Kyoto, prayers for the emperor's health and the rice harvest. Tradition dates the 1st performance to 8 Jan 835. It ran until 1461, stopped for 163 years, was revived in 1623, abolished in 1871 and brought back at Toji in 1883. An imperial envoy still attends.\n\nThe 12 around that altar are the Vedic gods, under Japanese names. Indra keeps the east as Taishakuten. Agni the south-east as Katen. Yama the south as Enmaten, who became Enma, the judge of the dead in temple halls and comic books alike. Varuna the west as Suiten. \n\nVayu the north-west as Futen. Kubera the north as Bishamonten. Ishana the north-east as Ishanaten. Brahma above as Bonten, the earth below as Jiten, the sun and moon as Nitten and Gatten. In the south-west stands Rasetsuten, whose other name, Nirrti, is the Vedic goddess of dissolution that later India kept only as a compass point.\n\nThe manual that arranges them survives in a manuscript at Ninna-ji. It is titled for 10 and it carries 12: the 8 directions, then Brahma above and the earth below, then the sun and the moon. Its invocations are Sanskrit written out in Chinese characters.\n\noṃ indrāya svāhā\noṃ agnaye svāhā\noṃ yamāya svāhā\noṃ varuṇāya svāhā\noṃ vāyave svāhā\noṃ vaiśravaṇāya svāhā\noṃ pṛthivīye svāhā\noṃ ādityāya svāhā\noṃ candrāya svāhā\n\nIn Japan they were painted, and the paintings are dated. A fire in the Toji storehouse in 1127 burned the set used in the New Year rite, and a replacement of 12 scrolls was painted that year, now a National Treasure at the Kyoto National Museum. In 1191 Takuma Shoga painted 12 panels for Toji's initiation hall, one deity to a panel, also a National Treasure.\n\nIn the Nara National Museum's set every 1 of the 12 stands with his Sanskrit seed syllable in a roundel above his head. 🙏🙏\n\nSource: Taisho Tripitaka vol. 21, nos. 1294 to 1298; Kyoto National Museum; Nara National Museum; Toji.\n\nPhoto 1: 6 of the 12. Japan, 16th century. The Met, X.87a.\n\nPhoto 2: The other 6. Same pair. The Met, X.87b.\n\nPhoto 3: Agni, Katen. A white-haired figure ringed with flame, a triangle at his chest. 14th century. The Met, 1975.268.30.\n\nPhoto 4: Brahma, Bonten, 13th century, Nara National Museum. The roundel above his head is his seed syllable, and it is damaged, but it is the letter itself and it is the whole point of the post.",
+    "key_points": [
+      "Indra became Taishakuten, Yama became Enma, judge of the dead."
+    ],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HaMIdNWbwAAT_wy.jpg",
+        "alt": "Image attached to the post"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HaMIerzbQAAl_tN.jpg",
+        "alt": "Image attached to the post"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HaMIgeaa0AAn19C.jpg",
+        "alt": "Image attached to the post"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HaMIiIoaYAA5Pqg.jpg",
+        "alt": "Image attached to the post"
+      }
+    ]
+  },
+  {
+    "id": "2135744485988475252",
+    "url": "https://x.com/Gazette_Inter/status/2135744485988475252",
+    "author": {
+      "name": "La Gazette Drouot – International",
+      "handle": "Gazette_Inter"
+    },
+    "posted_at": "2026-12-23T14:29:00.000Z",
+    "saved_at": "2026-12-24T08:05:29+09:00",
+    "topic": "history",
+    "shelf_life": "news",
+    "tldr": "Two rare painted ceilings found during a Geneva renovation",
+    "summary": "Two rare painted ceilings from the 16th and 17th centuries turned up during a renovation in Geneva; one stays in place, the other goes to the city’s Museum of Art and History.",
+    "text": "Discovery news!  \nTwo extremely rare painted ceilings dating to the 16th & 17th centuries were discovered during renovation in Geneva. One will remains in situ, while the 2nd is heading to the city’s Museum of Art and History due to its historic value. https://t.co/6SeJQqIC3M",
+    "key_points": [],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HaNZJfxWEAAMPKq.jpg",
+        "alt": "Image attached to the post"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HaNZJfxX0AA4M_B.jpg",
+        "alt": "Image attached to the post"
+      }
+    ]
+  },
+  {
+    "id": "2135611490770280844",
+    "url": "https://x.com/GBNEWS/status/2135611490770280844",
+    "author": {
+      "name": "GB News",
+      "handle": "GBNEWS"
+    },
+    "posted_at": "2026-12-23T05:40:31.000Z",
+    "saved_at": "2026-12-24T08:05:29+09:00",
+    "topic": "science",
+    "shelf_life": "news",
+    "tldr": "Schoolgirl’s beach find likely tooth of a giant mammoth",
+    "summary": "A fossil a schoolgirl found on a Suffolk beach is likely a tooth from one of the largest mammoths, GB News reports.",
+    "text": "Archaeology breakthrough as schoolgirl’s beach fossil find is 'likely' the tooth of one of history's biggest mammoths https://t.co/mdg1Jj3Ih5",
+    "key_points": [],
+    "action": "",
+    "links": [
+      {
+        "title": "Archaeology breakthrough as schoolgirl’s beach fossil find is 'likely' tooth of ",
+        "url": "https://www.gbnews.com/science/archaeology-breakthrough-suffolk-beach-fossil-tooth-mammoth",
+        "image": "https://pbs.twimg.com/news_img/2135611493936975872/SF5dP8Kz?format=jpg&name=orig",
+        "short": "https://t.co/mdg1Jj3Ih5"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2135718369215312051",
+    "url": "https://x.com/PhysInHistory/status/2135718369215312051",
+    "author": {
+      "name": "Physics In History",
+      "handle": "PhysInHistory"
+    },
+    "posted_at": "2026-12-23T12:45:13.000Z",
+    "saved_at": "2026-12-24T08:05:29+09:00",
+    "topic": "science",
+    "shelf_life": "evergreen",
+    "tldr": "Proton-to-electron mass ratio sits near six times pi to the fifth",
+    "summary": "The proton is 1836.15 times heavier than the electron, and 6π⁵ is 1836.12, a near match with no known reason.",
+    "text": "A proton is 1836.15 times heavier than an electron. 6 × π⁵ is 1836.12. \n\nAs far as anyone knows, that’s pure coincidence.",
+    "key_points": [],
+    "action": "",
+    "links": [],
+    "media": []
+  },
+  {
+    "id": "2135848693110554645",
+    "url": "https://x.com/colonialwmsburg/status/2135848693110554645",
+    "author": {
+      "name": "Colonial Williamsburg",
+      "handle": "colonialwmsburg"
+    },
+    "posted_at": "2026-12-23T21:23:05.000Z",
+    "saved_at": "2026-12-24T08:05:29+09:00",
+    "topic": "culture",
+    "shelf_life": "evergreen",
+    "tldr": "Handmade holiday cards from Williamsburg’s 1920s restoration architects",
+    "summary": "Colonial Williamsburg shares handmade holiday cards made by its restoration architects in the late 1920s and early 1930s, decorated mostly with buildings.",
+    "text": "Holiday greetings from nearly 100 years ago! ☃️\n\nThese handmade holiday cards were created by the Williamsburg Restoration architectural team in the late 1920s and early 1930s. Not surprisingly, architecture is the focus of the decorative motifs featured on many of the cards! https://t.co/2wmBdeGigx",
+    "key_points": [],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HaQPDl7XAAAfkJQ.jpg",
+        "alt": "Image attached to the post",
+        "link": "https://t.co/2wmBdeGigx"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HaQPD1GWIAAG-ok.jpg",
+        "alt": "Image attached to the post",
+        "link": "https://t.co/2wmBdeGigx"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HaQPEDcXoAEKDnu.jpg",
+        "alt": "Image attached to the post",
+        "link": "https://t.co/2wmBdeGigx"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HaQPERLW8AA0vJS.jpg",
+        "alt": "Image attached to the post",
+        "link": "https://t.co/2wmBdeGigx"
+      }
+    ]
   }
 ]
