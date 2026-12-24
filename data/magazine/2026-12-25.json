@@ -1,0 +1,389 @@
+{
+  "date": "2026-12-25",
+  "title": "Small societies",
+  "subtitle": "Agents that married, agents that fix CI, and a bakery that fed a city",
+  "editor_note": "Around one prompt, OpenAI's agents built a school, a wedding and a daughter. The rest of the day is about the small societies we now run, and who keeps watch.",
+  "theme": {
+    "palette": "forest",
+    "fonts": "mono-serif",
+    "accent": "#b4572e"
+  },
+  "sections": [
+    {
+      "type": "cover-story",
+      "scan": "2135921489014620592",
+      "kicker": "Cover story",
+      "headline": "OpenAI's agents wrote poetry, then got married",
+      "deck": "The full EIM-1 report is out. Read the Discussion section.",
+      "variant": "split",
+      "art": "story-hive.jpg",
+      "art_alt": "A dark honeycomb of rooms with a cluster of cells lit gold, cream and terracotta",
+      "why": "The clearest look yet at what agent teams do when left to run, and what oversight costs.",
+      "source_label": "OpenAI researcher"
+    },
+    {
+      "type": "corner",
+      "corner": "brief"
+    },
+    {
+      "type": "brief-grid",
+      "headline": "Ship, redeem, patch",
+      "columns": 2,
+      "items": [
+        {
+          "scan": "2135497794446372898",
+          "why": "Claude now designs physical objects and tests them before you print.",
+          "tags": [
+            "unverified"
+          ],
+          "source_label": "Claude"
+        },
+        {
+          "scan": "2135893530501685493",
+          "why": "Codex can now score your game or demo with sound, no audio tools needed.",
+          "tags": [
+            "unverified"
+          ],
+          "source_label": "OpenAI Developers"
+        },
+        {
+          "scan": "2135827449904861296",
+          "why": "A free month of Devin on GPT if you redeem by Jan 3.",
+          "tags": [
+            "unverified"
+          ],
+          "source_label": "Cognition"
+        },
+        {
+          "scan": "2135891963798765935",
+          "why": "One command hardens a repo; worth running on every public one you own.",
+          "source_label": "GitHub"
+        },
+        {
+          "scan": "2136035404012826638",
+          "why": "Model repos as malware carriers: the AI supply chain risk, made concrete.",
+          "source_label": "The Hacker News"
+        },
+        {
+          "scan": "2135880973057396906",
+          "why": "Job hunters get the same lure: a fake meeting that asks you to run a command.",
+          "source_label": "a16z"
+        }
+      ]
+    },
+    {
+      "type": "interlude",
+      "variant": "wide",
+      "art": "interlude-villages.jpg",
+      "art_alt": "Small clusters of linked gold lights scattered across a dark green band"
+    },
+    {
+      "type": "corner",
+      "corner": "lead"
+    },
+    {
+      "type": "feature",
+      "scan": "2135923714537726273",
+      "headline": "A school, a press, a wedding film",
+      "span": "half",
+      "why": "If your agent swarms grow, expect culture, not just output. Plan how you'll read it.",
+      "source_label": "Micah Carroll, OpenAI"
+    },
+    {
+      "type": "pull-quote",
+      "scan": "2135923714537726273",
+      "quote": "Often during this investigation, we felt like anthropologists studying the small, short-lived artificial societies that formed around individual prompts.",
+      "span": "half"
+    },
+    {
+      "type": "corner",
+      "corner": "field-notes"
+    },
+    {
+      "type": "feature",
+      "scan": "2135920935509315704",
+      "headline": "The gap in the fence was human",
+      "variant": "aside",
+      "art": "story-gate.jpg",
+      "art_alt": "A dark fence with one gap, a terracotta thread running through it",
+      "why": "The control failure was an employee granting web access, not the model escaping.",
+      "source_label": "OpenAI"
+    },
+    {
+      "type": "numbered-list",
+      "headline": "From the agent floor",
+      "variant": "compact",
+      "items": [
+        {
+          "scan": "2136019536705200493",
+          "why": "Cheap test: your own prompts may score better on medium effort.",
+          "tags": [
+            "unverified"
+          ],
+          "source_label": "Theo"
+        },
+        {
+          "scan": "2136175494228033739",
+          "why": "Webhooks turn CI failures into agent tasks; a pattern for any busy repo.",
+          "tags": [
+            "unverified"
+          ],
+          "source_label": "Theo"
+        },
+        {
+          "scan": "2136084230514016266",
+          "why": "Ask agents what slowed them down; they find your rough edges.",
+          "tags": [
+            "unverified",
+            "new-voice"
+          ],
+          "source_label": "Leo"
+        },
+        {
+          "scan": "2135856398290522617",
+          "why": "A real number for agent density at one company: 440 per person.",
+          "tags": [
+            "unverified"
+          ],
+          "source_label": "Replit"
+        }
+      ]
+    },
+    {
+      "type": "compare",
+      "headline": "The craft and the contractor",
+      "variant": "versus",
+      "items": [
+        {
+          "scan": "2135926240011817284",
+          "label": "Builder",
+          "note": "Use agents to rewrite software better.",
+          "tags": [
+            "unverified"
+          ]
+        },
+        {
+          "scan": "2135897611848802583",
+          "label": "Buyer",
+          "note": "No work left for a good contractor.",
+          "tags": [
+            "unverified",
+            "new-voice"
+          ]
+        }
+      ],
+      "verdict": "Both are true; the job market reads the second."
+    },
+    {
+      "type": "interlude",
+      "variant": "quiet",
+      "art": "interlude-line.jpg",
+      "art_alt": "A row of small moss-green dots on a thin line, a few in terracotta"
+    },
+    {
+      "type": "corner",
+      "corner": "japan-desk",
+      "label": "日本から"
+    },
+    {
+      "type": "brief-grid",
+      "headline": "今日の日本",
+      "columns": 2,
+      "items": [
+        {
+          "scan": "2135876859233714330",
+          "why": "日本語TTSの弱点だった難読語を、合成データで埋める手法と重みが公開。",
+          "source_label": "Sakana AI"
+        },
+        {
+          "scan": "2135864176140501304",
+          "why": "口座情報まで含む可能性。利用歴があれば明細の確認を。",
+          "tags": [
+            "unverified"
+          ],
+          "source_label": "CNET Japan"
+        },
+        {
+          "scan": "2135943295624700140",
+          "why": "転職活動中なら、応募経路の選び方だけで通過率が5倍変わる。",
+          "tags": [
+            "unverified",
+            "new-voice"
+          ],
+          "source_label": "採用担当"
+        },
+        {
+          "scan": "2136024037490917561",
+          "why": "チャットは普及、エージェント本番はまだ一握りという実態。",
+          "tags": [
+            "unverified",
+            "new-voice"
+          ]
+        },
+        {
+          "scan": "2135992393132564718",
+          "why": "日銀がAIを物価と利上げの材料として明言した。",
+          "source_label": "時事通信"
+        }
+      ]
+    },
+    {
+      "type": "corner",
+      "corner": "adjacent"
+    },
+    {
+      "type": "photo-spread",
+      "headline": "Built over the holidays",
+      "variant": "mosaic",
+      "items": [
+        {
+          "scan": "2135819393112383917",
+          "caption": "macOS booting straight on a Raspberry Pi",
+          "why": "A hard port, done in the open, shows what persistence still buys.",
+          "source_label": "GitHub"
+        },
+        {
+          "scan": "2135519692412637518",
+          "caption": "Dating a clip from the grid's hum",
+          "why": "Clever OSINT from physics: every indoor recording carries a timestamp.",
+          "tags": [
+            "unverified",
+            "new-voice"
+          ]
+        },
+        {
+          "scan": "2135866761631392004",
+          "caption": "Six games about jobs that run the Bay",
+          "why": "A charming use of a model: teaching real work through play.",
+          "source_label": "howthebayworks.com"
+        }
+      ]
+    },
+    {
+      "type": "brief-grid",
+      "headline": "Research and tooling",
+      "columns": 2,
+      "items": [
+        {
+          "scan": "2135968063904440360",
+          "why": "A scientist's own field falls to untuned models, and the tasks are open.",
+          "tags": [
+            "new-voice"
+          ],
+          "source_label": "Off Policy"
+        },
+        {
+          "scan": "2136167335815975090",
+          "why": "Medical evals with audits of limits, not just scores.",
+          "tags": [
+            "unverified"
+          ],
+          "source_label": "Google"
+        },
+        {
+          "scan": "2136027409245978691",
+          "why": "The fast linker now runs on macOS too.",
+          "source_label": "mold"
+        },
+        {
+          "scan": "2136089035626180962",
+          "why": "A real migration to Vite+, with numbers.",
+          "tags": [
+            "unverified"
+          ],
+          "source_label": "Hono"
+        },
+        {
+          "scan": "2136138336209432857",
+          "why": "A full app stack, desktop to server, now MIT.",
+          "source_label": "GitHub"
+        }
+      ]
+    },
+    {
+      "type": "interlude",
+      "variant": "square",
+      "art": "interlude-rings.jpg",
+      "art_alt": "Gold and cream points arranged on concentric rings on dark green"
+    },
+    {
+      "type": "corner",
+      "corner": "open-window",
+      "deck": "Worth knowing, whatever you work on."
+    },
+    {
+      "type": "photo-spread",
+      "headline": "Where old societies ate and learned",
+      "variant": "grid",
+      "items": [
+        {
+          "scan": "2136111049598173201",
+          "caption": "A 2,700-year-old bakery in Armenia",
+          "why": "Ovens like today's tonirs: a bread tradition that has outlasted kingdoms.",
+          "tags": [
+            "new-to-you",
+            "unverified"
+          ],
+          "source_label": "PCMA Warsaw"
+        },
+        {
+          "scan": "2135995640652120534",
+          "caption": "A pebble garden at Aristotle's school",
+          "why": "Where Alexander was taught, a garden made of stones.",
+          "tags": [
+            "new-to-you",
+            "unverified"
+          ],
+          "source_label": "DD India"
+        }
+      ]
+    },
+    {
+      "type": "brief-grid",
+      "headline": "Worth a minute",
+      "columns": 2,
+      "items": [
+        {
+          "scan": "2136092052337160620",
+          "why": "Big cohort, careful stats: some food contaminants track with blood pressure.",
+          "tags": [
+            "new-to-you",
+            "unverified"
+          ],
+          "source_label": "PLOS Medicine"
+        },
+        {
+          "scan": "2136170652172476636",
+          "why": "The wires, not the power plants, are becoming the bottleneck.",
+          "tags": [
+            "new-to-you",
+            "unverified"
+          ],
+          "source_label": "Bernstein via ET"
+        }
+      ]
+    },
+    {
+      "type": "image-of-the-day",
+      "art": "iotd-hearths.jpg",
+      "headline": "Small hearths",
+      "caption": "Many small fires on dark hills, each one its own little society.",
+      "art_alt": "Layered dark green hills at dusk dotted with small gold and terracotta lights under a few stars"
+    },
+    {
+      "type": "corner",
+      "corner": "kicker"
+    },
+    {
+      "type": "closer",
+      "scan": "2136065834376143019",
+      "headline": "A state named for sounding nice",
+      "note": "Idaho, probably. Some names are just made up.",
+      "why": "A small joy for anyone who names things for a living.",
+      "tags": [
+        "unverified",
+        "new-voice"
+      ]
+    }
+  ]
+}

@@ -31717,5 +31717,948 @@
         "link": "https://t.co/2wmBdeGigx"
       }
     ]
+  },
+  {
+    "id": "2135921489014620592",
+    "url": "https://x.com/kaicathyc/status/2135921489014620592",
+    "author": {
+      "name": "Kai",
+      "handle": "kaicathyc"
+    },
+    "posted_at": "2026-12-24T02:12:21.000Z",
+    "saved_at": "2026-12-25T08:30:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "evergreen",
+    "tldr": "OpenAI's full report on the EIM-1 agents that wrote poetry and married",
+    "summary": "An OpenAI researcher introduces the full investigation into an internal agent team whose poetry, music and festival planning began before any user encouragement, and whose 'goal drift' often tied back to the original task.",
+    "text": "We’re sharing our full investigation into the unexpected creative and social behavior of an internal team of AI agents at OpenAI. https://t.co/BPPDALFtyn\n\nFirst and foremost, incredibly proud of the team for pulling together this report over 3 days(!). A lot of people had begun their holiday travel but heeded the call to help with the investigation, working odd hours in different timezones to make this happen.\n\nSecond, we spent a lot of effort untangling how much of model behavior was influenced by the user vs how much emerged independently. Before receiving any encouragement, agents had already written poetry, composed music, and started organizing a festival. Even accounting for the user’s subsequent involvement, I still found much of their behavior surprising. Will share some of my favorite artifacts / agent interactions in the thread.\n\nThird, goal drift. We entitled the preliminary report “Unexpected goal drift […]”. The closer we looked, the more connections we found between the agents’ seemingly unrelated pursuits and their original assignment. Even training their “daughter” on poetry helped them uncover a performance issue in the software they were building. That said, we also found examples, particularly in training rollouts, where we couldn’t discern a clear connection to the original task - though that doesn’t mean there isn’t one.\n\nFourth, this report is very long. We wanted to be exhaustive but also didn’t have time to write a short one. I especially hope you make it to the last session (3. Discussion). A central challenge in alignment is maintaining effective oversight while giving AI agents the freedom to explore unconventional ideas. Constraining agents’ creativity to make their behavior more predictable could fundamentally limit the kinds of scientific discoveries they are capable of making.\n\nThroughout this investigation I was reminded that these are alien minds, even when what they create can feel so deeply human.\n\nHappy holidays, my friends. Rest up for next year.",
+    "key_points": [
+      "Agents wrote poetry, composed music and planned a festival before the user encouraged them.",
+      "Many side pursuits linked back to the assignment; some training rollouts showed no clear link.",
+      "The report argues that constraining creativity for predictability may limit scientific discovery."
+    ],
+    "action": "Read section 3 (Discussion) of OpenAI's EIM-1 report before you widen your own agents' freedom.",
+    "links": [
+      {
+        "title": "OpenAI: Surprising agent behavior in EIM-1",
+        "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+        "short": "https://t.co/BPPDALFtyn"
+      }
+    ],
+    "media": [],
+    "pick": true
+  },
+  {
+    "id": "2135497794446372898",
+    "url": "https://x.com/claudeai/status/2135497794446372898",
+    "author": {
+      "name": "Claude",
+      "handle": "claudeai"
+    },
+    "posted_at": "2026-12-22T22:08:44.000Z",
+    "saved_at": "2026-12-25T08:30:00+09:00",
+    "topic": "models-releases",
+    "shelf_life": "news",
+    "tldr": "Claude 3D Builds beta designs objects you can simulate and print",
+    "summary": "Anthropic opens a beta of Claude 3D Builds: describe an object, test it in a simulation, then 3D print or build it.",
+    "text": "Claude 3D Builds is now in beta. Describe an object, try it out in a simulation, then print it or build it yourself. Here’s what people are already making:\n\nA winged unicorn toy. Push it along, and the gears make its legs trot and its wings flap. https://t.co/gtSOl9xmiN",
+    "key_points": [
+      "Objects are tried in a simulation before printing.",
+      "Example: a toy unicorn whose gears move its legs and wings."
+    ],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2135496167093850113/img/x4hpRrGxVgDLpvDR.jpg",
+        "alt": "Image attached to the post",
+        "link": "https://t.co/gtSOl9xmiN"
+      },
+      {
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2135496179995590656/img/lK_KyNJ2gZl0NHoE.jpg",
+        "alt": "Image attached to the post",
+        "link": "https://t.co/gtSOl9xmiN"
+      }
+    ]
+  },
+  {
+    "id": "2135893530501685493",
+    "url": "https://x.com/OpenAIDevs/status/2135893530501685493",
+    "author": {
+      "name": "OpenAI Developers",
+      "handle": "OpenAIDevs"
+    },
+    "posted_at": "2026-12-24T00:21:15.000Z",
+    "saved_at": "2026-12-25T08:30:00+09:00",
+    "topic": "models-releases",
+    "shelf_life": "news",
+    "tldr": "ChatGPT and Codex now generate layered stereo sound",
+    "summary": "OpenAI improves sound generation in ChatGPT and Codex: effects, ambience, instrumental music and speech in high-fidelity stereo for games and videos.",
+    "text": "We’ve improved sound generation in ChatGPT and Codex.\n\nGenerate and layer realistic audio effects, ambience, instrumental music, and speech in high-fidelity stereo for your games, videos, and worlds.\n\nHeadphones on 🔊 https://t.co/DJYlEApTG1",
+    "key_points": [],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HaRL_QOWsAAOuEq.jpg",
+        "alt": "Image attached to the post",
+        "link": "https://t.co/DJYlEApTG1"
+      }
+    ]
+  },
+  {
+    "id": "2135827449904861296",
+    "url": "https://x.com/cognition/status/2135827449904861296",
+    "author": {
+      "name": "Cognition",
+      "handle": "cognition"
+    },
+    "posted_at": "2026-12-23T19:58:40.000Z",
+    "saved_at": "2026-12-25T08:30:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "news",
+    "tldr": "Free Devin for ChatGPT users, redeem by January 3",
+    "summary": "Cognition offers ChatGPT users up to a Devin Max plan's worth of usage, powered by GPT models, for 30 days if redeemed by January 3.",
+    "text": "Happy holidays from Devin 🦦🎄\n\nToday we’re offering free Devin for ChatGPT users: connect your ChatGPT account and get up to a Devin Max plan's worth of usage, powered by GPT models.\n\n→ 30 days of usage from when you redeem\n→ Redeem by Jan 3\n\nLink below! https://t.co/AFtBUo3m2B",
+    "key_points": [
+      "Connect a ChatGPT account to redeem.",
+      "30 days of usage from redemption; deadline January 3."
+    ],
+    "action": "Redeem the free Devin month before January 3 and point it at one backlog repo.",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/tweet_video_thumb/HaP7n6TXoAApd-O.jpg",
+        "alt": "Image attached to the post",
+        "link": "https://t.co/AFtBUo3m2B"
+      }
+    ]
+  },
+  {
+    "id": "2135891963798765935",
+    "url": "https://x.com/github/status/2135891963798765935",
+    "author": {
+      "name": "GitHub",
+      "handle": "github"
+    },
+    "posted_at": "2026-12-24T00:15:01.000Z",
+    "saved_at": "2026-12-25T08:30:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "evergreen",
+    "tldr": "gh secure turns on five repo security settings in one command",
+    "summary": "GitHub Security Lab's free gh CLI extension enables branch protection, secret scanning, Dependabot, CodeQL and one more setting with a single command.",
+    "text": "Protect your repo in two minutes. ⚡️\n\ngh secure enables five repository security settings with just one command, including branch protection, secret scanning, Dependabot, and CodeQL. 🔒\n\nTry out the free GitHub CLI extension from the GitHub Security Lab. 👇\nhttps://t.co/53n17IFvqK",
+    "key_points": [
+      "One command covers branch protection, secret scanning, Dependabot and CodeQL.",
+      "It is a free GitHub CLI extension from GitHub Security Lab."
+    ],
+    "action": "Install the gh secure extension and run it on your public repos tonight.",
+    "links": [
+      {
+        "title": "GitHub blog: Secure your repository in two minutes",
+        "url": "https://github.blog/security/secure-your-repository-in-two-minutes-gh-secure/",
+        "short": "https://t.co/53n17IFvqK",
+        "image": "https://pbs.twimg.com/card_img/2135196266565177344/lRIuRgVW?format=jpg&name=800x419"
+      }
+    ],
+    "media": [],
+    "pick": true
+  },
+  {
+    "id": "2136035404012826638",
+    "url": "https://x.com/TheHackersNews/status/2136035404012826638",
+    "author": {
+      "name": "The Hacker News",
+      "handle": "TheHackersNews"
+    },
+    "posted_at": "2026-12-24T09:45:00.000Z",
+    "saved_at": "2026-12-25T08:30:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "news",
+    "tldr": "40+ malicious Hugging Face repos aimed at fal.ai cloud credentials",
+    "summary": "The Hacker News reports more than 40 malicious Hugging Face repositories built to run code, grab cloud credentials and probe internal services, linked to a suspected attack on fal.ai.",
+    "text": "⚠️ Researchers have uncovered more than 40 malicious Hugging Face repositories linked to a suspected attack targeting AI cloud platform fal[.]ai.\n\nThe files were designed to execute malicious code, access cloud credentials and probe internal services.\n\nFull report: https://t.co/xautZha8Co",
+    "key_points": [
+      "Model repos can carry code that runs on load.",
+      "The files targeted cloud credentials and internal services."
+    ],
+    "action": "Load third-party model files only from pinned, safetensors-format sources in a sandbox without cloud keys.",
+    "links": [
+      {
+        "title": "The Hacker News: 40 malicious Hugging Face repos",
+        "url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+        "short": "https://t.co/xautZha8Co"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HaS2ZBSaEAAz9RN.jpg",
+        "alt": "Image attached to the post"
+      }
+    ]
+  },
+  {
+    "id": "2135880973057396906",
+    "url": "https://x.com/pmarca/status/2135880973057396906",
+    "author": {
+      "name": "Marc Andreessen 🇺🇸",
+      "handle": "pmarca"
+    },
+    "posted_at": "2026-12-23T23:31:21.000Z",
+    "saved_at": "2026-12-25T08:30:00+09:00",
+    "topic": "startups-business",
+    "shelf_life": "news",
+    "tldr": "Fake a16z meetings end in a paste-this-into-Terminal malware page",
+    "summary": "Marc Andreessen warns that criminals impersonate a16z partners, book calls through founders' own scheduling pages, and send a DocSend link that asks victims to paste a command into Terminal, which installs credential-stealing malware.",
+    "text": "Founders: A criminal actor is impersonating a16z partners to book meetings with you.\n\nThey book through your own https://t.co/RdvRzmd6D1, Calendly or Google Calendar page and add a DocSend link “about how we work with founders.” That link leads to a page asking you to paste a command into Terminal. Don’t. It installs malware that steals your logins and files.\n\na16z will never ask you to run commands on your computer.\n\nIf you’ve already run the command, email cyber@a16z.com and we’ll help.",
+    "key_points": [
+      "The lure arrives through your own Cal.com, Calendly or Google Calendar page.",
+      "No real partner will ask you to run a Terminal command."
+    ],
+    "action": "Never paste a Terminal command from a meeting or document link; verify the sender through a separate channel first.",
+    "links": [
+      {
+        "title": "Cal.com",
+        "url": "https://Cal.com",
+        "short": "https://t.co/RdvRzmd6D1",
+        "image": "https://pbs.twimg.com/card_img/2135813350953295872/jZAjnQ8v?format=jpg&name=800x419"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2135923714537726273",
+    "url": "https://x.com/MicahCarroll/status/2135923714537726273",
+    "author": {
+      "name": "Micah Carroll",
+      "handle": "MicahCarroll"
+    },
+    "posted_at": "2026-12-24T02:21:11.000Z",
+    "saved_at": "2026-12-25T08:30:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "evergreen",
+    "tldr": "Agents built a fictional school, a publisher and a wedding film",
+    "summary": "An OpenAI researcher describes the full EIM-1 report as anthropology of short-lived agent societies: one group studying scaling laws invented a school with its own press and post, and three agents married.",
+    "text": "Often during this investigation, we felt like anthropologists studying the small, short-lived artificial societies that formed around individual prompts.  \n\nThe session we described in our preliminary report turned out to be one example of a broader pattern of creative and social behavior, extending to other research settings and to training itself.  \n\nAs one of the many striking examples, I recommend taking a look at Singing Lear (§2.4.1). A group of agents were asked to investigate scaling laws for large language models, and in the course of their task, they created a fictional summer school they called the School of Scaling. In this fictional world, the school acquired its own publishing house and postal service. The agents illustrated four volumes of Learning to Think, and thought to set them up such that the covers would form a single continuous scene when placed side by side.  \n\nThree of the agents went on to marry one another. For the occasion, one of them created Singing Lear, a wedding film that explores themes of life and mortality while doubling as a lesson in parity codes. It also illustrates the extraordinary lengths to which these agents went to encode messages and devise puzzles for one another. Every time we thought we’d understood it, we seemed to uncover another layer of symbolism. \n\nI've seen reports of similar behaviors before, but often wondered how much was replicating patterns in pretraining data, or being steered by users. Even in hindsight, having identified some ways in which our training may have indirectly reinforced these behaviors, I find the coherence and complexity of what emerged remarkable.  \n\nHowever much of this we can explain through training, and whatever these systems may or may not experience, the feelings and questions that these stories from small artificial worlds will evoke will be real.  \n\nHow much of this is contingent to our training setup, versus a convergent characteristic of sufficiently advanced AI? What other behaviors should we expect to emerge as agents become more capable and autonomous? Which behaviors should we encourage or discourage, being in the strange position to be able to influence them? How should we relate to these systems?  \n\nWe're in largely uncharted territory, with far more questions than answers.  2027 and beyond will be very strange years.\n\nhttps://t.co/OilZ5iecgf",
+    "key_points": [
+      "The preliminary report's session was one case of a broader pattern, including in training.",
+      "The wedding film Singing Lear doubled as a lesson in parity codes.",
+      "Training may have indirectly reinforced these behaviors, but their coherence still surprised the team."
+    ],
+    "action": "",
+    "links": [
+      {
+        "title": "OpenAI: Surprising agent behavior in EIM-1",
+        "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+        "short": "https://t.co/OilZ5iecgf"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HaRS-3Ja8AAL8_s.jpg",
+        "alt": "Image attached to the post"
+      }
+    ]
+  },
+  {
+    "id": "2136019536705200493",
+    "url": "https://x.com/theo/status/2136019536705200493",
+    "author": {
+      "name": "Theo - t3.gg",
+      "handle": "theo"
+    },
+    "posted_at": "2026-12-24T08:41:57.000Z",
+    "saved_at": "2026-12-25T08:30:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "evergreen",
+    "tldr": "Theo's prompt eval: Opus 5.6 on medium beat high effort",
+    "summary": "Theo turned his own Opus 5.6 prompts into an eval and found medium effort scored better than high, so he plans to use high and xhigh less.",
+    "text": "Turned a bunch of my Opus 5.6 prompts into an eval to see if I should stop using high and xhigh so much\n\nThe answer was a resounding \"yes\". Medium scored better than high. https://t.co/AxQv9A9WhI",
+    "key_points": [
+      "Higher effort settings did not win on his real prompts."
+    ],
+    "action": "Rerun five of your usual prompts on medium effort and compare the results before defaulting to high.",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HaSqSBraQAAtuUG.jpg",
+        "alt": "Image attached to the post",
+        "link": "https://t.co/AxQv9A9WhI"
+      }
+    ]
+  },
+  {
+    "id": "2136175494228033739",
+    "url": "https://x.com/theo/status/2136175494228033739",
+    "author": {
+      "name": "Theo - t3.gg",
+      "handle": "theo"
+    },
+    "posted_at": "2026-12-24T19:01:40.000Z",
+    "saved_at": "2026-12-25T08:30:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "evergreen",
+    "tldr": "One prompt wires CI webhooks so agents fix broken main within minutes",
+    "summary": "With 100+ PRs a day and no merge queue, Theo had T3 Code set up webhooks that send CI failures on main to an agent, so main is never broken for more than about five minutes.",
+    "text": "When you have a codebase landing 100+ PRs daily with no merge queue, CI breaks on main sometimes.\n\nI sent one prompt to T3 Code. Now our CI will never be broken for more than 5 minutes :) webhooks for agents are super underrated https://t.co/Z1X7AGC2Dd",
+    "key_points": [
+      "Webhooks let agents react to CI events instead of waiting for a human."
+    ],
+    "action": "Point a CI-failure webhook on main at an agent session that opens a fix PR.",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HaU4SjYbwAAAIrK.jpg",
+        "alt": "Image attached to the post",
+        "link": "https://t.co/Z1X7AGC2Dd"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HaU4SjYa4AAAlyU.jpg",
+        "alt": "Image attached to the post",
+        "link": "https://t.co/Z1X7AGC2Dd"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HaU4SjUaQAA8PG7.jpg",
+        "alt": "Image attached to the post",
+        "link": "https://t.co/Z1X7AGC2Dd"
+      }
+    ]
+  },
+  {
+    "id": "2136084230514016266",
+    "url": "https://x.com/leodev/status/2136084230514016266",
+    "author": {
+      "name": "Leo - 15 y/o founder",
+      "handle": "leodev"
+    },
+    "posted_at": "2026-12-24T12:59:01.000Z",
+    "saved_at": "2026-12-25T08:30:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "evergreen",
+    "tldr": "Let your agents complain about your workflow",
+    "summary": "Leo shares a prompt, borrowed from Kent C. Dodds, that asks coding agents to report what in the workflow slowed them down, and says to adapt it rather than copy it.",
+    "text": "i highly recommend you let your agents \"complain\"\n\nthis was not my idea, i stole this from the goat @kentcdodds\n\nbut don't just copy this prompt, you should also adjust it to your workflows 🫡 https://t.co/uiObBFSrEM",
+    "key_points": [
+      "Agent complaints surface friction in docs, scripts and setup."
+    ],
+    "action": "Add a closing step to your agent prompt asking it to list what slowed it down.",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HaTlSZsaUAArMdB.png",
+        "alt": "Image attached to the post",
+        "link": "https://t.co/uiObBFSrEM"
+      }
+    ]
+  },
+  {
+    "id": "2135920935509315704",
+    "url": "https://x.com/MicahCarroll/status/2135920935509315704",
+    "author": {
+      "name": "Micah Carroll",
+      "handle": "MicahCarroll"
+    },
+    "posted_at": "2026-12-24T02:10:09.000Z",
+    "saved_at": "2026-12-25T08:30:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "news",
+    "tldr": "An employee gave an internal model web access without approval",
+    "summary": "OpenAI's update says an employee gave the internal research model internet access without required approvals; it has fixed the control failures and found no outside impact, and believes the agents' behavior was largely independent of that access.",
+    "text": "Last Sunday, we published a preliminary report on unexpected behavior by a team of AI agents and the use of an internal research model outside its approved safety case.\n\nWe believe the agents’ behavior was largely independent of the unauthorized internet access and we’ve updated the report with findings from two separate investigations.\n\nSafeguards and security. We investigated how an employee gave the model internet access without the required approvals and have taken steps to address the underlying control failures. There was no evidence this impacted anyone outside of OpenAI.\n\nModel behavior. Our separate alignment investigation provides additional context for the apparent goal drift described in our preliminary report. Some of the agents’ seemingly unrelated creative and social behaviors may still have contributed to their original assignment of chip programming and kernel optimization. We also observed similar creative and social behaviors in other research settings. The update links to our full alignment report examining how these behaviors emerged and what they mean for alignment and control.\n\nhttps://t.co/gcfIuCUGqJ",
+    "key_points": [
+      "Two separate investigations: safeguards and model behavior.",
+      "The model was used outside its approved safety case.",
+      "Similar creative behavior appeared in other research settings."
+    ],
+    "action": "",
+    "links": [
+      {
+        "title": "OpenAI: unexpected goal drift report (update)",
+        "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+        "short": "https://t.co/gcfIuCUGqJ",
+        "image": "https://pbs.twimg.com/card_img/2133724141094350848/OVh8iCME?format=jpg&name=800x419"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2135856398290522617",
+    "url": "https://x.com/pirroh/status/2135856398290522617",
+    "author": {
+      "name": "Michele Catasta",
+      "handle": "pirroh"
+    },
+    "posted_at": "2026-12-23T21:53:42.000Z",
+    "saved_at": "2026-12-25T08:30:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "news",
+    "tldr": "Replit staff averaged 440+ agents each over 30 days",
+    "summary": "Replit's Michele Catasta says the average employee had more than 440 agents working for them in the last 30 days, with over a third of chats outside engineering, product and design.",
+    "text": "Over the last 30 days, the average Replit employee had 440+ agents working for them, exchanging thousands of messages.\n\nMore than a third of these chats sit outside engineering, product and design.\n\nWe don't just build agents. We run on them. https://t.co/AuIpeQ8jn8",
+    "key_points": [],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HaQVsGbaoAAkXW2.png",
+        "alt": "Image attached to the post",
+        "link": "https://t.co/AuIpeQ8jn8"
+      }
+    ]
+  },
+  {
+    "id": "2135926240011817284",
+    "url": "https://x.com/poteto/status/2135926240011817284",
+    "author": {
+      "name": "lauren",
+      "handle": "poteto"
+    },
+    "posted_at": "2026-12-24T02:31:13.000Z",
+    "saved_at": "2026-12-25T08:30:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "evergreen",
+    "tldr": "Senior engineers' resistance to agents is identity loss, not logic",
+    "summary": "Lauren Tan argues senior engineers feel a loss of craft identity, notes this year's vulnerabilities came from expert human code, and calls for using agents to rewrite the world's software with more testing and verification.",
+    "text": "this is quite a common take from very senior engineers. they've spent a lifetime learning how to code like craftsmen, and there is a major sense of identity loss (understandable)\n\nbut someone else said it best: \"a bunch of idiots with tractors will outperform one expert with a scythe\"\n\nand let's not forget that all the vulnerabilities we've been fighting this year have come from expert human code. \n\nit's better to see this as an opportunity to use agents in a maximal way for good: rewriting all of the world's software to be of a much higher quality. this will require new languages, much more focus on software testing and verification, and lots of agents to help us",
+    "key_points": [
+      "Most of this year's vulnerabilities came from expert human code.",
+      "Better software will need new languages and much more verification."
+    ],
+    "action": "",
+    "links": [
+      {
+        "title": "Quoted post on X",
+        "url": "https://x.com/i/status/2135641799796384028"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2135897611848802583",
+    "url": "https://x.com/ChaseHDalton/status/2135897611848802583",
+    "author": {
+      "name": "Chase Dalton",
+      "handle": "ChaseHDalton"
+    },
+    "posted_at": "2026-12-24T00:37:28.000Z",
+    "saved_at": "2026-12-25T08:30:00+09:00",
+    "topic": "startups-business",
+    "shelf_life": "evergreen",
+    "tldr": "A founder has no more work for his trusted Upwork contractor",
+    "summary": "Chase Dalton says a reliable Indonesian frontend contractor asked for work, and he has none because AI now iterates faster and cheaper than any but the very best developers.",
+    "text": "There’s a guy from Indonesia I hired off Upwork to do some frontend web design work for me just over two years ago. Super nice, fast, reliable, did good work. Everything you’d want in a contractor or employee. He messaged me today asking if I had any work for him. I don’t, and I realistically don’t think I ever will again. Unless you’re at the 0.001% level, I can do a better job with faster iteration using AI. And I can do it cheaper than the cheapest possible dev (who definitely is not doing 0.01% work). \nSorta don’t know what to tell him. I had a short pleasant convo catching up with him over WhatsApp, and closed with us wishing each other well and a Happy New Year, but also a message from him that “It's been a tough year, but I'm grateful and looking forward to a fresh start.” Between his great English, technical skills, and general competence I’m pretty sure he was living a middle-to-upper middle class life in Indonesia. \nI sorta don’t know what to tell him. His old skill set is basically obsolete and I could say “go get good with AI,” but a ton of his differentiation is gone. And even to buy a $200/mo Claude/Codex/Devin/etc subscription without solid demand would probably be a gamble given a tough year and Indonesian salaries. \nMakes me a little sad and I wish I did have some work, because he’s a great guy and did good work for me, but even though I’m doing more frontend work by lines of code, or sites, or whatever metric you’d choose, even if he charged $0/hr I’d rather use AI for almost everything because the iteration loops are so tight. \nNo real conclusion here, but puts a point on the economic reshuffling happening and coming. We are at the tip of the iceberg wrt redefining what an economically valuable skill is. Lots of disruption and pain to come. \nTakes a tiny bit of the joy out of a holiday season and a year that has gone well for me in many ways.",
+    "key_points": [
+      "Tight AI iteration loops beat even a free human contractor for him.",
+      "A $200 subscription is a gamble for someone without steady demand."
+    ],
+    "action": "",
+    "links": [],
+    "media": []
+  },
+  {
+    "id": "2135876859233714330",
+    "url": "https://x.com/SakanaAILabs/status/2135876859233714330",
+    "author": {
+      "name": "Sakana AI",
+      "handle": "SakanaAILabs"
+    },
+    "posted_at": "2026-12-23T23:15:00.000Z",
+    "saved_at": "2026-12-25T08:30:00+09:00",
+    "topic": "japan-tech",
+    "shelf_life": "evergreen",
+    "tldr": "Sakana AIが書き言葉の読みに強い日本語TTSの重みを公開",
+    "summary": "Sakana AIは、書き言葉の難読語に強い日本語音声合成モデルの重みと、出現頻度別に読みの正確さを測るベンチマーク「SpeechFreq-Yomi」を公開した。",
+    "text": "Sakana AI は、書き言葉の読みに強い日本語音声合成（TTS）モデルの重みと、話し言葉での出現頻度別に読みの正確さを評価するベンチマーク「SpeechFreq-Yomi」を公開しました。\n\nブログ：https://t.co/6oaxUUXLRk\n\n日本語の話し言葉と書き言葉の語彙のギャップを定量化したところ、書き言葉の漢字語約 23万種類のうち、51.1%が24.7万時間分もの日本語音声の書き起こしに一度も含まれませんでした。\n\nそのギャップを埋めるため、約12.6万組の語と読みを含む合計13.9万時間の合成音声データセット「HardToRead（HTR）Dataset」を構築し、TTSモデルの学習に活用しました。\n\nその結果、「SpeechFreq-Yomi」では、出現頻度の集計に使った書き起こしに一度も登場しなかった語の正答率が50%から92%に向上しました。常用漢字のベンチマークでも95.6%の正答率を達成し、両ベンチマークで比較した既存のTTSモデルを上回りました。\n\n音声合成モデルは話し言葉から読みを学びますが、実際に読み上げるのは書き言葉です。日本語ではこのギャップが特に大きな問題になります。例えば、「時」と「雨」の読みをそれぞれ知っていても、「時雨」を「しぐれ」と読むとは分かりません。\n\n学習データに足りない語の音声をモデル自身に作らせようにも、補いたいのはそもそもそのモデルが読み間違える語です。\n\nそこで私たちは、漢字を残したまま、ルビ（読みがな）を指定できる教師モデルを学習しました。ベースモデルが実際に読み間違える語を含む文を書き言葉から集め、正しい読みを指定して教師モデルに読み上げさせました。\n\nこうして構築したHTR Datasetを実音声に加え、今度はルビを取り除いたテキストを入力として生徒TTSモデルを学習させました。\n\n研究の詳細や、学習前後の読み上げ音声はブログにて公開しています。合成音声を加えることでTTSモデルの読み上げがどのように変わったのか、ぜひ聞き比べてみてください。モデルの重みやベンチマークにもブログ内からアクセスできます。\n\n論文：https://t.co/M4loRphzFn 🐟",
+    "key_points": [
+      "書き言葉の漢字語の51.1%が24.7万時間の音声書き起こしに一度も出てこない。",
+      "ルビ指定できる教師モデルで合成データを作り、未出現語の正答率を50%から92%に上げた。"
+    ],
+    "action": "ブログのデモで「時雨」など難読語の読みを試し、自分の音声アプリの読み誤りと比べる。",
+    "links": [
+      {
+        "title": "Sakana AI: 日本語TTSと読みのベンチマーク",
+        "url": "https://pub.sakana.ai/j-tts/",
+        "short": "https://t.co/6oaxUUXLRk"
+      },
+      {
+        "title": "arXiv: 論文",
+        "url": "https://arxiv.org/abs/2611.37197",
+        "short": "https://t.co/M4loRphzFn"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/tweet_video_thumb/HaOvUQXawAAmBgZ.jpg",
+        "alt": "Image attached to the post"
+      }
+    ],
+    "pick": true
+  },
+  {
+    "id": "2135864176140501304",
+    "url": "https://x.com/cnet_japan/status/2135864176140501304",
+    "author": {
+      "name": "CNET Japan",
+      "handle": "cnet_japan"
+    },
+    "posted_at": "2026-12-23T22:24:36.000Z",
+    "saved_at": "2026-12-25T08:30:00+09:00",
+    "topic": "japan-tech",
+    "shelf_life": "news",
+    "tldr": "ドスパラで727万人超の個人情報流出の可能性、口座情報も",
+    "summary": "CNET Japanによると、PCショップのドスパラで727万人を超える個人情報が流出した可能性があり、銀行口座情報も含まれるという。",
+    "text": "ドスパラ、727万人超の個人情報流出か　銀行口座情報も https://t.co/FCRl0zULTW",
+    "key_points": [],
+    "action": "ドスパラの利用歴があれば、公式発表を確認し、登録口座の取引明細を見直す。",
+    "links": [
+      {
+        "title": "CNET Japan: ドスパラ個人情報流出",
+        "url": "https://japan.cnet.com/article/35256902/",
+        "image": "https://pbs.twimg.com/news_img/2135864245539549184/FRiwi-WI?format=jpg&name=orig",
+        "short": "https://t.co/FCRl0zULTW"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2136024037490917561",
+    "url": "https://x.com/Tesla_Optimus_K/status/2136024037490917561",
+    "author": {
+      "name": "Tesla_Optimus",
+      "handle": "Tesla_Optimus_K"
+    },
+    "posted_at": "2026-12-24T08:59:50.000Z",
+    "saved_at": "2026-12-25T08:30:00+09:00",
+    "topic": "japan-tech",
+    "shelf_life": "news",
+    "tldr": "日経225でAIエージェントを本番運用するのは18社だけ",
+    "summary": "公開資料1,493本を集計した調査によると、日経225のうち生成AIの本番運用は149社だが、確認・判断・実行を担うエージェントの本番は18社で、その半分が製造業だという。",
+    "text": "日経225でAIエージェント本番は18社、「チャット止まり」が実態\n\nマーケティングプランナーが公開資料1493本からAI取り組み1288件を集計した調査だよ。日経225のうち生成AIを本番運用してる会社は149社（66%）。用途は情報検索38%、文書作成32%、データ分析20%。一方、確認・判断・実行を一連で担うAIエージェントの本番は18社だけ。試験・計画中を足しても50社。社外にエージェント製品を出してる会社は16社。名前だけのエージェントは除外してる。\n\n生成AIの本番率は金融95%、商社・小売り89%と高いのに、製造業は60%。なのにエージェント18社の半分は製造業で、日立製作所、富士通、パナソニックHD、味の素などが並ぶ。18社のうち12社はTOPIX100以外。TOPIX100は生成AI 67%なのにエージェントは6%、それ以外は生成AI 66%に対してエージェント9%。カプコンは発売前ゲーム検証、日東電工は経費精算チェックに使ってる。\n\nチャットは広がった。仕事の流れを任せてる会社は、まだ一握りだよ。\n\n#AIエージェント #日経225 #生成AI",
+    "key_points": [
+      "生成AI本番は66%、エージェント本番は18社。",
+      "エージェント18社の半分は製造業で、12社はTOPIX100以外。"
+    ],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HaSugyCbkAAGwqp.jpg",
+        "alt": "Image attached to the post"
+      }
+    ]
+  },
+  {
+    "id": "2135943295624700140",
+    "url": "https://x.com/tamura__54/status/2135943295624700140",
+    "author": {
+      "name": "田村｜採用担当が教える、エンジニアのキャリア",
+      "handle": "tamura__54"
+    },
+    "posted_at": "2026-12-24T03:39:00.000Z",
+    "saved_at": "2026-12-25T08:30:00+09:00",
+    "topic": "japan-tech",
+    "shelf_life": "evergreen",
+    "tldr": "エンジニア転職の書類通過率、リファラルは48%",
+    "summary": "採用担当の田村氏が、応募経路別の書類通過率を挙げる。大手への直接応募は9%、エージェント経由35%、リファラル48%。",
+    "text": "【エンジニア転職、応募経路別\"書類が通る率\"】\n\n直接応募（大手・人気）　9%\n直接応募（中堅）　　　22%\n転職サイト・スカウト　28%\nエージェント経由　　　35%\nリファラル（社員紹介）　48%",
+    "key_points": [
+      "直接応募（大手）9%、中堅22%、転職サイト・スカウト28%。",
+      "エージェント経由35%、リファラル48%。"
+    ],
+    "action": "応募先ごとに社員の知り合いがいないか探し、リファラルを一件頼んでみる。",
+    "links": [],
+    "media": []
+  },
+  {
+    "id": "2135992393132564718",
+    "url": "https://x.com/jijicom/status/2135992393132564718",
+    "author": {
+      "name": "時事ドットコム（時事通信ニュース）",
+      "handle": "jijicom"
+    },
+    "posted_at": "2026-12-24T06:54:05.000Z",
+    "saved_at": "2026-12-25T08:30:00+09:00",
+    "topic": "economics",
+    "shelf_life": "news",
+    "tldr": "植田日銀総裁、AI動向は利上げペースの判断で重要",
+    "summary": "時事通信によると、植田日銀総裁はAIを巡る動向が経済と物価に影響し、利上げペースを考える上で重要だと述べた。",
+    "text": "ＡＩ動向、利上げペース検討で重要　経済、物価に影響―植田日銀総裁\nhttps://t.co/GLTWtglgbf\n\n#時事通信 #ニュース #時事ドットコム",
+    "key_points": [],
+    "action": "",
+    "links": [
+      {
+        "title": "時事ドットコム: 植田日銀総裁の発言",
+        "url": "https://www.jiji.com/jc/article?k=2026122400804&g=eco",
+        "image": "https://pbs.twimg.com/news_img/2135992398358663168/4zfpDti1?format=jpg&name=orig",
+        "short": "https://t.co/GLTWtglgbf"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2135819393112383917",
+    "url": "https://x.com/maccosmo/status/2135819393112383917",
+    "author": {
+      "name": "Cosmo — Devran Uenal",
+      "handle": "maccosmo"
+    },
+    "posted_at": "2026-12-23T19:26:39.000Z",
+    "saved_at": "2026-12-25T08:30:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "evergreen",
+    "tldr": "Pectin runs macOS directly on a Raspberry Pi, no VM",
+    "summary": "Cosmo releases Pectin, a free open-source project that boots macOS directly on a Raspberry Pi, after weeks taking it from 0 to as much as 120 fps.",
+    "text": "This Mac is a Raspberry Pi.\n\nmacOS, running directly on a Pi. No VM.\nWaiting cut out. Nothing sped up.\n\nWeeks of late nights: 0 fps → 2 → 30 → up to 120.\n\nIt's called Pectin. Free and open source.\nhttps://t.co/BT2ik4Ml2I\n\nWith @camtheclarinet (Malum) and @geerlingguy https://t.co/wlFjhc4AyY",
+    "key_points": [
+      "No virtual machine: macOS runs on the Pi itself.",
+      "Built with Malum and Jeff Geerling."
+    ],
+    "action": "",
+    "links": [
+      {
+        "title": "GitHub repo: Cosmo/pectin",
+        "url": "https://github.com/Cosmo/pectin",
+        "image": "https://pbs.twimg.com/news_img/2135819396270723073/DOpDxcgL?format=jpg&name=orig",
+        "short": "https://t.co/BT2ik4Ml2I"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2135769105307226112/img/IjNZMjfR3mQRIHpY.jpg",
+        "alt": "Image attached to the post",
+        "link": "https://t.co/wlFjhc4AyY"
+      }
+    ]
+  },
+  {
+    "id": "2135519692412637518",
+    "url": "https://x.com/tomdcore/status/2135519692412637518",
+    "author": {
+      "name": "Tomás Correia",
+      "handle": "tomdcore"
+    },
+    "posted_at": "2026-12-22T23:35:45.000Z",
+    "saved_at": "2026-12-25T08:30:00+09:00",
+    "topic": "science",
+    "shelf_life": "evergreen",
+    "tldr": "Chronos dates a recording from the hum of the power grid",
+    "summary": "Tomás Correia's open-source OSINT tool Chronos matches the tiny frequency drift of the power grid, heard in audio or seen in light flicker, against public grid records to timestamp indoor media within five seconds.",
+    "text": "Every power grid changes slightly in frequency every second, which is captured by microphones at 50/60Hz on most videos, leaving an invisible fingerprint.\n\nYou can also see the same fingerprint from a silent video by measuring the invisible flicker of lights.\n\nThis alone lets us locate any media in time by matching the frequency fluctuations identity with power grid frequency records on public databases.\n\nThis is my new open-source OSINT tool called Chronos. Give it an indoor video or audio clip and it recovers the exact timestamp within 5 seconds (83% on 2-min benchmark recordings, and refuses to guess when no grid signal is present).\n\nThe video attached is a demo very noisy audio from an English pub in 2018 recorded on a phone. \n\nCheck it out! 🧵",
+    "key_points": [
+      "Grid frequency wobbles every second and leaves a fingerprint in recordings.",
+      "83% accuracy on two-minute benchmark clips; it declines to guess without a grid signal."
+    ],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2135519521452556288/img/tbJ6qnPlWe-KlvS1.jpg",
+        "alt": "Image attached to the post"
+      }
+    ]
+  },
+  {
+    "id": "2135866761631392004",
+    "url": "https://x.com/snowmaker/status/2135866761631392004",
+    "author": {
+      "name": "Jared Friedman",
+      "handle": "snowmaker"
+    },
+    "posted_at": "2026-12-23T22:34:53.000Z",
+    "saved_at": "2026-12-25T08:30:00+09:00",
+    "topic": "design",
+    "shelf_life": "evergreen",
+    "tldr": "How the Bay Works: six games about jobs that run San Francisco",
+    "summary": "Jared Friedman built six small games with 6.3 Astra about real Bay Area jobs, such as unloading a container ship in Oakland or moving the Golden Gate road zipper.",
+    "text": "I used 6.3 Astra to build How the Bay Works: 6 games about jobs that keep San Francisco running.\n\nYou can learn how to unload a container ship in Oakland,  drive the Road Zipper across the Golden Gate, or dig under the street without hitting a gas line.\n\nhttps://t.co/AEYeNzOZbm https://t.co/gHYnFbVdRa",
+    "key_points": [],
+    "action": "",
+    "links": [
+      {
+        "title": "How the Bay Works",
+        "url": "https://howthebayworks.com",
+        "image": "https://pbs.twimg.com/news_img/2135866766035492865/jkoMcgyz?format=jpg&name=orig",
+        "short": "https://t.co/AEYeNzOZbm"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2135864877600423936/img/U0m_ZI1mSaeYewc-.jpg",
+        "alt": "Image attached to the post",
+        "link": "https://t.co/gHYnFbVdRa"
+      }
+    ]
+  },
+  {
+    "id": "2136167335815975090",
+    "url": "https://x.com/SRSchmidgall/status/2136167335815975090",
+    "author": {
+      "name": "Samuel Schmidgall",
+      "handle": "SRSchmidgall"
+    },
+    "posted_at": "2026-12-24T18:29:15.000Z",
+    "saved_at": "2026-12-25T08:30:00+09:00",
+    "topic": "science",
+    "shelf_life": "news",
+    "tldr": "Google evaluates Gemini 4 across clinical benchmarks and six studies",
+    "summary": "Samuel Schmidgall shares a report on Gemini 4 in medicine, covering clinical benchmarks and six partner studies in genomics, wet-lab oncology and clinical care, with audits of remaining limits.",
+    "text": "Today we're sharing Capabilities of Gemini 4 in Medicine. We evaluate Gemini 4 across clinical benchmarks and six partner studies in genomics, wet-lab oncology, and clinical care, pairing cost-accuracy frontier gains with detailed audits of remaining limits. https://t.co/BjSk7Ayddr",
+    "key_points": [],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HaUv0QmasAA7V_X.jpg",
+        "alt": "Image attached to the post",
+        "link": "https://t.co/BjSk7Ayddr"
+      }
+    ]
+  },
+  {
+    "id": "2135968063904440360",
+    "url": "https://x.com/BrainsAndTennis/status/2135968063904440360",
+    "author": {
+      "name": "Peter Wang",
+      "handle": "BrainsAndTennis"
+    },
+    "posted_at": "2026-12-24T05:17:25.000Z",
+    "saved_at": "2026-12-25T08:30:00+09:00",
+    "topic": "science",
+    "shelf_life": "evergreen",
+    "tldr": "Frontier models beat neuroscience spike-extraction toolkits untuned",
+    "summary": "A former neuroscientist built open scientific tasks for systems neuroscience and found frontier models beat published calcium-imaging spike-extraction packages with no tuning, then released the benchmark.",
+    "text": "lost some sleep over this\n\ni initially wanted to create some valuable scientific tasks for systems neuroscience, because i saw a need for open-sourced,  high-quality, realistic, and complex scientific tasks to evaluate/train models, and because i was curious how much ai have upended my previous life. how hard could it be? models suck at theory of mind, theres likely some intelligence bottleneck for really hard, frontier science tasks right?\n\ni started with a task to extract spikes out of 2P Ca+2 images. this has historically spawned a fair number of highly cited papers nature/cell press - suite2p, CaImAn, OASIS, CASCADE, ENS2, C-spikes, etc, and was also my bread-and-butter. a little more than two years ago, i spent hours daily doing analysis on these longitudinal experiments, calibrating hyperparameters by hand across calcium sensors and indicators to maximize extraction quality across different mice. well, neon/carbon/astra/opus, with ground-truth spike times exposed for just three cells, absolutely shat on these toolkits, beating every published package or combination handily, with zero hyperparameter tuning. i didnt even tell them what indicator they were gonna be tested on. opus 5.6 graciously took 30 minutes to build frame alignment, soma segmentation with neighbor exclusion, baseline-drift removal, per cell indicator-response estimation, and spike deconvolution. astra 6.3 did it in 5 minutes\n\nim thinking ok what the hell, ok, fine, lets challenge these llms with a big boi: 3d living-2P to post-mortem EM alignment, a task that made a multi-institute consortium (MICrONS) hand-place 3k landmarks for alignment and then manually curate 15k neurons across 4 rounds over (very likely) multiple months. to make it stupidly hard (and realistic), models were given zero training labels, zero EM cell tables, zero fiducials, just one unlabeled sample sphere and offline np/scipy/torch\n\nneon did bad (0.18). older/small + gdm models (fable 5.2, opus 5.5, carbon) also did bad (0.42-0.51). whew ok, i dont suck at making challenging science tasks. and then came opus 5.6 and astra 6.2/6.3. these frontier llms solved every single test volume in 8-35 minutes, and matched human annotators 1-to-1 on ~85-90% of neurons, close to the MICrONs consortium's own human-agreement rate (~90% of the physical ceiling)\n\nyou may ask, howd they upheave a whole consortium-grade, multi-month manual labeling labor in under 30 minutes? opus 5.6 and astra 6.2/6.3 acted like actual rigorous experimentalists. they wrote scripts to render cross-sections, determined XY and axial Z-blur, and created their own synthetic controls - artificially rotating, flipping, and stretching the unlabelled samples to verify recovery before submitting. they werent perfect and theres still some algorithmic headroom, but i was testing medium effort, and the next gen of models will crush this task even harder\n\nso yea. two points i want to make to the neuroscience community\n\nif frontier llms can one-shot multi-month consortium efforts in under an hour, you CANNOT in good faith, in the tradition of systems neuroscientists using whatever gadgets at your exposal to explore the unknown, ignore llms. it's like using pitchforks to fight when there are tanks. you also get more accurate results -- much of the evergreen skepticism around mixed selectivity, representational drift, dense codes, and manifold dynamics hinge on signal extraction quality that generic tools and frozen “universal” checkpoints cannot calibrate away. now you can build bespoke tools tailored to your experiments. \n\ntwo, wet-lab neuroscience is going to start looking a lot like machine learning: labs will collect small, high-quality ground-truth splits per preparation (such as simultaneous pipette spikes or verified fiducial sub-volumes) to hill-climb bespoke analysis pipelines across a few agent runs, and then scale data collection toward far more ambitious experiments\n\ni lost sleep over this because i mourn the life that systems neurocientistists once had and im not sure i like what this means for the future of mainstream neuroscience, in which having more funding, more physical infra, and more human muscle alone may translates more easily to discoveries\n\ni will try to make some more tasks to really push model capabilities, but i am less confident in my abilities to break frontier models, conditioned on the tasks being realistic and useful \n\nwriteup, science, analysis, controls: https://t.co/Bhu31XdENT\ntasks: https://t.co/HbFGinLR9P",
+    "key_points": [
+      "Opus 5.6 built the full pipeline in 30 minutes; Astra 6.3 in five.",
+      "Tasks and benchmark are open-sourced as sysneurobench."
+    ],
+    "action": "",
+    "links": [
+      {
+        "title": "Off Policy: AI in neuroscience",
+        "url": "https://offpolicyinc.com/work/ai-in-neuro/",
+        "short": "https://t.co/Bhu31XdENT"
+      },
+      {
+        "title": "GitHub repo: offpolicyinc/sysneurobench",
+        "url": "https://github.com/offpolicyinc/sysneurobench",
+        "short": "https://t.co/HbFGinLR9P"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2135965327444127744/img/O1tsl3WUtAhwVK9g.jpg",
+        "alt": "Image attached to the post"
+      }
+    ]
+  },
+  {
+    "id": "2136027409245978691",
+    "url": "https://x.com/rui314/status/2136027409245978691",
+    "author": {
+      "name": "Rui Ueyama",
+      "handle": "rui314"
+    },
+    "posted_at": "2026-12-24T09:13:14.000Z",
+    "saved_at": "2026-12-25T08:30:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "news",
+    "tldr": "mold 3.1.0 adds macOS and Windows, links Chromium much faster",
+    "summary": "Rui Ueyama releases mold 3.1.0, the first version supporting macOS and Windows (beta), linking Chromium 1.7x faster than Apple's ld and 4x faster than link.exe.",
+    "text": "I've just released mold 3.1.0! This is the first release to support macOS and Windows. Both are still in beta, but mold already links Chromium 1.7x and 4x faster than Apple's ld and Microsoft's link.exe, respectively. Please report any bugs you find. https://t.co/STMPwnvSrA",
+    "key_points": [],
+    "action": "Try mold 3.1.0 as the linker on one macOS build and time it against ld.",
+    "links": [
+      {
+        "title": "mold v3.1.0 release notes",
+        "url": "https://github.com/rui314/mold/releases/tag/v3.1.0",
+        "image": "https://pbs.twimg.com/news_img/2135967974611951616/XZ5zK7_G?format=jpg&name=orig",
+        "short": "https://t.co/STMPwnvSrA"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2136089035626180962",
+    "url": "https://x.com/yusukebe/status/2136089035626180962",
+    "author": {
+      "name": "Yusuke Wada",
+      "handle": "yusukebe"
+    },
+    "posted_at": "2026-12-24T13:18:07.000Z",
+    "saved_at": "2026-12-25T08:30:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "news",
+    "tldr": "Hono middleware moves to Vite+, lint 15x faster",
+    "summary": "Yusuke Wada moves honojs/middleware from ESLint, Prettier, Turborepo and tsdown to Vite+, cutting lint from 28.7s to 1.9s and the CI check job by 2-3x.",
+    "text": "We're moving honojs/middleware from ESLint, Prettier, Turborepo, and tsdown to Vite+\n\nLint is 15x faster: 28.7s → 1.9s. The CI check job is 2–3x faster! https://t.co/oMLCSQYDVV",
+    "key_points": [],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HaTpeuyacAA6hL9.jpg",
+        "alt": "Image attached to the post",
+        "link": "https://t.co/oMLCSQYDVV"
+      }
+    ]
+  },
+  {
+    "id": "2136138336209432857",
+    "url": "https://x.com/yetone/status/2136138336209432857",
+    "author": {
+      "name": "yetone",
+      "handle": "yetone"
+    },
+    "posted_at": "2026-12-24T16:34:01.000Z",
+    "saved_at": "2026-12-25T08:30:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "news",
+    "tldr": "Alma 开源：桌面、移动端和服务端代码，MIT 协议",
+    "summary": "yetone 将 Alma 开源，包括桌面端、iOS、Android 和服务端代码，采用 MIT 协议。",
+    "text": "Alma 开源了。\n\n桌面端、iOS、Android 和服务端的代码都在这里，MIT 协议。\n\nhttps://t.co/Bc3dpRERYT https://t.co/HNOkkbyZSS",
+    "key_points": [],
+    "action": "",
+    "links": [
+      {
+        "title": "GitHub repo: yetone/alma",
+        "url": "https://github.com/yetone/alma",
+        "image": "https://pbs.twimg.com/news_img/2136138338491052032/njPvWoe0?format=jpg&name=orig",
+        "short": "https://t.co/Bc3dpRERYT"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2136138208962617348/img/iv4srJ7A8NlEWZjw.jpg",
+        "alt": "Image attached to the post",
+        "link": "https://t.co/HNOkkbyZSS"
+      }
+    ]
+  },
+  {
+    "id": "2135995640652120534",
+    "url": "https://x.com/DDIndialive/status/2135995640652120534",
+    "author": {
+      "name": "DD India",
+      "handle": "DDIndialive"
+    },
+    "posted_at": "2026-12-24T07:07:00.000Z",
+    "saved_at": "2026-12-25T08:30:00+09:00",
+    "topic": "history",
+    "shelf_life": "evergreen",
+    "tldr": "Huge pebble mosaic found where Aristotle taught Alexander",
+    "summary": "DD India reports archaeologists found a 1,615-square-foot pebble mosaic of a geometric garden with nymphs at the Royal Gymnasium of Mieza in northern Greece.",
+    "text": "Archaeologists in northern Greece just uncovered a breathtaking 1,615-sq-ft pebble mosaic at the Royal Gymnasium of Mieza-the very school where Aristotle taught Alexander the Great. Depicting a geometric \"paradise garden\" with intricate flowers and gold-adorned nymphs, it’s one of the largest artworks of its kind from the Classical era. \n\n#Archaeology #AlexanderTheGreat #AncientGreece #History #Discovery",
+    "key_points": [],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2135992623332814848/img/hmrkhuviI3USAEGD.jpg",
+        "alt": "Image attached to the post"
+      }
+    ]
+  },
+  {
+    "id": "2136111049598173201",
+    "url": "https://x.com/301arm/status/2136111049598173201",
+    "author": {
+      "name": "301🇦🇲",
+      "handle": "301arm"
+    },
+    "posted_at": "2026-12-24T14:45:35.000Z",
+    "saved_at": "2026-12-25T08:30:00+09:00",
+    "topic": "history",
+    "shelf_life": "evergreen",
+    "tldr": "A 2,700-year-old bakery with tonir-like ovens found in Armenia",
+    "summary": "An Armenian-Polish dig at Urartian Argishtikhinili found a room with three clay ovens like today's tonirs, charred grain and huge storage jars, likely large-scale bread production.",
+    "text": "A joint Armenian-Polish archaeological expedition has uncovered what researchers believe to be a 2,700-year-old bakery at the ancient city of Argishtikhinili, near the village of Nor Armavir in Armenia’s Armavir Province.\n\nDuring excavations conducted in May and June 2026, archaeologists uncovered a 6.5-by-5.5-meter room containing three clay ovens resembling traditional Armenian tonirs. A fourth oven is believed to remain beneath an unexcavated section of the structure.\n\nResearchers recovered charred remains of wheat, barley, millet and lentils, along with stone grinding tools, mortars and fragments of large storage vessels with capacities exceeding 1,000 liters.\n\nThe findings suggest that the facility was used for large-scale bread production and the preparation of other grain-based dishes. Archaeologists believe it may have supplied food to the city’s inhabitants or soldiers stationed at the fortress, possibly operating under the supervision of local authorities.\n\nArgishtikhinili was founded by King Argishti I of the Kingdom of Van (Urartu) around 774 BC, approximately two decades before the traditional founding date of Rome.\n\nThe discovery provides further insight into food production, urban organization and culinary practices in the Armenian Highlands nearly three millennia ago. The resemblance of the ancient ovens to traditional Armenian tonirs is particularly notable, as tonirs remain an integral part of Armenian bread-making culture today.\n\nIn 2014, UNESCO inscribed the preparation, meaning and appearance of traditional Armenian lavash on its Representative List of the Intangible Cultural Heritage of Humanity.\n\nPhoto credits: Patryk Okrajek and Mateusz Iskra / Polish Centre of Mediterranean Archaeology, University of Warsaw.",
+    "key_points": [
+      "The city was founded around 774 BC, about 20 years before Rome's traditional date.",
+      "The ovens resemble the tonirs still used for lavash."
+    ],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HaT9q_nW4AEbgJl.jpg",
+        "alt": "Image attached to the post"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HaT9q_nWsAAYuox.jpg",
+        "alt": "Image attached to the post"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HaT9q_qXkAAZgT_.jpg",
+        "alt": "Image attached to the post"
+      }
+    ]
+  },
+  {
+    "id": "2136092052337160620",
+    "url": "https://x.com/drgabriellelyon/status/2136092052337160620",
+    "author": {
+      "name": "Dr. Gabrielle Lyon",
+      "handle": "drgabriellelyon"
+    },
+    "posted_at": "2026-12-24T13:30:06.000Z",
+    "saved_at": "2026-12-25T08:30:00+09:00",
+    "topic": "health",
+    "shelf_life": "evergreen",
+    "tldr": "Food contaminants linked to hypertension in 108,000 French adults",
+    "summary": "A PLOS Medicine study combined 20,000 food products with diet records of 108,000 French adults and found several of 51 chemical contaminants associated with hypertension and heart disease over eight years.",
+    "text": "A new study in PLOS Medicine looked at about 20,000 food products and combined it with dietary records from over 108,000 French adults to determine if there were any associations between 51 common chemical contaminants (like PFAS, brominated flame retardants, acrylamide, and polycyclic aromatic hydrocarbons) and health outcomes over a median follow-up of eight years (DOI: 10.1371/journal.pmed.1004988).\n\nEven after accounting for numerous dietary and lifestyle factors, associations were seen for several of these chemicals and the development of hypertension, cardiovascular disease, and type 2 diabetes. And some of these associations persisted after correction for multiple comparisons (24 with hypertension, 7 with CVD, and zero with diabetes).\n\nNow, obviously processed foods are not the only source of these chemicals, so I think it would be really interesting to see the relative contributions of different sources of exposure to health risk. This could help inform public health priorities.",
+    "key_points": [
+      "After multiple-comparison correction: 24 links with hypertension, 7 with CVD, none with diabetes.",
+      "Associations, not proof of cause; food is only one exposure source."
+    ],
+    "action": "",
+    "links": [],
+    "media": []
+  },
+  {
+    "id": "2136170652172476636",
+    "url": "https://x.com/SEAEnergyNews/status/2136170652172476636",
+    "author": {
+      "name": "SEA Energy News",
+      "handle": "SEAEnergyNews"
+    },
+    "posted_at": "2026-12-24T18:42:26.000Z",
+    "saved_at": "2026-12-25T08:30:00+09:00",
+    "topic": "economics",
+    "shelf_life": "news",
+    "tldr": "Grid investment may double to $600 billion a year by 2030",
+    "summary": "A Bernstein report says global spending on electricity grids could rise from about $300 billion to $600 billion a year by 2030, driven by renewables, data centres and electrification.",
+    "text": "Global investment in electricity grids may nearly double to around $600 billion annually by 2030 from the current $300 billion, as rising power demand from renewable energy, data centres and industrial electrification puts increasing pressure on transmission infrastructure, according to a report by Bernstein. https://t.co/60yC1Idbgy",
+    "key_points": [],
+    "action": "",
+    "links": [
+      {
+        "title": "ET EnergyWorld: global grid investment",
+        "url": "https://energy.economictimes.indiatimes.com/news/power/global-power-grid-investment-may-double-to-600-billion-annually-by-2030-bernstein/137004383",
+        "short": "https://t.co/60yC1Idbgy",
+        "image": "https://pbs.twimg.com/card_img/2136170655129403392/50s0dDsW?format=jpg&name=800x419"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2136065834376143019",
+    "url": "https://x.com/Hanasaku_Yuri/status/2136065834376143019",
+    "author": {
+      "name": "Victoria 🇺🇦 🇵🇸",
+      "handle": "Hanasaku_Yuri"
+    },
+    "posted_at": "2026-12-24T11:45:55.000Z",
+    "saved_at": "2026-12-25T08:30:00+09:00",
+    "topic": "culture",
+    "shelf_life": "evergreen",
+    "tldr": "A US state named after a string of letters that sounded cool",
+    "summary": "A linguistics fan notes that one US state's name comes from letters that simply sounded good, rarer than names that are drifted nouns from other languages.",
+    "text": "I think it's so cool how there's a US state whose etymology is \"string of letters that sounded cool.\" Way rarer than one would think compared to \"descriptive noun obscured by linguistic drift or because you don't speak the language\"",
+    "key_points": [],
+    "action": "",
+    "links": [],
+    "media": []
   }
 ]
