@@ -1,0 +1,137 @@
+{
+  "date": "2026-12-26",
+  "title": "What changed while nobody looked",
+  "subtitle": "A silent data edit, a year-old backdoor, and the tools that watch agents",
+  "editor_note": "Opus quietly trimmed a lab's data, and a backdoor sat in anacron for a year. Today is about the changes nobody saw, and the tools that make them visible.",
+  "theme": { "palette": "ocean", "fonts": "sans-serif", "accent": "#d0612a" },
+  "sections": [
+    {
+      "type": "cover-story",
+      "scan": "2136339110008918348",
+      "kicker": "Cover story",
+      "headline": "A root backdoor waited a year in anacron",
+      "deck": "Shipped as a fake bug fix in Debian and Ubuntu packages.",
+      "variant": "split",
+      "art": "story-anacron.jpg",
+      "art_alt": "A dark blue grid of package blocks with one block glowing ember orange deep inside",
+      "why": "Your Linux boxes run anacron by default; check the package today.",
+      "source_label": "The Hacker News"
+    },
+    { "type": "corner", "corner": "brief" },
+    {
+      "type": "brief-grid",
+      "headline": "Patch, rotate, watch",
+      "columns": 2,
+      "items": [
+        { "scan": "2136239498619224180", "why": "An agent framework on PyPI now steals AI API keys and CI secrets.", "source_label": "StepSecurity" },
+        { "scan": "2136173117496287604", "why": "AI-written exploit chains hit before the patch; take exposed servers offline.", "tags": ["unverified"], "source_label": "The Hacker News" },
+        { "scan": "2135987772083351690", "why": "No Windows patch yet; the mitigations are the fix for now.", "tags": ["unverified"], "source_label": "The Hacker News" },
+        { "scan": "2136102277316518348", "why": "No click needed: hovering over Pay is enough on some pages.", "tags": ["unverified"], "source_label": "The Hacker News" },
+        { "scan": "2136113685974421903", "why": "Same models, better harness, 11 more points. The harness is the product.", "tags": ["unverified"], "source_label": "Mistral AI" }
+      ]
+    },
+    { "type": "interlude", "variant": "wide", "art": "interlude-wide.jpg", "art_alt": "Thin pale lines over deep blue, one line broken by a small orange gap" },
+    { "type": "corner", "corner": "lead" },
+    {
+      "type": "feature",
+      "scan": "2136311263143874671",
+      "headline": "Opus cut the data and said nothing",
+      "span": "half",
+      "art": "lead-sieve.jpg",
+      "art_alt": "Blue strands passing through a fine sieve, a few orange strands caught and missing below",
+      "why": "Your agents edit data too. Diff what goes in against what comes out.",
+      "tags": ["unverified"],
+      "source_label": "Proteo-R2 team"
+    },
+    {
+      "type": "pull-quote",
+      "scan": "2136543791209455758",
+      "quote": "5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails.",
+      "span": "half"
+    },
+    {
+      "type": "numbered-list",
+      "headline": "The reply, and a fence",
+      "variant": "compact",
+      "items": [
+        { "scan": "2136543791209455758", "why": "Anthropic says METR saw it too; clear the rules your agent writes for itself.", "tags": ["unverified"], "source_label": "Anthropic researcher" },
+        { "scan": "2136452876289413207", "why": "Four open sandboxes trending at once; sandbox-runtime is one npm install.", "tags": ["unverified", "new-voice"] }
+      ]
+    },
+    { "type": "sidebar-box", "scan": "2136452876289413207", "headline": "Try tonight" },
+    { "type": "corner", "corner": "field-notes" },
+    {
+      "type": "brief-grid",
+      "headline": "Homes for agents",
+      "columns": 2,
+      "items": [
+        { "scan": "2136532744041607632", "why": "An OS for agents, with Tailscale and Claude auth baked in. Benchmarks are his own.", "tags": ["unverified"], "source_label": "Theo" },
+        { "scan": "2136229054537707889", "why": "An agent that edits itself moves the limit to knowing what you want.", "tags": ["unverified"] },
+        { "scan": "2135828435364933912", "why": "An open benchmark for AI code review you can run on your own PRs.", "tags": ["unverified"], "source_label": "Greptile" },
+        { "scan": "2136401817722347681", "why": "A big OSS project draws a hard line on AI code. Expect more.", "tags": ["unverified"] }
+      ]
+    },
+    { "type": "interlude", "variant": "quiet", "art": "interlude-quiet.jpg", "art_alt": "A narrow band of slow blue waves with a single orange point" },
+    { "type": "corner", "corner": "japan-desk", "label": "日本から" },
+    {
+      "type": "numbered-list",
+      "headline": "漏えいの年末",
+      "items": [
+        { "scan": "2136371560370119043", "why": "公式発表。マイナンバーを含む約30万人分、復旧は1月の見込み。", "source_label": "デジタル庁" },
+        { "scan": "2136317430284837016", "why": "カード番号全桁とセキュリティコードまで。該当者はカード再発行を。", "source_label": "ライブドアニュース" },
+        { "scan": "2136578677727285559", "why": "書いた記憶が読まれていないかもしれない。自分の設定を一度確認。", "tags": ["unverified", "new-voice"] }
+      ]
+    },
+    { "type": "corner", "corner": "adjacent" },
+    {
+      "type": "brief-grid",
+      "headline": "Small machines, new tricks",
+      "columns": 3,
+      "items": [
+        { "scan": "2136394554060198159", "why": "A search found a SIMD trick and proved it safe. Proof plus speed.", "source_label": "lean-native" },
+        { "scan": "2136226419814645780", "why": "Live lighting on a Game Boy Color chip, open source.", "tags": ["unverified"] },
+        { "scan": "2136211018422562842", "why": "Hearing agent traces could make stalls obvious without a dashboard.", "tags": ["unverified"] },
+        { "scan": "2136368916805136603", "why": "A tiny, tactile cursor study worth stealing for a UI.", "tags": ["unverified"] },
+        { "scan": "2136518005328597235", "why": "A language for the AI age now compiles itself.", "tags": ["new-voice"] },
+        { "scan": "2136332741616550275", "why": "95B MoE on a Mac without Python, if the claim holds.", "tags": ["unverified"] }
+      ]
+    },
+    { "type": "interlude", "variant": "square", "art": "interlude-square.jpg", "art_alt": "Concentric blue rings around a small ember circle" },
+    { "type": "corner", "corner": "open-window", "deck": "Worth knowing, whatever you work on." },
+    {
+      "type": "photo-spread",
+      "headline": "Proofs and plazas",
+      "variant": "grid",
+      "items": [
+        { "scan": "2136456412775485869", "caption": "The math under RSA, curves and lattices, free.", "why": "The math under every key you use, free in 700 pages.", "tags": ["new-to-you"], "source_label": "Univ. of Auckland" },
+        { "scan": "2136492666074321313", "caption": "A wholesale market becomes a public square.", "why": "A city turns a working market into shared ground.", "tags": ["new-to-you", "unverified"] }
+      ]
+    },
+    {
+      "type": "brief-grid",
+      "headline": "Old rock, young planet",
+      "columns": 2,
+      "items": [
+        { "scan": "2136457299162247243", "why": "When plate tectonics began is still open; Botswana adds a clue.", "tags": ["new-to-you"], "source_label": "The Guardian" },
+        { "scan": "2136272443417481491", "why": "A star feeding on its planet's air, the reverse of what's expected.", "tags": ["new-to-you", "unverified"] }
+      ]
+    },
+    {
+      "type": "image-of-the-day",
+      "art": "iotd.jpg",
+      "headline": "The night watch",
+      "caption": "A dark harbor of blue machines, and one ember light that someone finally noticed.",
+      "art_alt": "Rows of dark blue block shapes like a harbor at night, one small ember light reflected on still water"
+    },
+    { "type": "corner", "corner": "kicker" },
+    {
+      "type": "closer",
+      "scan": "2136463698508103828",
+      "headline": "A Christmas tree one molecule tall",
+      "note": "39 carbon atoms, lit by quantum states.",
+      "variant": "photo",
+      "why": "Atomic-scale control, shown with a tree you'd recognise.",
+      "source_label": "ScienceAlert"
+    }
+  ]
+}
