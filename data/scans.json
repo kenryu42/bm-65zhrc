@@ -33378,5 +33378,802 @@
       }
     ],
     "media": []
+  },
+  {
+    "id": "2136923689232855137",
+    "url": "https://x.com/trq212/status/2136923689232855137",
+    "author": {
+      "name": "Thariq",
+      "handle": "trq212"
+    },
+    "posted_at": "2026-12-26T20:34:44.000Z",
+    "saved_at": "2026-12-27T08:20:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "evergreen",
+    "tldr": "Make the agent list the design calls it made on its own",
+    "summary": "Thariq (Claude Code team) shares a prompt that asks the agent to log every taste and design decision it made that the prompt didn't cover, with the options it rejected.",
+    "text": "a prompt I've been liking to avoid slop:\n\nwhile implementing this, keep a running list of the taste and design decisions you run into that weren't in my prompt. Output them for me at the end, along with the other options you considered for each one.",
+    "key_points": [
+      "Unstated decisions are where slop hides; asking for them makes them reviewable.",
+      "Seeing rejected options lets you overrule a choice without rereading the diff."
+    ],
+    "action": "Append the prompt to your next Claude Code task and review its decision list before merging.",
+    "links": [],
+    "media": []
+  },
+  {
+    "id": "2136922186317496670",
+    "url": "https://x.com/rauchg/status/2136922186317496670",
+    "author": {
+      "name": "Guillermo Rauch",
+      "handle": "rauchg"
+    },
+    "posted_at": "2026-12-26T20:28:45.000Z",
+    "saved_at": "2026-12-27T08:20:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "evergreen",
+    "tldr": "Building with AI is easy; signing off on it is the hard part",
+    "summary": "Guillermo Rauch argues that AI makes producing software cheap, but shipping, maintaining and securing even a tiny CLI still carries a huge correctness and supply-chain surface.",
+    "text": "Most people will produce miracles with AI, that they'll quickly forget about and get bored of.\n\nWhat no one is advertising is that software is still extraordinarily difficult to 'sign off on'. Meaning, you ship it to production, maintain, and sweat the details of.\n\nEven the most innocent, smallest CLI program you can produce has a *spectacularly large* security and correctness surface. \n\nEach thing you 'release' or dependency you replace is a mini-pandora box. From securing the supply chain of the program, through the release lifecycle, to keeping up with the most dynamic security landscape in history (think: post-quantum cryptography), to thoroughly enunciating its invariants and proving them.\n\nThe alpha seems to be in producing one of these miracles and seeing them all the way through.",
+    "key_points": [
+      "Every release or replaced dependency opens new security and correctness work.",
+      "The edge is in carrying one AI-built thing all the way to production."
+    ],
+    "action": "",
+    "links": [],
+    "media": []
+  },
+  {
+    "id": "2136927535631900793",
+    "url": "https://x.com/github/status/2136927535631900793",
+    "author": {
+      "name": "GitHub",
+      "handle": "github"
+    },
+    "posted_at": "2026-12-26T20:50:01.000Z",
+    "saved_at": "2026-12-27T08:20:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "news",
+    "tldr": "GitHub bug bounty doubled to 4,100 reports in 2026, AI-assisted",
+    "summary": "GitHub says its Security Bug Bounty got more than 4,100 submissions in 2026, over double 2025, partly from AI-assisted research, and paid $967,280.",
+    "text": "The GitHub Security Bug Bounty program turns 12, and 2026 was one of its busiest years.\n\nResearchers sent in more than 4,100 submissions, more than double all of 2025, driven in part by AI-assisted research. We awarded $967,280 in bounties.\n\nOur advice to researchers is to use whatever tools help, then validate your findings and show real impact. We also restructured the program with a renewed focus on VIP researchers.\n\nGet the full year in review and find out what changed for researchers. 🔍\nhttps://t.co/2ap3VjnlXa",
+    "key_points": [
+      "Submissions more than doubled year over year.",
+      "GitHub asks researchers to validate findings and show real impact."
+    ],
+    "action": "",
+    "links": [
+      {
+        "title": "GitHub blog: 12 years of the Security Bug Bounty",
+        "url": "https://github.blog/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/",
+        "short": "https://t.co/2ap3VjnlXa"
+      }
+    ],
+    "media": [],
+    "pick": true
+  },
+  {
+    "id": "2136909286580322472",
+    "url": "https://x.com/charliermarsh/status/2136909286580322472",
+    "author": {
+      "name": "Charlie Marsh",
+      "handle": "charliermarsh"
+    },
+    "posted_at": "2026-12-26T19:37:30.000Z",
+    "saved_at": "2026-12-27T08:20:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "news",
+    "tldr": "Agent-built languages show easy memory-safety holes",
+    "summary": "Charlie Marsh (Astral) says it has been easy to find serious memory-safety bugs and soundness holes in the new agent-implemented languages, sometimes by tweaking a fixed repro.",
+    "text": "It’s been very easy to find serious memory safety bugs and soundness holes in the current generation of agent-implemented languages.\n\nEven for cases that have been reported / fixed, you can sometimes trigger (e.g.) a use-after-free just by tweaking the repro slightly.",
+    "key_points": [
+      "A fixed use-after-free can come back with a slightly changed repro."
+    ],
+    "action": "",
+    "links": [],
+    "media": []
+  },
+  {
+    "id": "2136624883949842679",
+    "url": "https://x.com/theo/status/2136624883949842679",
+    "author": {
+      "name": "Theo - t3.gg",
+      "handle": "theo"
+    },
+    "posted_at": "2026-12-26T00:47:23.000Z",
+    "saved_at": "2026-12-27T08:20:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "news",
+    "tldr": "T3 Code 0.1.18 adds a /secret command for agents",
+    "summary": "Theo's T3 Code 0.1.18 ships 2,300+ changes: lower RAM with Claude, a Copilot overhaul, close-to-tray background agents, and /secret to hand secrets to agents via 1Password.",
+    "text": "T3 Code 0.1.18 is now live! Over 2,300 changes in this release, including:\n\n- T3 Code Wrapped (see below)\n- Massive reductions in RAM usage with Claude, less CPU overall, and over 390 additional perf wins\n- Complete overhaul of Copilot integration\n- \"Close to tray\" to let agents run in background\n- Proper right-click \"copy\" files from remote envs\n- /secret to pass secrets to agents (with 1password integration!)\n- Over 2,300 additional changes, fixes, and more\n\nMerry Christmas y'all 🫡",
+    "key_points": [
+      "/secret passes credentials to agents through 1Password instead of pasting them.",
+      "Agents can keep running in the background from the tray."
+    ],
+    "action": "",
+    "links": [
+      {
+        "title": "Quoted post by @theo",
+        "url": "https://x.com/theo/status/2136618120941093268"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2136853601142341794",
+    "url": "https://x.com/handotdev/status/2136853601142341794",
+    "author": {
+      "name": "Han Wang",
+      "handle": "handotdev"
+    },
+    "posted_at": "2026-12-26T15:56:13.000Z",
+    "saved_at": "2026-12-27T08:20:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "news",
+    "tldr": "Vessel is an MIT React framework on a Blood-native server",
+    "summary": "Han Wang launches Vessel, an open-source React framework with a server written in Blood; the team claims 18x Next.js App Router speed in its own catalog benchmark.",
+    "text": "We built Vessel, the fastest React framework\n\nPowered by a native server written in Blood\n\n• 18× faster than Next.js App Router in our catalog benchmark\n• Forms work with zero JS\n• Server-rendered by default\n• 883 KB SDK\n\nOpen source under MIT\n\nhttps://t.co/rJcp5wH7fz https://t.co/kzg9KRqzQH",
+    "key_points": [
+      "Forms work with zero JS and pages are server-rendered by default.",
+      "The 18x figure is the team's own benchmark."
+    ],
+    "action": "",
+    "links": [
+      {
+        "title": "Vessel: the fastest React framework",
+        "url": "https://vesseljs.com",
+        "image": "https://pbs.twimg.com/news_img/2136853610617307136/38yhEpyn?format=jpg&name=orig",
+        "short": "https://t.co/rJcp5wH7fz"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2136853563401973760/img/YN0yVqBR5sQRS-m7.jpg",
+        "alt": "Video poster frame",
+        "link": "https://t.co/kzg9KRqzQH"
+      }
+    ]
+  },
+  {
+    "id": "2136900444899205232",
+    "url": "https://x.com/theo/status/2136900444899205232",
+    "author": {
+      "name": "Theo - t3.gg",
+      "handle": "theo"
+    },
+    "posted_at": "2026-12-26T19:02:22.000Z",
+    "saved_at": "2026-12-27T08:20:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "evergreen",
+    "tldr": "Stock Claude Code, Codex and six skills beat elaborate setups",
+    "summary": "Theo says he runs stock Claude Code, Codex and Antigravity with about six workflow skills, and that people with elaborate custom setups rarely ship.",
+    "text": "I rock stock Claude Code, Codex and Antigravity. Just have like 6 skills for specific workflows I like (and T3 Code for controlling it all)\n\nAll the people I’ve seen with crazy custom setups tend to never actually ship anything https://t.co/xNsG6cVsTf",
+    "key_points": [
+      "A small set of workflow skills covers most needs."
+    ],
+    "action": "",
+    "links": [
+      {
+        "title": "Quoted post by @thdxr",
+        "url": "https://x.com/thdxr/status/2136838792271282384",
+        "short": "https://t.co/xNsG6cVsTf"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2136603389522001983",
+    "url": "https://x.com/GeoffreyHuntley/status/2136603389522001983",
+    "author": {
+      "name": "geoff",
+      "handle": "GeoffreyHuntley"
+    },
+    "posted_at": "2026-12-25T23:21:58.000Z",
+    "saved_at": "2026-12-27T08:20:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "evergreen",
+    "tldr": "A second agent checks the main agent every 15 minutes",
+    "summary": "Geoffrey Huntley pairs a /goal agent with a second agent that reviews the main thread's trajectory every 15 minutes, reports progress and steers it when it struggles.",
+    "text": "been playing around with this pattern:\n\nfor every unit of work:\n\nmain agent = /goal build something \n\nsecond agent = automation which runs every 15mins that studies main thread trajectory, report what has been built, if directionally on right path, what’s next on the road map, where has main agent been struggling, update the main agent with guidance if required or would help main agent.",
+    "key_points": [
+      "A periodic reviewer catches drift that one long agent run misses."
+    ],
+    "action": "Set a 15-minute scheduled agent to summarize your main agent's thread and flag where it is stuck.",
+    "links": [],
+    "media": []
+  },
+  {
+    "id": "2136838792271282384",
+    "url": "https://x.com/thdxr/status/2136838792271282384",
+    "author": {
+      "name": "dax",
+      "handle": "thdxr"
+    },
+    "posted_at": "2026-12-26T14:57:23.000Z",
+    "saved_at": "2026-12-27T08:20:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "evergreen",
+    "tldr": "The opencode team ships everything on a vanilla setup",
+    "summary": "Dax says everyone on the opencode team uses a plain, unmodified opencode setup to build what they ship, and suggests that should make people doubt heavy setup advice.",
+    "text": "i hope we’ve gained some credibility over the last few months in terms of producing software with agents\n\neveryone on our team uses a vanilla opencode setup to produce everything you’re seeing\n\nshould make you wonder about all the opinions and advice you’re constantly seeing",
+    "key_points": [],
+    "action": "",
+    "links": [],
+    "media": []
+  },
+  {
+    "id": "2136724596313477263",
+    "url": "https://x.com/lencx_/status/2136724596313477263",
+    "author": {
+      "name": "lencx",
+      "handle": "lencx_"
+    },
+    "posted_at": "2026-12-26T07:23:36.000Z",
+    "saved_at": "2026-12-27T08:20:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "evergreen",
+    "tldr": "AI-speed apps fit date versions better than SemVer",
+    "summary": "lencx argues that with AI coding, internal iteration outruns releases, so for user-facing apps he now uses calendar versions like v26.1225.1 and keeps SemVer for SDKs and libraries.",
+    "text": "分享一个关于软件版本号的小技巧。\n\n以前开发软件，大家都习惯用 v0.1.0、v1.0.0 这类语义化版本号（SemVer），采用「主版本号(X).次版本号(Y).修订号(Z)」的格式。简单来说，涉及不兼容的 API 变更就升级主版本号，向后兼容的功能新增就升级次版本号，修复 Bug 就升级修订号。\n\n自从全面进入 AI Coding 时代，我发现了一个挺有意思现象。有时候只是想让 AI 帮忙 Fix 个 Bug，结果修着修着，顺手重构了代码，调整了几轮数据结构，甚至还加了个新功能。\n\nAI 最喜欢干的事：软件版本号跟着数据结构一起升级，新版还没来得及发布，版本号倒是先迭代了 N 个。\n\nAI Coding 让开发迭代的频率和软件发布的频率变得越来越割裂。\n\n如果是 SDK 或者开源依赖库，考虑到兼容性问题，我依然会选择 SemVer。但对于直接面向用户、迭代频繁的应用，我现在更倾向于使用日期版本（CalVer）。\n\n比如 v26.1225.1，采用「年(YY).月日(MMDD).当日发布序号(R)」的格式。哪怕当天内部构建了 100 次，第一次正式发布依然是 v26.1225.1。如果发现有个 Bug，当天又发了一版，那就是 v26.1225.2。\n\n跟着日期走，一切都变得简单了。发版时不用纠结是新增功能还是 Fix Bug，用户反馈问题时，看一眼版本号就知道他用的是哪天的版本。\n\n版本号记录什么时候发布，更新日志记录更新了什么。有意思的是，Codex App 用的就是 26.1209 这类日期版本号，而 Codex CLI 则用 0.180.0 这类版本号。\n\n随着 AI Coding 让软件迭代越来越快，我感觉日期版本大概率会成为未来应用软件版本管理的主流方式。",
+    "key_points": [
+      "The version number says when it shipped; the changelog says what changed.",
+      "Codex App uses date versions while Codex CLI uses SemVer."
+    ],
+    "action": "Try a YY.MMDD.N version scheme on one fast-moving app and keep SemVer for libraries.",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HaciqZabsAA0e2-.png",
+        "alt": "Photo from the post"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HacmNtGacAAyyrj.png",
+        "alt": "Photo from the post"
+      }
+    ]
+  },
+  {
+    "id": "2136683592394916113",
+    "url": "https://x.com/gengdaJ/status/2136683592394916113",
+    "author": {
+      "name": "逸尘",
+      "handle": "gengdaJ"
+    },
+    "posted_at": "2026-12-26T04:40:40.000Z",
+    "saved_at": "2026-12-27T08:20:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "news",
+    "tldr": "Reed connects chat apps and agent logs as one agent data layer",
+    "summary": "gengdaJ open-sources Reed, a data layer that connects WeChat, QQ, Feishu/Lark, Gmail and raw Codex, Claude Code and Antigravity transcripts for agent memory; free for personal use.",
+    "text": "把我自己的半步RSI系统的数据底座的大半部分也开源出来了，彻底打通个人微信、企业微信、QQ、飞书、Lark、Gmail、Codex原始对话、Claude Code原始对话、Antigraivty原始对话。\n\n把仓库丢给你的Agent就能接上，基本上能够满足绝大多数人的底层数据源需求，能够持久“记忆”和“实时读取”。\n\n命名为Reed（个人使用免费，商用需要授权）：https://t.co/ix3w4CQ7xS  感谢大家帮我点个star🌟\n\n这一套可以和Mote（https://t.co/g7XC98y3du）进行联动，其实在我自己本地的Mote已经是整个半步RSI系统的命名了，底座是满血版Reed，再加上和我的业务串联，整个效率是很恐怖的。\n\n但是这个我就不开源了，大家感兴趣的自己研究Reed和Mote就行。",
+    "key_points": [
+      "Commercial use needs a license.",
+      "Pairs with the author's Mote project."
+    ],
+    "action": "",
+    "links": [
+      {
+        "title": "GitHub repo: mcncarl/Reed",
+        "url": "https://github.com/mcncarl/Reed",
+        "short": "https://t.co/ix3w4CQ7xS"
+      },
+      {
+        "title": "GitHub repo: mcncarl/Mote",
+        "url": "https://github.com/mcncarl/Mote",
+        "short": "https://t.co/g7XC98y3du"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/Hab6FG0bQAAQ74o.jpg",
+        "alt": "Photo from the post"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HacFHvlbIAAOOIB.jpg",
+        "alt": "Photo from the post"
+      }
+    ]
+  },
+  {
+    "id": "2136832678183760014",
+    "url": "https://x.com/Jack2g0/status/2136832678183760014",
+    "author": {
+      "name": "Jack",
+      "handle": "Jack2g0"
+    },
+    "posted_at": "2026-12-26T14:33:05.000Z",
+    "saved_at": "2026-12-27T08:20:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "news",
+    "tldr": "Pydantic's Pax 1.0 is an extensible open-source coding agent",
+    "summary": "A post reports Pydantic shipped Pax 1.0, a terminal coding agent built on Pydantic AI with hot-reloaded slash commands, diff review notes and ten remote sandbox providers.",
+    "text": "Pydantic just shipped Pax 1.0, an open-source coding agent built so developers can extend every part of it on the fly.\n\nBuilt on Pydantic AI and Pydantic AI Harness 1.0, it runs right from the terminal with a single command (`uvx pydantic-ai-pax`). You can ask it to write and hot-reload a new slash command mid-session, run your own Pydantic AI agent inside it, continue an existing Claude Code session, and leave line-by-line review notes directly on diffs.\n\nUnder the hood, it ships with over 100 composable capabilities, works across major model providers and existing Copilot, Codex, or Claude Code subscriptions, and supports ten remote sandbox providers including Modal, E2B, Daytona, and Kubernetes via `/workspace`. Every file edit, build, and test run can execute in a remote sandbox while keeping your local machine untouched.\n\nInstead of locking developers into a closed coding harness, Pax treats the entire agent as type-safe plugins you can swap or rewrite yourself.",
+    "key_points": [
+      "Runs with uvx pydantic-ai-pax.",
+      "Edits and tests can run in a remote sandbox, off your machine."
+    ],
+    "action": "",
+    "links": [
+      {
+        "title": "Quoted post: Pydantic Pax 1.0",
+        "url": "https://x.com/i/status/2136809309384093931"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2136840349599543543",
+    "url": "https://x.com/chokudai/status/2136840349599543543",
+    "author": {
+      "name": "chokudai(高橋 直大)@AtCoder",
+      "handle": "chokudai"
+    },
+    "posted_at": "2026-12-26T15:03:34.000Z",
+    "saved_at": "2026-12-27T08:20:00+09:00",
+    "topic": "japan-tech",
+    "shelf_life": "news",
+    "tldr": "AtCoderのAI解説、新しい文章整形Skillが逆効果だった可能性",
+    "summary": "AtCoderのchokudaiが、今回のAI解説の質が悪いという声を受けて確認すると投稿。新しく追加した文章整形Skillが逆効果だった可能性があるという。",
+    "text": "なんか今回のAI解説は特にカスという話を結構見ているので確認します！\n（新しく足した文章整形Skillが逆効果な可能性が。なんか確かにSlopの代名詞みたいな出力をしていた）\nhttps://t.co/Ghwkwnh9DE",
+    "key_points": [
+      "Skillを足すことで出力がかえってSlopになることがある。"
+    ],
+    "action": "",
+    "links": [
+      {
+        "title": "Quoted post by @terry_u16",
+        "url": "https://x.com/terry_u16/status/2136838918997991826",
+        "short": "https://t.co/Ghwkwnh9DE"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2136805527716048941",
+    "url": "https://x.com/mikimatsu3772/status/2136805527716048941",
+    "author": {
+      "name": "みきまつ",
+      "handle": "mikimatsu3772"
+    },
+    "posted_at": "2026-12-26T12:45:12.000Z",
+    "saved_at": "2026-12-27T08:20:00+09:00",
+    "topic": "japan-tech",
+    "shelf_life": "evergreen",
+    "tldr": "Claude Codeに大きな仕事を渡す12のコツ（Addy Osmani記事の要約）",
+    "summary": "Addy OsmaniのClaude Code記事の日本語メモ。起動と検証のSkill化、別エージェントに反証させる、Stopフックでテストを回す、などが並ぶという。",
+    "text": "AIトレンドメモ📝\nClaude Codeに大きな仕事を渡す12のコツが公開されたそう。\n起動・検証のSkill化、別エージェントに反証させる、Stopフックでテストを回す、みたいな運用が並んでる。\nエージェントに任せる範囲、指示の出し方でだいぶ変わりそう。\n#AI #生成AI https://t.co/qSWJjNedY4",
+    "key_points": [
+      "検証をSkillやフックにして、エージェント任せの範囲を決める。"
+    ],
+    "action": "Stopフックでテストを走らせる設定を一つのリポジトリで試す。",
+    "links": [
+      {
+        "title": "Quoted post by @addyosmani",
+        "url": "https://x.com/addyosmani/status/2136723307953262903",
+        "short": "https://t.co/qSWJjNedY4"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2136715635396894968",
+    "url": "https://x.com/hiromiyonezawa/status/2136715635396894968",
+    "author": {
+      "name": "米澤裕美｜特定社会保険労務士",
+      "handle": "hiromiyonezawa"
+    },
+    "posted_at": "2026-12-26T06:48:00.000Z",
+    "saved_at": "2026-12-27T08:20:00+09:00",
+    "topic": "japan-tech",
+    "shelf_life": "news",
+    "tldr": "AIアプリの指示は「指揮命令」か、厚労省の研究会で議論",
+    "summary": "社労士の米澤裕美氏が、厚労省の「労働者」に関する研究会でアプリが仕事を割り振る働き方と指揮命令の境界が議論されていると紹介。委員の意見も分かれているという。",
+    "text": "上司が人ではなく、AIで動くアプリだったら。\nその指示は「指揮命令」になるのでしょうか。\n\n厚生労働省の「労働者」に関する研究会で、こんな論点が話し合われています。\n気になったので、公開された資料をAIとやりとりしてみました。\n\nフードデリバリーのように、アプリが仕事を割り振る働き方。\nお客さんの評価が、次の仕事に影響することもあります。\n一方で、口コミの評価は飲食店や美容室にもつくもの。\nどこからが指揮命令なのか、委員の意見も分かれています。\n\n業務委託か、労働者か。\n日本でもあとからもめる話を見聞きします。\n業務委託といっても、実態の働き方が労働者であれば労基法での対象となる労働者になります。\n\nnoteにまとめました。",
+    "key_points": [
+      "業務委託でも実態が労働者なら労基法の対象になる。"
+    ],
+    "action": "",
+    "links": [],
+    "media": []
+  },
+  {
+    "id": "2136766973891457243",
+    "url": "https://x.com/seito_horiguchi/status/2136766973891457243",
+    "author": {
+      "name": "セイト先生 | AIプログラミングスクールSiiD代表",
+      "handle": "seito_horiguchi"
+    },
+    "posted_at": "2026-12-26T10:12:00.000Z",
+    "saved_at": "2026-12-27T08:20:00+09:00",
+    "topic": "japan-tech",
+    "shelf_life": "news",
+    "tldr": "2026年のエンジニア転職市場、AI関連の7つの数字",
+    "summary": "エンジニア転職市場のAIニュースTOP7の個人まとめ。EMが給与1位、1人で働く開発者が3.9%から10.5%、未経験採用企業は28%に減少など。出典は示されていない。",
+    "text": "個人的2026年のエンジニア転職市場AIニュースTOP7はこれ。\n\n・給与が高いポジション1位はエンジニアリングマネージャー\n・1人で働く開発者が1年で3.9%→10.5%\n・AIを導入した企業の約7割がエンジニアを「増やす」\n・採用担当者が重要になったと答えたスキル1位は「プロンプト」\n・現場ではプログラミングの重要度が下がった1位。でも新卒選考で見る企業は74%に増加\n・未経験者を採用している企業は28%に減り、「検討中」が45%に増加\n・2040年、AI・ロボットを使いこなす人材が約340万人不足",
+    "key_points": [
+      "未経験採用は減り、「検討中」の企業が45%に。",
+      "新卒選考でプログラミングを見る企業は74%に増加。"
+    ],
+    "action": "",
+    "links": [],
+    "media": []
+  },
+  {
+    "id": "2136750615275647106",
+    "url": "https://x.com/oikon48/status/2136750615275647106",
+    "author": {
+      "name": "Oikon | Claude Code本出しました",
+      "handle": "oikon48"
+    },
+    "posted_at": "2026-12-26T09:07:00.000Z",
+    "saved_at": "2026-12-27T08:20:00+09:00",
+    "topic": "japan-tech",
+    "shelf_life": "news",
+    "tldr": "Claude Desktopに休憩リマインダーとQuiet hoursが追加",
+    "summary": "Claude Desktopに、休憩を促すBreak remindersと使わない時間を決めるQuiet hoursの設定が加わったとOikonが紹介。",
+    "text": "AIを使いすぎて磨耗している人が多いから、Claude Desktopに Break reminders（休憩リマインダー）と Quiet hours（Claudeを使わない時間）の設定ができるようになってる👀 https://t.co/JkxCaKYoQ1",
+    "key_points": [],
+    "action": "Claude Desktopの設定でQuiet hoursを夜の時間帯に入れてみる。",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HacyGDOaoAATAM2.jpg",
+        "alt": "Photo from the post",
+        "link": "https://t.co/JkxCaKYoQ1"
+      }
+    ]
+  },
+  {
+    "id": "2136790388069343284",
+    "url": "https://x.com/Mid_observatory/status/2136790388069343284",
+    "author": {
+      "name": "ミド建築・都市観測所 / オオサワ サトル",
+      "handle": "Mid_observatory"
+    },
+    "posted_at": "2026-12-26T11:45:02.000Z",
+    "saved_at": "2026-12-27T08:20:00+09:00",
+    "topic": "japan-tech",
+    "shelf_life": "news",
+    "tldr": "昭島のデータセンター、周辺住民が事業者を提訴",
+    "summary": "東京・昭島のデータセンターをめぐり周辺住民がGLP日本法人などを提訴したというNHKの投稿を引用し、建築・都市観測の投稿者が建設前後の写真で森の消失を指摘した。",
+    "text": "昭島のデータセンター周辺住民が、事業者であるシンガポール企業GLP日本法人などを提訴。このデータセンターの建設現場のビフォーアフターが下の画像。オオタカの住む豊かな森が失われたことが一目瞭然です。こんなことがなぜ許されるのでしょう⋯？日本の自然が外資企業のために損なわれていきます。 https://t.co/n6sPT9qHon https://t.co/GXbEKj04dn",
+    "key_points": [
+      "AIの計算基盤が地域の土地利用の争点になっている。"
+    ],
+    "action": "",
+    "links": [
+      {
+        "title": "Quoted post by @nhk_news",
+        "url": "https://x.com/nhk_news/status/2136405102797935003",
+        "short": "https://t.co/GXbEKj04dn"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HadnhtwbYAA-JiS.jpg",
+        "alt": "Photo from the post",
+        "link": "https://t.co/n6sPT9qHon"
+      }
+    ]
+  },
+  {
+    "id": "2136868397946384744",
+    "url": "https://x.com/dair_ai/status/2136868397946384744",
+    "author": {
+      "name": "DAIR.AI",
+      "handle": "dair_ai"
+    },
+    "posted_at": "2026-12-26T16:55:01.000Z",
+    "saved_at": "2026-12-27T08:20:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "evergreen",
+    "tldr": "Running agent memory as code beats rereading it in the prompt",
+    "summary": "The MemAP paper turns past agent experience into executable programs that score actions from recorded returns, reaching 61.9% on WebArena with GPT-4o and 68.7% with GPT-5.",
+    "text": "// Memory as Program //\n\nIf you build agent memory, this paper is worth your time.\n\nThey show that running past experience as code beats rereading it in the prompt.\n\nMemAP reaches 61.9% on WebArena with GPT-4o and 68.7% with GPT-5.\n\nRetrieved memories placed in context only suggest an action. Whether they change what the agent does depends on how the model reads them.\n\nMemAP turns experience into executable programs. At each step, a program compares the current situation with stored ones, computes action values from recorded returns, rules out inadmissible actions, and explores when returns are uncertain. Feedback updates the program's state while the program definitions stay fixed.\n\nPaper: https://t.co/gSQsMkOYJU\n\nChat with Paper: https://t.co/kInmz6cTxr",
+    "key_points": [
+      "Memories in context only suggest actions; programs enforce them.",
+      "Program state updates from feedback while definitions stay fixed."
+    ],
+    "action": "",
+    "links": [
+      {
+        "title": "arXiv: Memory as Program (MemAP)",
+        "url": "https://arxiv.org/abs/2612.38570",
+        "short": "https://t.co/gSQsMkOYJU"
+      },
+      {
+        "title": "DAIR.AI Academy: chat with the paper",
+        "url": "https://academy.dair.ai/papers/memory-as-program-should-agents-run-their-experience-instead-of-rereading-it-2612.38570",
+        "short": "https://t.co/kInmz6cTxr"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/Haeue64aQAA9LX3.png",
+        "alt": "Photo from the post"
+      }
+    ],
+    "pick": true
+  },
+  {
+    "id": "2136857822461911309",
+    "url": "https://x.com/ProductHunt/status/2136857822461911309",
+    "author": {
+      "name": "Product Hunt 😸",
+      "handle": "ProductHunt"
+    },
+    "posted_at": "2026-12-26T16:13:00.000Z",
+    "saved_at": "2026-12-27T08:20:00+09:00",
+    "topic": "design",
+    "shelf_life": "news",
+    "tldr": "SolidCraft is open-source CAD your coding agent can drive",
+    "summary": "SolidCraft lets Claude Code or Codex rough out a 3D part with the same tools you click, and then you finish it by hand. Free on Mac, Windows and Linux.",
+    "text": "Open-source 3D CAD that your coding agent can drive.\n\nSolidCraft by Brennen Herbruck lets Claude Code or Codex rough out a part with the tools you' click, then you finish it by hand. Free on Mac, Windows and Linux.\n\nhttps://t.co/A80GefHHhA",
+    "key_points": [],
+    "action": "",
+    "links": [
+      {
+        "title": "SolidCraft: open-source 3D CAD for agents",
+        "url": "https://meow.ph/solidcraft",
+        "image": "https://pbs.twimg.com/news_img/2136857830502404097/3ZVzu-43?format=jpg&name=orig",
+        "short": "https://t.co/A80GefHHhA"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2136779909376721313",
+    "url": "https://x.com/galnagli/status/2136779909376721313",
+    "author": {
+      "name": "Nagli",
+      "handle": "galnagli"
+    },
+    "posted_at": "2026-12-26T11:03:24.000Z",
+    "saved_at": "2026-12-27T08:20:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "news",
+    "tldr": "Noisy AI scanners hit companies while WAFs stay quiet",
+    "summary": "Nagli (Wiz) says it is puzzling that WAF vendors let spammy AI-driven scanners hammer companies, and argues blocking AI attackers should be easy.",
+    "text": "the biggest mystery in cyber these days is how WAF vendors allow these super spammy and noisy Artex scanners to just obliterate companies without taking any action, we are due for disruption or shakeup - blocking ai attackers is the easiest thing ever 🎄",
+    "key_points": [],
+    "action": "",
+    "links": [],
+    "media": []
+  },
+  {
+    "id": "2136888376188170682",
+    "url": "https://x.com/Dimillian/status/2136888376188170682",
+    "author": {
+      "name": "Thomas Ricouard",
+      "handle": "Dimillian"
+    },
+    "posted_at": "2026-12-26T18:14:25.000Z",
+    "saved_at": "2026-12-27T08:20:00+09:00",
+    "topic": "models-releases",
+    "shelf_life": "evergreen",
+    "tldr": "How Afterlight got photorealism out of GPT-6.3 Astra",
+    "summary": "Thomas Ricouard wrote on OpenAI's developer blog how he built the photorealistic browser game Afterlight with GPT-6.3 Astra.",
+    "text": "If you missed it, I wrote how to achieve the photorealism I did for Afterlight with the GPT-6.3 Astra release.\n\nhttps://t.co/DyTmL2t5Xe",
+    "key_points": [],
+    "action": "",
+    "links": [
+      {
+        "title": "OpenAI: Building Afterlight with GPT-6.3 Astra",
+        "url": "https://developers.openai.com/blog/building-afterlight-with-astra",
+        "image": "https://pbs.twimg.com/news_img/2135080594639851520/SRPg9beq?format=jpg&name=orig",
+        "short": "https://t.co/DyTmL2t5Xe"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2136848546066206939",
+    "url": "https://x.com/levie/status/2136848546066206939",
+    "author": {
+      "name": "Aaron Levie",
+      "handle": "levie"
+    },
+    "posted_at": "2026-12-26T15:36:08.000Z",
+    "saved_at": "2026-12-27T08:20:00+09:00",
+    "topic": "startups-business",
+    "shelf_life": "evergreen",
+    "tldr": "Agent process choices now cause 10-20x output gaps",
+    "summary": "Aaron Levie argues that similar teams now differ 10-20x in output because of model, harness, review, parallelism and context choices, and that the gap will be stark in 2027.",
+    "text": "There’s never been a point in technology history where two extremely similar teams, with roughly the same budget, and the same level of talent, could have a 10-20x difference in output simply based on the choices they make in their tech and processes.\n\nThe underlying technology, workflows, and systems that are implemented to empower people to be able to work with agents are driving the greatest gap in execution that we’ve ever seen. Your model and harness, how you test and review code, your ability to parallelize agentic work, the ability to give agents the right context, and a few other choices are having night and day differences in output right now.\n\nWe're at a point, increasingly, where you can effectively guess a team or company's tech stack simply by looking at their velocity. Or, conversely, you can understand how quickly or slowly they're going to be based on their choices in architecture. \n\nIn 2027, this is going to show up as a major driver in differences in the kinds of output that teams and companies get from AI. The differences were conceptual in 2025, just showing I ital signs of what this would look like in 2026, and will be stark by 2027.\n\nIf you get to design your processes from scratch it’s an amazing advantage right now. For everyone else the project is to adopt the best practices from the teams doing it the best as quickly as possible.",
+    "key_points": [
+      "How you test and review agent code is part of the gap."
+    ],
+    "action": "",
+    "links": [],
+    "media": []
+  },
+  {
+    "id": "2136760811997818898",
+    "url": "https://x.com/100hyakunen/status/2136760811997818898",
+    "author": {
+      "name": "古本屋 百年",
+      "handle": "100hyakunen"
+    },
+    "posted_at": "2026-12-26T09:47:31.000Z",
+    "saved_at": "2026-12-27T08:20:00+09:00",
+    "topic": "culture",
+    "shelf_life": "evergreen",
+    "tldr": "A used bookshop wonders if a folk-craft age follows AI",
+    "summary": "Tokyo used bookshop Hyakunen asks whether a mingei, folk-craft era might follow the AI era, with photos of a book listed in its shop.",
+    "text": "AIの時代が終わって民芸の時代が来ないだろうか。\n\nhttps://t.co/G0FthM8LWI https://t.co/DNMla2IDrr",
+    "key_points": [],
+    "action": "",
+    "links": [
+      {
+        "title": "日本の古本屋: 古本屋 百年の出品",
+        "url": "https://www.kosho.or.jp/products/detail.php?product_id=643518819",
+        "short": "https://t.co/G0FthM8LWI"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HadMoXMboAAbYf1.jpg",
+        "alt": "Photo from the post",
+        "link": "https://t.co/DNMla2IDrr"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HadMoXHaYAA6w1b.jpg",
+        "alt": "Photo from the post",
+        "link": "https://t.co/DNMla2IDrr"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HadMoXJbcAAnpD0.jpg",
+        "alt": "Photo from the post",
+        "link": "https://t.co/DNMla2IDrr"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HadMoXGaYAAhEhk.jpg",
+        "alt": "Photo from the post",
+        "link": "https://t.co/DNMla2IDrr"
+      }
+    ]
+  },
+  {
+    "id": "2136763971424411954",
+    "url": "https://x.com/toofartoreturn_/status/2136763971424411954",
+    "author": {
+      "name": "Too Far to Return",
+      "handle": "toofartoreturn_"
+    },
+    "posted_at": "2026-12-26T10:00:04.000Z",
+    "saved_at": "2026-12-27T08:20:00+09:00",
+    "topic": "history",
+    "shelf_life": "evergreen",
+    "tldr": "The Cyrus Cylinder was a building inscription, not a rights charter",
+    "summary": "A UN page calls a replica of the Cyrus Cylinder an ancient human-rights declaration, while the British Museum says the original says nothing of human rights; the reading dates from 1970s Iran.",
+    "text": "A United Nations page describes a replica of the Cyrus Cylinder as an ancient declaration of human rights. The British Museum record for the original says the cylinder \"says nothing of human rights\".\n\nThe Cyrus Cylinder is a barrel of baked clay about 22 centimetres long. The British Museum catalogues it as BM 90920. Hormuzd Rassam found it in 1879 at Babylon, in fragments, during excavations for the museum.\n\nIt was a foundation deposit. The text was written to be buried in the wall of Babylon, not to be read by the public. The script and language are Babylonian, and the British Museum says the account is written from a purely Babylonian point of view.\n\nThe text dates from after 539 BC. It says the last Babylonian king, Nabonidus, perverted the cults, including that of the god Marduk, and imposed forced labour. The gods deserted Babylon. Marduk then chose Cyrus, and the city was entered without a fight. From there the text speaks in the first person: \"I, Cyrus, king of the world\".\n\nCyrus presents himself as a worshipper of Marduk. He claims to have restored temples and to have sent deported gods and peoples back to their homes. The British Museum says there is no sign in the text that Cyrus worshipped Ahuramazda. It ends with the rebuilding of the city wall, during which a much older inscription of the Assyrian king Ashurbanipal was found.\n\nThe cylinder is not complete. A fragment held at Yale was identified as part of it, and the British Museum Trustees were told of this in January 1972. Iranica describes the whole as a typical Mesopotamian building inscription written by Marduk priests.\n\nThe human rights reading is recent. The British Museum says the cylinder has in recent years been called a charter of human rights, and that such a concept would have been quite alien to Cyrus's contemporaries. It still calls the return of deported peoples a significant reversal of earlier Assyrian and Babylonian policy. Yale's Peabody Museum traces the human rights reading to Iran in the 1970s.\n\nIn October 1971 Iran marked 2,500 years of kingship with a large celebration. The cylinder was chosen as a symbol of it and appeared on a postage stamp. The British Museum lent the original, and it was in Iran from 7 to 22 October. Princess Ashraf Pahlavi gave a museum made replica to UN Secretary-General U Thant on 14 October 1971.\n\nThe original did not go to Persepolis. A plaster cast was taken there. A 2001 photograph said to show the original at Persepolis shows the copy.\n\nPhotos: Cyrus Cylinder, Mike Peel, CC BY-SA 4.0, via Wikimedia Commons. Cyrus Cylinder - British Museum - Joy of Museums, Joyofmuseums, CC BY-SA 4.0, via Wikimedia Commons.\n\n#History #CyrusCylinder #Babylon #Archaeology",
+    "key_points": [
+      "It was a Babylonian foundation deposit meant to be buried in a wall.",
+      "The rights framing grew around Iran's 1971 celebration."
+    ],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HYYRqi4WMAAki_s.jpg",
+        "alt": "The Cyrus Cylinder in a museum case: a pale brown barrel of baked clay lying on a clear acrylic stand, covered in rows of Babylonian cuneiform. A crack and a damaged patch run across the middle. Photo: Cyrus Cylinder, Mike Peel, CC BY-SA 4.0, via Wikimedia Commons."
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HYYRq9jXkAAikLh.jpg",
+        "alt": "Close view of the other side of the Cyrus Cylinder, with dense lines of small wedge shaped cuneiform signs pressed into the clay and a diagonal crack where the object broke. Photo: Cyrus Cylinder - British Museum - Joy of Museums, Joyofmuseums, CC BY-SA 4.0, via Wikimedia Commons."
+      }
+    ]
+  },
+  {
+    "id": "2136927528732258656",
+    "url": "https://x.com/joewdavies/status/2136927528732258656",
+    "author": {
+      "name": "Joe Davies",
+      "handle": "joewdavies"
+    },
+    "posted_at": "2026-12-26T20:49:59.000Z",
+    "saved_at": "2026-12-27T08:20:00+09:00",
+    "topic": "world",
+    "shelf_life": "evergreen",
+    "tldr": "Conwy rebuilt from open LiDAR with ray-traced shadows",
+    "summary": "Joe Davies renders the Welsh town of Conwy, its castle, walls and low-tide sand ripples, from open LiDAR data using CartoHD and Blender.",
+    "text": "CartoHD meets Blender 🗺️\n\nConwy 🏴󠁧󠁢󠁷󠁬󠁳󠁿 from open LiDAR: the castle, the walled town and sand ripples at low tide, all with ray-traced shadows.\n\nMap by me, using CartoHD by Julien Gaffuri.\n\n#LiDAR #cartography #maps #GIS #GISchat #b3d #Blender3D #Wales https://t.co/O8PeRNyyNL",
+    "key_points": [],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HafkNWkWAAAKtbN.jpg",
+        "alt": "Shaded 3D-looking map of Conwy, Wales, seen from directly above. A triangular walled town with red roofs sits beside a blue estuary with pale sandbanks. The castle and three bridges are at its eastern corner, with green woods and fields around.",
+        "link": "https://t.co/O8PeRNyyNL"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HafkPNvXkAAgi-_.jpg",
+        "alt": "Close-up of Conwy Castle, its round stone towers casting shadows, beside three parallel bridges crossing the blue estuary.",
+        "link": "https://t.co/O8PeRNyyNL"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HafkP1WXgAEbAv2.jpg",
+        "alt": "Close-up of Conwy's walled town: rows of red roofs inside a triangle of stone walls and towers, with orange main roads running through.",
+        "link": "https://t.co/O8PeRNyyNL"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HafkQgzW0AAOree.jpg",
+        "alt": "Close-up of Conwy's estuary: small white boats with cabins and wooden decks moored along two long pontoons and in open blue water, beside a pale sandy shore.",
+        "link": "https://t.co/O8PeRNyyNL"
+      }
+    ]
+  },
+  {
+    "id": "2136931445558145460",
+    "url": "https://x.com/WhisperingJack3/status/2136931445558145460",
+    "author": {
+      "name": "AlwaysLearning",
+      "handle": "WhisperingJack3"
+    },
+    "posted_at": "2026-12-26T21:05:33.000Z",
+    "saved_at": "2026-12-27T08:20:00+09:00",
+    "topic": "science",
+    "shelf_life": "news",
+    "tldr": "Healed bites show Spinosaurus fought its own kind",
+    "summary": "A partial Spinosaurus jaw from Morocco carries 11 healed wounds that University of Portsmouth researchers attribute to face-to-face fights with another Spinosaurus.",
+    "text": "11 healed wounds reveal first direct evidence of Spinosaurus biting its own kind\n\nA fossil jaw from Morocco has 11 wounds that University of Portsmouth researchers attribute to another Spinosaurus, according to a study in the Journal of Vertebrate Paleontology. The evidence, however, comes mainly from a single partial jawbone.\n\nThe fossilized fragment is a part of the lower jaw and measures around 8.7 inches (22 cm). It was bought from a fossil dealer in 2017, so its original discovery site is not known. Scientists studied the shape, position and healing of the marks to establish what caused them.\n\nSeven bite marks form two rows, as would be expected from fighting face to face. Signs of bone healing indicate that the animal survived. The researchers call this the first direct evidence that Spinosaurus bit its own kind in the face.\n\nhttps://t.co/jGnGSnsxCL",
+    "key_points": [
+      "The evidence comes from one bought fossil with no known site."
+    ],
+    "action": "",
+    "links": [
+      {
+        "title": "Interesting Engineering: Spinosaurus bite marks",
+        "url": "https://interestingengineering.com/science/spinosaurus-bite-jaw-fossil-marks-fights",
+        "short": "https://t.co/jGnGSnsxCL"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2136825278693576993",
+    "url": "https://x.com/BrokenArrownow/status/2136825278693576993",
+    "author": {
+      "name": "Sundar One Soul",
+      "handle": "BrokenArrownow"
+    },
+    "posted_at": "2026-12-26T14:03:41.000Z",
+    "saved_at": "2026-12-27T08:20:00+09:00",
+    "topic": "history",
+    "shelf_life": "evergreen",
+    "tldr": "India's 13-judge court protected the Constitution's basic structure",
+    "summary": "In Kesavananda Bharati (1973) India's Supreme Court ruled 7-6 that Parliament can amend the Constitution but not destroy its basic structure.",
+    "text": "⚖️ Law in a Nutshell | 26 December\n\nIn Kesavananda Bharati v. State of Kerala (India, 1973), a 13-judge Bench ruled 7–6 that Parliament cannot alter the Constitution’s basic structure.\n\nTrivia: It remains the largest Bench ever assembled by India’s Supreme Court.\n\nTakeaway: Parliament can amend the Constitution, but cannot destroy its identity.\n\nSource: [Official Supreme Court judgment archive]",
+    "key_points": [],
+    "action": "",
+    "links": [],
+    "media": []
+  },
+  {
+    "id": "2136872669480181915",
+    "url": "https://x.com/Rainmaker1973/status/2136872669480181915",
+    "author": {
+      "name": "Massimo",
+      "handle": "Rainmaker1973"
+    },
+    "posted_at": "2026-12-26T17:12:00.000Z",
+    "saved_at": "2026-12-27T08:20:00+09:00",
+    "topic": "culture",
+    "shelf_life": "evergreen",
+    "tldr": "Benedictine sisters restore old books to last another century",
+    "summary": "At Maumont Abbey, Benedictine sisters run a bookbinding, gilding and restoration workshop, repairing crumbling centuries-old books by hand.",
+    "text": "The Benedictine sisters of Maumont Abbey run a full workshop and their craft is bookbinding, gilding and restoration. \n\nCenturies-old books arrive damaged, torn and crumbling, and they restore them all by hand to last another hundred years. https://t.co/7SN7mQTwmS",
+    "key_points": [],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2136518778930208768/img/0vEMpXOeQxFEoGP2.jpg",
+        "alt": "Video poster frame",
+        "link": "https://t.co/7SN7mQTwmS"
+      }
+    ]
   }
 ]

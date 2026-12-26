@@ -1,0 +1,355 @@
+{
+  "date": "2026-12-27",
+  "title": "Who signs off on this?",
+  "subtitle": "Agents write more of the code; someone still has to read it and put a name on it",
+  "editor_note": "Agents now draft most of the work, from bug reports to whole languages. Today is about the part they can't do for you: checking it and signing off.",
+  "theme": {
+    "palette": "plum",
+    "fonts": "mono-serif",
+    "accent": "#b8862f"
+  },
+  "sections": [
+    {
+      "type": "cover-story",
+      "scan": "2136923689232855137",
+      "kicker": "Cover story",
+      "headline": "Make the agent confess its design calls",
+      "deck": "One prompt line turns hidden choices into a list you can sign off on.",
+      "variant": "stacked",
+      "art": "story-ledger.jpg",
+      "art_alt": "A tall plum ledger of short gold strokes, a few circled in pale ink",
+      "why": "The choices you never asked for are where slop hides; this makes them reviewable.",
+      "tags": [
+        "unverified"
+      ],
+      "source_label": "Claude Code team"
+    },
+    {
+      "type": "corner",
+      "corner": "brief"
+    },
+    {
+      "type": "brief-grid",
+      "headline": "Who checks the work",
+      "columns": 2,
+      "items": [
+        {
+          "scan": "2136927535631900793",
+          "why": "AI-assisted reports doubled; GitHub now asks for validated impact, not volume.",
+          "source_label": "GitHub"
+        },
+        {
+          "scan": "2136909286580322472",
+          "why": "Agent-written runtimes still need human-grade soundness review before you trust them.",
+          "tags": [
+            "unverified"
+          ],
+          "source_label": "Astral"
+        },
+        {
+          "scan": "2136624883949842679",
+          "why": "/secret passes keys to agents via 1Password instead of the chat box.",
+          "source_label": "T3 Code"
+        },
+        {
+          "scan": "2136853601142341794",
+          "why": "A real launch on the Blood stack; the 18x number is the team's own benchmark.",
+          "tags": [
+            "unverified"
+          ],
+          "source_label": "Vessel"
+        }
+      ]
+    },
+    {
+      "type": "interlude",
+      "variant": "wide",
+      "art": "interlude-wide.jpg",
+      "art_alt": "Plum bands of ruled lines with one small gold seal near the middle"
+    },
+    {
+      "type": "corner",
+      "corner": "lead"
+    },
+    {
+      "type": "feature",
+      "scan": "2136922186317496670",
+      "headline": "Building is cheap. Signing off is not.",
+      "span": "half",
+      "art": "lead-seal.jpg",
+      "art_alt": "A gold wax-seal disc resting on stacked plum sheets of ruled paper",
+      "why": "Names the real cost of agent-built software: owning it after release.",
+      "tags": [
+        "unverified"
+      ],
+      "source_label": "Vercel CEO"
+    },
+    {
+      "type": "pull-quote",
+      "scan": "2136922186317496670",
+      "quote": "software is still extraordinarily difficult to 'sign off on'.",
+      "span": "half"
+    },
+    {
+      "type": "sidebar-box",
+      "scan": "2136923689232855137",
+      "headline": "Try tonight"
+    },
+    {
+      "type": "corner",
+      "corner": "field-notes"
+    },
+    {
+      "type": "compare",
+      "headline": "Plain setup, or a watcher?",
+      "variant": "versus",
+      "items": [
+        {
+          "scan": "2136900444899205232",
+          "label": "Keep it stock",
+          "note": "Stock agents plus six skills.",
+          "why": "Theo's case: less custom harness, more shipping.",
+          "tags": [
+            "unverified"
+          ]
+        },
+        {
+          "scan": "2136603389522001983",
+          "label": "Add a reviewer",
+          "note": "A second agent audits every 15 min.",
+          "why": "Huntley's case: a scheduled agent catches drift early.",
+          "tags": [
+            "unverified"
+          ]
+        }
+      ],
+      "verdict": "Both keep the harness small; the watcher adds a check, not more config."
+    },
+    {
+      "type": "brief-grid",
+      "headline": "From the bench",
+      "columns": 2,
+      "items": [
+        {
+          "scan": "2136838792271282384",
+          "why": "The team behind opencode ships on defaults, which is a useful check on setup advice.",
+          "tags": [
+            "unverified"
+          ],
+          "source_label": "opencode"
+        },
+        {
+          "scan": "2136724596313477263",
+          "why": "A version scheme that fits how fast agents change apps.",
+          "tags": [
+            "unverified"
+          ]
+        },
+        {
+          "scan": "2136683592394916113",
+          "why": "Open-source plumbing for agent memory across chat apps and agent logs.",
+          "source_label": "GitHub"
+        },
+        {
+          "scan": "2136832678183760014",
+          "why": "Another open harness with diff review notes and remote sandboxes.",
+          "tags": [
+            "unverified",
+            "new-voice"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "interlude",
+      "variant": "quiet",
+      "art": "interlude-quiet.jpg",
+      "art_alt": "A thin plum strip with a row of faint gold tick marks"
+    },
+    {
+      "type": "corner",
+      "corner": "japan-desk",
+      "label": "日本から"
+    },
+    {
+      "type": "numbered-list",
+      "headline": "AIの仕事、誰が確かめる",
+      "items": [
+        {
+          "scan": "2136840349599543543",
+          "why": "Skillを足して出力が悪化した実例。検証なしの追加は危ない。",
+          "source_label": "AtCoder"
+        },
+        {
+          "scan": "2136805527716048941",
+          "why": "Addy Osmaniの記事の要点。検証をフック化する発想が今日の話題と重なる。",
+          "tags": [
+            "new-voice"
+          ]
+        },
+        {
+          "scan": "2136715635396894968",
+          "why": "AIが仕事を割り振るとき、責任は誰にあるのかという労働法の論点。",
+          "tags": [
+            "unverified",
+            "new-voice"
+          ],
+          "source_label": "社労士"
+        },
+        {
+          "scan": "2136766973891457243",
+          "why": "転職活動の参考に。ただし数字の出典は示されていない。",
+          "tags": [
+            "unverified",
+            "new-voice"
+          ]
+        },
+        {
+          "scan": "2136750615275647106",
+          "why": "使いすぎ対策がClaude本体の設定に入った。",
+          "tags": [
+            "unverified"
+          ],
+          "source_label": "Claude Desktop"
+        }
+      ]
+    },
+    {
+      "type": "corner",
+      "corner": "adjacent"
+    },
+    {
+      "type": "brief-grid",
+      "headline": "One step out",
+      "columns": 3,
+      "items": [
+        {
+          "scan": "2136868397946384744",
+          "why": "Memory that enforces past lessons instead of merely suggesting them.",
+          "source_label": "arXiv"
+        },
+        {
+          "scan": "2136857822461911309",
+          "why": "Agents draft the part, you finish it: sign-off built into the tool.",
+          "tags": [
+            "new-voice"
+          ],
+          "source_label": "Product Hunt"
+        },
+        {
+          "scan": "2136779909376721313",
+          "why": "AI attack traffic is loud, and defenses are not keeping up.",
+          "tags": [
+            "unverified"
+          ],
+          "source_label": "Wiz"
+        },
+        {
+          "scan": "2136888376188170682",
+          "why": "A first-hand write-up on pushing a model to photoreal game art.",
+          "source_label": "OpenAI blog"
+        },
+        {
+          "scan": "2136848546066206939",
+          "why": "Process choices, including review, now drive 10-20x output gaps.",
+          "tags": [
+            "unverified"
+          ],
+          "source_label": "Box CEO"
+        },
+        {
+          "scan": "2136790388069343284",
+          "why": "AI compute is now a local land-use fight in Tokyo's suburbs.",
+          "source_label": "NHK"
+        },
+        {
+          "scan": "2136760811997818898",
+          "why": "A quiet counterpoint: hand-made things as the next value.",
+          "source_label": "古本屋 百年"
+        }
+      ]
+    },
+    {
+      "type": "interlude",
+      "variant": "square",
+      "art": "interlude-square.jpg",
+      "art_alt": "Concentric plum rings around a small gold disc"
+    },
+    {
+      "type": "corner",
+      "corner": "open-window",
+      "deck": "Worth knowing, whatever you work on."
+    },
+    {
+      "type": "photo-spread",
+      "headline": "Old clay, new maps",
+      "variant": "grid",
+      "items": [
+        {
+          "scan": "2136763971424411954",
+          "caption": "A building inscription later read as a rights charter",
+          "why": "How a 2,500-year-old object got a modern meaning, and who signed off on it.",
+          "tags": [
+            "unverified",
+            "new-to-you"
+          ]
+        },
+        {
+          "scan": "2136927528732258656",
+          "caption": "Conwy from open LiDAR, at low tide",
+          "why": "Open survey data turned into a map you can almost walk.",
+          "tags": [
+            "unverified",
+            "new-to-you"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "brief-grid",
+      "headline": "Bites and benches",
+      "columns": 2,
+      "items": [
+        {
+          "scan": "2136931445558145460",
+          "why": "Healed wounds as evidence of behavior, from a single bought fossil.",
+          "tags": [
+            "new-to-you"
+          ]
+        },
+        {
+          "scan": "2136825278693576993",
+          "why": "A 7-6 ruling that set limits on what a majority can change.",
+          "tags": [
+            "unverified",
+            "new-to-you"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "image-of-the-day",
+      "art": "iotd.jpg",
+      "headline": "The last signature",
+      "caption": "Many hands drafted the page; one small seal says someone read it all.",
+      "art_alt": "A wide plum desk of layered ruled sheets fanning out, with one gold seal at the end of the stack"
+    },
+    {
+      "type": "corner",
+      "corner": "kicker"
+    },
+    {
+      "type": "closer",
+      "scan": "2136872669480181915",
+      "headline": "Mended to last another hundred years",
+      "note": "Sign-off, the slow way.",
+      "variant": "photo",
+      "why": "A workshop where finishing the job means it outlives you.",
+      "tags": [
+        "unverified",
+        "new-to-you"
+      ],
+      "source_label": "Maumont Abbey"
+    }
+  ]
+}
