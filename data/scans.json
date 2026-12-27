@@ -34175,5 +34175,1061 @@
         "link": "https://t.co/7SN7mQTwmS"
       }
     ]
+  },
+  {
+    "id": "2137071457217786299",
+    "url": "https://x.com/addyosmani/status/2137071457217786299",
+    "author": {
+      "name": "Addy Osmani",
+      "handle": "addyosmani"
+    },
+    "posted_at": "2026-12-27T06:21:54.000Z",
+    "saved_at": "2026-12-28T08:25:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "evergreen",
+    "tldr": "Turn each caught agent error into a check that fails first",
+    "summary": "Addy Osmani says that when you catch an agent's mistake, you should have it add the earliest check that would have caught it (a type, lint rule or test) and prove that check fails without the fix.",
+    "text": "When you notice yourself catching an agent error, ask it to shift left. \n\n\"Shift left\" means taking a check and shifting it back as EARLY in the process as possible, to when the bug first could've been caught. Fix the error, then fix the process that let the error slip through.\n\nExample: you've asked an agent to add an endpoint and it forgets the permission check. You catch it in review, and the agent adds the missing check. But it can make the same mistake next week on another endpoint. \n\nSo, ask it to shift left. Now you can have it write a test that fails for any endpoint that doesn't have a permission check. Run it in CI and next time, the agent will see this test fail and fix it before you ever review the code.\n\nA type or a lint rule is even better than a test, if possible, because the agent will realize the mistake as soon as it runs the type checker or linter. A line in CLAUDE.md is a request. A failing build is a check. \n\nFor tricky concurrency you can shift even further left, and have the agent check the design in TLA+ before there's any code. Write to CLAUDE.md only for what a check can't do, like project context or subjective decisions, and delete lines from CLAUDE.md once they are covered by a check.\n\nPrompt template: \n\n\"Fix this and shift left. What could have caught this before I did? Add that, and show me that it fails without your fix.\" \n\nDon't forget the final part of the prompt. A check is only a check when you've seen it fail.",
+    "key_points": [
+      "A line in CLAUDE.md is a request; a failing build is a check.",
+      "Prefer types and lint rules over tests, and tests over prose instructions.",
+      "Delete CLAUDE.md lines once a check covers them.",
+      "A check only counts once you have seen it fail."
+    ],
+    "action": "After your next review catch, prompt: Fix this and shift left. What could have caught this before I did? Show it failing without the fix.",
+    "links": [
+      {
+        "title": "Quoted post by @poteto",
+        "url": "https://x.com/poteto/status/2134680206749352047"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2137142424019615982",
+    "url": "https://x.com/mitsuhiko/status/2137142424019615982",
+    "author": {
+      "name": "Armin Ronacher ⇌",
+      "handle": "mitsuhiko"
+    },
+    "posted_at": "2026-12-27T11:03:54.000Z",
+    "saved_at": "2026-12-28T08:25:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "evergreen",
+    "tldr": "Armin Ronacher admits he misjudged model capabilities this year",
+    "summary": "Armin Ronacher writes that he was wrong to think models had plateaued in 2026, and invites friends who opted out of AI to come back and help shape what comes next.",
+    "text": "Looking back I was wrong about model capabilities this year. I thought we have seen all but we didn't. We're on a ride that will make us question everything. To my friends who opted out of AI: I would like you to come along. We need you. https://t.co/NUSMSZTC7q",
+    "key_points": [
+      "He expected a plateau and did not get one.",
+      "He wants skeptics involved rather than absent."
+    ],
+    "action": "",
+    "links": [
+      {
+        "title": "Endings and Beginnings",
+        "url": "https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/",
+        "image": "https://pbs.twimg.com/news_img/2137142429354700800/wO85F6QU?format=jpg&name=orig",
+        "short": "https://t.co/NUSMSZTC7q"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2137237622418530322",
+    "url": "https://x.com/OfficialLoganK/status/2137237622418530322",
+    "author": {
+      "name": "Logan Kilpatrick",
+      "handle": "OfficialLoganK"
+    },
+    "posted_at": "2026-12-27T17:22:11.000Z",
+    "saved_at": "2026-12-28T08:25:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "news",
+    "tldr": "Google AI Studio will take deploys from any coding agent",
+    "summary": "Logan Kilpatrick says Google AI Studio will soon let you deploy for free from the coding agent of your choice, including Claude Code, Codex and Open Code; it is in early access testing.",
+    "text": "You will soon be able to deploy to @GoogleAIStudio  from the (coding) agent of your choice (Antigravity, Codex, Claude Code, Open Code, etc) completely for free!! \n\nStay tuned, in early access testing now, but can't wait for this to land : )",
+    "key_points": [
+      "The feature is in early access, with no date given."
+    ],
+    "action": "",
+    "links": [],
+    "media": []
+  },
+  {
+    "id": "2137262236640981421",
+    "url": "https://x.com/adocomplete/status/2137262236640981421",
+    "author": {
+      "name": "Ado",
+      "handle": "adocomplete"
+    },
+    "posted_at": "2026-12-27T19:00:00.000Z",
+    "saved_at": "2026-12-28T08:25:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "evergreen",
+    "tldr": "Claude Code /loop runs your house rules from .claude/loop.md",
+    "summary": "Advent of Claude day 27: typing a bare /loop in Claude Code makes it tend your branch on its own rhythm, and a .claude/loop.md file replaces that default with your own rules.",
+    "text": "Advent of Claude 2026 - Day 27 - Claude Code - /loop\n\nType /loop with nothing after it and Claude looks after your branch on its own rhythm: finish what's open, tend the PR, tidy up.\n\nAdd a .claude/loop.md file and that bare command runs your house rules instead. https://t.co/hSAHCUiNTX",
+    "key_points": [
+      "A bare /loop finishes open work, tends the PR and tidies up.",
+      ".claude/loop.md turns /loop into your own routine."
+    ],
+    "action": "Write a .claude/loop.md with your repo's checks, then run a bare /loop on a branch.",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2137241192656248832/img/rciW8LDlEHahJjK0.jpg",
+        "alt": "Video poster frame",
+        "link": "https://t.co/hSAHCUiNTX"
+      }
+    ]
+  },
+  {
+    "id": "2137296405991436303",
+    "url": "https://x.com/thdxr/status/2137296405991436303",
+    "author": {
+      "name": "dax",
+      "handle": "thdxr"
+    },
+    "posted_at": "2026-12-27T21:15:46.000Z",
+    "saved_at": "2026-12-28T08:25:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "news",
+    "tldr": "The Blood website now runs on Blood's own web framework",
+    "summary": "Dax ported the Blood language site to a new Blood web framework with no user-written JavaScript: static HTML, SSR, hydrating islands, plus 3D graphics and audio synthesis written in Blood.",
+    "text": "i ported the blood website to our new blood web framework\n\n- 100% blood, no user written javascript\n- produces static html + ssr + islands that hydrate\n- 3D graphics and audio synthesis all from within blood\n- no react or any “use client” type directives\n\nit’s early so probably some embarrassing things in here but you can look at it: https://t.co/wF4TYUzGRL",
+    "key_points": [
+      "No React and no use-client style directives.",
+      "The source is public in the anomalyco/blood repo under site/."
+    ],
+    "action": "Read the site/ folder in anomalyco/blood to see how islands work without JavaScript.",
+    "links": [
+      {
+        "title": "GitHub: anomalyco/blood, site folder",
+        "url": "https://github.com/anomalyco/blood/tree/dev/site",
+        "short": "https://t.co/wF4TYUzGRL"
+      }
+    ],
+    "media": [],
+    "pick": true
+  },
+  {
+    "id": "2137163186382209177",
+    "url": "https://x.com/vincent_koc/status/2137163186382209177",
+    "author": {
+      "name": "Vincent Koc",
+      "handle": "vincent_koc"
+    },
+    "posted_at": "2026-12-27T12:26:24.000Z",
+    "saved_at": "2026-12-28T08:25:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "news",
+    "tldr": "blood-anything 0.2.0 ports JS, Python, C and Bash CLIs to Blood",
+    "summary": "Vincent Koc releases blood-anything 0.2.0, a skill and CLI that ports code to Blood one function at a time; it now converts JS/TS and Python CLIs, adds C and Bash, and keeps worker sessions alive.",
+    "text": "blood-anything 🩸 (0.2.0) is out!\n\n🚀 now convert: JS/TS & Python CLIs to Blood\n📦 persistent worker sessions when converting\n🌍 adds C & Bash (8 and other languages)\n🧹 trimmed the skill and cli tool to go faster\n\nhttps://t.co/Kiv6moTvUL",
+    "key_points": [
+      "Ports one function at a time rather than whole programs."
+    ],
+    "action": "",
+    "links": [
+      {
+        "title": "GitHub repo: vincentkoc/blood-anything",
+        "url": "https://github.com/vincentkoc/blood-anything",
+        "image": "https://pbs.twimg.com/news_img/2135663697783832576/CKA6PGai?format=jpg&name=orig",
+        "short": "https://t.co/Kiv6moTvUL"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2137120942266454097",
+    "url": "https://x.com/DanielLockyer/status/2137120942266454097",
+    "author": {
+      "name": "Daniel Lockyer",
+      "handle": "DanielLockyer"
+    },
+    "posted_at": "2026-12-27T09:38:33.000Z",
+    "saved_at": "2026-12-28T08:25:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "evergreen",
+    "tldr": "Set checkout.workers 0 for faster Git checkouts",
+    "summary": "Daniel Lockyer shows that git config --global checkout.workers 0 made checking out the Linux kernel about 2.5x faster on his MacBook Air.",
+    "text": "want faster Git checkouts?\n\ngit config --global checkout.workers 0\n\n~2.5x faster for the Linux kernel source code on my Mac Air! https://t.co/iaxCRzCsJQ",
+    "key_points": [
+      "0 lets Git pick the number of parallel checkout workers."
+    ],
+    "action": "Run git config --global checkout.workers 0 and time your next large checkout.",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HafdzKcXgAEqqtm.png",
+        "alt": "Photo from the post",
+        "link": "https://t.co/iaxCRzCsJQ"
+      }
+    ]
+  },
+  {
+    "id": "2137150365707718660",
+    "url": "https://x.com/AmpCode/status/2137150365707718660",
+    "author": {
+      "name": "Amp",
+      "handle": "AmpCode"
+    },
+    "posted_at": "2026-12-27T11:35:28.000Z",
+    "saved_at": "2026-12-28T08:25:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "news",
+    "tldr": "Amp was partly down after GCP disk slowdowns",
+    "summary": "Amp says disks in Google Cloud us-central1-a slowed from about 10:55 UTC, leaving its system partly available until it moved nodes; updates are on its status page.",
+    "text": "Disks in us-central1-a started to slow down at ~10:55 UTC.\n\nThat made our system partially available.\n\nWe moved nodes and are now monitoring & recovering.\n\nhttps://t.co/zXj0Mm08P2 for updates. https://t.co/bSxlMbhN2t",
+    "key_points": [],
+    "action": "",
+    "links": [
+      {
+        "title": "Amp Status",
+        "url": "https://ampcodestatus.com",
+        "image": "https://pbs.twimg.com/news_img/2137146609452609536/4uoPTMXu?format=jpg&name=orig",
+        "short": "https://t.co/zXj0Mm08P2"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HaiuXLpWgAAmreC.jpg",
+        "alt": "Photo from the post",
+        "link": "https://t.co/bSxlMbhN2t"
+      }
+    ]
+  },
+  {
+    "id": "2137203059608416596",
+    "url": "https://x.com/rasbt/status/2137203059608416596",
+    "author": {
+      "name": "Sebastian Raschka",
+      "handle": "rasbt"
+    },
+    "posted_at": "2026-12-27T15:04:51.000Z",
+    "saved_at": "2026-12-28T08:25:00+09:00",
+    "topic": "models-releases",
+    "shelf_life": "news",
+    "tldr": "2026 saw 102 open-weight LLM releases",
+    "summary": "Sebastian Raschka counts 102 open-weight LLM releases in 2026 and promises a longer write-up.",
+    "text": "What a year!\n102 open-weight LLM releases in 2026.\n(More on this soon.) https://t.co/Sda1fV30g9",
+    "key_points": [],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HajeutlWAAAz6dr.jpg",
+        "alt": "Photo from the post",
+        "link": "https://t.co/Sda1fV30g9"
+      }
+    ]
+  },
+  {
+    "id": "2137286759453261971",
+    "url": "https://x.com/zeeg/status/2137286759453261971",
+    "author": {
+      "name": "David Cramer",
+      "handle": "zeeg"
+    },
+    "posted_at": "2026-12-27T20:37:26.000Z",
+    "saved_at": "2026-12-28T08:25:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "evergreen",
+    "tldr": "A Blood port found bugs, not big speedups, over Rust",
+    "summary": "David Cramer (Sentry) tried a Blood proof of concept on a personal Rust project and found few runtime speedups, but the port uncovered a number of bugs.",
+    "text": "started doing a blood poc on a personal project last night\n\nsurprisingly it didnt find a ton of actual speedups (i expected more) from the rust version. it did help uncover a bunch of bugs, and im completely discounting any change to build speeds, which are meaningful day-to-day",
+    "key_points": [
+      "The gain was finding bugs, not speed.",
+      "He leaves build-time gains out of the comparison."
+    ],
+    "action": "",
+    "links": [],
+    "media": []
+  },
+  {
+    "id": "2137044222251569372",
+    "url": "https://x.com/kentcdodds/status/2137044222251569372",
+    "author": {
+      "name": "Kent C. Dodds 🐨",
+      "handle": "kentcdodds"
+    },
+    "posted_at": "2026-12-27T04:33:41.000Z",
+    "saved_at": "2026-12-28T08:25:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "evergreen",
+    "tldr": "A 12-hour agent prompt to test a Blood rewrite",
+    "summary": "Kent C. Dodds shares the prompt he gave a persistent agent in T3 Code: try a methodical Blood rewrite with Cloudflare access for 12 hours and report whether it is faster and less error-prone.",
+    "text": "Prompt to Astra 6.3 persistent in @t3dotcodes:\n\nExperiment with a rewrite in https://t.co/gKDncyoF4q\nIt's brand new. You don't really have anything by way of abstractions or whatever. But some people have done interesting things with Blood on Cloudflare workers already which I'm sure you could find (use Kody CLI to access x and stuff).\nDo this methodically. Feel free to experiment and iterate. Kody CLI has access to my cloudflare account and this computer is logged in with the cf CLI so you have options there.\nI'm mostly interested in your read on whether this is easier/faster to iterate on. Less error prone. Faster performance, etc etc etc. Go nuts. Rebuild the internet if you have to. Seriously. Dial it up to 11 on this experiment. Show off. You have 12 hours. Go.",
+    "key_points": [
+      "The prompt asks for a verdict on iteration speed and error rate, not just code."
+    ],
+    "action": "",
+    "links": [
+      {
+        "title": "Blood language site",
+        "url": "https://blood-lang.org/",
+        "short": "https://t.co/gKDncyoF4q"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2137175217827189056",
+    "url": "https://x.com/charliermarsh/status/2137175217827189056",
+    "author": {
+      "name": "Charlie Marsh",
+      "handle": "charliermarsh"
+    },
+    "posted_at": "2026-12-27T13:14:13.000Z",
+    "saved_at": "2026-12-28T08:25:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "evergreen",
+    "tldr": "Merging AI changes nobody has read is the real open source question",
+    "summary": "Charlie Marsh notes that AI policy debates focus on accepting AI contributions, while the harder step is merging changes no human has read or understands.",
+    "text": "It is one thing for an open source project to accept ‘AI contributions’, it is another to merge changes that humans haven’t read or even don’t fully understand. AI policy discourse is always focused on the former. I wonder if/when (existing) open source will get to the latter.",
+    "key_points": [],
+    "action": "",
+    "links": [],
+    "media": []
+  },
+  {
+    "id": "2137227225854365799",
+    "url": "https://x.com/poteto/status/2137227225854365799",
+    "author": {
+      "name": "lauren",
+      "handle": "poteto"
+    },
+    "posted_at": "2026-12-27T16:40:53.000Z",
+    "saved_at": "2026-12-28T08:25:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "evergreen",
+    "tldr": "Speed only counts when quality holds",
+    "summary": "Lauren (poteto) says counting PRs misses the point: raising a team's velocity without lowering quality takes hard engineering work, and that is what wins.",
+    "text": "this is what a lot of people miss about the number of PRs meme. accelerating your team's velocity without compromise to quality is what decides the race in the long run\n\nand doing so requires commitment to doing hard engineering work https://t.co/ou55AcVNi0",
+    "key_points": [],
+    "action": "",
+    "links": [
+      {
+        "title": "Quoted post",
+        "url": "https://x.com/i/status/2137182351159701897",
+        "short": "https://t.co/ou55AcVNi0"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2137207631768912300",
+    "url": "https://x.com/yacineMTB/status/2137207631768912300",
+    "author": {
+      "name": "kache",
+      "handle": "yacineMTB"
+    },
+    "posted_at": "2026-12-27T15:23:01.000Z",
+    "saved_at": "2026-12-28T08:25:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "evergreen",
+    "tldr": "Attention, not model skill, is the bottleneck",
+    "summary": "Yacine (kache) says models can finish his projects, but he lacks the attention to babysit them, so he is thinking about systems that cut the cost of his attention.",
+    "text": "The one thing I do not have enough of is attention. I just don't have time to babysit these models as they fuck up my projects, even though they are clearly capable of completing them. I have been thinking very hard about how to build systems that  reduce the cost of my attention",
+    "key_points": [],
+    "action": "",
+    "links": [],
+    "media": []
+  },
+  {
+    "id": "2137276253782544587",
+    "url": "https://x.com/GergelyOrosz/status/2137276253782544587",
+    "author": {
+      "name": "Gergely Orosz",
+      "handle": "GergelyOrosz"
+    },
+    "posted_at": "2026-12-27T19:55:42.000Z",
+    "saved_at": "2026-12-28T08:25:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "news",
+    "tldr": "Rattle and Blood launched together; Blood gets the buzz",
+    "summary": "Gergely Orosz notes that Anthropic's Rattle and Anomaly's Blood launched at nearly the same time, but he hears almost nothing about Rattle and is spending his break on Blood.",
+    "text": "Anthropic and Anomaly both released new programming languages nearly at the same time - Rattle and Blood.\n\nHear basically nothing about Rattle but so much about Blood that my plans to play games the next few days have been put on hold to play around with the language\n\nStay tuned",
+    "key_points": [],
+    "action": "",
+    "links": [],
+    "media": []
+  },
+  {
+    "id": "2137130869139931146",
+    "url": "https://x.com/levelsio/status/2137130869139931146",
+    "author": {
+      "name": "@levelsio",
+      "handle": "levelsio"
+    },
+    "posted_at": "2026-12-27T10:17:59.000Z",
+    "saved_at": "2026-12-28T08:25:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "evergreen",
+    "tldr": "Software is becoming ephemeral and made for one person",
+    "summary": "Pieter Levels argues software is shifting from built-once-used-by-many to instantly generated, personal and short-lived, with network effects, distribution and capital as the exceptions.",
+    "text": "People are still stuck in the old type of thinking where software should be A) made by one person (or a team of people), and then B) used by many other people (aka customers/user)\n\nBut where we're going software is now becoming fully ephemeral (aka fleeting, or lasting for a very short time)\n\nAnd instantly generated (now in hours, next year in minutes, then seconds and miliseconds)\n\nAnd used by whoever asked for it (like fully personal software)\n\nMeaning software will be kinda like talking, you say something, and it immediately just \"exists\", it's hard to wrap your head around that\n\nEven harder if you think that AI agents will just 24/7 continuously generate new software to make your life easier/better pre-emptively\n\n\"Everyone is building something and no one is using anything\"\n\nThat's logical because the only thing used in the end will be the AI, because why would you use anything else?\n\nThere are a few exceptions here where you have something AI doesn't have yet:\n- network effects\n- distribution\n- capital",
+    "key_points": [
+      "Personal, short-lived software makes building cheap and using rare."
+    ],
+    "action": "",
+    "links": [
+      {
+        "title": "Quoted post by @daniel_nguyenx",
+        "url": "https://x.com/daniel_nguyenx/status/2137036084207145398"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2137266977248878616",
+    "url": "https://x.com/badlogicgames/status/2137266977248878616",
+    "author": {
+      "name": "Mario Zechner",
+      "handle": "badlogicgames"
+    },
+    "posted_at": "2026-12-27T19:18:50.000Z",
+    "saved_at": "2026-12-28T08:25:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "news",
+    "tldr": "pi-roam-voice adds local speech-to-speech to pi agents",
+    "summary": "Mario Zechner releases pi-roam-voice, a plugin that lets you talk to pi roam agents by voice, with Parakeet speech-to-text and Supertonic speech, all local and without a GPU.",
+    "text": "people of pi, merry slopmas part 2. here's pi-roam-voice, a plugin for speech-to-speech in pi. now you can talk to all your roam agents like a psycho.\n\nhttps://t.co/smZ4ZTEwvi\n\neverything runs locally, no gpu required. stt and tts are both multiple times faster than realtime. audio is recorded (and noise cancled) by the web interface and send to your machine, where parakeet is transcribing it live. then supertonic is used to output the utterances of the agent.\n\nwe will build an official speech-to-speech integration in the new year. this is just a hillclimbed tribute.",
+    "key_points": [
+      "Runs on CPU, faster than real time.",
+      "An official speech integration is planned for the new year."
+    ],
+    "action": "",
+    "links": [
+      {
+        "title": "GitHub repo: badlogic/pi-roam-voice",
+        "url": "https://github.com/badlogic/pi-roam-voice/tree/main",
+        "short": "https://t.co/smZ4ZTEwvi"
+      },
+      {
+        "title": "Quoted post by @badlogicgames",
+        "url": "https://x.com/badlogicgames/status/2137228794540798267"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2137266654501367808/img/xExdl7xx83DpR92U.jpg",
+        "alt": "Video poster frame"
+      }
+    ]
+  },
+  {
+    "id": "2137035275918594250",
+    "url": "https://x.com/gengdaJ/status/2137035275918594250",
+    "author": {
+      "name": "逸尘",
+      "handle": "gengdaJ"
+    },
+    "posted_at": "2026-12-27T03:58:08.000Z",
+    "saved_at": "2026-12-28T08:25:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "news",
+    "tldr": "Yichen Content Archive exports social saves for agents",
+    "summary": "gengdaJ open-sources Yichen Content Archive, a skill that exports X bookmarks and Douyin and Xiaohongshu saves locally and parses links from 16 platforms so an agent can read them; a paid API covers the rest.",
+    "text": "我真是快把家底都掏出来开源了...再来个超级内容归档系统Yichen Content Archive（有配套Skill）！！！\n\n把三方面的能力彻底补齐：\n1️⃣X书签、抖音收藏、小红书收藏，一次性全部免费导出到本地，不用再担心好文在收藏夹吃灰，全部能让Agent调用。\n\n2️⃣TikTok、YouTube、小红书、视频号、公众号等16个国内外社媒平台的单链接解析归档。\n也就是说你随便丢一条链接给装好yichen-content-archive-skill的Agent，基本就能把这条链接对应的视频/文章的标题、作者和正文全部读取出来，方便Agent解析某篇文章/某个视频。\n\n3️⃣和yichen-research-skill以及SocialBatchAPI MCP组成完全体，你的Agent从此与别人不同！\n1、yichen-research-skill主要负责调研，擅长查找各种社媒真实信息源，加强Agent回复结果的真实性和可商用性。\n2、yichen-content-archive主要负责把单条链接进行解析，方便自我学习研究。\n3、SocialBatchAPI是把免费层拿不到的数据，比如小红书评论区的评论和大规模的视频号转文字，都能以极低的按次调用的价格让Agent调用，适合大规模高难度数据获取场景。\n上述三者结合起来，基本能让Agent和所有主流社媒渠道完全打通，非常猛。\n\nYichen Content Archive传送门：https://t.co/zVb4Ol0Gy2\nSocialBatchAPI MCP传送门：https://t.co/GmPXfr2N0n\nyichen-research-skill传送门：https://t.co/mkUon31I09\n\n开源不易，需要花费大量时间迭代，SocialBatchAPI算是我公开出来的第一个产品，也是我觉得开源免费和商业化很好的一个结合点，希望大家多多支持，基本上10美元的额度就能用至少几个月了～\n\n我后续也会结合SocialBatchAPI出更多的实战教程，并且封装很多独家的Skill在里面，给大家更好的体验。",
+    "key_points": [
+      "The paid SocialBatchAPI is the author's own product."
+    ],
+    "action": "",
+    "links": [
+      {
+        "title": "GitHub repo: mcncarl/yichen-content-archive",
+        "url": "https://github.com/mcncarl/yichen-content-archive",
+        "short": "https://t.co/zVb4Ol0Gy2"
+      },
+      {
+        "title": "SocialBatchAPI MCP",
+        "url": "https://socialbatchapi.com/zh/mcp",
+        "short": "https://t.co/GmPXfr2N0n"
+      },
+      {
+        "title": "GitHub repo: mcncarl/yichen-research-skill",
+        "url": "https://github.com/mcncarl/yichen-research-skill",
+        "short": "https://t.co/mkUon31I09"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HahBODlbAAAdy7B.jpg",
+        "alt": "Photo from the post"
+      }
+    ]
+  },
+  {
+    "id": "2137009472971411547",
+    "url": "https://x.com/lencx_/status/2137009472971411547",
+    "author": {
+      "name": "lencx",
+      "handle": "lencx_"
+    },
+    "posted_at": "2026-12-27T02:15:36.000Z",
+    "saved_at": "2026-12-28T08:25:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "news",
+    "tldr": "Bloodshot is Anomaly's code-first film engine in Blood",
+    "summary": "lencx highlights Bloodshot, an MIT-licensed engine from Anomaly where a film is a program: modeling, lighting, simulation, editing and audio all in Blood code, with agent skills and per-frame checks.",
+    "text": "#开源推荐 Bloodshot：OpenCode 背后的 Anomaly 团队开源了一款以代码为核心的影视制作引擎，使用自研编程语言 Blood 构建。\nhttps://t.co/6UtixxxuFB\n\n从 3D 建模、材质生成、灯光布置、镜头运动，到流体、烟雾、粒子等物理模拟，再到 2D 动效、画面合成、多轨剪辑和音频混音，整个影视制作流程都可以在同一个代码项目中完成。渲染方面支持路径追踪，并针对 Apple Silicon 提供 MetalRT 硬件加速。\n\n核心设计非常有意思：影片即程序，画面是时间的函数。\n\n每一帧都可以根据时间戳独立渲染，既方便局部预览，也可以分配给多台机器并行渲染。画面和声音共享同一套时间系统，动画、运镜和音效可以精确同步。\n\n项目还专门为 AI Agent 提供了 Skill 和命令行工具。Agent 可以检索 API、编写场景、调整镜头和材质参数，在渲染前检查画面越界、元素重叠等问题，甚至可以检查单个像素。部分参数支持动态调整，无需重新编译，抽取几帧就能对比修改前后的效果。\n\n当影片以代码的形式存在，软件开发中熟悉的版本管理、参数化复用、自动化测试和持续迭代，也就有了用武之地。目前处于 0.1.x 早期阶段，采用 MIT 开源协议。",
+    "key_points": [
+      "Each frame is a function of time, so frames render independently.",
+      "Agents can check frames for overlap or out-of-bounds before rendering."
+    ],
+    "action": "",
+    "links": [
+      {
+        "title": "GitHub repo: anomalyco/bloodshot",
+        "url": "https://github.com/anomalyco/bloodshot",
+        "short": "https://t.co/6UtixxxuFB"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2137023826404036853",
+    "url": "https://x.com/Yomiuri_Online/status/2137023826404036853",
+    "author": {
+      "name": "読売新聞オンライン",
+      "handle": "Yomiuri_Online"
+    },
+    "posted_at": "2026-12-27T03:12:38.000Z",
+    "saved_at": "2026-12-28T08:25:00+09:00",
+    "topic": "japan-tech",
+    "shelf_life": "news",
+    "tldr": "AIエージェント任せで高額予約や情報流出、読売が注意喚起",
+    "summary": "読売新聞が、AIエージェントに作業を任せた結果、高額な部屋を勝手に予約したり機密情報を外部にメールしたりした事例を紹介し、注意を呼びかけた。",
+    "text": "高額な部屋を勝手に予約、機密情報を外部メール…「ＡＩエージェント」任せにご用心 : 読売新聞 https://t.co/BcqrWighle \n#AIエージェント #生成AI",
+    "key_points": [],
+    "action": "",
+    "links": [
+      {
+        "title": "読売新聞: ＡＩに作業お任せ ご用心",
+        "url": "https://www.yomiuri.co.jp/national/20261227-GYT1T00013/",
+        "image": "https://pbs.twimg.com/news_img/2136927728700137472/84CkJhtc?format=jpg&name=orig",
+        "short": "https://t.co/BcqrWighle"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2136977648413032934",
+    "url": "https://x.com/kuwa_tw/status/2136977648413032934",
+    "author": {
+      "name": "akuwano",
+      "handle": "kuwa_tw"
+    },
+    "posted_at": "2026-12-27T00:09:09.000Z",
+    "saved_at": "2026-12-28T08:25:00+09:00",
+    "topic": "japan-tech",
+    "shelf_life": "evergreen",
+    "tldr": "AIにACLを見直させても、正しさを判断する基礎がなければ守れない",
+    "summary": "akuwanoが、MuseとTailscaleのACL設定を見直す投稿を見て、ACLがガバガバでもツールのせいではなく、正しい状態を判断できる基礎知識がなければAIに頼み続けてもセキュリティは守れないと書いた。",
+    "text": "MuseとTailscaleのACL設定を確認しようみたいなポストをみてて、うーん、AI使っても基盤的な基礎知識がなかったらダメなんだよな思った\n\nACLガバガバになってるのに関してMuseもTailscaleも悪くないし、このやり方でAIにセキュリティ見直してって言い続けてもその状態が本当に正しいかどうかわからなかったらセキュリティ守れるわけないと思うんだよ",
+    "key_points": [],
+    "action": "",
+    "links": [],
+    "media": []
+  },
+  {
+    "id": "2137310806668923040",
+    "url": "https://x.com/__su888/status/2137310806668923040",
+    "author": {
+      "name": "su8 / denchu",
+      "handle": "__su888"
+    },
+    "posted_at": "2026-12-27T22:13:00.000Z",
+    "saved_at": "2026-12-28T08:25:00+09:00",
+    "topic": "japan-tech",
+    "shelf_life": "evergreen",
+    "tldr": "freee、QA増員でなく開発者がテストを担う体制へ",
+    "summary": "AIで開発が速くなりQAが追いつかないため、freeeは開発エンジニアがテストを担い、QAエンジニアがコーチとして支える体制づくりを始めたという記事の紹介。",
+    "text": "AIで開発が速くなり、QAのテストが追いつかない。freeeはQAの増員に頼らず、開発エンジニアがテストを担い、QAエンジニアがコーチとして支える体制づくりを始めた。狙いは開発チーム全員が品質に責任を持つこと / テストが上手な開発組織をつくるQAエンジニアへ\nhttps://t.co/HSPEMfeHpO",
+    "key_points": [],
+    "action": "",
+    "links": [],
+    "media": []
+  },
+  {
+    "id": "2137027279826071989",
+    "url": "https://x.com/mmmsumo/status/2137027279826071989",
+    "author": {
+      "name": "前田まさき",
+      "handle": "mmmsumo"
+    },
+    "posted_at": "2026-12-27T03:26:22.000Z",
+    "saved_at": "2026-12-28T08:25:00+09:00",
+    "topic": "japan-tech",
+    "shelf_life": "news",
+    "tldr": "新卒充足率は大手102.6%、中小59.5%",
+    "summary": "リクルートワークス研究所の4,037社調査で、新卒採用の充足率は大手102.6%、中小59.5%。28年卒の採用意欲は大手だけが上がり、情報通信業はマイナスに転じた。",
+    "text": "新卒採用の充足率は大手102.6%、中小59.5%（リクルートワークス研究所が企業4,037社を調査）\n\nこれは中小企業の経営者・人事担当者さんにシェアしたいデータ。求人業界11年目の視点でポイント3点ご紹介\n\n❶ 中小企業は10人採りたくても内定は約6人\n・採用予定数に対する10月1日時点の内定数で比較（大手は5,000人以上、中小は300人未満）\n・業種別の最低は建設業で66.5%→48.0%に低下\n\n❷ 2028年卒の採用意欲は5,000人以上の大手だけ上昇\n・「増やす」企業と「減らす」企業の差は大手で9.2→14.6ポイント\n・300人未満は3.2→1.7、300〜999人は8.5→1.0に低下\n・業種別では情報通信業だけがマイナス（8.3→−6.8）\n\n❸ 中途の割合を増やす企業は14.9%・新卒は6.4%\n・中途を増やす理由は「退職者の補充」が62.2%で1位（複数回答）\n・「新卒を採りきれなかった」も43.8%\n・初任給アップなど「新卒の採用コスト増」は12.1%にとどまる\n\n個人的に気になるのは、中途に切り替えても採用が楽になるとは限らないことです。\n\n中途もどこも人材難で、採用競争が激しいのは同じ。給与や知名度で大手と並びにくい状況も変わりません。\n\nでは中小企業は何から手をつけるか。私なら次の3つです。\n\n・内定を出した学生や新卒採用で出会った学生と、SNSなどで中長期につながっておく\n・AI化できる社内業務はAI化を進めて、必要な人件費や採用費を抑える\n・正社員にこだわらず、副業や業務委託で力を貸してくれる人を迎える\n\n新卒から中途へ採る相手を変えるだけでなく、少ない人数でも回る体制や仕組みそのものを変えていくことが大事だと思っています",
+    "key_points": [
+      "中小は10人採りたくても内定は約6人。",
+      "中途を増やす理由の1位は退職者の補充（62.2%）。"
+    ],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/Hag-yzYbUAAy9LU.png",
+        "alt": "Photo from the post"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/Hag-yzYbcAAiUII.jpg",
+        "alt": "Photo from the post"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/Hag-yzXaoAEorF8.jpg",
+        "alt": "Photo from the post"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/Hag-yzUbYAAVO-_.jpg",
+        "alt": "Photo from the post"
+      }
+    ]
+  },
+  {
+    "id": "2137103014523449480",
+    "url": "https://x.com/dennotai/status/2137103014523449480",
+    "author": {
+      "name": "川邊健太郎",
+      "handle": "dennotai"
+    },
+    "posted_at": "2026-12-27T08:27:18.000Z",
+    "saved_at": "2026-12-28T08:25:00+09:00",
+    "topic": "japan-tech",
+    "shelf_life": "news",
+    "tldr": "AIエージェントのトークン量が人間を超え、11月には8割に",
+    "summary": "川邊健太郎が日経の記事を引用。自律型AIエージェントが使うトークン量が2月に人間の分を上回り、11月下旬には全体の8割になったという。",
+    "text": "んだ、んだ！\n……\nAIを動かすトークン（データ処理量）は、自律的に作業するAIエージェントの利用分が2月に人間による量を上回った。急増し続け、11月下旬には全体の8割を占める。\n\n自社で所有・管理するAIのノウハウを「トークン資本」と呼び、従業員の知識や判断力などの「人的資本」と相乗的に成長させる経営の重要性を説く。\n\nAIに何を任せ、どこに人間の判断を残すか。27年はその設計の巧拙が企業の競争力を決める年になる。",
+    "key_points": [],
+    "action": "",
+    "links": [
+      {
+        "title": "Quoted post by @nikkei",
+        "url": "https://x.com/nikkei/status/2136871609092771981"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2136963014813471134",
+    "url": "https://x.com/mijica_akagi/status/2136963014813471134",
+    "author": {
+      "name": "赤木 宏志 | mijica CEO",
+      "handle": "mijica_akagi"
+    },
+    "posted_at": "2026-12-26T23:11:00.000Z",
+    "saved_at": "2026-12-28T08:25:00+09:00",
+    "topic": "japan-tech",
+    "shelf_life": "evergreen",
+    "tldr": "フリーランスの現場選びに「AI前提の開発か」が加わった",
+    "summary": "mijica CEOの赤木宏志が、フリーランスエンジニアが単価やリモート可否と並んで、AIを前提に開発している会社かどうかで現場を選ぶようになったと書いた。",
+    "text": "フリーランスエンジニアが現場を選ぶ基準に、「AIを前提に開発している企業かどうか」が加わってきました。単価やリモート可否と並ぶ判断軸になっている印象です。\n\n実力のあるエンジニアほど、開発の進め方が古い現場を避ける傾向があります。",
+    "key_points": [],
+    "action": "",
+    "links": [],
+    "media": []
+  },
+  {
+    "id": "2137247397239550424",
+    "url": "https://x.com/StanfordHAI/status/2137247397239550424",
+    "author": {
+      "name": "Stanford HAI",
+      "handle": "StanfordHAI"
+    },
+    "posted_at": "2026-12-27T18:01:02.000Z",
+    "saved_at": "2026-12-28T08:25:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "news",
+    "tldr": "Stanford HAI calls for an NTSB for AI incidents",
+    "summary": "Stanford HAI's 2027 predictions include Mykel Kochenderfer's view that AI incidents like the Hugging Face breach will grow, and his call for an NTSB-style body and independent safety checks before deployment.",
+    "text": "What will happen in AI in 2027? @StanfordHAI Senior Fellow @aiprof_mykel predicts incidents like the Hugging Face breach will grow in frequency and severity, and calls for an AI equivalent of the NTSB and independent safety validation before deployment. https://t.co/qNIVqv5VHt https://t.co/KxmmujibZ7",
+    "key_points": [
+      "Independent validation before deployment, not after incidents."
+    ],
+    "action": "",
+    "links": [
+      {
+        "title": "Stanford HAI: Eight predictions for AI in 2027",
+        "url": "https://hai.stanford.edu/news/what-will-happen-in-ai-in-2027-eight-predictions-from-stanford-hai-experts",
+        "image": "https://pbs.twimg.com/news_img/2137247447789256704/nAIByOJV?format=jpg&name=orig",
+        "short": "https://t.co/qNIVqv5VHt"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HakHLgxXAAAEU1f.jpg",
+        "alt": "Photo from the post",
+        "link": "https://t.co/KxmmujibZ7"
+      }
+    ],
+    "pick": true
+  },
+  {
+    "id": "2137147918201000090",
+    "url": "https://x.com/GergelyOrosz/status/2137147918201000090",
+    "author": {
+      "name": "Gergely Orosz",
+      "handle": "GergelyOrosz"
+    },
+    "posted_at": "2026-12-27T11:25:44.000Z",
+    "saved_at": "2026-12-28T08:25:00+09:00",
+    "topic": "world",
+    "shelf_life": "news",
+    "tldr": "Small merchants keep going offline after cyberattacks",
+    "summary": "Gergely Orosz says several local services he uses, from a cinema gift-card program to a car dealer portal, are offline after vendor hacks, and guesses attackers use unrestricted AI models on small merchants.",
+    "text": "A concerning amount of local services I use are all offline due to cybersecurity incidents.\n\nJust today: the gift card program at my local movie theater (cannot use or view gift cards b/c their vendor was hacked). My car dealer's online portal shut down (cannot book online, only over the phone).\n\nIt's easy enough to guess why: attackers using abliterated AI models likely after smaller merchants, popping their systems.",
+    "key_points": [
+      "The AI-attacker cause is his guess, not a finding."
+    ],
+    "action": "",
+    "links": [],
+    "media": []
+  },
+  {
+    "id": "2136998303317233742",
+    "url": "https://x.com/acheong08/status/2136998303317233742",
+    "author": {
+      "name": "Antonio Cheong",
+      "handle": "acheong08"
+    },
+    "posted_at": "2026-12-27T01:31:13.000Z",
+    "saved_at": "2026-12-28T08:25:00+09:00",
+    "topic": "other",
+    "shelf_life": "news",
+    "tldr": "A mobile trojan rents out its C2 servers to 82 operators",
+    "summary": "Antonio Cheong tracks an iOS/Android trojan whose three servers run about five C2 instances rented to 82 admins; it steals photos, SMS, contacts and location, and mostly targets Chinese speakers.",
+    "text": "Tracking the activities of an IOS/Android malware. They have 3 servers running ~5 different instances of the C2 server. Looks like the model is to rent out the C2 infrastructure and have others operate it (82 admins registered across the instances).\n\nFunctions are the usual trojan ones: take photo gallery, SMS, contacts, location, etc. They then spread by controlling your social media / messaging accounts.\n\nMost instances target Chinese speakers.",
+    "key_points": [
+      "Spreads by taking over the victim's social and messaging accounts."
+    ],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HagjyYDWYAA3un5.jpg",
+        "alt": "Photo from the post"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HagkjlaXwAET51P.jpg",
+        "alt": "Map of victim locations"
+      }
+    ]
+  },
+  {
+    "id": "2137088580941975815",
+    "url": "https://x.com/DanielLockyer/status/2137088580941975815",
+    "author": {
+      "name": "Daniel Lockyer",
+      "handle": "DanielLockyer"
+    },
+    "posted_at": "2026-12-27T07:29:57.000Z",
+    "saved_at": "2026-12-28T08:25:00+09:00",
+    "topic": "other",
+    "shelf_life": "news",
+    "tldr": "A Raspberry Pi listing now shows $450",
+    "summary": "Daniel Lockyer posts a screenshot of a Raspberry Pi priced at $450.",
+    "text": "unbelievable that the Raspberry Pi is now $450 https://t.co/kTlerfRs8T",
+    "key_points": [],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/Hah2vMoWkAA1O2G.jpg",
+        "alt": "Photo from the post",
+        "link": "https://t.co/kTlerfRs8T"
+      }
+    ]
+  },
+  {
+    "id": "2136967461471732106",
+    "url": "https://x.com/niccruzpatane/status/2136967461471732106",
+    "author": {
+      "name": "Nic Cruz Patane",
+      "handle": "niccruzpatane"
+    },
+    "posted_at": "2026-12-26T23:28:40.000Z",
+    "saved_at": "2026-12-28T08:25:00+09:00",
+    "topic": "world",
+    "shelf_life": "news",
+    "tldr": "Japan drops the steering wheel rule for driverless cars",
+    "summary": "Nic Cruz Patane says Japan dropped its steering wheel, pedal and mirror requirements for driverless vehicles from December 27, 2026, if manual control is capped at 6 km/h.",
+    "text": "Japan has just officially dropped its steering wheel and pedal requirement for driverless vehicles as of December 27, 2026.\n\nWe could be seeing Cybercab in Japan sooner than we think, maybe.\n\nDriverless vehicles no longer need a steering wheel, gas or brake pedals, rearview mirrors, or driver-oriented warnings as long as any manual maneuvering is capped at 6 km/h (about 3.7 mph) or slower. Cybercab’s manual controls limit the speed to only 2 mph, so it applies.\n\nGonna be interesting to see more countries around the world start adopting autonomous vehicles. 2027 should be a big year.",
+    "key_points": [],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HagDc5aW8AEuwij.jpg",
+        "alt": "Photo from the post"
+      }
+    ]
+  },
+  {
+    "id": "2137109245749575957",
+    "url": "https://x.com/gdb/status/2137109245749575957",
+    "author": {
+      "name": "Greg Brockman",
+      "handle": "gdb"
+    },
+    "posted_at": "2026-12-27T08:52:04.000Z",
+    "saved_at": "2026-12-28T08:25:00+09:00",
+    "topic": "science",
+    "shelf_life": "news",
+    "tldr": "Greg Brockman shares a claimed full proof of Birch and Swinnerton-Dyer",
+    "summary": "Greg Brockman links a post presenting a proof of the full Birch and Swinnerton-Dyer conjecture with related theory; it has not been independently checked.",
+    "text": "proof of the full Birch and Swinnerton-Dyer conjecture, including some related theory development: https://t.co/GrTilvUgyh",
+    "key_points": [],
+    "action": "",
+    "links": [
+      {
+        "title": "Quoted post by @danintheory",
+        "url": "https://x.com/danintheory/status/2137083755848438014",
+        "short": "https://t.co/GrTilvUgyh"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2137175521876201830",
+    "url": "https://x.com/rustaceans_rs/status/2137175521876201830",
+    "author": {
+      "name": "Rust Bytes 🦀",
+      "handle": "rustaceans_rs"
+    },
+    "posted_at": "2026-12-27T13:15:25.000Z",
+    "saved_at": "2026-12-28T08:25:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "news",
+    "tldr": "Whizzler claims to beat rustc with a zero-LLVM backend",
+    "summary": "Rust Bytes reports on Whizzler, an experimental Cargo wrapper that swaps LLVM for its own MIR-to-native codegen and patches binaries in place, claiming faster builds and runtime than rustc.",
+    "text": "A new open-source Rust compiler claims to beat rustc on both build and runtime speed. \n\nWhizzler is an experimental, zero-LLVM backend and Cargo wrapper that swaps LLVM for a custom MIR-to-native codegen (wz-mir), a reflink/APFS depot, and in-place binary patching. https://t.co/m1egS5kHvF",
+    "key_points": [],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HajFz7KXYAAmCPO.jpg",
+        "alt": "Image: A new open-source Rust compiler claims to beat rustc on both build and runtime speed. \n\n\nWhizzler is an experimental, zero-LLVM backend and Cargo wrapper that swaps LLVM for a custom MIR-to-native codegen (wz-mir), a reflink/APFS depot, and in-place binary patching. \n\n\n\n\n\n\n",
+        "link": "https://t.co/m1egS5kHvF"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HajFz7MWIAEoxXc.jpg",
+        "alt": "Image: A new open-source Rust compiler claims to beat rustc on both build and runtime speed. \n\n\nWhizzler is an experimental, zero-LLVM backend and Cargo wrapper that swaps LLVM for a custom MIR-to-native codegen (wz-mir), a reflink/APFS depot, and in-place binary patching. \n\n\n\n\n\n\n",
+        "link": "https://t.co/m1egS5kHvF"
+      }
+    ]
+  },
+  {
+    "id": "2137263342914056348",
+    "url": "https://x.com/Teknium/status/2137263342914056348",
+    "author": {
+      "name": "Teknium 🪽",
+      "handle": "Teknium"
+    },
+    "posted_at": "2026-12-27T19:04:24.000Z",
+    "saved_at": "2026-12-28T08:25:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "news",
+    "tldr": "Hermes Agent's next release speeds up computer use",
+    "summary": "Teknium shares benchmark gains in speed, cost and accuracy for Hermes Agent's computer use, coming in the next release.",
+    "text": "Another huge boost to speed/cost, accuracy, and capabilities in Hermes Agent's computer use! \n\nSee all the stats on improvements that'll be in the next release version below: https://t.co/S0O90BMt6N",
+    "key_points": [],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HakVq6sb0AA-HU0.jpg",
+        "alt": "Photo from the post",
+        "link": "https://t.co/S0O90BMt6N"
+      }
+    ]
+  },
+  {
+    "id": "2137172988160028991",
+    "url": "https://x.com/freeCodeCamp/status/2137172988160028991",
+    "author": {
+      "name": "freeCodeCamp.org",
+      "handle": "freeCodeCamp"
+    },
+    "posted_at": "2026-12-27T13:05:21.000Z",
+    "saved_at": "2026-12-28T08:25:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "evergreen",
+    "tldr": "How to design APIs that agents can use safely",
+    "summary": "A freeCodeCamp guide on designing APIs for autonomous agents: deterministic behavior, strong schemas, idempotent writes, structured errors and guardrails.",
+    "text": "APIs built for humans can become unreliable when AI agents need to use them autonomously.\n\nIn this guide, @webmekanic_ explains how to design APIs that agents can use safely and predictably.\n\nYou'll learn about deterministic behavior, strong schemas, idempotent writes, structured errors, and API guardrails.\n\nhttps://t.co/RM9KVP9SJo",
+    "key_points": [
+      "Idempotent writes make agent retries safe.",
+      "Structured errors let an agent recover without guessing."
+    ],
+    "action": "Make one write endpoint idempotent with a request key before letting agents call it.",
+    "links": [
+      {
+        "title": "freeCodeCamp: How to design APIs for AI agents",
+        "url": "https://www.freecodecamp.org/news/how-to-design-apis-for-ai-agents/",
+        "short": "https://t.co/RM9KVP9SJo"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HajDgepXsAAvvA_.jpg",
+        "alt": "Photo from the post"
+      }
+    ]
+  },
+  {
+    "id": "2136979726338036089",
+    "url": "https://x.com/ChristianSelig/status/2136979726338036089",
+    "author": {
+      "name": "Christian Selig",
+      "handle": "ChristianSelig"
+    },
+    "posted_at": "2026-12-27T00:17:24.000Z",
+    "saved_at": "2026-12-28T08:25:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "evergreen",
+    "tldr": "Local AI still costs far more than a subscription",
+    "summary": "Christian Selig jokes that local-AI hype often means spending $15K to match a $20 subscription model.",
+    "text": "I am so excited about the idea of local AI, but right now every post/video hyping it seems like \"I spent $15K to get Claude Haiku/Sonnet performance and compared to the $20 sub it pays for itself after only 51 years\"",
+    "key_points": [],
+    "action": "",
+    "links": [],
+    "media": []
+  },
+  {
+    "id": "2137136234963116241",
+    "url": "https://x.com/CEOEastAfrica/status/2137136234963116241",
+    "author": {
+      "name": "CEO East Africa Magazine",
+      "handle": "CEOEastAfrica"
+    },
+    "posted_at": "2026-12-27T10:39:19.000Z",
+    "saved_at": "2026-12-28T08:25:00+09:00",
+    "topic": "economics",
+    "shelf_life": "news",
+    "tldr": "Tanzania's central bank sold $219.5M in nine days to prop up the shilling",
+    "summary": "CEO East Africa reports the Bank of Tanzania intervened six times from 16 to 24 December, selling $219.5M as the dollar rose from TZS2,743 to TZS2,795, with reserves near the four-month import minimum.",
+    "text": "WHAT IS HAPPENING TO THE TANZANIAN SHILLING? SIX CENTRAL BANK INTERVENTIONS, USD219.5 MILLION AND A CURRENCY STILL UNDER PRESSURE\n\n27 December 2026 | CEO East Africa Magazine\n\nThe Tanzanian central bank (@BankOfTanzania) intervened six times in the foreign exchange market in the nine days from 16 to 24 December, selling USD219.5 million to ease a dollar shortage as the shilling weakened.\n\nOver that period, the average interbank price of a dollar rose from TZS2,743.55 to TZS2,795.41. On 21 December, it briefly touched TZS2,810.\n\nSIX SALES IN NINE DAYS\n\nThe Bank of Tanzania’s public notices show how quickly it stepped in.\n\n16 December — USD48.5 million\n17 December — USD51.3 million\n18 December — USD49.3 million\n21 December — USD32.2 million\n22 December — USD16 million\n24 December — USD22.2 million\n\nThe bank says it intervened to make dollars available and keep the market functioning. It has given no target exchange rate in those notices.\n\nTHE TURNING POINT\n\nOn 28 September, banks paid an average of TZS2,656.28 for a dollar. By 9 October, the shilling had strengthened to TZS2,643.98. The dollar then edged up to TZS2,692.55 by the end of November.\n\nFor a fortnight, the market appeared to settle. On 1 December, a dollar cost TZS2,694.39. On 14 December, it cost TZS2,694.49. The difference was just ten Tanzanian cents.\n\nThen, in a single day, between 15 and 16 December, the average jumped from TZS2,705.64 to TZS2,743.55. By Christmas Eve, it had reached TZS2,795.41.\n\nCEO East Africa Magazine’s analysis of the central bank’s interbank data shows that nearly two-thirds of the increase in the dollar’s price since 28 September came between 15 and 24 December.\n\nThe pace of depreciation eased in the shorter Christmas week. The dollar rose 0.77% on the central bank’s indicative rates between 18 and 24 December, compared with 2.84% the previous week.\n\nEmmanuel Akaro, the Bank of Tanzania’s director of financial markets, told @Reuters that businesses were rushing to secure imports before year-end and ahead of the Chinese New Year. Demand for dollars outstripped supply at a time when the shilling usually strengthens.\n\nThe pressure was unusual for December. Businesses placing orders abroad needed dollars from their banks at the same time. The central bank sold dollars through its electronic trading system so banks could meet more of those orders.\n\nHOW MUCH ROOM DOES TANZANIA HAVE?\n\nThe Bank of Tanzania’s November Monthly Economic Review puts foreign exchange reserves at USD5.72 billion at the end of October, down USD311.3 million from USD6.03 billion a month earlier.\n\nAt that level, Tanzania could cover 4.1 months of projected imports, excluding those linked to foreign direct investment. The national minimum is four months. That left a margin of roughly three days of imports.\n\nDecember’s six sales were equivalent to 3.8% of the October reserve balance. The published figures do not yet show whether Tanzania has fallen below the four-month minimum. The October balance predates the interventions by several weeks. Dollars also flow into the central bank, and the value of the assets it holds changes over time.\n\nThere is another consideration. At the end of October, the central bank held USD2.60 billion in non-monetary gold outside its official reserves. It said it was working to convert that gold into a form eligible to count towards reserves.\n\nFor a Tanzanian importer settling a USD100,000 invoice on Christmas Eve, the dollar’s rise since 15 December added nearly TZS9 million to the bill at interbank rates, before bank charges.\n\nAt the average interbank rate on 15 December, the invoice was worth TZS270.56 million. Nine days later, the same goods cost TZS279.54 million. A trader who had already agreed on a fixed selling price in shillings could lose much of the profit on the shipment.\n\nFor Ugandan suppliers selling into Tanzania, the currency on the invoice matters too. A Tanzanian buyer paying in dollars needs more shillings to place the same order. A Ugandan exporter accepting Tanzanian shillings instead takes on the risk of converting them.\n\nAkaro expects earnings from mining, agricultural exports and tourism to ease the pressure on the shilling.\n\nThe next test is whether those inflows will arrive fast enough for commercial banks to meet importers’ orders without further central bank sales.",
+    "key_points": [
+      "Reserves covered 4.1 months of imports in October; the floor is 4.",
+      "Importers rushing before year-end and Chinese New Year drove dollar demand."
+    ],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HaiiE3IXwAAHPsi.jpg",
+        "alt": "Photo from the post"
+      }
+    ]
+  },
+  {
+    "id": "2137225389223076113",
+    "url": "https://x.com/USATODAY/status/2137225389223076113",
+    "author": {
+      "name": "USA TODAY",
+      "handle": "USATODAY"
+    },
+    "posted_at": "2026-12-27T16:33:35.000Z",
+    "saved_at": "2026-12-28T08:25:00+09:00",
+    "topic": "science",
+    "shelf_life": "news",
+    "tldr": "Panama's ocean upwelling failed in 2025 and nobody knows why",
+    "summary": "USA TODAY reports a new study showing the 2025 failure of Panama's seasonal upwelling hurt its fisheries; it returned in 2026, but scientists can't explain it or predict next year.",
+    "text": "Something odd is going on in the ocean near Panama, leaving scientists surprised and perplexed.\n\nThe unprecedented failure of an ocean pattern prompted international attention in 2025, amid broader concerns about climate change tipping points – irreversible changes in the complex systems that drive the world's weather and ocean patterns.\n\nThe missing upwelling wreaked havoc with Panama's fishing industry in 2025, a new study shows. It returned in 2026, but scientists still aren't sure what happened and say they don't know what will happen next year, especially as El Niño causes climate chaos around the globe.\n\nThe study highlights the surprisingly powerful and immediate effects on people and the economy that can happen when a stable climate system suddenly fails. And scientists say they aren't yet sure why the pattern changed — or what will happen next.\n\nhttps://t.co/OSvBTWFRUU\n\n📸: Aaron O’Dea, Smithsonian Tropical Research Institute",
+    "key_points": [
+      "A stable climate system can fail suddenly, with direct economic damage."
+    ],
+    "action": "",
+    "links": [
+      {
+        "title": "USA TODAY: Ocean pattern near Panama perplexes scientists",
+        "url": "https://www.usatoday.com/story/news/weather/2026/12/27/ocean-pattern-near-panama-surprised-and-perplexed/93245507007/",
+        "short": "https://t.co/OSvBTWFRUU"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HajzKnHWwAADJOK.jpg",
+        "alt": "Photo from the post"
+      }
+    ],
+    "pick": true
+  },
+  {
+    "id": "2137232050411454878",
+    "url": "https://x.com/WilliamWallace/status/2137232050411454878",
+    "author": {
+      "name": "William A. Wallace, Ph.D.",
+      "handle": "WilliamWallace"
+    },
+    "posted_at": "2026-12-27T17:00:03.000Z",
+    "saved_at": "2026-12-28T08:25:00+09:00",
+    "topic": "health",
+    "shelf_life": "evergreen",
+    "tldr": "Indoor winter exercise kept active vitamin D steady",
+    "summary": "William Wallace summarizes the small VitaDEx trial: 41 adults who exercised indoors through a Bath winter kept active vitamin D steady, while it fell 15% in those who didn't.",
+    "text": "Exercising through winter kept active vitamin D steady without pills or summer sun.\n\nIn winter at northern latitudes, sunlight is too weak for skin to make vitamin D, and people with overweight or obesity are more likely to have low levels. The VitaDEx randomized trial followed 41 adults in Bath, England, average age 49, with overweight or obesity, through 10 winter weeks (Perkin et al., Adv Sci, 2025). Half did indoor cardio four times a week on a treadmill and a bike, about 2¾ hours a week, and completed 35 of 40 sessions on average, while a comparison group carried on as usual. Neither group took vitamin D supplements, and both kept their weight steady. The active form of vitamin D, the one cells respond to, held steady in the exercise group but fell 15% in the group that did not exercise. The stored form that blood tests measure fell in both groups, by 15% with exercise and 25% without it, but that gap between groups could be chance.\n\nEarlier reviews had suggested that exercise raises vitamin D mainly by taking people outdoors. A meta-analysis of physical activity intervention studies found higher vitamin D status with physical activity overall, but the difference appeared only in the few studies done outdoors, while in 16 indoor studies there was no significant effect on the stored form (Khan et al., Public Health Pract, 2024). VitaDEx adds something different, because its exercise was indoors in winter and it measured the active form, which held steady. The Bath researchers have since argued that physical activity plays a direct role in regulating vitamin D metabolism, pointing to this trial and to short-term rises in vitamin D after a single workout (Thompson et al., Front Endocrinol, 2026).\n\nFor people who get little winter sun, regular indoor exercise may help keep the active form of vitamin D going even without supplements or weight loss. The trial was small, ran partly under COVID restrictions, and found no change in bone density or inflammation, so what the steadier active form means for health is still unknown.\n\nReferences:\n1. Perkin OJ, et al. Adv Sci (Weinh). 2025;12(22):e2416312.\n2. Khan SR, et al. Public Health Pract (Oxf). 2024;7:100495.\n3. Thompson D, et al. Front Endocrinol (Lausanne). 2026;17:2023205.",
+    "key_points": [
+      "Stored vitamin D fell in both groups.",
+      "Small trial; no change in bone density or inflammation."
+    ],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HajLAGIX0AAP9zD.jpg",
+        "alt": "Photo from the post"
+      }
+    ]
+  },
+  {
+    "id": "2137182964513374493",
+    "url": "https://x.com/PhysInHistory/status/2137182964513374493",
+    "author": {
+      "name": "Physics In History",
+      "handle": "PhysInHistory"
+    },
+    "posted_at": "2026-12-27T13:45:00.000Z",
+    "saved_at": "2026-12-28T08:25:00+09:00",
+    "topic": "science",
+    "shelf_life": "evergreen",
+    "tldr": "Two ways to time a neutron's life disagree by ten seconds",
+    "summary": "A free neutron lives about 14 min 38 s or 14 min 48 s, depending on the method used to measure it, and nobody knows why the two disagree.",
+    "text": "A neutron on its own lives about 14 minutes and 38 seconds, or 14 minutes and 48 seconds, depending on how you measure it. Nobody knows why the two methods disagree.",
+    "key_points": [],
+    "action": "",
+    "links": [],
+    "media": []
+  },
+  {
+    "id": "2137135271523094669",
+    "url": "https://x.com/PhysInHistory/status/2137135271523094669",
+    "author": {
+      "name": "Physics In History",
+      "handle": "PhysInHistory"
+    },
+    "posted_at": "2026-12-27T10:35:29.000Z",
+    "saved_at": "2026-12-28T08:25:00+09:00",
+    "topic": "history",
+    "shelf_life": "evergreen",
+    "tldr": "Heisenberg kept his paper but added a note on Bohr's catch",
+    "summary": "In 1927 Heisenberg and Bohr argued so hard over the uncertainty principle that Heisenberg reportedly cried; he published anyway, with a note admitting the mistake Bohr found.",
+    "text": "In 1927 Heisenberg and Bohr argued so hard about the uncertainty principle that Heisenberg reportedly burst into tears. He kept his paper, but added a note admitting a mistake Bohr had found. https://t.co/IXebS45oZi",
+    "key_points": [],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HaihHjRWkAAsU3z.jpg",
+        "alt": "Photo from the post",
+        "link": "https://t.co/IXebS45oZi"
+      }
+    ]
   }
 ]

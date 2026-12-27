@@ -1,0 +1,430 @@
+{
+  "date": "2026-12-28",
+  "title": "Watch it fail once",
+  "subtitle": "Checks over requests, a skeptic's reversal, and a week of Blood",
+  "editor_note": "A line in CLAUDE.md asks; a failing check insists. Today the best posts move the check earlier and admit what it caught.",
+  "theme": {
+    "palette": "forest",
+    "fonts": "serif",
+    "accent": "#c0812a"
+  },
+  "sections": [
+    {
+      "type": "cover-story",
+      "scan": "2137071457217786299",
+      "kicker": "Cover story",
+      "headline": "Fix the bug, then fix what missed it",
+      "deck": "A CLAUDE.md line asks. A failing build insists.",
+      "variant": "stacked",
+      "art": "story-sieve.jpg",
+      "art_alt": "Green mesh layers stacked in depth, one amber bead caught on the first",
+      "why": "Every review catch becomes a check the agent hits before you do.",
+      "tags": [
+        "unverified"
+      ],
+      "source_label": "Addy Osmani"
+    },
+    {
+      "type": "sidebar-box",
+      "scan": "2137071457217786299",
+      "headline": "Try tonight"
+    },
+    {
+      "type": "corner",
+      "corner": "brief"
+    },
+    {
+      "type": "brief-grid",
+      "headline": "Tools that moved overnight",
+      "columns": 2,
+      "items": [
+        {
+          "scan": "2137262236640981421",
+          "why": "Your own rules for /loop, kept in the repo next to the code.",
+          "tags": [
+            "unverified"
+          ],
+          "source_label": "Claude Code"
+        },
+        {
+          "scan": "2137237622418530322",
+          "why": "Deploy targets are starting to accept any agent, Claude Code included.",
+          "tags": [
+            "unverified"
+          ],
+          "source_label": "Google AI Studio"
+        },
+        {
+          "scan": "2137296405991436303",
+          "why": "A full site in Blood with no user JavaScript; the source is public.",
+          "source_label": "Anomaly"
+        },
+        {
+          "scan": "2137163186382209177",
+          "why": "Ports code to Blood one function at a time, so each step stays checkable.",
+          "source_label": "GitHub"
+        },
+        {
+          "scan": "2137120942266454097",
+          "why": "One config line; worth timing on your biggest repo.",
+          "tags": [
+            "unverified"
+          ]
+        },
+        {
+          "scan": "2137150365707718660",
+          "why": "A reminder that agent tools inherit their cloud's bad days.",
+          "source_label": "Amp status"
+        }
+      ]
+    },
+    {
+      "type": "interlude",
+      "variant": "wide",
+      "art": "interlude-wide.jpg",
+      "art_alt": "Bands of green mesh fading left to right, one amber point"
+    },
+    {
+      "type": "corner",
+      "corner": "lead"
+    },
+    {
+      "type": "feature",
+      "scan": "2137142424019615982",
+      "headline": "I was wrong this year",
+      "span": "half",
+      "art": "lead-ledger.jpg",
+      "art_alt": "A dark green field of ruled lines, one line crossed and rewritten in amber",
+      "why": "A careful skeptic checks his own forecast in public and asks the doubters back.",
+      "source_label": "lucumr.pocoo.org"
+    },
+    {
+      "type": "pull-quote",
+      "scan": "2137142424019615982",
+      "quote": "To my friends who opted out of AI: I would like you to come along. We need you.",
+      "span": "half"
+    },
+    {
+      "type": "corner",
+      "corner": "field-notes"
+    },
+    {
+      "type": "compare",
+      "headline": "Testing Blood: measure it, or go all in?",
+      "variant": "versus",
+      "items": [
+        {
+          "scan": "2137286759453261971",
+          "label": "Measure",
+          "note": "A small port, honest numbers.",
+          "why": "Few speedups over Rust, but the port surfaced real bugs.",
+          "tags": [
+            "unverified"
+          ]
+        },
+        {
+          "scan": "2137044222251569372",
+          "label": "Go big",
+          "note": "12 hours, full access, report back.",
+          "why": "The prompt asks for a verdict on error rate, not just code.",
+          "source_label": "T3 Code"
+        }
+      ],
+      "verdict": "Both ask the same question: does the new language make mistakes easier to catch?"
+    },
+    {
+      "type": "brief-grid",
+      "headline": "Who reads the diff",
+      "columns": 2,
+      "items": [
+        {
+          "scan": "2137175217827189056",
+          "why": "The policy gap is unread merges, not AI authorship.",
+          "tags": [
+            "unverified"
+          ],
+          "source_label": "Astral"
+        },
+        {
+          "scan": "2137207631768912300",
+          "why": "Checks are how you buy back attention from agents.",
+          "tags": [
+            "unverified"
+          ]
+        },
+        {
+          "scan": "2137227225854365799",
+          "why": "Velocity only counts if quality holds; that takes real engineering.",
+          "tags": [
+            "unverified"
+          ]
+        },
+        {
+          "scan": "2137276253782544587",
+          "why": "Two agent-era languages; one gets all the attention so far.",
+          "tags": [
+            "unverified"
+          ]
+        },
+        {
+          "scan": "2137130869139931146",
+          "why": "If software is personal and short-lived, the checks matter more than the app.",
+          "tags": [
+            "unverified"
+          ]
+        },
+        {
+          "scan": "2137266977248878616",
+          "why": "Local voice for pi agents, no GPU needed.",
+          "source_label": "GitHub"
+        },
+        {
+          "scan": "2137035275918594250",
+          "why": "Turns your saved posts into something an agent can read.",
+          "source_label": "GitHub"
+        },
+        {
+          "scan": "2137009472971411547",
+          "why": "Film as code: agents can check frames before rendering.",
+          "source_label": "GitHub"
+        }
+      ]
+    },
+    {
+      "type": "interlude",
+      "variant": "quiet",
+      "art": "interlude-quiet.jpg",
+      "art_alt": "A thin strip of green mesh with a single amber glint"
+    },
+    {
+      "type": "corner",
+      "corner": "japan-desk",
+      "label": "日本から"
+    },
+    {
+      "type": "brief-grid",
+      "headline": "任せる前に確かめる",
+      "columns": 2,
+      "items": [
+        {
+          "scan": "2137023826404036853",
+          "why": "エージェントの失敗が一般紙のニュースになった。",
+          "tags": [
+            "new-voice"
+          ],
+          "source_label": "読売新聞"
+        },
+        {
+          "scan": "2136977648413032934",
+          "why": "Tailscale を使う人へ。AIに見直させても、判断する基礎は自分に要る。",
+          "tags": [
+            "unverified"
+          ]
+        },
+        {
+          "scan": "2137310806668923040",
+          "why": "テストを開発者に寄せるのも、確認を手前に動かす話。",
+          "tags": [
+            "unverified",
+            "new-voice"
+          ]
+        },
+        {
+          "scan": "2137027279826071989",
+          "why": "採用市場の数字。中途も取り合いになる。",
+          "tags": [
+            "unverified",
+            "new-voice"
+          ],
+          "source_label": "リクルートワークス研究所"
+        },
+        {
+          "scan": "2136963014813471134",
+          "why": "転職先選びの軸に「AI前提の開発か」が入ってきた。",
+          "tags": [
+            "unverified",
+            "new-voice"
+          ]
+        },
+        {
+          "scan": "2137103014523449480",
+          "why": "エージェントの仕事量が人間を超えたという日経の数字。",
+          "tags": [
+            "unverified"
+          ],
+          "source_label": "日経"
+        }
+      ]
+    },
+    {
+      "type": "corner",
+      "corner": "adjacent"
+    },
+    {
+      "type": "photo-spread",
+      "headline": "Seen on the bench",
+      "variant": "grid",
+      "items": [
+        {
+          "scan": "2137175521876201830",
+          "caption": "A rustc rival without LLVM, by its own benchmarks",
+          "why": "Claims only; no independent numbers yet.",
+          "tags": [
+            "unverified",
+            "new-voice"
+          ],
+          "source_label": "Rust Bytes"
+        },
+        {
+          "scan": "2137263342914056348",
+          "caption": "Hermes Agent computer-use gains in the next release",
+          "why": "Open agent computer use is getting cheaper and faster.",
+          "tags": [
+            "unverified"
+          ]
+        },
+        {
+          "scan": "2136998303317233742",
+          "caption": "A trojan that rents out its control servers",
+          "why": "Malware-as-a-service, seen from the server side.",
+          "tags": [
+            "unverified"
+          ]
+        },
+        {
+          "scan": "2137088580941975815",
+          "caption": "A Raspberry Pi at $450",
+          "why": "Hardware prices for hobby boxes keep climbing.",
+          "tags": [
+            "unverified"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "brief-grid",
+      "headline": "One step out",
+      "columns": 2,
+      "items": [
+        {
+          "scan": "2137247397239550424",
+          "why": "Asks for checks before AI ships, not inquiries after.",
+          "source_label": "Stanford HAI"
+        },
+        {
+          "scan": "2137147918201000090",
+          "why": "Small vendors are where breaches now land first.",
+          "tags": [
+            "unverified"
+          ]
+        },
+        {
+          "scan": "2137172988160028991",
+          "why": "Idempotent writes and typed errors make agent retries safe.",
+          "source_label": "freeCodeCamp"
+        },
+        {
+          "scan": "2136967461471732106",
+          "why": "Japan now allows cars without wheels or pedals, per this post.",
+          "tags": [
+            "unverified"
+          ]
+        },
+        {
+          "scan": "2137109245749575957",
+          "why": "A huge math claim; wait for experts to check it.",
+          "tags": [
+            "unverified"
+          ]
+        },
+        {
+          "scan": "2137203059608416596",
+          "why": "One chart of a very crowded year for open weights.",
+          "tags": [
+            "unverified"
+          ]
+        },
+        {
+          "scan": "2136979726338036089",
+          "why": "A sober cost check on local AI hype.",
+          "tags": [
+            "unverified"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "interlude",
+      "variant": "square",
+      "art": "interlude-square.jpg",
+      "art_alt": "A square of fine green mesh, one amber bead in the middle"
+    },
+    {
+      "type": "corner",
+      "corner": "open-window",
+      "deck": "Worth knowing, whatever you work on."
+    },
+    {
+      "type": "brief-grid",
+      "headline": "Beyond the screen",
+      "columns": 2,
+      "items": [
+        {
+          "scan": "2137136234963116241",
+          "why": "How a currency slides, read straight from central bank notices.",
+          "tags": [
+            "unverified",
+            "new-to-you"
+          ],
+          "source_label": "CEO East Africa"
+        },
+        {
+          "scan": "2137225389223076113",
+          "why": "A climate system that just stopped for a year, then came back.",
+          "tags": [
+            "new-to-you"
+          ],
+          "source_label": "USA TODAY"
+        },
+        {
+          "scan": "2137232050411454878",
+          "why": "A small trial on winter, exercise and vitamin D, with its limits stated.",
+          "tags": [
+            "unverified",
+            "new-to-you"
+          ]
+        },
+        {
+          "scan": "2137182964513374493",
+          "why": "Two careful measurements, ten seconds apart, and no one knows why.",
+          "tags": [
+            "unverified",
+            "new-to-you"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "image-of-the-day",
+      "art": "iotd.jpg",
+      "headline": "The first net",
+      "caption": "Catch it early, watch it fail once, then let the rest flow through.",
+      "art_alt": "A green river passing through layered nets at dusk, one amber bead held at the first"
+    },
+    {
+      "type": "corner",
+      "corner": "kicker"
+    },
+    {
+      "type": "closer",
+      "scan": "2137135271523094669",
+      "variant": "photo",
+      "headline": "Heisenberg added the note",
+      "note": "Even in 1927, the fix shipped with the reviewer's catch.",
+      "why": "The oldest shift-left: publish, but write down what review found.",
+      "tags": [
+        "unverified"
+      ]
+    }
+  ]
+}
