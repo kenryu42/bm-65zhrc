@@ -1,0 +1,439 @@
+{
+  "date": "2026-12-29",
+  "title": "What runs on your machine",
+  "subtitle": "A hidden test in Claude Desktop, poisoned packages, and a Vim file that runs commands",
+  "editor_note": "A desktop app's secret test, a backdoored package, a text file that runs commands: today asks what is running on your machine. The safest answer is one you can read.",
+  "theme": {
+    "palette": "newsprint",
+    "fonts": "sans-serif",
+    "accent": "#c6402c"
+  },
+  "sections": [
+    {
+      "type": "cover-story",
+      "scan": "2137509371512811597",
+      "kicker": "Cover story",
+      "headline": "A sealed binary inside Claude Desktop",
+      "deck": "A critic calls it spyware. Anthropic calls it an abuse test, now off.",
+      "variant": "stacked",
+      "art": "story-boxes.jpg",
+      "art_alt": "Rows of grey isometric boxes, one with its lid lifted and a vermilion glow inside",
+      "why": "You run Claude tools daily; code you can't inspect is the real complaint here.",
+      "tags": [
+        "unverified"
+      ],
+      "source_label": "Gergely Orosz"
+    },
+    {
+      "type": "corner",
+      "corner": "brief"
+    },
+    {
+      "type": "brief-grid",
+      "headline": "Overnight, on machines like yours",
+      "columns": 2,
+      "items": [
+        {
+          "scan": "2137384681985458594",
+          "why": "Opening a file is enough; patch Vim before you browse strange repos.",
+          "source_label": "The Hacker News"
+        },
+        {
+          "scan": "2137407151027175803",
+          "why": "Agent sandboxes held source and keys; users heard 50 days later.",
+          "tags": [
+            "unverified"
+          ],
+          "source_label": "The Hacker News"
+        },
+        {
+          "scan": "2137594431792361499",
+          "why": "One web bug, one proxy key, nine provider keys exposed.",
+          "tags": [
+            "unverified"
+          ],
+          "source_label": "The Hacker News"
+        },
+        {
+          "scan": "2137586875653403030",
+          "why": "An import is enough to lose SSH and cloud keys.",
+          "tags": [
+            "unverified"
+          ],
+          "source_label": "The Hacker News"
+        },
+        {
+          "scan": "2137624631561580551",
+          "why": "Typed output from claude -p makes shell pipelines easy.",
+          "tags": [
+            "unverified"
+          ],
+          "source_label": "Claude Code"
+        },
+        {
+          "scan": "2137619257206976604",
+          "why": "Phone-only iOS builds, no Xcode; a new front for agents.",
+          "tags": [
+            "unverified"
+          ],
+          "source_label": "OpenAI Developers"
+        }
+      ]
+    },
+    {
+      "type": "interlude",
+      "variant": "wide",
+      "art": "interlude-wide.jpg",
+      "art_alt": "A field of grey halftone dots growing denser, one vermilion point"
+    },
+    {
+      "type": "corner",
+      "corner": "lead"
+    },
+    {
+      "type": "feature",
+      "scan": "2137516822387699842",
+      "headline": "Keep your routines portable",
+      "deck": "The lesson Orosz draws: no workflow should depend on one vendor.",
+      "span": "half",
+      "art": "lead-trays.jpg",
+      "art_alt": "Grey blocks carried along dotted arcs from one tray to another, one block vermilion",
+      "why": "Your own agent routines are the thing to make portable now, before you need to switch.",
+      "tags": [
+        "unverified"
+      ],
+      "source_label": "Gergely Orosz"
+    },
+    {
+      "type": "pull-quote",
+      "scan": "2137516822387699842",
+      "quote": "avoid getting locked into any one vendor for models or harnesses.",
+      "span": "half"
+    },
+    {
+      "type": "compare",
+      "headline": "Spyware, or an abuse test?",
+      "variant": "versus",
+      "items": [
+        {
+          "scan": "2137509371512811597",
+          "label": "The charge",
+          "note": "Encrypted, keyed from a server, collecting device data in secret.",
+          "why": "The charge rests on secrecy, not on what the binary read.",
+          "tags": [
+            "unverified"
+          ]
+        },
+        {
+          "scan": "2137276318526148657",
+          "label": "The answer",
+          "note": "A test against account farms; no chats read; now off.",
+          "why": "Anthropic's reply, via Addy Osmani; no technical write-up yet.",
+          "tags": [
+            "unverified"
+          ],
+          "source_label": "Addy Osmani"
+        }
+      ],
+      "verdict": "Both agree it ran unannounced. Wait for a write-up before trusting either account fully."
+    },
+    {
+      "type": "corner",
+      "corner": "field-notes"
+    },
+    {
+      "type": "brief-grid",
+      "headline": "Building agents you can reason about",
+      "columns": 2,
+      "items": [
+        {
+          "scan": "2137630422595231887",
+          "why": "Principles plus goals plus evals: a small kit for handing off decisions.",
+          "tags": [
+            "unverified"
+          ],
+          "source_label": "lauren"
+        },
+        {
+          "scan": "2137398295471509893",
+          "why": "Your harness work ages in months; build to throw it away.",
+          "tags": [
+            "unverified"
+          ],
+          "source_label": "Aaron Levie"
+        },
+        {
+          "scan": "2137502067317170223",
+          "why": "Sandbox, trace, map: tools that limit agents instead of coaxing them.",
+          "tags": [
+            "unverified",
+            "new-voice"
+          ]
+        },
+        {
+          "scan": "2137577068804379119",
+          "why": "Evolved harnesses solved far more tasks than retries; the arXiv paper is linked.",
+          "source_label": "arXiv"
+        },
+        {
+          "scan": "2137508590424625307",
+          "why": "A big, checkable agent refactor with real numbers.",
+          "tags": [
+            "unverified"
+          ],
+          "source_label": "Thorsten Ball"
+        },
+        {
+          "scan": "2137496337520410627",
+          "why": "An open agent's plugin scene is growing fast.",
+          "tags": [
+            "unverified"
+          ],
+          "source_label": "Armin Ronacher"
+        },
+        {
+          "scan": "2137680009653592282",
+          "why": "Where open source meets a vendor's terms, from inside T3 Code.",
+          "tags": [
+            "unverified"
+          ],
+          "source_label": "Theo"
+        }
+      ]
+    },
+    {
+      "type": "interlude",
+      "variant": "quiet",
+      "art": "interlude-quiet.jpg",
+      "art_alt": "A row of outlined cubes, one filled vermilion"
+    },
+    {
+      "type": "corner",
+      "corner": "japan-desk",
+      "label": "日本から"
+    },
+    {
+      "type": "brief-grid",
+      "headline": "休みの間も、判断は自分で",
+      "columns": 2,
+      "items": [
+        {
+          "scan": "2137371753257349570",
+          "why": "休暇中こそ脆弱性対応の確認を。公式の注意喚起PDFつき。",
+          "source_label": "国家サイバー統括室"
+        },
+        {
+          "scan": "2137452112649023755",
+          "why": "エージェントと一緒に学べるKaggle入門。年末年始の手を動かす題材に。",
+          "source_label": "u++"
+        },
+        {
+          "scan": "2137394809539354828",
+          "why": "AIに任せても、設計の責任は自分に。転職の軸にもなる話。",
+          "tags": [
+            "unverified",
+            "new-voice"
+          ]
+        },
+        {
+          "scan": "2137523952453103992",
+          "why": "AIでキャッチアップできるかが、業務委託の評価軸になりつつある。",
+          "tags": [
+            "unverified",
+            "new-voice"
+          ]
+        },
+        {
+          "scan": "2137516564996043067",
+          "why": "求人の見方：作業者より、開発をリードできる人が残る。",
+          "tags": [
+            "unverified",
+            "new-voice"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "corner",
+      "corner": "adjacent"
+    },
+    {
+      "type": "photo-spread",
+      "headline": "From the bench",
+      "variant": "grid",
+      "items": [
+        {
+          "scan": "2137574425080058172",
+          "caption": "A digit reader trained on a 1970s mainframe",
+          "why": "Tiny models still teach; this one fits a 1970s machine.",
+          "tags": [
+            "unverified"
+          ],
+          "source_label": "Dave Plummer"
+        },
+        {
+          "scan": "2137562319932498005",
+          "caption": "Attention choices across open-weight models",
+          "why": "A map of which attention designs open models chose.",
+          "tags": [
+            "unverified"
+          ],
+          "source_label": "Sebastian Raschka"
+        },
+        {
+          "scan": "2137552399543771162",
+          "caption": "A V8 startup regression, found and fixed",
+          "why": "3ms per start adds up across every Node test run.",
+          "tags": [
+            "unverified"
+          ],
+          "source_label": "Daniel Lockyer"
+        },
+        {
+          "scan": "2137424155503218836",
+          "caption": "Cohere Transcribe 2 on the open frontier",
+          "why": "A small open speech model near the top of the chart.",
+          "tags": [
+            "unverified"
+          ],
+          "source_label": "Artificial Analysis"
+        },
+        {
+          "scan": "2137646587446980733",
+          "caption": "bloodgate: a LiteLLM-style gateway in Blood",
+          "why": "A gateway that cannot touch disk, by its author's claims.",
+          "tags": [
+            "unverified",
+            "new-voice"
+          ]
+        },
+        {
+          "scan": "2137641340485935464",
+          "caption": "Update daily, or freeze?",
+          "why": "The patch-or-freeze bind, in one picture.",
+          "tags": [
+            "unverified"
+          ],
+          "source_label": "Lucas Beyer"
+        }
+      ]
+    },
+    {
+      "type": "brief-grid",
+      "headline": "One step out",
+      "columns": 2,
+      "items": [
+        {
+          "scan": "2137580165806903682",
+          "why": "A cheap long-context model for agent work; check the quickstart.",
+          "source_label": "Kimi"
+        },
+        {
+          "scan": "2137510282142654912",
+          "why": "How to keep understanding when the code writes itself.",
+          "source_label": "thesephist.com"
+        },
+        {
+          "scan": "2137518573291806793",
+          "why": "Some hand-made code still beats millions of agent tokens.",
+          "tags": [
+            "unverified"
+          ]
+        },
+        {
+          "scan": "2137664646395973693",
+          "why": "A plain explainer on what quantum networks could secure.",
+          "source_label": "NIST"
+        }
+      ]
+    },
+    {
+      "type": "interlude",
+      "variant": "square",
+      "art": "interlude-square.jpg",
+      "art_alt": "Nested grey squares around a small vermilion square"
+    },
+    {
+      "type": "corner",
+      "corner": "open-window",
+      "deck": "Worth knowing, whatever you work on."
+    },
+    {
+      "type": "photo-spread",
+      "headline": "Kept, found, and opened",
+      "variant": "mosaic",
+      "items": [
+        {
+          "scan": "2137590507375059408",
+          "caption": "A 2,700-year-old bakery in an Urartian city",
+          "why": "Bread was baked on the Ararat Plain nearly 3,000 years ago.",
+          "tags": [
+            "unverified",
+            "new-to-you",
+            "new-voice"
+          ],
+          "source_label": "374 Now"
+        },
+        {
+          "scan": "2137500054357238214",
+          "caption": "Apocalypse Now set photos, unseen for decades",
+          "why": "A film's making, kept in a drawer for 30 years.",
+          "tags": [
+            "unverified",
+            "new-to-you",
+            "new-voice"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "brief-grid",
+      "headline": "Words and numbers",
+      "columns": 2,
+      "items": [
+        {
+          "scan": "2137574170166694127",
+          "why": "A small language gets a better online home.",
+          "tags": [
+            "new-to-you",
+            "new-voice"
+          ],
+          "source_label": "Sangar News"
+        },
+        {
+          "scan": "2137386986080006623",
+          "why": "Stack cubes in a corner, count them, and a prime pattern appears; code on GitHub.",
+          "tags": [
+            "new-to-you",
+            "new-voice"
+          ],
+          "source_label": "GitHub"
+        }
+      ]
+    },
+    {
+      "type": "image-of-the-day",
+      "art": "iotd.jpg",
+      "headline": "One box, lit from inside",
+      "caption": "A city of sealed boxes, and the one you can see into.",
+      "art_alt": "An isometric city of grey boxes with one dark tower showing a vermilion slit of light"
+    },
+    {
+      "type": "corner",
+      "corner": "kicker"
+    },
+    {
+      "type": "closer",
+      "scan": "2137366225927725137",
+      "variant": "photo",
+      "headline": "Two and a half seconds",
+      "note": "The first test flight was short, public, and in plain sight.",
+      "why": "A first test that everyone could watch, and a correction that came 43 years late.",
+      "tags": [
+        "new-to-you",
+        "unverified"
+      ],
+      "source_label": "Physics In History"
+    }
+  ]
+}

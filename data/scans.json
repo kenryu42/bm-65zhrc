@@ -35231,5 +35231,1005 @@
         "link": "https://t.co/IXebS45oZi"
       }
     ]
+  },
+  {
+    "id": "2137509371512811597",
+    "url": "https://x.com/GergelyOrosz/status/2137509371512811597",
+    "author": {
+      "name": "Gergely Orosz",
+      "handle": "GergelyOrosz"
+    },
+    "posted_at": "2026-12-28T11:22:01.000Z",
+    "saved_at": "2026-12-29T08:40:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "news",
+    "tldr": "Critic calls an encrypted Claude Desktop test binary spyware",
+    "summary": "Gergely Orosz says Claude Desktop ran an encrypted binary, unlocked by a server key, that collected device info; he uninstalled it. Anthropic says it was an abuse test, now off.",
+    "text": "Ant shipped a decrypted, uninspectable binary in Claude Desktop. This binary, upon decrypting (the key sent from Ant servers) turned into a spyware, collecting device information and sending to Ant. All of this in secret.\n\nThis crosses a line.\n\nI’ve uninstalled Claude Desktop. https://t.co/khx6or2LqC",
+    "key_points": [
+      "The claim: an uninspectable binary, decrypted with a key from Anthropic servers, gathered device details.",
+      "The reply he quotes: a test to catch account farms and resold access, now turned off."
+    ],
+    "action": "",
+    "links": [
+      {
+        "title": "Addy Osmani: Claude Desktop test explained",
+        "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+        "short": "https://t.co/khx6or2LqC"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2137516822387699842",
+    "url": "https://x.com/GergelyOrosz/status/2137516822387699842",
+    "author": {
+      "name": "Gergely Orosz",
+      "handle": "GergelyOrosz"
+    },
+    "posted_at": "2026-12-28T11:51:38.000Z",
+    "saved_at": "2026-12-29T08:40:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "evergreen",
+    "tldr": "Keep your agent routines portable across harnesses and model vendors",
+    "summary": "After the Claude Desktop row, Orosz says to avoid tying workflows to one model or harness, and is moving his own routines into skills he can port.",
+    "text": "Also a reminder: avoid getting locked into any one vendor for models or harnesses. A time will come when you want to no longer use one of them, so get ahead of it and have no workflows tied to Anthropic or OpenAI or Gemini or whatever model\n\nThis is a good exercise for me to make my last few Claude Desktop-specific routines harness independent with eg skills I port between harnesses",
+    "key_points": [
+      "A day will come when you want to leave a vendor; prepare before it does.",
+      "Skills that load in any harness make that switch cheap."
+    ],
+    "action": "Pick one Claude-only routine and rewrite it as a SKILL.md that loads in a second harness.",
+    "links": [],
+    "media": []
+  },
+  {
+    "id": "2137384681985458594",
+    "url": "https://x.com/TheHackersNews/status/2137384681985458594",
+    "author": {
+      "name": "The Hacker News",
+      "handle": "TheHackersNews"
+    },
+    "posted_at": "2026-12-28T03:06:33.000Z",
+    "saved_at": "2026-12-29T08:40:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "news",
+    "tldr": "Vim flaw runs OS commands when you open a crafted file",
+    "summary": "The Hacker News reports CVE-2026-160591 (CVSS 8.5): opening a malicious file in terminal Vim can execute commands, even with strict modeline settings.",
+    "text": "‼️ A text file is all it takes.\n\nA newly disclosed Vim flaw (CVE-2026-160591, CVSS 8.5) lets attackers execute OS commands when users open a malicious file in terminal Vim.\n\nEven strict modeline protections fail to stop it.\n\nRead how it works: https://t.co/NffaD6eN1e https://t.co/DNpetRCAsC",
+    "key_points": [],
+    "action": "Update Vim and check your version against the advisory before opening files from untrusted repos.",
+    "links": [
+      {
+        "title": "Vim Flaw Can Run Commands When Users Open a Text",
+        "url": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
+        "image": "https://pbs.twimg.com/news_img/2137384684091056128/Dwe8JQpl?format=jpg&name=orig",
+        "short": "https://t.co/NffaD6eN1e"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HamECW3bIAAhfpH.jpg",
+        "alt": "Image from the post",
+        "link": "https://t.co/DNpetRCAsC"
+      }
+    ],
+    "pick": true
+  },
+  {
+    "id": "2137407151027175803",
+    "url": "https://x.com/TheHackersNews/status/2137407151027175803",
+    "author": {
+      "name": "The Hacker News",
+      "handle": "TheHackersNews"
+    },
+    "posted_at": "2026-12-28T04:35:50.000Z",
+    "saved_at": "2026-12-29T08:40:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "news",
+    "tldr": "Mistral confirms a breach of its Vibe agent sandboxes",
+    "summary": "Per The Hacker News, Mistral says an intruder got into Vibe sandboxes; customer source, files, passwords and API keys may be exposed, and users heard 50 days later.",
+    "text": "‼️ BREAKING: Mistral AI confirms a breach of its Vibe sandboxes.\n\nCustomer GitHub source code, uploaded files, passwords and API keys may have been exposed.\n\nUsers were notified 50 days later. Mistral still cannot confirm what was copied.\n\nFull story ↓ https://t.co/pGgF1TJMfU https://t.co/JziItiXCiK",
+    "key_points": [],
+    "action": "",
+    "links": [
+      {
+        "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code",
+        "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+        "image": "https://pbs.twimg.com/news_img/2137407152742686721/p3J2zlGi?format=jpg&name=orig",
+        "short": "https://t.co/pGgF1TJMfU"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HamYeQPa0AAduAs.jpg",
+        "alt": "Image from the post",
+        "link": "https://t.co/JziItiXCiK"
+      }
+    ]
+  },
+  {
+    "id": "2137594431792361499",
+    "url": "https://x.com/TheHackersNews/status/2137594431792361499",
+    "author": {
+      "name": "The Hacker News",
+      "handle": "TheHackersNews"
+    },
+    "posted_at": "2026-12-28T17:00:01.000Z",
+    "saved_at": "2026-12-29T08:40:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "news",
+    "tldr": "Attacker stole a LiteLLM master key and minted a $1M API key",
+    "summary": "Via a React2Shell bug, an attacker took a company’s LiteLLM master key, created a key with a $1M limit and reached nine live AI provider keys, The Hacker News reports.",
+    "text": "‼️ A hacker exploited React2Shell to steal a company's LiteLLM master key and create an unauthorized API key with a $1 MILLION spending limit.\n\nThe attacker also accessed 9 live AI provider keys, including OpenAI, Anthropic and Gemini.\n\nDetails: https://t.co/Bok3M7KQ1E https://t.co/nCVD1lfmly",
+    "key_points": [],
+    "action": "",
+    "links": [
+      {
+        "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With",
+        "url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
+        "image": "https://pbs.twimg.com/news_img/2137587452810330112/cs7keAeQ?format=jpg&name=orig",
+        "short": "https://t.co/Bok3M7KQ1E"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/Hao8CuPboAA-RqA.jpg",
+        "alt": "Image from the post",
+        "link": "https://t.co/nCVD1lfmly"
+      }
+    ]
+  },
+  {
+    "id": "2137586875653403030",
+    "url": "https://x.com/TheHackersNews/status/2137586875653403030",
+    "author": {
+      "name": "The Hacker News",
+      "handle": "TheHackersNews"
+    },
+    "posted_at": "2026-12-28T16:30:00.000Z",
+    "saved_at": "2026-12-29T08:40:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "news",
+    "tldr": "Nine backdoored AdalFlow releases hit PyPI in two hours",
+    "summary": "The Hacker News reports nine malicious AdalFlow versions on PyPI; importing one steals AI API keys, cloud credentials and SSH keys, and the malware can survive uninstall.",
+    "text": "🚨 Nine backdoored versions of the AdalFlow AI framework hit PyPI in under 2 hours.\n\nSimply importing an infected version triggers malware targeting AI API keys, cloud credentials and SSH keys.\n\nWorse, the malware can survive uninstallation.\n\nRead ↓ https://t.co/NUQc0WxEO9 https://t.co/RvYSu55NI5",
+    "key_points": [],
+    "action": "",
+    "links": [
+      {
+        "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That",
+        "url": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
+        "image": "https://pbs.twimg.com/news_img/2137586921094479873/hvdvXdVG?format=jpg&name=orig",
+        "short": "https://t.co/NUQc0WxEO9"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/Hao3gIpaYAEaZpu.jpg",
+        "alt": "Image from the post",
+        "link": "https://t.co/RvYSu55NI5"
+      }
+    ]
+  },
+  {
+    "id": "2137624631561580551",
+    "url": "https://x.com/adocomplete/status/2137624631561580551",
+    "author": {
+      "name": "Ado",
+      "handle": "adocomplete"
+    },
+    "posted_at": "2026-12-28T19:00:01.000Z",
+    "saved_at": "2026-12-29T08:40:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "evergreen",
+    "tldr": "claude -p with --json-schema returns objects in your shape",
+    "summary": "An Advent of Claude tip: pass a JSON Schema to claude -p and the output comes back in that shape, ready for jq and shell loops.",
+    "text": "Advent of Claude 2026 - Day 28 - Claude Code - --json-schema\n\nHand claude -p a JSON Schema and you get an object in that shape, ready for jq. Suddenly a folder of messy old menus is a dataset, and the pipeline is a for loop you could write on a napkin. https://t.co/nZaIjhx3Sn",
+    "key_points": [],
+    "action": "Run claude -p with --json-schema over a folder of messy files and pipe the results to jq.",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2137245888984788992/img/RTQlVu-EHyR5v5Mh.jpg",
+        "alt": "Image from the post",
+        "link": "https://t.co/nZaIjhx3Sn"
+      }
+    ]
+  },
+  {
+    "id": "2137619257206976604",
+    "url": "https://x.com/OpenAIDevs/status/2137619257206976604",
+    "author": {
+      "name": "OpenAI Developers",
+      "handle": "OpenAIDevs"
+    },
+    "posted_at": "2026-12-28T18:38:40.000Z",
+    "saved_at": "2026-12-29T08:40:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "news",
+    "tldr": "Codex Cloud builds and previews iPhone apps from a phone",
+    "summary": "OpenAI says Codex Cloud can now build an iOS app from a description, with a live preview beside the chat, on desktop or mobile and without Xcode.",
+    "text": "You can now build and preview iPhone apps from your iPhone 📱\n\nOn desktop or mobile, describe the iOS app you want to build in Codex Cloud, interact with a live preview right alongside your chat, and iterate as you go.\n\nNo Xcode setup required. https://t.co/DRPYQUuSJ3",
+    "key_points": [],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/Hapa11KawAA3nPI.jpg",
+        "alt": "Image from the post",
+        "link": "https://t.co/DRPYQUuSJ3"
+      }
+    ]
+  },
+  {
+    "id": "2137680009653592282",
+    "url": "https://x.com/theo/status/2137680009653592282",
+    "author": {
+      "name": "Theo - t3.gg",
+      "handle": "theo"
+    },
+    "posted_at": "2026-12-28T22:40:05.000Z",
+    "saved_at": "2026-12-29T08:40:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "news",
+    "tldr": "Why T3 Code closed a 9k-line PR for Mistral support",
+    "summary": "Theo explains closing a community PR that called Mistral’s server directly, bypassing ACP and likely its terms, and why he finds Mistral hard to work with.",
+    "text": "Story time! Here's why I don't like working with Mistral.\n\n> Run popular coding app called T3 Code\n> Enable Claude Code and ChatGPT Codex support with official methods (Agent SDK and Codex App Server)\n> ACP appears as official standard for controlling agents\n> Add ACP support\n> Enable dozens of other providers through ACP support\n> Antigravity, Copilot, Devin, and even Mistral all now work in T3 Code\n> Some providers are great and well maintained (Antigravity), others are not (Mistral)\n> Community is upset\n> Community wants better Mistral support\n> Community realizes they can ignore the ACP bindings and call the Mistral server directly\n> Probably a ToS violation\n> They do it anyways\n> One files a PR to T3 Code, codifying this workaround\n> 9k lines of code\n> To support Mistral\n> By breaking their ToS\n> You close PR\n> Community freaks out\n> \"What's the point of open source if you're not merging things like this??\"\n> Remember nobody actually uses Mistral\n> Take another look anyways\n> Confirm this PR is working around their broken ACP bindings and likely violating their ToS\n> Reply saying this\n> They're still not happy\n> Someone tags an employee in to clarify\n> \"Can 3rd party apps use the app server instead of ACP?\"\n> Finally get a reply\n> \"ACP is supported\"\n> Literally doesn't answer the question\n> At all\n> Ugh\n> Reminds you of how it feels to use Mistral models\n> Realize you don't want your users dealing with this crap\n> Send a prompt\n> \"Hey Opus, go through all issues and PRs related to Mistral on T3 Code repo\"\n> \"Close them.\"\n\nSorry Mistral fans, these guys are impossible to work with still.",
+    "key_points": [
+      "Official agent SDKs and ACP are how T3 Code adds providers.",
+      "Merging a workaround that likely breaks a vendor’s terms puts the app at risk."
+    ],
+    "action": "",
+    "links": [
+      {
+        "title": "Quoted post on X",
+        "url": "https://twitter.com/i/status/2137623820538143156"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2137398295471509893",
+    "url": "https://x.com/levie/status/2137398295471509893",
+    "author": {
+      "name": "Aaron Levie",
+      "handle": "levie"
+    },
+    "posted_at": "2026-12-28T04:00:39.000Z",
+    "saved_at": "2026-12-29T08:40:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "evergreen",
+    "tldr": "Agent scaffolding now has a half-life of months",
+    "summary": "Aaron Levie argues each model jump removes crutches built for agents, so architectures change every three to six months and teams should drop old work fast.",
+    "text": "The agent bitter lesson is a very real thing. The half-life on the scaffolding you build to make your agents effective is nothing like anything we’ve seen in tech before. \n\nYour agent architecture is probably changing in very fundamental ways every 3-6 months because the latest capabilities of models obliterate the need for many of the crutches you put in place to make agents effective. \n\n2 years ago you spent most of your time constraining agents to do precisely what you wanted, successfully. But based on model progress today, right now the exact opposite is generally the goal. Dramatically expanding what an agent can do safely generally is the new project for most agent teams.\n\nThe best solution is to have a highly flexible architecture and absolutely no sentimentality around prior design choices. You need to drop things you’ve spent quarters or years building the second a model makes them unnecessary. Keeping them around will almost always hinder the performance of your agents.",
+    "key_points": [
+      "Two years ago the work was constraining agents; now it is safely expanding what they can do.",
+      "Build flexible and keep no sentiment for prior designs."
+    ],
+    "action": "",
+    "links": [
+      {
+        "title": "Quoted post on X",
+        "url": "https://twitter.com/nicbstme/status/2137288082005328206"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2137630422595231887",
+    "url": "https://x.com/poteto/status/2137630422595231887",
+    "author": {
+      "name": "lauren",
+      "handle": "poteto"
+    },
+    "posted_at": "2026-12-28T19:23:02.000Z",
+    "saved_at": "2026-12-29T08:40:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "evergreen",
+    "tldr": "Three skills that let agents decide more on their own",
+    "summary": "Lauren uses /design-principles, /project-goals and /empirical-research skills, and expects these three to let agents make decisions once principles are written and evaluated.",
+    "text": "i've been enjoying using these 3 skills in my new project\n\n- /design-principles: durable principles that you use to make decisions\n- /project-goals: how do you measure success of the overall project and its subsystems?\n- /empirical-research: research new asks and ideas against your principles and skills, empirically checked\n\ni think in 2027 you will probably only need these 3 elemental ones so your agents can work more autonomously. you will need to stay in the loop in the beginning as you flesh these principles and goals out, but when you have enough, and you eval them, you will find that models become very capable at making decisions on your behalf",
+    "key_points": [
+      "Write down durable principles and how success is measured.",
+      "Stay in the loop early, eval the principles, then hand off more decisions."
+    ],
+    "action": "Write a design-principles and a project-goals file for one repo and point your agent at both.",
+    "links": [],
+    "media": []
+  },
+  {
+    "id": "2137508590424625307",
+    "url": "https://x.com/thorstenball/status/2137508590424625307",
+    "author": {
+      "name": "Thorsten Ball",
+      "handle": "thorstenball"
+    },
+    "posted_at": "2026-12-28T11:18:55.000Z",
+    "saved_at": "2026-12-29T08:40:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "news",
+    "tldr": "Subagents rewrite a test suite and cut 42% of its lines",
+    "summary": "Thorsten Ball had an agent with subagents rewrite his team’s tests in a new style; 258,484 of 609,968 test lines are gone so far.",
+    "text": "Last week I sent the blog post to an agent and said it should rewrite our test suite in badges, using subagents to rewrite them file by file.\n\nCurrent state:\n\n\"258,484 of 609,968 lines of test code are gone, or 42%\" https://t.co/NgoVPRpZh8 https://t.co/XUSkbaKHf0",
+    "key_points": [],
+    "action": "",
+    "links": [
+      {
+        "title": "Quoted post on X",
+        "url": "https://twitter.com/i/status/2135348590784442790",
+        "short": "https://t.co/XUSkbaKHf0"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2137508284902825984/img/9Ub3XlOn1e22pR6n.jpg",
+        "alt": "Image from the post",
+        "link": "https://t.co/NgoVPRpZh8"
+      }
+    ]
+  },
+  {
+    "id": "2137496337520410627",
+    "url": "https://x.com/mitsuhiko/status/2137496337520410627",
+    "author": {
+      "name": "Armin Ronacher ⇌",
+      "handle": "mitsuhiko"
+    },
+    "posted_at": "2026-12-28T10:30:14.000Z",
+    "saved_at": "2026-12-29T08:40:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "news",
+    "tldr": "Pi Roam passes 1,300 plugins",
+    "summary": "Armin Ronacher reports more than 1,300 plugins for the Pi Roam coding agent, with an agent-written report on some of them.",
+    "text": "Little status report: there are already more than 1300 plugins for Pi Roam! Here a clanker generated report of some of them :) https://t.co/YcQ89BPLut",
+    "key_points": [],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HanpVzDWYAAd-QS.jpg",
+        "alt": "Image from the post",
+        "link": "https://t.co/YcQ89BPLut"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HanpWtHXIAAa1Nl.jpg",
+        "alt": "Image from the post",
+        "link": "https://t.co/YcQ89BPLut"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HanpXdcWEAAYd0h.jpg",
+        "alt": "Image from the post",
+        "link": "https://t.co/YcQ89BPLut"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HanpYZtWwAEQ-nr.jpg",
+        "alt": "Image from the post",
+        "link": "https://t.co/YcQ89BPLut"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HanpZTFXMAAGIA9.jpg",
+        "alt": "Image from the post",
+        "link": "https://t.co/YcQ89BPLut"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HanpaceWEAEM72w.jpg",
+        "alt": "Image from the post",
+        "link": "https://t.co/YcQ89BPLut"
+      }
+    ]
+  },
+  {
+    "id": "2137577068804379119",
+    "url": "https://x.com/dair_ai/status/2137577068804379119",
+    "author": {
+      "name": "DAIR.AI",
+      "handle": "dair_ai"
+    },
+    "posted_at": "2026-12-28T15:51:02.000Z",
+    "saved_at": "2026-12-29T08:40:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "evergreen",
+    "tldr": "Evolving agent harnesses beat static retries on hard tasks",
+    "summary": "A paper evolves prompt, plan, tool, memory and compaction modules per task; solved training tasks rise from 52.4% to 79.5% and median turns fall from 40 to 24.",
+    "text": "Great paper on evolving harnesses for general agents.\n\nThe framework has three stages:\n\n- Evolve: Five modules (prompt, plan, tool, memory, and compaction) are revised per task in a bounded cycle of generate, analyze, and evolve.\n\n- Scale: More than 1,000 open-source MCP services become over 10,000 verifiable tasks.\n\n- Internalize: Passing traces from the evolved harnesses train one general agent with SFT.\n\nHarness evolution raises the share of training tasks solved from 52.4% to 79.5%. Static retries with four attempts reach 47.8%. Median turns drop from 40 to 24.\n\nOn DeepSeek-V4.1-Flash, adding evolution to a ReAct agent improves AutomationBench by 6.33 points and MCPMark Verified by 5.51.\n\nFine-tuned on the evolved traces, Qwen3.6-27B scores 62.92 on SkillsBench. The same model trained on static pass@4 traces scores 49.26.\n\nIf you generate agent training data, an evolved harness solves hard tasks that plain retries miss, and those traces make better SFT data.\n\nPaper: https://t.co/ikpsqyLn8l\n\nChat with Paper: https://t.co/ggjhcINd5G",
+    "key_points": [
+      "Static retries with four attempts reach only 47.8%.",
+      "Training on evolved traces lifts a 27B model on SkillsBench from 49.26 to 62.92."
+    ],
+    "action": "",
+    "links": [
+      {
+        "title": "arXiv: Evolve, Scale and Internalize harnesses",
+        "url": "https://arxiv.org/abs/2612.41368",
+        "short": "https://t.co/ikpsqyLn8l"
+      },
+      {
+        "title": "academy.dair.ai",
+        "url": "https://academy.dair.ai/papers/rsi-galaxy-evolve-scale-and-internalize-harness-for-general-agents-2612.41368",
+        "short": "https://t.co/ggjhcINd5G"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HaozA8ia0AAyX2f.jpg",
+        "alt": "Image from the post"
+      }
+    ],
+    "pick": true
+  },
+  {
+    "id": "2137502067317170223",
+    "url": "https://x.com/tirthaexe/status/2137502067317170223",
+    "author": {
+      "name": "Tirtha Sarker",
+      "handle": "tirthaexe"
+    },
+    "posted_at": "2026-12-28T10:53:00.000Z",
+    "saved_at": "2026-12-29T08:40:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "evergreen",
+    "tldr": "A sandbox, a trace and a map for coding agents",
+    "summary": "A roundup of three Show HN tools: Patchguard sandboxes Claude Code, Pinpoint records real Node or Go traces, CodeExplorer maps a repo over MCP.",
+    "text": "3 quiet open-source tools from Show HN that fix real coding-agent headaches:\n\n1. Patchguard: runs Claude Code in a sandbox, so it can only touch what you allow. Mac first\n2. Pinpoint: records what your Node or Go code really did, with zero code changes, so agents debug from real traces instead of guessing\n3. CodeExplorer: maps your repo's dependencies in 50+ languages and shares them with agents over MCP, so they stop breaking what they can't see\n\nNotice the pattern: none of these is a smarter prompt. They're a sandbox, a trace and a map.",
+    "key_points": [
+      "None of the three is a better prompt; they limit and inform the agent."
+    ],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HaXtHWwbsAA_cf_.png",
+        "alt": "Image from the post"
+      }
+    ]
+  },
+  {
+    "id": "2137371753257349570",
+    "url": "https://x.com/cyber_forecast/status/2137371753257349570",
+    "author": {
+      "name": "国家サイバー統括室(注意・警戒情報)",
+      "handle": "cyber_forecast"
+    },
+    "posted_at": "2026-12-28T02:15:11.000Z",
+    "saved_at": "2026-12-29T08:40:00+09:00",
+    "topic": "japan-tech",
+    "shelf_life": "news",
+    "tldr": "年末年始のサイバー攻撃に引き続き警戒を",
+    "summary": "国家サイバー統括室が12月17日の注意喚起を再掲。長期休暇中もセキュリティ対策と脆弱性対応の確認を呼びかけている。",
+    "text": "【事業者向け】12月17日発出の「年末年始におけるセキュリティ対策に関する注意喚起」を改めてお知らせいたします。長期休暇期間中も引き続きサイバー攻撃への警戒を継続し、セキュリティ対策や脆弱性への対応状況をご確認ください。どうぞよろしくお願いします。\nhttps://t.co/cCXZCf5lnk",
+    "key_points": [],
+    "action": "",
+    "links": [
+      {
+        "title": "年末年始におけるセキュリティ対策に関する注意喚起 (PDF)",
+        "url": "https://www.cyber.go.jp/pdf/press/261217_nenmatsunenshi.pdf",
+        "short": "https://t.co/cCXZCf5lnk"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2137452112649023755",
+    "url": "https://x.com/upura0/status/2137452112649023755",
+    "author": {
+      "name": "u++",
+      "handle": "upura0"
+    },
+    "posted_at": "2026-12-28T07:34:30.000Z",
+    "saved_at": "2026-12-29T08:40:00+09:00",
+    "topic": "japan-tech",
+    "shelf_life": "evergreen",
+    "tldr": "コーディングエージェントで学ぶ2026年版Kaggle入門",
+    "summary": "u++さんがLLMを題材にしたKaggle入門ハンズオンを公開。コーディングエージェントを使いながらコンペの進め方を体験できる。",
+    "text": "LLM を題材にした 2026 年版の Kaggle 入門ハンズオンを作成しました。コーディングエージェントを活用しながら、機械学習コンペの基本的な進め方を体験します。年末年始にご関心あれば是非🎍\n\n・ハンズオンサイト: https://t.co/8qX4XyBqCU\n・紹介記事: https://t.co/ZuzmAqMaF0 https://t.co/mH7WAWQLrj",
+    "key_points": [],
+    "action": "年末年始にハンズオンサイトを開き、エージェントと一緒に最初のサブミットまで進める。",
+    "links": [
+      {
+        "title": "upuractice: Kaggle入門ハンズオン",
+        "url": "https://upura.github.io/upuractice/",
+        "short": "https://t.co/8qX4XyBqCU"
+      },
+      {
+        "title": "LLM を題材にした 2026 年版の Kaggle 入門ハンズオン - u++の備忘録",
+        "url": "https://upura.hatenablog.com/entry/2026/12/28/163302",
+        "image": "https://pbs.twimg.com/news_img/2137452121402568704/2LAmVSwP?format=jpg&name=orig",
+        "short": "https://t.co/ZuzmAqMaF0"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/Ham-4OgbEAAukwa.jpg",
+        "alt": "Image from the post",
+        "link": "https://t.co/mH7WAWQLrj"
+      }
+    ]
+  },
+  {
+    "id": "2137394809539354828",
+    "url": "https://x.com/imaimai17468/status/2137394809539354828",
+    "author": {
+      "name": "︎︎🐸いまいまい🐌",
+      "handle": "imaimai17468"
+    },
+    "posted_at": "2026-12-28T03:46:48.000Z",
+    "saved_at": "2026-12-29T08:40:00+09:00",
+    "topic": "japan-tech",
+    "shelf_life": "evergreen",
+    "tldr": "AIに意思決定まで丸投げしないWebエンジニアの育ち方",
+    "summary": "完成形を再現するだけの環境を離れ、要件定義から設計まで自分で判断せよという助言。AIは相談相手でよいが、アーキテクチャの責任は自分が持つ。",
+    "text": "まず、一人前のWebエンジニアを目指すのであれば、今の開発体制からは一度離れた方がいいと思います。\n\n完成形があらかじめ与えられ、それを再現する能力だけで評価される環境に長くいることは、エンジニアとしての成長を考えると危険です。何を作るべきなのか、どのような構造にするべきなのか、将来的な変更にどう対応するのかといった、エンジニア自身が考え、判断する機会が構造的に失われているからです。\n\nそもそも、デザイナーの要求通りのものを作ることをゴールにするのはやめてください。エンジニアはデザイナーの下請けではありません。互いに異なる専門性を持ち寄り、一緒にプロダクトを作っていく関係です。エンジニアが単なる実装担当として扱われる体制ではなく、エンジニアとしての専門性を求められる環境に身を置いてほしいです。\n\nハッカソンについても、優勝したという実績だけを残して、自分が何を作ったのか理解していないのであれば、エンジニアとしてはほとんど意味のない経験になってしまっています。\nせめて、なぜそれを作ったのか、どのようなプロセスで開発したのか、どこで何を判断したのかは、自分の言葉で語れるようになってください。\n\nAIにコードを書かせること自体は否定しませんし、すべてのコードを理解する必要もありません。しかし、アーキテクチャや技術設計の骨子くらいは自分で責任を持つべきです。分からなければAIに聞いてもいいですが、理解した上で、自分の意思で決定してください。\n何を作るか以外の意思決定をAIに委ねているのであれば、それは自分で作ったとは言えないと思います。自分がAIを使って開発しているのではなく、自分の欲求を種に、AIに開発を進めさせられているだけです。\n\n理解しながら作りたいのであれば、まずは開発の主導権を自分に戻してください。何を実現したいのか、それを実現するためには何が必要なのか、どのような選択肢があるのかを考えるところから始めてください。AIはそのための相談相手でも実装担当でも構いませんが、意思決定まで丸投げしないでください。\n\nまずは、自分が作りたいものを一つ決め、要件定義から設計、実装、テスト、公開、運用までを一通り経験してください。完成した後も、機能追加や仕様変更、不具合の修正を繰り返し、自分の設計や技術選定がその後の開発にどう影響するのかを体験してほしいです。\n\nその過程で、JavaScriptやTypeScript、ブラウザ、HTTP、データベース、認証・認可、テスト、セキュリティ、インフラ、ソフトウェア設計などを学んでください。それぞれの技術がどのような課題を解決するために存在し、どのような場面で使うべきなのかを、実際の開発経験と結びつけながら理解していくとよいと思います。\n\n自分が考える一人前のエンジニアとは、自分の担当する技術領域に責任を持てる人です。何でも知っている必要はありませんが、分からないことを調べ、選択肢を比較し、自分で意思決定を行い、その結果を引き受けられる必要があります。\n今のあなたに足りないのは、技術の知識量以上に、自分で考え、判断し、その結果に責任を持つ経験なのではないかと思います。\n#mond_imaimai17468",
+    "key_points": [
+      "デザイナーの下請けではなく、専門性を持ち寄る関係を目指す。",
+      "何を作るか以外をAIに委ねたら、それは自分で作ったとは言えない。"
+    ],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HamNPwbbIAAS1qE.png",
+        "alt": "Image from the post"
+      }
+    ]
+  },
+  {
+    "id": "2137523952453103992",
+    "url": "https://x.com/uufu_engineer/status/2137523952453103992",
+    "author": {
+      "name": "うーふ",
+      "handle": "uufu_engineer"
+    },
+    "posted_at": "2026-12-28T12:19:58.000Z",
+    "saved_at": "2026-12-29T08:40:00+09:00",
+    "topic": "japan-tech",
+    "shelf_life": "evergreen",
+    "tldr": "「ドキュメントがないと動けない」はもう通用しない",
+    "summary": "業務委託エンジニアの受け入れで、AIに仕様や過去の決定を聞いてキャッチアップできる人とできない人の差が出ているという現場の声。",
+    "text": "最近入った業務委託のエンジニアから「ドキュメントがないのでキャッチアップできない」とよく言われる。AIを使える環境や権限は用意してるのに。\n\nサービスの仕様なんてAIに聞けばわかるし、全体像やアーキテクチャがわからなければClaudeのアーティファクトでビジュアル的な整理も可能。\n\nその機能の背景とか過去の意思決定もGitHubやSlackに残ってるので、AIでいくらでも取りにいける。\n\nそもそも事前に「ドキュメントはあんまりなくてAIと壁打ちしながらキャッチアップしてもらう感じになると思います」というのも伝えてあるはず。\n\n「とはいえここまでないとは思ってなかった」状態なんだろうけど。\n\n一方で、この人より1ヶ月早く参画した別の業務委託のエンジニアは、AIに聞きながらあっさりキャッチアップしてくれている。\n\n「ドキュメントがあるべきか」の議論はさておいて、「ドキュメントがなきゃ動けない」はもう通用しないなと。",
+    "key_points": [],
+    "action": "",
+    "links": [],
+    "media": []
+  },
+  {
+    "id": "2137516564996043067",
+    "url": "https://x.com/sakamoto_582/status/2137516564996043067",
+    "author": {
+      "name": "サカモト@エンジニアキャリア論",
+      "handle": "sakamoto_582"
+    },
+    "posted_at": "2026-12-28T11:50:36.000Z",
+    "saved_at": "2026-12-29T08:40:00+09:00",
+    "topic": "japan-tech",
+    "shelf_life": "evergreen",
+    "tldr": "エンジニアは一度「やっぱり必要」の局面に戻るという予想",
+    "summary": "開発のハードルが下がると需要が増え、開発をリードできるエンジニアが必要になる。一方で労働力としての需要は細るという見立て。",
+    "text": "AIでエンジニアキャリアどうなるみたいな話あるが、一旦は「やっぱりエンジニアって必要だよね」というフェーズになると予想してますね\n\nAIによってソフトウェア開発のハードルが下がることで、開発需要自体が増加し、それらの開発をリードできるエンジニアが必要ですからね\n\nただ労働力としてのエンジニアの需要は間違いなく細っていくので、キャリアの速くでリードする経験を積みたいですよね",
+    "key_points": [],
+    "action": "",
+    "links": [],
+    "media": []
+  },
+  {
+    "id": "2137574425080058172",
+    "url": "https://x.com/davepl1968/status/2137574425080058172",
+    "author": {
+      "name": "Dave W Plummer",
+      "handle": "davepl1968"
+    },
+    "posted_at": "2026-12-28T15:40:31.000Z",
+    "saved_at": "2026-12-29T08:40:00+09:00",
+    "topic": "science",
+    "shelf_life": "news",
+    "tldr": "A 5K-parameter digit reader trained on a 1970s mainframe",
+    "summary": "Dave Plummer trained a tiny handwriting model in about 20K of C on an old mainframe; after seven hours and 10 epochs it reads digits at 98.97%.",
+    "text": "I just trained a 5K model on an old 1970s mainframe to read human handwriting.  It's around 20K of C code.  It took about seven hours to full train up on the CPU.\n\nAfter 10 epochs of training, it's 98.97% accurate at decoding human handwritten digits.\n\nThe CPU cannot even hold a handful of digits, but the model can now properly classify them in the fly.\n\nCode in my github shortly under \"MNIST\".",
+    "key_points": [],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/Haov9mHbYAAE_Zu.jpg",
+        "alt": "Image from the post"
+      }
+    ]
+  },
+  {
+    "id": "2137562319932498005",
+    "url": "https://x.com/rasbt/status/2137562319932498005",
+    "author": {
+      "name": "Sebastian Raschka",
+      "handle": "rasbt"
+    },
+    "posted_at": "2026-12-28T14:52:25.000Z",
+    "saved_at": "2026-12-29T08:40:00+09:00",
+    "topic": "models-releases",
+    "shelf_life": "evergreen",
+    "tldr": "GQA is still the most common attention in open-weight LLMs",
+    "summary": "Sebastian Raschka’s survey of open-weight releases: GQA leads, MLA is rising at the largest frontier models, and recurrent hybrids are spreading.",
+    "text": "Analyzing all the open-weight LLM releases, GQA is still the most popular attention choice.\n\n1. GQA: The default choice for smaller LLMs and still popular among large frontier models, including those from newer players.\n\n2. MLA: Increasingly the preferred choice for the largest frontier models.\n\n3. Recurrent hybrids: Particularly popular among smaller LLMs, but also gaining traction at the frontier, where they are typically combined with MLA.",
+    "key_points": [],
+    "action": "",
+    "links": [
+      {
+        "title": "Quoted post on X",
+        "url": "https://twitter.com/rasbt/status/2137203059608416596"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HaolhETXEAAJ5Df.jpg",
+        "alt": "Image from the post"
+      }
+    ]
+  },
+  {
+    "id": "2137552399543771162",
+    "url": "https://x.com/DanielLockyer/status/2137552399543771162",
+    "author": {
+      "name": "Daniel Lockyer",
+      "handle": "DanielLockyer"
+    },
+    "posted_at": "2026-12-28T14:13:00.000Z",
+    "saved_at": "2026-12-29T08:40:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "news",
+    "tldr": "A 3ms V8 startup regression found and fixed",
+    "summary": "Daniel Lockyer found a 3ms V8 startup regression live since October in Chrome, Node.js main, workerd, Playwright and more, fixed by deferring a clock sync.",
+    "text": "Found a 3ms regression in v8 startup time!\n\n- live since October 2026\n- present in Chrome, Node.js main, Cloudflare workerd, Playwright, Puppeteer, Electron beta\n\nFixed by deferring a clock synchronization call until profiling starts https://t.co/74sqdN6yz3",
+    "key_points": [],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/Hakl439XoAA6Qrk.jpg",
+        "alt": "Image from the post",
+        "link": "https://t.co/74sqdN6yz3"
+      }
+    ]
+  },
+  {
+    "id": "2137424155503218836",
+    "url": "https://x.com/ArtificialAnlys/status/2137424155503218836",
+    "author": {
+      "name": "Artificial Analysis",
+      "handle": "ArtificialAnlys"
+    },
+    "posted_at": "2026-12-28T05:43:24.000Z",
+    "saved_at": "2026-12-29T08:40:00+09:00",
+    "topic": "models-releases",
+    "shelf_life": "news",
+    "tldr": "Cohere Transcribe 2 ranks second among open speech-to-text models",
+    "summary": "Artificial Analysis puts Cohere Transcribe 2 at 2.29% word error, 0.12 points behind a model about 12 times its size; a 456M Nano scores 2.80%.",
+    "text": "Cohere Transcribe 2 ranks #2 among open weights Speech to Text models, and is on the open weights Pareto frontier of accuracy vs. model size\n\n➤ AA-WER Index: 2.29%, 0.12 points behind #1 SOV-Transcribe-1, which has ~12x the total parameters\n\n➤ Transcribe 2 Nano: 2.80% at 456M parameters, also on the frontier\n\n➤ Overall: #14, behind 12 proprietary models and SOV-Transcribe-1\n\nCongratulations to @cohere team! 🧵",
+    "key_points": [],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HamnkqYbAAARb71.jpg",
+        "alt": "Image from the post"
+      }
+    ]
+  },
+  {
+    "id": "2137580165806903682",
+    "url": "https://x.com/Kimi_Moonshot/status/2137580165806903682",
+    "author": {
+      "name": "Kimi.ai",
+      "handle": "Kimi_Moonshot"
+    },
+    "posted_at": "2026-12-28T16:03:20.000Z",
+    "saved_at": "2026-12-29T08:40:00+09:00",
+    "topic": "models-releases",
+    "shelf_life": "news",
+    "tldr": "Kimi K3.2 Flash: 1M context at $0.30 per million input tokens",
+    "summary": "Moonshot ships Kimi K3.2 Flash on its API for fast coding and agent work, with a 1M-token window, image and video input, and $1.20 per million output tokens.",
+    "text": "Kimi K3.2 Flash is now live on the Kimi API.  \n\nFast, cost-efficient coding, reasoning, and agentic workflows—with a 1M-token context window and native image/video input.\n\n🔹$0.30/MTok input\n🔹$0.006/MTok cached input\n🔹$1.20/MTok output  \n\nStart building → https://t.co/PWS5yTpvt7",
+    "key_points": [],
+    "action": "",
+    "links": [
+      {
+        "title": "Kimi K3.2 Flash quickstart",
+        "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+        "short": "https://t.co/PWS5yTpvt7"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/Hao1VSdXwAAfNpe.jpg",
+        "alt": "Image from the post"
+      }
+    ]
+  },
+  {
+    "id": "2137641340485935464",
+    "url": "https://x.com/giffmana/status/2137641340485935464",
+    "author": {
+      "name": "Lucas Beyer (bl16)",
+      "handle": "giffmana"
+    },
+    "posted_at": "2026-12-28T20:06:25.000Z",
+    "saved_at": "2026-12-29T08:40:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "evergreen",
+    "tldr": "Update daily for CVEs or freeze against supply-chain attacks",
+    "summary": "Lucas Beyer names the bind of the moment: patch fast to beat a flood of CVEs, or hold still to avoid poisoned updates.",
+    "text": "That insane tension between updating everyting daily to avoid getting exploited by the recent flood of CVEs and not updating anything to avoid getting exploited by supply-chain attacks. https://t.co/JufwkJ0nKp",
+    "key_points": [],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/tweet_video_thumb/HapteG0WYAEXELU.jpg",
+        "alt": "Image from the post",
+        "link": "https://t.co/JufwkJ0nKp"
+      }
+    ]
+  },
+  {
+    "id": "2137646587446980733",
+    "url": "https://x.com/heman10x/status/2137646587446980733",
+    "author": {
+      "name": "Hemant",
+      "handle": "heman10x"
+    },
+    "posted_at": "2026-12-28T20:27:16.000Z",
+    "saved_at": "2026-12-29T08:40:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "news",
+    "tldr": "A Blood gateway that the compiler bars from disk and shell",
+    "summary": "A builder claims bloodgate, a LiteLLM-style gateway in Blood, uses 382x less idle RAM and cannot touch files or spawn a shell; v0.1.0 and experimental.",
+    "text": "-> We just killed LiteLLM's 776 MB idle RAM (382x less memory). The weapon used is 1.5 MB binary and cannot open a file.\n\nI built bloodgate in Blood-lang as a drop-in LiteLLM config gateway for OpenAI and Anthropic APIs. After March's poisoned LiteLLM PyPI release went hunting for SSH keys and .env files, I wanted a gateway the compiler literally forbids from touching disk or spawning a shell.\n\nbloodgate vs LiteLLM 1.115.1 on Apple Silicon:\n\n-> 382x less idle RAM (776 MB -> 2.03 MB; 496x less than LiteLLM Rust)\n-> 61x less RAM at 200 live streams (909 MB -> 15 MB, 1.2 ms vs 3.9 s p99 first token)\n-> 402x req/s vs Python (137x less CPU/req) and 23x vs LiteLLM Rust\n-> 2.2 ms median startup vs 5.9 s, zero file/shell/C FFI access (10/10 compiler refusals)\n\nv0.1.0 is experimental and still being improved. Open source (MIT), repo in comments.",
+    "key_points": [],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2137645649248374784/img/mYMSib3_umT7FYh6.jpg",
+        "alt": "Image from the post"
+      }
+    ]
+  },
+  {
+    "id": "2137510282142654912",
+    "url": "https://x.com/thesephist/status/2137510282142654912",
+    "author": {
+      "name": "Linus",
+      "handle": "thesephist"
+    },
+    "posted_at": "2026-12-28T11:25:38.000Z",
+    "saved_at": "2026-12-29T08:40:00+09:00",
+    "topic": "design",
+    "shelf_life": "evergreen",
+    "tldr": "Notational interfaces for when engineering gets automated",
+    "summary": "Linus asks how to keep understanding as software work is automated, and answers with interfaces built on notation.",
+    "text": "As engineering becomes more automated, how should we reinvest our effort into building interfaces? How can we enable people to do more in software without losing understanding?\n\nI try to answer these questions through a lens I call notational interfaces.\n\nhttps://t.co/1oUbGVgovz",
+    "key_points": [],
+    "action": "",
+    "links": [
+      {
+        "title": "thesephist: notational interfaces essay",
+        "url": "https://thesephist.com/posts/loglines/",
+        "short": "https://t.co/1oUbGVgovz"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2137506157338284033/img/thcyS5otpFUFJyIc.jpg",
+        "alt": "Image from the post"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HanyiSBacAEf8Ag.jpg",
+        "alt": "Image from the post"
+      }
+    ]
+  },
+  {
+    "id": "2137664646395973693",
+    "url": "https://x.com/NIST/status/2137664646395973693",
+    "author": {
+      "name": "National Institute of Standards and Technology",
+      "handle": "NIST"
+    },
+    "posted_at": "2026-12-28T21:39:02.000Z",
+    "saved_at": "2026-12-29T08:40:00+09:00",
+    "topic": "science",
+    "shelf_life": "evergreen",
+    "tldr": "NIST explains how quantum networks would work",
+    "summary": "NIST’s new explainer covers quantum networks and what they could secure, from communications to the power grid.",
+    "text": "Quantum networks could reshape fields from astronomy to drug discovery while securing communications and critical technologies such as the power grid. \n\nLearn more in our new explainer: https://t.co/ETc2EFQwRN https://t.co/J3qmEna5zm",
+    "key_points": [],
+    "action": "",
+    "links": [
+      {
+        "title": "NIST: Quantum networking explained",
+        "url": "https://www.nist.gov/quantum-information-science/quantum-networking-explained",
+        "image": "https://pbs.twimg.com/news_img/2137664647889043456/zO-TMzyW?format=jpg&name=orig",
+        "short": "https://t.co/ETc2EFQwRN"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HaqCqoQWgAAPSfi.jpg",
+        "alt": "An illustration featuring mountains with two clocks indicating \"Weaker Gravity, Faster Time\" at the top and \"Stronger Gravity, Slower Time\" at the bottom. A person with a resemblance to a famous scientist is shown hiking with a backpack and walking stick. There is a simple line drawing of a cloud in the sky.",
+        "link": "https://t.co/J3qmEna5zm"
+      }
+    ]
+  },
+  {
+    "id": "2137518573291806793",
+    "url": "https://x.com/jamonholmgren/status/2137518573291806793",
+    "author": {
+      "name": "Jamon",
+      "handle": "jamonholmgren"
+    },
+    "posted_at": "2026-12-28T11:58:35.000Z",
+    "saved_at": "2026-12-29T08:40:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "evergreen",
+    "tldr": "Millions of agent tokens found no improvement to hand-made code",
+    "summary": "Jamon Holmgren says agents have yet to improve his hand-written multiplayer bit-packing protocol after millions of tokens.",
+    "text": "My hyper-efficient multiplayer bit-packing protocol was definitely my own invention, by hand (!!), a year ago.\n\nAgents still haven’t found a single improvement in that code in millions of tokens burned trying.\n\nKinda proud of that.",
+    "key_points": [],
+    "action": "",
+    "links": [],
+    "media": []
+  },
+  {
+    "id": "2137590507375059408",
+    "url": "https://x.com/374Now/status/2137590507375059408",
+    "author": {
+      "name": "374 Now",
+      "handle": "374Now"
+    },
+    "posted_at": "2026-12-28T16:44:26.000Z",
+    "saved_at": "2026-12-29T08:40:00+09:00",
+    "topic": "history",
+    "shelf_life": "evergreen",
+    "tldr": "A 2,700-year-old bakery found in an Urartian city",
+    "summary": "Armenian and Polish archaeologists may have found a bakery at Argishtikhinili on the Ararat Plain, a view of daily cooking nearly three millennia ago.",
+    "text": "Armenian and Polish archaeologists have uncovered what may be the remains of a 2,700-year-old bakery in Armenia.\n\nThe discovery was made during excavations at the ancient Urartian city of Argishtikhinili, near the village of Nor Armavir on the Ararat Plain.\n\nThe excavations were conducted jointly by researchers from the University of Warsaw and Armenia’s Institute of Archaeology and Ethnography.\n\nThe discovery offers a fascinating glimpse into everyday life, food preparation and baking practices in the Armenian Highlands nearly three millennia ago.",
+    "key_points": [],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/Hao_PB3W4AI8WoT.jpg",
+        "alt": "Image from the post"
+      }
+    ]
+  },
+  {
+    "id": "2137500054357238214",
+    "url": "https://x.com/GbhoyDownUnder/status/2137500054357238214",
+    "author": {
+      "name": "Gbhoy",
+      "handle": "GbhoyDownUnder"
+    },
+    "posted_at": "2026-12-28T10:45:00.000Z",
+    "saved_at": "2026-12-29T08:40:00+09:00",
+    "topic": "culture",
+    "shelf_life": "evergreen",
+    "tldr": "1,900 unseen Apocalypse Now set photos sat in a Dutch archive",
+    "summary": "Chas Gerretsen, a war photographer Coppola recruited, shot the six-month production in the Philippines; the photos sat unseen in a Dutch museum archive for 30 years.",
+    "text": "More than 1,900 photographs from the making of Apocalypse Now (1979) lay untouched in a Dutch museum archive for over 30 years.\n\nThe man behind the camera was Chas Gerretsen, a former Vietnam War photographer personally recruited by Francis Ford Coppola.\n\nHe spent six months documenting the production in the Philippines.\n\nHis photographs preserve a remarkable piece of filmmaking history that never made it onto the cinema screen.\n\nPhotography: Chas Gerretsen.",
+    "key_points": [],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HanW8-6bwAA_ezi.jpg",
+        "alt": "Image from the post"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HanW8-4aEAAXxww.jpg",
+        "alt": "Image from the post"
+      }
+    ]
+  },
+  {
+    "id": "2137574170166694127",
+    "url": "https://x.com/SangarEnglish/status/2137574170166694127",
+    "author": {
+      "name": "Sangar News",
+      "handle": "SangarEnglish"
+    },
+    "posted_at": "2026-12-28T15:39:31.000Z",
+    "saved_at": "2026-12-29T08:40:00+09:00",
+    "topic": "culture",
+    "shelf_life": "news",
+    "tldr": "The first Balochi dictionary goes online in a new version",
+    "summary": "Sayad Ganj, the first Balochi dictionary, releases version 3.40 with better mobile use and user accounts so readers can report errors.",
+    "text": "First Balochi Language Dictionary ‘Sayad Ganj’ Releases Updated Version 3.40\n\nRead more 👇 https://t.co/nGb2c6nfPm\n\nMonday, 28 December, 2026\nMulum, 8 Gwopshān, 2754 D.S.\n\nThe first dictionary of the Balochi language, ‘Sayad Ganj’, has been updated with modern facilities and a better design, and its new version 3.40 has been released. The new version includes several new features in addition to improving the design, user experience and use of the dictionary on the website (https://t.co/s18hmuefiL).\n\nShabir Kalmati, the designer and admin of Sayad Ganj, told a representative of Sangar News that in the new version the design and interface of the website have been improved, while its performance and use on Android and Apple devices have also been made easier. Through the new facilities, users will now be able to access Balochi words, idioms and other linguistic material in a better way.\n\nAccording to Shabir Kalmati, on the new website users can create their own accounts and point out errors found in the words or their meanings in the dictionary. The errors pointed out by users will be reviewed and corrected. In addition, questionnaires and quizzes have also been included on the website, while users can also prepare questionnaires themselves and contribute to this platform. Through these facilities, users can increase their knowledge of the Balochi language and their vocabulary.\n\nHe said that the writings of Sayad Hashmi on Balochi orthography are also available on the website, which users can read online. In this way, Sayad Ganj is not merely a dictionary but also an online platform for the study of the Balochi language, improvement of orthography and promotion of linguistic information.\n\nAn important feature of the new version is the facility to divide the dictionary into different thematic categories. Users can view words related to different topics separately according to their interest, including words related to the sea and marine life, Balochi idioms, proverbs, names of birds, names of sea birds and names of fish. This classification has made it easier to search for and study Balochi words on specific topics.\n\nShabir Kalmati further said that the use of Sayad Ganj is completely free and users around the world can benefit from it without any charge.\n\nIt may be recalled that Sayad Ganj is a digital project prepared on the basis of the dictionary compiled by Sayad Hashmi, the renowned writer of the Balochi language and the founder of modern Balochi orthography and grammar. Its aim is to preserve the words, meanings, orthography and linguistic repertoire of the Balochi language and transmit them to the new generation. In the new version, users have also been given the opportunity to directly participate in the correction and expansion of the dictionary, which will help in further expanding the vocabulary and linguistic material of the Balochi language.",
+    "key_points": [],
+    "action": "",
+    "links": [
+      {
+        "title": "Sangar News: Sayad Ganj 3.40",
+        "url": "https://dailysangar.online/81715/",
+        "short": "https://t.co/nGb2c6nfPm"
+      },
+      {
+        "title": "Sayad Ganj Balochi dictionary",
+        "url": "https://sayadganj.com",
+        "short": "https://t.co/s18hmuefiL"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HaowYU2WEAAoT0G.jpg",
+        "alt": "Image from the post"
+      }
+    ]
+  },
+  {
+    "id": "2137386986080006623",
+    "url": "https://x.com/the_rajaj/status/2137386986080006623",
+    "author": {
+      "name": "Ravi Bajaj",
+      "handle": "the_rajaj"
+    },
+    "posted_at": "2026-12-28T03:15:42.000Z",
+    "saved_at": "2026-12-29T08:40:00+09:00",
+    "topic": "science",
+    "shelf_life": "evergreen",
+    "tldr": "One proof settles three conjectures about stacking cubes",
+    "summary": "Two mathematicians prove that counts of plane partitions (cubes stacked in a box corner) satisfy a congruence for every prime scaling factor.",
+    "text": "This summer, @lostbutlucky and I found a single proof of three conjectures about stacking cubes.\n\nThe mathematics is surprisingly accessible.\n\nImagine stacking unit cubes in one corner of a box. Every cube must be supported from below and backed up toward the corner along both horizontal directions.\n\nMathematicians call these arrangements plane partitions.\n\nIncluding the empty arrangement, there are:\n\n1 × 1 × 1 box → 2 possibilities\n2 × 2 × 2 box → 20 possibilities\n3 × 3 × 3 box → 980 possibilities\n\nNotice anything interesting?\n\n20 − 2² = 2⁴\n980 − 2³ = 12 × 3⁴\n\nDouble the dimensions and compare the new count with the square of the old count.\n\nTriple the dimensions and compare it with the cube of the old count.\n\nIn both cases, the difference is divisible by the fourth power of the scaling factor.\n\nCoincidence?\n\nIt works for every prime number.\n\nAnd something even more remarkable happens when you repeat the process. The guaranteed divisibility gets stronger with every iteration.\n\nWe proved this for boxes of dimensions n × n × cn, for every positive integer c and every prime p.\n\nThree separate conjectures in the On-Line Encyclopedia of Integer Sequences (OEIS) correspond to c = 1, 2 and 3.\n\nOur AI-assisted research began with a proof of Peter Bala’s supercongruence conjecture for A183068 and developed into a broader investigation of combinatorics and number theory.\n\nSome of the most rewarding developments have come since then.\n\nOther researchers have independently verified, extended, formalized and found applications for our work.\n\nI’ll share some examples below, including what a box containing just eight unit cubes can tell you about a 22-digit number.\n\nOur proofs, computational checks, open questions and subsequent citations are available here.\n\nhttps://t.co/O6zfRKLk15",
+    "key_points": [],
+    "action": "",
+    "links": [
+      {
+        "title": "GitHub: a183068-supercongruence",
+        "url": "https://github.com/rbajaj5/a183068-supercongruence",
+        "short": "https://t.co/O6zfRKLk15"
+      }
+    ],
+    "media": [],
+    "pick": true
+  },
+  {
+    "id": "2137366225927725137",
+    "url": "https://x.com/PhysInHistory/status/2137366225927725137",
+    "author": {
+      "name": "Physics In History",
+      "handle": "PhysInHistory"
+    },
+    "posted_at": "2026-12-28T01:53:13.000Z",
+    "saved_at": "2026-12-29T08:40:00+09:00",
+    "topic": "history",
+    "shelf_life": "evergreen",
+    "tldr": "The first liquid-fuel rocket flew two and a half seconds",
+    "summary": "Robert Goddard’s 1926 rocket rose 41 feet and landed in a cabbage patch; the newspaper that mocked him corrected itself in 1969.",
+    "text": "Two and a half seconds. That is how long the first liquid-fuel rocket in history flew, on 16 March 1926, before it came down in a cabbage patch. It had climbed 41 feet, about as high as a four-storey house. The man in the long coat is Robert Goddard, on a snowy farm in Auburn, Massachusetts. \n\nSix years earlier The New York Times had made fun of him: a rocket could not work in empty space, it said, and he seemed to lack the knowledge taught in high schools. He never got an apology in his lifetime. The paper printed its correction on 17 July 1969, one day after Apollo 11 had left for the Moon. \n\n(📷: NASA)",
+    "key_points": [],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HalzQLmWgAAxTFH.jpg",
+        "alt": "Image from the post"
+      }
+    ]
+  },
+  {
+    "id": "2137276318526148657",
+    "url": "https://x.com/addyosmani/status/2137276318526148657",
+    "author": {
+      "name": "Addy Osmani",
+      "handle": "addyosmani"
+    },
+    "posted_at": "2026-12-27T19:55:57.000Z",
+    "saved_at": "2026-12-29T08:40:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "news",
+    "tldr": "Anthropic says the Claude Desktop binary was an abuse test, now off",
+    "summary": "Addy Osmani says the test ran on some Claude Desktop accounts to catch account farms and resold access, did not read chats, and has been turned off.",
+    "text": "This was a test on some Claude Desktop accounts to help us catch account farms and people who resell access to Claude, which is against our policy. \n\nIt didn’t read your chats and we’ve turned off the test. We’ll share more about how it works if we decide to make this part of our abuse prevention.",
+    "key_points": [],
+    "action": "",
+    "links": [],
+    "media": []
   }
 ]
