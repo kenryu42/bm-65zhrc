@@ -1,0 +1,441 @@
+{
+  "date": "2026-12-30",
+  "title": "Code that got out",
+  "subtitle": "Gemini 4 code copied, a registry poisoned, an apology, and a worm's source found",
+  "editor_note": "Google lost Gemini code, Ansible Galaxy served a token stealer, and Anthropic said sorry. Thirty-eight years on, the Morris Worm's own source came home.",
+  "theme": {
+    "palette": "sunset",
+    "fonts": "mono-serif",
+    "accent": "#1f7a80"
+  },
+  "sections": [
+    {
+      "type": "cover-story",
+      "scan": "2137946821276397902",
+      "kicker": "Cover story",
+      "headline": "Gemini 4 code walked out the door",
+      "deck": "Google says one credential opened a test environment over Christmas.",
+      "variant": "stacked",
+      "art": "story-vault.jpg",
+      "art_alt": "A heavy round vault door ajar, a thin stream of teal light running out across a dark floor",
+      "why": "If a top lab can lose model code via one credential, so can any repo your agents touch.",
+      "source_label": "The Hacker News"
+    },
+    {
+      "type": "corner",
+      "corner": "brief"
+    },
+    {
+      "type": "brief-grid",
+      "headline": "Overnight: registries, clouds, kernels",
+      "columns": 2,
+      "items": [
+        {
+          "scan": "2137750331937505758",
+          "why": "A package registry served a GitHub token stealer; check your OAuth grants.",
+          "source_label": "The Hacker News"
+        },
+        {
+          "scan": "2137818915996832177",
+          "why": "Patched on GitHub, still vulnerable on npm: check what you install.",
+          "source_label": "The Hacker News"
+        },
+        {
+          "scan": "2137893542345506816",
+          "why": "IPv6 firewall rules you rely on may not hold; this month's patch misses it.",
+          "source_label": "The Hacker News"
+        },
+        {
+          "scan": "2137758498519978177",
+          "why": "Every CEM cloud customer is told to rotate secrets, notified or not.",
+          "source_label": "The Hacker News"
+        },
+        {
+          "scan": "2137993918608232513",
+          "why": "Even arXiv paused sign-ups; the incident write-up is on its blog.",
+          "source_label": "arXiv"
+        },
+        {
+          "scan": "2137787906135884119",
+          "why": "If true, long Claude Code sessions may run on an older model; check /model.",
+          "tags": [
+            "unverified"
+          ],
+          "source_label": "bebu"
+        }
+      ]
+    },
+    {
+      "type": "interlude",
+      "variant": "wide",
+      "art": "interlude-wide.jpg",
+      "art_alt": "Teal and amber bands drifting out of a dark rectangle like light under a door"
+    },
+    {
+      "type": "corner",
+      "corner": "lead"
+    },
+    {
+      "type": "feature",
+      "scan": "2137782466043654191",
+      "headline": "Anthropic says sorry for the hidden check",
+      "deck": "The fingerprinting tests are off, and review before shipping gets tighter.",
+      "span": "half",
+      "art": "lead-apology.jpg",
+      "art_alt": "A small lit window in a dark wall, its shutter half open, teal light falling onto amber stones",
+      "why": "You run Claude apps daily; the promise to say first is the part to hold them to.",
+      "source_label": "Addy Osmani"
+    },
+    {
+      "type": "pull-quote",
+      "scan": "2137782466043654191",
+      "quote": "The tests are off for everyone.",
+      "span": "half"
+    },
+    {
+      "type": "brief-grid",
+      "headline": "Not everyone is convinced",
+      "columns": 2,
+      "items": [
+        {
+          "scan": "2137786628961673304",
+          "why": "Turning the check off may not undo what it already linked.",
+          "tags": [
+            "unverified"
+          ],
+          "source_label": "Delip Rao"
+        },
+        {
+          "scan": "2137878322885329221",
+          "why": "A map of what the code could do; a vendor's reading, not a ruling.",
+          "tags": [
+            "unverified"
+          ],
+          "source_label": "Symbolic Software"
+        }
+      ]
+    },
+    {
+      "type": "corner",
+      "corner": "field-notes"
+    },
+    {
+      "type": "feature",
+      "scan": "2138010573598032078",
+      "headline": "Fix the loop your agent checks itself in",
+      "deck": "Lean tests, fast runners, and QA agents for the gaps.",
+      "art": "field-loop.jpg",
+      "art_alt": "An amber ring of small stones on dark sand, one teal stone marking the start",
+      "why": "Your agents are only as good as the tests they run each turn; speed counts.",
+      "source_label": "Ben Holmes"
+    },
+    {
+      "type": "brief-grid",
+      "headline": "Tools, tactics, one job post",
+      "columns": 2,
+      "items": [
+        {
+          "scan": "2138016006954193180",
+          "why": "App review can stall an agent app for a word in its listing.",
+          "source_label": "Theo"
+        },
+        {
+          "scan": "2137972555227209927",
+          "why": "The window may be 19 days, not 3; sources linked.",
+          "tags": [
+            "new-voice"
+          ],
+          "source_label": "Big, Monad"
+        },
+        {
+          "scan": "2137749795133354178",
+          "why": "Mechanical checks over long prompts: a setup you can copy.",
+          "tags": [
+            "unverified"
+          ],
+          "source_label": "lauren"
+        },
+        {
+          "scan": "2137937644512296983",
+          "why": "Checks your own Claude Code history for secrets an agent moved.",
+          "source_label": "GitHub"
+        },
+        {
+          "scan": "2137889938226155904",
+          "why": "Threads in Bun would change how you run workers in your scripts.",
+          "tags": [
+            "unverified"
+          ],
+          "source_label": "Jarred Sumner"
+        },
+        {
+          "scan": "2137957395875893253",
+          "why": "Subagent traces show where context gets lost between agents.",
+          "tags": [
+            "unverified"
+          ],
+          "source_label": "Warp"
+        },
+        {
+          "scan": "2137882202717208809",
+          "why": "A real account of agents managing agents breaking, from T3 Code.",
+          "source_label": "Effect"
+        },
+        {
+          "scan": "2138023826835623977",
+          "why": "A small on-device speech model you can now ship under Apache 2.0.",
+          "source_label": "Pavel Durov"
+        },
+        {
+          "scan": "2137860644292739347",
+          "why": "Lean and benchmark roles with open headcount, for the job hunt.",
+          "source_label": "MiniMax"
+        }
+      ]
+    },
+    {
+      "type": "sidebar-box",
+      "scan": "2137937644512296983",
+      "headline": "Try tonight",
+      "variant": "callout"
+    },
+    {
+      "type": "interlude",
+      "variant": "quiet",
+      "art": "interlude-quiet.jpg",
+      "art_alt": "A thin strip of dark teal with a row of amber dots, one dot slipping out of line"
+    },
+    {
+      "type": "corner",
+      "corner": "japan-desk",
+      "label": "日本から"
+    },
+    {
+      "type": "brief-grid",
+      "headline": "年末の停止、謝罪、工作",
+      "columns": 2,
+      "items": [
+        {
+          "scan": "2137766671829934491",
+          "why": "日本でもClaudeの件が一般ニュースに。",
+          "source_label": "CNET Japan"
+        },
+        {
+          "scan": "2137703896772644978",
+          "why": "年明けまで手続きはできない。必要なら今のうちに。",
+          "source_label": "Yahoo!ニュース"
+        },
+        {
+          "scan": "2137838702722499000",
+          "why": "事故後の責任を会社が引き受ける形に変えた。",
+          "source_label": "LUUP"
+        },
+        {
+          "scan": "2137876499630108806",
+          "why": "採用側からの一言。転職活動の温度感として。",
+          "tags": [
+            "unverified"
+          ],
+          "source_label": "770"
+        },
+        {
+          "scan": "2137728040650277337",
+          "why": "高い工具を部品と3Dプリンタで置き換える実例。",
+          "tags": [
+            "unverified"
+          ],
+          "source_label": "イチロヲ"
+        },
+        {
+          "scan": "2137703847992967201",
+          "why": "古い実機向けのデモまでAIが書く時代。",
+          "tags": [
+            "unverified"
+          ],
+          "source_label": "きしだ"
+        }
+      ]
+    },
+    {
+      "type": "corner",
+      "corner": "adjacent"
+    },
+    {
+      "type": "brief-grid",
+      "headline": "Builders one step out",
+      "columns": 2,
+      "items": [
+        {
+          "scan": "2137896861155377563",
+          "why": "Why patch speed matters most right now, from someone who maintains servers.",
+          "source_label": "heiner"
+        },
+        {
+          "scan": "2137937637969125448",
+          "why": "A checklist to compare your own agent setup against.",
+          "tags": [
+            "unverified"
+          ],
+          "source_label": "nader dabit"
+        },
+        {
+          "scan": "2137915490198814955",
+          "why": "Small native apps are back: 1.7 MB against 479 MB.",
+          "tags": [
+            "unverified"
+          ],
+          "source_label": "Sai Krishna"
+        },
+        {
+          "scan": "2138001161890476321",
+          "why": "A whole language built and self-hosted, benchmarks self-reported.",
+          "tags": [
+            "unverified"
+          ],
+          "source_label": "yetone"
+        },
+        {
+          "scan": "2137972781912596556",
+          "why": "A tiny npm alternative that reads bun.lock too.",
+          "tags": [
+            "unverified"
+          ],
+          "source_label": "AIDeveloper44"
+        },
+        {
+          "scan": "2137766430548578386",
+          "why": "A law with a January 1 start date for iOS apps.",
+          "source_label": "Mario"
+        },
+        {
+          "scan": "2137741013565558825",
+          "why": "A design model used end to end on a real site.",
+          "source_label": "こぎそ"
+        }
+      ]
+    },
+    {
+      "type": "brief-grid",
+      "headline": "Further out",
+      "columns": 2,
+      "items": [
+        {
+          "scan": "2137930807326978294",
+          "why": "A big claimed proof, read by a working mathematician.",
+          "tags": [
+            "unverified"
+          ],
+          "source_label": "Alex Kontorovich"
+        },
+        {
+          "scan": "2137669103699567044",
+          "why": "An insider threat story where the network hid as a printer.",
+          "tags": [
+            "unverified"
+          ],
+          "source_label": "Aric Chen"
+        },
+        {
+          "scan": "2137931656996503626",
+          "why": "Satellite networks are planned for the Moon now.",
+          "tags": [
+            "unverified"
+          ],
+          "source_label": "Sawyer Merritt"
+        },
+        {
+          "scan": "2137913432326250724",
+          "why": "Light that slows atoms: a clean two-minute read.",
+          "tags": [
+            "unverified"
+          ],
+          "source_label": "Physics In History"
+        },
+        {
+          "scan": "2137947624468513006",
+          "why": "New star streams from Euclid's first data release.",
+          "source_label": "arXiv"
+        }
+      ]
+    },
+    {
+      "type": "interlude",
+      "variant": "square",
+      "art": "interlude-square.jpg",
+      "art_alt": "A single teal square inside a larger amber frame, slightly open at one corner"
+    },
+    {
+      "type": "corner",
+      "corner": "open-window",
+      "deck": "Worth knowing, whatever you work on."
+    },
+    {
+      "type": "photo-spread",
+      "headline": "Bricks and rails",
+      "variant": "grid",
+      "items": [
+        {
+          "scan": "2137899183931560038",
+          "caption": "Bloc24, Philadelphia: brick laid to look woven.",
+          "why": "Old material, new pattern: a city building that changes with the light.",
+          "tags": [
+            "new-to-you",
+            "unverified"
+          ],
+          "source_label": "Architecture Hub"
+        },
+        {
+          "scan": "2137866513923060003",
+          "caption": "A 1988 CIA map of the Dar es Salaam corridor.",
+          "why": "One railway still ties several inland countries to the sea.",
+          "tags": [
+            "new-to-you"
+          ],
+          "source_label": "Brilliant Maps"
+        }
+      ]
+    },
+    {
+      "type": "brief-grid",
+      "headline": "Courts and bones",
+      "columns": 2,
+      "items": [
+        {
+          "scan": "2137813192025776264",
+          "why": "A court says paper is the default unless you choose digital.",
+          "tags": [
+            "new-to-you"
+          ],
+          "source_label": "Cinco Días"
+        },
+        {
+          "scan": "2137911530800984496",
+          "why": "A rare bone fills in what Denisovans looked like.",
+          "tags": [
+            "new-to-you"
+          ],
+          "source_label": "ScienceDaily"
+        }
+      ]
+    },
+    {
+      "type": "image-of-the-day",
+      "art": "iotd.jpg",
+      "headline": "What gets out, and what comes back",
+      "caption": "Code slips out of vaults; 38 years on, an old worm's source comes home.",
+      "art_alt": "A dark harbor at dusk with teal light leaking from a warehouse door and one small amber boat returning"
+    },
+    {
+      "type": "corner",
+      "corner": "kicker"
+    },
+    {
+      "type": "closer",
+      "scan": "2137668929568854424",
+      "headline": "The Morris Worm's source, found after 38 years",
+      "note": "The first famous internet worm, now readable in a Git repo.",
+      "why": "Today's leaks started somewhere; this is the original, kept in the open.",
+      "source_label": "GitHub"
+    }
+  ]
+}

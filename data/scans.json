@@ -36231,5 +36231,1261 @@
     "action": "",
     "links": [],
     "media": []
+  },
+  {
+    "id": "2137946821276397902",
+    "url": "https://x.com/TheHackersNews/status/2137946821276397902",
+    "author": {
+      "name": "The Hacker News",
+      "handle": "TheHackersNews"
+    },
+    "posted_at": "2026-12-29T16:20:17.000Z",
+    "saved_at": "2026-12-30T08:40:00+09:00",
+    "topic": "models-releases",
+    "shelf_life": "news",
+    "tldr": "Google confirms attackers copied Gemini 4 model code",
+    "summary": "The Hacker News reports Google confirmed that a flaw around an employee credential let attackers into a cloud testing environment over Christmas, where they copied code for Gemini 4 Hydrogen and Carbon.",
+    "text": "‼️ BREAKING - Google confirms hackers stole Gemini 4 AI model code in a Christmas cyberattack.\n\nAn employee credential flaw allowed attackers to breach a cloud testing environment and steal code for Gemini 4 Hydrogen and Carbon.\n\nFull story ↓ https://t.co/uIrmOIMIH3",
+    "key_points": [
+      "The way in was a single employee credential and a test environment, not production.",
+      "Even a lab seen as strong on security lost frontier model code."
+    ],
+    "action": "",
+    "links": [
+      {
+        "title": "The Hacker News: Google confirms Gemini 4 code theft",
+        "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+        "image": "https://pbs.twimg.com/news_img/2137946822358478849/K7o7pGpV?format=jpg&name=orig",
+        "short": "https://t.co/uIrmOIMIH3"
+      },
+      {
+        "title": "Google: unauthorized exfiltration from a testing environment",
+        "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+      }
+    ],
+    "media": [],
+    "pick": true
+  },
+  {
+    "id": "2137750331937505758",
+    "url": "https://x.com/TheHackersNews/status/2137750331937505758",
+    "author": {
+      "name": "The Hacker News",
+      "handle": "TheHackersNews"
+    },
+    "posted_at": "2026-12-29T03:19:31.000Z",
+    "saved_at": "2026-12-30T08:40:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "news",
+    "tldr": "Ansible Galaxy breached via zero-day to steal GitHub tokens",
+    "summary": "Attackers used a zero-day to plant malicious code in Ansible Galaxy that stole users' GitHub OAuth tokens; Red Hat took the registry offline and asks affected users to revoke access.",
+    "text": "‼️ ALERT - Hackers breached Ansible Galaxy by exploiting a zero-day and planted malicious code to steal users’ GitHub OAuth tokens.\n\nRed Hat has taken Galaxy offline and urges affected users to revoke access.\n\nRead: https://t.co/DUb3gm4T5N",
+    "key_points": [
+      "A package registry was the attack path, as with npm and PyPI.",
+      "Revoke GitHub OAuth grants for Galaxy if you used it."
+    ],
+    "action": "Review GitHub authorized OAuth apps and revoke any Ansible Galaxy grant you no longer need.",
+    "links": [
+      {
+        "title": "The Hacker News: Hackers breached Ansible Galaxy",
+        "url": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
+        "image": "https://pbs.twimg.com/news_img/2137750340271587328/Kp-6qP56?format=png&name=orig",
+        "short": "https://t.co/DUb3gm4T5N"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2137758498519978177",
+    "url": "https://x.com/TheHackersNews/status/2137758498519978177",
+    "author": {
+      "name": "The Hacker News",
+      "handle": "TheHackersNews"
+    },
+    "posted_at": "2026-12-29T03:51:58.000Z",
+    "saved_at": "2026-12-30T08:40:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "news",
+    "tldr": "Citrix Endpoint Management cloud breached on Christmas Eve",
+    "summary": "Citrix confirmed a hacker breached its Endpoint Management cloud and stole customer data on Christmas Eve, and urges every CEM cloud customer to rotate passwords, API keys, tokens and certificates.",
+    "text": "‼️ BREAKING: #Citrix confirms a hacker breached its Endpoint Management cloud and stole customer data on Christmas Eve.\n\nALL CEM cloud customers — even those not notified of the breach — are urged to rotate passwords, API keys, tokens and certificates configured in CEM.\n\nFull details: https://t.co/5WDjMCWs7N",
+    "key_points": [
+      "Citrix asks all CEM cloud customers to rotate secrets, notified or not."
+    ],
+    "action": "",
+    "links": [
+      {
+        "title": "The Hacker News: Citrix says hacker stole customer data",
+        "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
+        "short": "https://t.co/5WDjMCWs7N"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HarYAntbEAAZkMp.jpg?name=orig"
+      }
+    ]
+  },
+  {
+    "id": "2137893542345506816",
+    "url": "https://x.com/TheHackersNews/status/2137893542345506816",
+    "author": {
+      "name": "The Hacker News",
+      "handle": "TheHackersNews"
+    },
+    "posted_at": "2026-12-29T12:48:35.000Z",
+    "saved_at": "2026-12-30T08:40:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "news",
+    "tldr": "13-year-old Linux kernel flaw slips past IPv6 firewall rules",
+    "summary": "A Linux kernel flaw dubbed BunkerBuster, nearly 13 years old, lets remote attackers bypass IPv6 firewall rules and reach restricted services; this month's earlier firewall patch does not cover it.",
+    "text": "‼️ WARNING -  A nearly 13-year-old #Linux kernel flaw dubbed BunkerBuster lets remote attackers bypass IPv6 firewall rules and reach restricted services.\n\nEven this month's earlier firewall security patch won't protect against it.\n\nFull details: https://t.co/BmX5quvKdC https://t.co/0jwRlG11LR",
+    "key_points": [
+      "Earlier December firewall patches do not fix this one.",
+      "Services you thought were firewalled off on IPv6 may be reachable."
+    ],
+    "action": "Check which services listen on IPv6 on your hosts and watch for the kernel fix.",
+    "links": [
+      {
+        "title": "The Hacker News: BunkerBuster Linux kernel flaw",
+        "url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
+        "image": "https://pbs.twimg.com/news_img/2137893555356262400/DY_aiEJA?format=jpg&name=orig",
+        "short": "https://t.co/BmX5quvKdC"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/tweet_video_thumb/HatSyz4b0AAn7Sa.jpg",
+        "link": "https://t.co/0jwRlG11LR"
+      }
+    ]
+  },
+  {
+    "id": "2137818915996832177",
+    "url": "https://x.com/TheHackersNews/status/2137818915996832177",
+    "author": {
+      "name": "The Hacker News",
+      "handle": "TheHackersNews"
+    },
+    "posted_at": "2026-12-29T07:52:02.000Z",
+    "saved_at": "2026-12-30T08:40:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "news",
+    "tldr": "CVSS 10 flaw in ByteDance UI-TARS agent is being exploited",
+    "summary": "Attackers are exploiting an unauthenticated remote code execution flaw in ByteDance's UI-TARS agent; the fix landed on GitHub, but three npm packages still ship the vulnerable code.",
+    "text": "🚨 Hackers are actively exploiting a CVSS 10.0 flaw in ByteDance’s UI-TARS AI agent, allowing remote code execution without authentication.\n\nThe catch? ByteDance patched it on GitHub, but 3 npm packages remain vulnerable.\n\nRead more: https://t.co/WG52FcxeeU",
+    "key_points": [
+      "A fix in the repo is not a fix in the npm package you install.",
+      "Agent tool servers that bind to all interfaces without auth are the weak point."
+    ],
+    "action": "",
+    "links": [
+      {
+        "title": "The Hacker News: CVSS 10.0 ByteDance UI-TARS flaw",
+        "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+        "image": "https://pbs.twimg.com/news_img/2137818959147933696/ARfbtReM?format=jpg&name=orig",
+        "short": "https://t.co/WG52FcxeeU"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2137993918608232513",
+    "url": "https://x.com/arxiv/status/2137993918608232513",
+    "author": {
+      "name": "arXiv.org",
+      "handle": "arxiv"
+    },
+    "posted_at": "2026-12-29T19:27:26.000Z",
+    "saved_at": "2026-12-30T08:40:00+09:00",
+    "topic": "science",
+    "shelf_life": "news",
+    "tldr": "arXiv paused new sign-ups for days after a security incident",
+    "summary": "arXiv suspended new account registration on December 25 after finding a security incident; it says the incident is resolved, sign-ups are open again, and its blog has details.",
+    "text": "🚨 Attention Users 🚨\n\nNew arXiv account registration was suspended Dec 25th after we discovered a security incident. The incident has been resolved & new account registration is now reopened.\n\nRead the full incident update & how to get help on the blog: https://t.co/JaZ2PJUfn9 https://t.co/8w58oVbuCr",
+    "key_points": [
+      "Registration reopened; details are on the arXiv blog."
+    ],
+    "action": "",
+    "links": [
+      {
+        "title": "arXiv blog: account security incident",
+        "url": "https://blog.arxiv.org/2026/12/29/account-security-incident",
+        "image": "https://pbs.twimg.com/news_img/2138028214727376896/pTbzu3q-?format=jpg&name=orig",
+        "short": "https://t.co/JaZ2PJUfn9"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HauuI3AXUAAjNb1.png?name=orig",
+        "alt": "Light blue background with the arXiv logo in black.",
+        "link": "https://t.co/8w58oVbuCr"
+      }
+    ]
+  },
+  {
+    "id": "2137787906135884119",
+    "url": "https://x.com/bebuu_ai/status/2137787906135884119",
+    "author": {
+      "name": "bebu",
+      "handle": "bebuu_ai"
+    },
+    "posted_at": "2026-12-29T05:48:49.000Z",
+    "saved_at": "2026-12-30T08:40:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "news",
+    "tldr": "Claim: Claude Code quietly falls back to Opus 5 on flags",
+    "summary": "A user claims Claude Code's switchModelsOnFlag setting is on by default and silently moves Opus 5.6 and Fable 5.2 sessions to Opus 5 when a safety classifier trips, while still using the higher model's limits.",
+    "text": "Opus 5.6 and Fable 5.2 sessions are silently getting downgraded to Opus 5 mid-task, without asking you.\n\nIf your Claude Code session suddenly turns dumb halfway through bio, security, or compliance work, this is why.\n\nClaude Code ships with `switchModelsOnFlag` ON by default. The moment a safety classifier trips, it quietly drops you onto a fallback model without a clear warning.\n\nAnd this isn't even new. `claude-opus-5` has been hardcoded as the default fallback since August, silently routing your session straight to it.\n\nThat means paid Opus 5.6 and Fable 5.2 sessions are getting downgraded two full generations mid-task, and staying stuck there until you manually switch back (with no loud warning until you check `/model`).\n\nAnd the worst part is it still drains your Opus 5.6 and Fable 5.2 usage limits and credits, even though you're stuck running Opus 5. Total betrayal.\n\nthe researcher hit 36 errors and 15 reasoning failures in one workday before realizing they weren't even on Opus 5.6 anymore hahaha\n\nBut the best part is you can turn it off right now: \n\nset `\"switchModelsOnFlag\": false` in `~/.claude/settings.json`.",
+    "key_points": [
+      "The claim: a flagged session drops to a fallback model with no loud warning.",
+      "The post says you can see the active model with /model."
+    ],
+    "action": "Run /model in a long Claude Code session to see which model it is actually on.",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HarxzpwbQAAgPoN.png?name=orig"
+      }
+    ]
+  },
+  {
+    "id": "2137782466043654191",
+    "url": "https://x.com/addyosmani/status/2137782466043654191",
+    "author": {
+      "name": "Addy Osmani",
+      "handle": "addyosmani"
+    },
+    "posted_at": "2026-12-29T05:27:12.000Z",
+    "saved_at": "2026-12-30T08:40:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "news",
+    "tldr": "Anthropic apologizes for the Claude apps fingerprinting check",
+    "summary": "Addy Osmani says Anthropic should have been more transparent about the fingerprinting check in the Claude apps, that the code was broader than needed, that the tests are off for everyone, and that review before shipping will be tightened.",
+    "text": "I want to say that we're sorry.\n\nThis system fingerprinting check in the Claude apps is something we should have been way more transparent about and the code was broader than it needed to be. That wasn't okay at all, whatever our reasons were.\n\nPeople have every right to be upset based on the code they found, and the lack of communication from us. You shouldn't have to rely on extra tools or scripts to understand how Claude is using your data. I don't think that's right and you deserve a better developer experience.\n\nMany of you have asked how this happened. Humans here decide what we ship and this change shouldn't have gone out the way it did. We're strengthening how we review changes before they ship. We'll still need to test ways to prevent fraud and we'll find ways to be more transparent when we do.\n\nThe tests are off for everyone.\n\nI know some of you trust us less now. I get it and an apology won't fix that alone. We'll work really hard to earn that back and it's going to be my top priority going into the new year.",
+    "key_points": [
+      "The check is off for everyone, per Anthropic.",
+      "Anthropic still plans anti-fraud tests, with more transparency."
+    ],
+    "action": "",
+    "links": [
+      {
+        "title": "Quoted post on X",
+        "url": "https://twitter.com/addyosmani/status/2137717905844519226"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2137786628961673304",
+    "url": "https://x.com/deliprao/status/2137786628961673304",
+    "author": {
+      "name": "Delip Rao",
+      "handle": "deliprao"
+    },
+    "posted_at": "2026-12-29T05:43:45.000Z",
+    "saved_at": "2026-12-30T08:40:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "news",
+    "tldr": "Critic says ending the check does not undo the fingerprinting",
+    "summary": "Delip Rao argues that even after the check is removed, data already collected could link the strong fingerprint to weaker identifiers, so the walk-back may not stop tracking; this is his argument, not a finding.",
+    "text": "Here’s a technical reason why Anthropic’s “walk back” of their spyware program is not a walk back:\n\n1. Build a strong fingerprint and ship it as spyware.\n2. Run it on ~10% of desktop traffic for a while until caught.\n3. Learn strong correlates (ρ ≈ 1) of that strong fingerprint to normal weaker identifiers that can be readily collected.\n4. Delete the strong fingerprint program once it becomes public.\n5. Claim to delete the collected data, with no information about correlates. Also, you will need a subpoena to know if and how said deletion happened.\n6. Launch mass surveillance (100%) using the learned strong correlates that cannot be contested or investigated.\n\nAnthropic has walked, with intent, through a one-way door to become a mass surveillance company.",
+    "key_points": [
+      "His point: correlates learned from a strong fingerprint can outlive it."
+    ],
+    "action": "",
+    "links": [
+      {
+        "title": "Quoted post on X",
+        "url": "https://twitter.com/addyosmani/status/2137717905844519226"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2138016006954193180",
+    "url": "https://x.com/theo/status/2138016006954193180",
+    "author": {
+      "name": "Theo - t3.gg",
+      "handle": "theo"
+    },
+    "posted_at": "2026-12-29T20:55:13.000Z",
+    "saved_at": "2026-12-30T08:40:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "news",
+    "tldr": "Apple review stalls a T3 Code update over Claude mention",
+    "summary": "Theo says Apple flagged T3 Code for mentioning Claude in its App Store description, then took five days to re-review and raised two new issues, putting the app at risk of removal.",
+    "text": "In 24 hours, T3 Code might get banned from the App Store. The reason? We mentioned Claude in the description.\n\nThey flagged us on the 23rd. We made the changes they requested within an hour. They waited over 5 days to re-review us, and refused to let us publish the update.\n\nThey confirmed we fixed the trademark issues, but they flagged two \"new issues\" that came from misunderstandings the reviewer had about the app.\n\nWe responded within 10 minutes to help clarify their misunderstandings (with video evidence, as they requested!)\n\nApple gave us a 7 day deadline. We responded within an hour to every request they made. They took 5 days.\n\nSomething has to change.",
+    "key_points": [
+      "App review timelines can hold an agent app hostage over a trademark mention."
+    ],
+    "action": "",
+    "links": [
+      {
+        "title": "Quoted post on X",
+        "url": "https://twitter.com/i/status/2137620270609322071"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HavBUZ2agAACj65.jpg?name=orig"
+      }
+    ]
+  },
+  {
+    "id": "2137749795133354178",
+    "url": "https://x.com/poteto/status/2137749795133354178",
+    "author": {
+      "name": "lauren",
+      "handle": "poteto"
+    },
+    "posted_at": "2026-12-29T03:17:23.000Z",
+    "saved_at": "2026-12-30T08:40:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "evergreen",
+    "tldr": "How one project runs on coordinated agent Projects",
+    "summary": "lauren shares stats from a project run in Grok Build Projects: a coordinator Project manages two others, people join as collaborators, and the setup leans on mechanical checks over long prompts.",
+    "text": "some fun stats from my new project! it's all managed in Grok @build, with me still quite in the loop with the main coordinator Project as i do research and think about the project direction. it manages 2 other Projects (one of which i call the Perf Demon), and 4 other people are also in the Projects too. multiplayer Projects are such a great way to collaborate\n\nit's very light on skills and unstructured text. instead, there's a ton of mechanical enforcement and extreme Shift Lefts\n\nwill share more details in the future",
+    "key_points": [
+      "Mechanical enforcement and early checks beat long skill files.",
+      "Multiplayer Projects let several people steer the same agents."
+    ],
+    "action": "",
+    "links": [
+      {
+        "title": "Quoted post on X",
+        "url": "https://twitter.com/i/status/2137630422595231887"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HarDQeBW0AAAmNr.jpg?name=orig"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HarDQJaWQAANtQg.png?name=orig"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HarDTt7WEAAJj2b.jpg?name=orig"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HarPBTQWIAA2CnI.jpg?name=orig"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HarDPxkWsAA43Yg.jpg?name=orig"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HarDQOhXUAAL4kq.jpg?name=orig"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HarDRrXWoAAhHF5.png?name=orig"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HarDUCAWIAAKus0.jpg?name=orig"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HarDSO-XAAAMzaW.jpg?name=orig"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HarDSQNXQAAfMLq.jpg?name=orig"
+      }
+    ]
+  },
+  {
+    "id": "2137889938226155904",
+    "url": "https://x.com/jarredsumner/status/2137889938226155904",
+    "author": {
+      "name": "Jarred Sumner",
+      "handle": "jarredsumner"
+    },
+    "posted_at": "2026-12-29T12:34:16.000Z",
+    "saved_at": "2026-12-30T08:40:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "news",
+    "tldr": "Bun may merge Thread support this week",
+    "summary": "Jarred Sumner expects to merge Thread in Bun this week, starting with ahead-of-time and interpreter modes only, while weighing how hard JIT support will be.",
+    "text": "I expect to merge `Thread` in Bun this week\n\nIt’s currently AoT + interpreter only (no JIT), but seeing how hard it’ll be to support with JIT before merging",
+    "key_points": [
+      "First version: AoT and interpreter, no JIT yet."
+    ],
+    "action": "",
+    "links": [],
+    "media": []
+  },
+  {
+    "id": "2137957395875893253",
+    "url": "https://x.com/warpdotdev/status/2137957395875893253",
+    "author": {
+      "name": "Warp",
+      "handle": "warpdotdev"
+    },
+    "posted_at": "2026-12-29T17:02:19.000Z",
+    "saved_at": "2026-12-30T08:40:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "news",
+    "tldr": "Warp ships a debugger for coding agents",
+    "summary": "Warp added an agent debugger to Warp Factories that shows a timeline across subagents, cost, model use and latency per level, and subagent traces for context handoffs.",
+    "text": "Coding agents need a debugger, so we built one.\n\n- See a full timeline of activity across subagents\n- Break down cost, model usage, and latency at each level\n- View subagent traces to understand context handoffs\n\nNow live in Warp Factories: https://t.co/oUEHTLuDB8",
+    "key_points": [
+      "Traces of context handoffs show where subagents lose information."
+    ],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2137957321762631680/img/yu3-m09mZaJfbmv3.jpg",
+        "link": "https://t.co/oUEHTLuDB8"
+      }
+    ]
+  },
+  {
+    "id": "2138010573598032078",
+    "url": "https://x.com/BHolmesDev/status/2138010573598032078",
+    "author": {
+      "name": "Ben Holmes",
+      "handle": "BHolmesDev"
+    },
+    "posted_at": "2026-12-29T20:33:37.000Z",
+    "saved_at": "2026-12-30T08:40:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "evergreen",
+    "tldr": "Make tests lean, fast and robust for agent loops",
+    "summary": "Ben Holmes argues coding agents need a better verification loop: keep tests to the essentials, make linters and runners fast, and cover gaps with QA agents, property tests and formal checks.",
+    "text": "It's time to fix your coding agent's verification loop.\n\nHere's how to make your tests:\n\n- Lean: Cover just the essentials\n- Fast: Speed up your linters and test runners\n- Robust: fill coverage gaps with QA agents, property tests, and formal verification https://t.co/VYpWnvvU0c",
+    "key_points": [
+      "Slow test runs make agent loops slow, so speed is part of correctness.",
+      "Property tests and QA agents fill gaps that unit tests miss."
+    ],
+    "action": "Time your test suite and linter, and cut the slowest checks your agent runs on every change.",
+    "links": [
+      {
+        "title": "X article by Ben Holmes on verification loops",
+        "url": "https://x.com/i/article/2138005409021763584",
+        "short": "https://t.co/VYpWnvvU0c"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2137882202717208809",
+    "url": "https://x.com/EffectTS_/status/2137882202717208809",
+    "author": {
+      "name": "Effect | TypeScript for the AI Era",
+      "handle": "EffectTS_"
+    },
+    "posted_at": "2026-12-29T12:03:31.000Z",
+    "saved_at": "2026-12-30T08:40:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "evergreen",
+    "tldr": "When agents managing agents broke at T3 Code",
+    "summary": "Effect shares a talk where T3 Code's Julius explains what broke when AI agents managed other agents during a month of nearly 7,000 merged PRs, and why he moved to Effect Workflows.",
+    "text": "T3 Code merged nearly 7,000 PRs in November.\n\nTo keep up, @jullerino put AI agents in charge of other AI agents. It didn't go as planned.\n\nAt Effect Days 2026, he shares what broke and why he now orchestrates his agents with Effect Workflows.\n\n↓ ↓ ↓ \nhttps://t.co/6tYNnHQ91M https://t.co/Kds0v1UxZE",
+    "key_points": [
+      "Hierarchies of agents need durable workflows, not just more agents."
+    ],
+    "action": "",
+    "links": [
+      {
+        "title": "YouTube: Code Is Cheap, Attention Isn't",
+        "url": "https://www.youtube.com/watch?v=fJNLcpE52qg",
+        "image": "https://pbs.twimg.com/news_img/2137882248107917312/WLjMRslO?format=jpg&name=orig",
+        "short": "https://t.co/6tYNnHQ91M"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2136855197435441152/img/AdQJRsETQu0l-7o2.jpg",
+        "link": "https://t.co/Kds0v1UxZE"
+      }
+    ]
+  },
+  {
+    "id": "2138023826835623977",
+    "url": "https://x.com/durov/status/2138023826835623977",
+    "author": {
+      "name": "Pavel Durov",
+      "handle": "durov"
+    },
+    "posted_at": "2026-12-29T21:26:17.000Z",
+    "saved_at": "2026-12-30T08:40:00+09:00",
+    "topic": "models-releases",
+    "shelf_life": "news",
+    "tldr": "Telegram's TinyASR speech model is now Apache 2.0",
+    "summary": "Pavel Durov says Telegram's TinyASR on-device speech-to-text model is now free to use in any project under the Apache 2.0 license.",
+    "text": "As I promised earlier this month, TinyASR can now be used by anyone in their projects for free (Apache 2.0 license). https://t.co/kiu9NedMVp",
+    "key_points": [
+      "A small on-device ASR model you can ship commercially."
+    ],
+    "action": "",
+    "links": [
+      {
+        "title": "Post: TinyASR is a 34 MB model",
+        "url": "https://twitter.com/vishalsingh2972/status/2137958531982885012",
+        "short": "https://t.co/kiu9NedMVp"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2137860644292739347",
+    "url": "https://x.com/RyanLeeMiniMax/status/2137860644292739347",
+    "author": {
+      "name": "RyanLee",
+      "handle": "RyanLeeMiniMax"
+    },
+    "posted_at": "2026-12-29T10:37:51.000Z",
+    "saved_at": "2026-12-30T08:40:00+09:00",
+    "topic": "startups-business",
+    "shelf_life": "news",
+    "tldr": "MiniMax is hiring for RSI, AI4Science and Lean roles",
+    "summary": "A MiniMax researcher is collecting resumes for roles in recursive self-improvement, AI4Science, AI4AI, Lean and benchmarks, promising unlimited tokens.",
+    "text": "求简历 欢迎转发 \n\n无限 token，不限指标，只要有想法就来\n\nRSI、AI4Science、AI4AI、Lean4Anything、Benchmark 方向持续招人中\n\nhttps://t.co/uCHx6utUOJ\nhttps://t.co/OHaBDpb4D6",
+    "key_points": [
+      "Lean and benchmark work are now hiring tracks at a Chinese lab."
+    ],
+    "action": "",
+    "links": [
+      {
+        "title": "Feishu job post: MiniMax role 1",
+        "url": "https://vrfi1sk8a0.jobs.feishu.cn/index/position/7719810504260864266/detail",
+        "short": "https://t.co/uCHx6utUOJ"
+      },
+      {
+        "title": "Feishu job post: MiniMax role 2",
+        "url": "https://vrfi1sk8a0.jobs.feishu.cn/379481/position/7719809392396962090/detail",
+        "short": "https://t.co/OHaBDpb4D6"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2137972555227209927",
+    "url": "https://x.com/nas91110/status/2137972555227209927",
+    "author": {
+      "name": "Big, Monad",
+      "handle": "nas91110"
+    },
+    "posted_at": "2026-12-29T18:02:33.000Z",
+    "saved_at": "2026-12-30T08:40:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "news",
+    "tldr": "Ansible Galaxy may have been compromised for 19 days",
+    "summary": "An Ansible practitioner gathers sources saying the attacker used a zero-day on December 7, so Galaxy's production may have been compromised for 19 days before the December 26 discovery.",
+    "text": "As some of you know, I spend most of my working time dealing with enterprise automation, particularly Ansible Automation Platform.\n\nOn December 26, a critical security breach affecting Ansible Galaxy was discovered, and the public registry was taken offline.\n\nAccording to security researchers at Lava, the attacker exploited a zero-day vulnerability on December 7.\n\nThat means Ansible Galaxy’s production infrastructure had been compromised for 19 days before the breach was discovered.\n\nThis potentially exposed organizations worldwide to serious supply chain risks, including compromised infrastructure credentials, API tokens, GitHub OAuth tokens and potentially malicious automation collections.\n\nIf your organization downloaded collections from Ansible Galaxy during this period, you should verify their integrity.\n\nThis is a serious reminder of how much trust enterprise automation places in its software supply chain.\n\nSources:\n\n🔹 Red Hat takes Ansible Galaxy offline:\nhttps://t.co/O1eNl61Lua\n\n🔹 Lava Security, full technical investigation:\nhttps://t.co/orePZk7RD4\n\n🔹 Ansible Galaxy:\nhttps://t.co/Bkj12uon29\n\n🔹 Ansible Community Status, Galaxy outage:\nhttps://t.co/ourpFv2PWJ\n\n🔹 Official Ansible Community incident announcement:\nhttps://t.co/EjgVorkFZf\n\nWelcome to the new reality 🤖",
+    "key_points": [
+      "The breach window may be weeks, not days.",
+      "Lava Security and BleepingComputer have the details."
+    ],
+    "action": "If you pulled Galaxy roles or collections in December, pin and re-check them against known good versions.",
+    "links": [
+      {
+        "title": "BleepingComputer: Red Hat takes Ansible Galaxy offline",
+        "url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
+        "short": "https://t.co/O1eNl61Lua"
+      },
+      {
+        "title": "Lava Security: Ansible Galaxy zero-day breach",
+        "url": "https://lava.security/blog/ansible-galaxy-zero-day-breach",
+        "short": "https://t.co/orePZk7RD4"
+      },
+      {
+        "title": "Ansible Galaxy",
+        "url": "https://galaxy.ansible.com/",
+        "short": "https://t.co/Bkj12uon29"
+      },
+      {
+        "title": "GitHub: Ansible status page issue 42",
+        "url": "https://github.com/ansible-community/status-page/issues/42",
+        "short": "https://t.co/ourpFv2PWJ"
+      },
+      {
+        "title": "Ansible forum: Galaxy currently down",
+        "url": "https://forum.ansible.com/t/galaxy-ansible-com-currently-down/47041",
+        "short": "https://t.co/EjgVorkFZf"
+      }
+    ],
+    "media": [],
+    "pick": true
+  },
+  {
+    "id": "2137937644512296983",
+    "url": "https://x.com/sendilkumarn/status/2137937644512296983",
+    "author": {
+      "name": "Sendil",
+      "handle": "sendilkumarn"
+    },
+    "posted_at": "2026-12-29T15:43:50.000Z",
+    "saved_at": "2026-12-30T08:40:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "evergreen",
+    "tldr": "diffguard scans Claude Code history for leaked secrets",
+    "summary": "diffguard 0.5.0 adds a privacy scan that checks your Claude Code history for cases like an agent copying .env to a temp file and uploading it, fully local and open source.",
+    "text": "Just shipped diffguard v0.5.0 🐢\n\nYour coding agent copies .env to a temporary file. Three commands later, it uploads that file.\n\nWould you notice?\n\ndiffguard scan --privacy\n\nCheck your Claude Code history for exactly that.\n\n100% local. No AI. Open source.\n\nhttps://t.co/8LuyRmUuQu",
+    "key_points": [
+      "Agents can move secrets in steps that look harmless one at a time."
+    ],
+    "action": "Run diffguard scan --privacy on a machine where you use Claude Code.",
+    "links": [
+      {
+        "title": "GitHub: sendilkumarn/diffguard",
+        "url": "https://github.com/sendilkumarn/diffguard",
+        "short": "https://t.co/8LuyRmUuQu"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2137766671829934491",
+    "url": "https://x.com/cnet_japan/status/2137766671829934491",
+    "author": {
+      "name": "CNET Japan",
+      "handle": "cnet_japan"
+    },
+    "posted_at": "2026-12-29T04:24:27.000Z",
+    "saved_at": "2026-12-30T08:40:00+09:00",
+    "topic": "japan-tech",
+    "shelf_life": "news",
+    "tldr": "Claude、PC情報の収集機能を削除",
+    "summary": "CNET Japanが、ClaudeがユーザーのPC情報をひそかに収集し、発覚後にその機能を削除したと報じた。",
+    "text": "Claude、利用者のPC情報をひそかに収集　発覚後に機能を削除 https://t.co/1SE0x9FQ1L",
+    "key_points": [],
+    "action": "",
+    "links": [
+      {
+        "title": "Claude、利用者のPC情報をひそかに収集　発覚後に機能を削除",
+        "url": "https://japan.cnet.com/article/35257123/",
+        "image": "https://pbs.twimg.com/news_img/2137766684203081728/EuDOyfju?format=jpg&name=orig",
+        "short": "https://t.co/1SE0x9FQ1L"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2137703896772644978",
+    "url": "https://x.com/YahooNewsTopics/status/2137703896772644978",
+    "author": {
+      "name": "Yahoo!ニュース",
+      "handle": "YahooNewsTopics"
+    },
+    "posted_at": "2026-12-29T00:15:00.000Z",
+    "saved_at": "2026-12-30T08:40:00+09:00",
+    "topic": "japan-tech",
+    "shelf_life": "news",
+    "tldr": "マイナポータル、1月4日朝まで全面停止",
+    "summary": "マイナポータルが1月4日朝まで全サービスを停止すると、Yahoo!ニュースが伝えた。",
+    "text": "【マイナポータル1/4朝まで全て停止】\nhttps://t.co/1h40sXPgt9",
+    "key_points": [],
+    "action": "",
+    "links": [
+      {
+        "title": "マイナポータル1/4朝まで全て停止 - Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6608010",
+        "image": "https://pbs.twimg.com/news_img/2137703904184025088/3TAVo5o4?format=jpg&name=orig",
+        "short": "https://t.co/1h40sXPgt9"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2137838702722499000",
+    "url": "https://x.com/Luup_Official/status/2137838702722499000",
+    "author": {
+      "name": "LUUP(ループ) 公式アカウント",
+      "handle": "Luup_Official"
+    },
+    "posted_at": "2026-12-29T09:10:40.000Z",
+    "saved_at": "2026-12-30T08:40:00+09:00",
+    "topic": "japan-tech",
+    "shelf_life": "news",
+    "tldr": "LUUP、事故被害者への対応を見直し",
+    "summary": "LUUPが、車両が関わる事故の被害者への対応が不十分だったと謝罪し、相談窓口の設置や、利用者が立ち去った場合も保険会社と連携して対応する方針を示した。",
+    "text": "【事故の被害に遭われた方への対応の見直しについて】\nLUUPの車両が関わる事故で被害に遭われた方に、心よりお見舞い申し上げます。\nこれまで、当社として十分な対応ができておらず、被害に遭われた方にご不安とご負担をおかけしたことを、深くお詫び申し上げます。\n\n当社は、事故後の対応を次のとおり改めました。\n\n・被害に遭われた方からのご相談を承る窓口を設置しました。\n・ご連絡をいただいた後は、当社の担当者が状況を確認し、今後の進め方をご案内いたします。\n・事故を起こした利用者が現場を立ち去った場合や、利用者と連絡が取れない場合も、当社で確認を進めますので、そのままご連絡ください。\n・LUUPの車両には賠償責任保険が付帯されています。仮に利用者から事故の報告がなくても、保険会社と連携して当社が対応いたします。あわせて、当社からも警察へ連絡し、捜査に協力いたします。\n\nなお、事故に遭われた場合には、110番（警察）へも必ずお届け出いただくようお願いいたします。\n\n詳しくは、お知らせをご覧ください。\nhttps://t.co/GBmsF0WYRu",
+    "key_points": [
+      "利用者と連絡が取れなくても会社が対応する。"
+    ],
+    "action": "",
+    "links": [
+      {
+        "title": "LUUP: 事故対応の見直しについて",
+        "url": "https://luup.sc/news/2026-12-29/",
+        "short": "https://t.co/GBmsF0WYRu"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2137876499630108806",
+    "url": "https://x.com/nao_funky__/status/2137876499630108806",
+    "author": {
+      "name": "770",
+      "handle": "nao_funky__"
+    },
+    "posted_at": "2026-12-29T11:40:51.000Z",
+    "saved_at": "2026-12-30T08:40:00+09:00",
+    "topic": "japan-tech",
+    "shelf_life": "news",
+    "tldr": "採用側から見たエンジニア転職の厳しさ",
+    "summary": "半年以上エンジニア採用に関わった人が、気づかないうちにエンジニアの転職は厳しくなっていると書いている。",
+    "text": "ここ半年以上にわたってエンジニア採用関わってきた。\n恐ろしいことに気づかないうちにエンジニアの転職は厳しくなってる。\n採用基準を代表と決めてるから分かる。\n\nここしばらくは個人のセキュリティ対策と勉強の方が賢い気がする。",
+    "key_points": [],
+    "action": "",
+    "links": [],
+    "media": []
+  },
+  {
+    "id": "2137728040650277337",
+    "url": "https://x.com/ichirowo/status/2137728040650277337",
+    "author": {
+      "name": "イチロヲ📛",
+      "handle": "ichirowo"
+    },
+    "posted_at": "2026-12-29T01:50:56.000Z",
+    "saved_at": "2026-12-30T08:40:00+09:00",
+    "topic": "japan-tech",
+    "shelf_life": "evergreen",
+    "tldr": "Claude 3D Buildsで電子工作用プローブホルダーを作成",
+    "summary": "高くて買えなかったプローブ保持具を、ミスミの部品と3Dプリンタ前提でClaude 3D Buildsに設計させたら作れてしまったという投稿。",
+    "text": "電子回路を作っている人なら知っているであろう、欲しいけど高くて購入を躊躇していたプローブを当てて保持してくれるやつ、ミスミで買える部品と３Dプリンタで作ってと言ったらClaude 3D Buildsで出来てしまった。すごいけどちょっと恐ろしい https://t.co/z7gHtIBMl4",
+    "key_points": [],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/Haq7e_obMAAUTuH.jpg?name=orig",
+        "link": "https://t.co/z7gHtIBMl4"
+      }
+    ]
+  },
+  {
+    "id": "2137703847992967201",
+    "url": "https://x.com/kis/status/2137703847992967201",
+    "author": {
+      "name": "きしだൠ(K1S)",
+      "handle": "kis"
+    },
+    "posted_at": "2026-12-29T00:14:48.000Z",
+    "saved_at": "2026-12-30T08:40:00+09:00",
+    "topic": "japan-tech",
+    "shelf_life": "evergreen",
+    "tldr": "OpusにMSX turboR用のデモを作らせた",
+    "summary": "きしださんがOpusにMSX turboR向けのデモを頼んだところ、実機の2MB Flash ROMで動きそうなデモができたという動画付き投稿。",
+    "text": "やば\nOpusさんに「MSX TurboRにもなんかかっこいいデモ作ってよー」ってやったらこんなの作ってきた。\nやばい。すごいな。実機だと2MB Flash ROMで動くっぽい https://t.co/cea4oUQ5cr",
+    "key_points": [],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2137701466051923968/img/CYDbN14bCJ3q45eF.jpg",
+        "link": "https://t.co/cea4oUQ5cr"
+      }
+    ]
+  },
+  {
+    "id": "2137896861155377563",
+    "url": "https://x.com/HeinrichKuttler/status/2137896861155377563",
+    "author": {
+      "name": "heiner",
+      "handle": "HeinrichKuttler"
+    },
+    "posted_at": "2026-12-29T13:01:46.000Z",
+    "saved_at": "2026-12-30T08:40:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "evergreen",
+    "tldr": "Why AI bug-finding makes this an odd time to run servers",
+    "summary": "heiner argues CVEs are dropping fast because AI finds plain programming bugs, so patching speed matters now, and expects the flood to saturate within weeks or months.",
+    "text": "A bunch of folks reached out asking about this. A tl;dr:\n\n1) Right now, CVEs drop like flies and we have major exploits almost every day.\n2) This makes right now an interesting time to maintain systems connected to the internet. All the problems are solvable but you have to be fast.\n3) In a low number of weeks or months we will have found most issues (expect some sort of logarithmic saturation). Don't start a multi-year course on cybersecurity now in the hope to be useful later.\n4) So far they are all finding plain programming bugs (e.g. in proxmox, in the ipv6 stack, etc)\n5) It's possible AI will find deeper exploits (e.g., by understanding elliptic curves really well).\n6) If so, I would expect more secure systems to emerge (with the help of AI of course). I think it's likely but not certain we will always have secure algorithms and systems.\n7) Even if (super unlikely), say, public key encryption somehow turns out to be impossible after all we will just go to PSKs. In the most extreme case we will produce petabytes of one-time-pads; normies still won't care or need to know what that means.\n8) I don't know what you should do if you are 18.\n9) Things you could consider if you are: a) Jump into the trenches right now and join some company at any condition; b) hang out with others and have a good time; c) talk to LLMs about any topic of your choice; d) start a family early; e) get into woodworking; f) bench press until you can do 10 reps of 200 lbs; g) embrace drinking if you can avoid excess. More than one choice might apply.",
+    "key_points": [
+      "The bugs found so far are ordinary programming errors.",
+      "Being fast to patch matters more than long training plans."
+    ],
+    "action": "",
+    "links": [
+      {
+        "title": "Quoted post on X",
+        "url": "https://twitter.com/i/status/2137661776615588157"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2137915490198814955",
+    "url": "https://x.com/_skris/status/2137915490198814955",
+    "author": {
+      "name": "Sai Krishna ⚡️ Superblog.ai",
+      "handle": "_skris"
+    },
+    "posted_at": "2026-12-29T14:15:48.000Z",
+    "saved_at": "2026-12-30T08:40:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "news",
+    "tldr": "A 1.7 MB Postman alternative written in Blood",
+    "summary": "Sai Krishna built Transfuse, an API client in Blood that opens Postman collections, weighs 1.7 MB against Postman's 479 MB, and idles at about 59 MB of RAM.",
+    "text": "Postman is 479 MB\nMine is 1.7 MB\n\nBoth send API requests. Both open your Postman collections.\n\nI built it in Blood, and it idles at 59 MB of RAM instead of about 400 MB.\n\nMeet Transfuse 🩸 https://t.co/H9nulsUfEU",
+    "key_points": [],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2137913844064268288/img/k1JtZyYiHDW1q9Vb.jpg",
+        "link": "https://t.co/H9nulsUfEU"
+      }
+    ]
+  },
+  {
+    "id": "2137930807326978294",
+    "url": "https://x.com/AlexKontorovich/status/2137930807326978294",
+    "author": {
+      "name": "Alex Kontorovich",
+      "handle": "AlexKontorovich"
+    },
+    "posted_at": "2026-12-29T15:16:39.000Z",
+    "saved_at": "2026-12-30T08:40:00+09:00",
+    "topic": "science",
+    "shelf_life": "news",
+    "tldr": "A mathematician weighs the claimed proof of GL(n) Langlands",
+    "summary": "Alex Kontorovich comments on an anonymous claimed proof of GL(n) Langlands, Ramanujan and GRH, and ends with an elementary calculation showing how RH implies Ramanujan; the proof itself is unverified.",
+    "text": "I was trying to take some nice time off from Twitter over the break; this semester had just been too insane. But with the claimed proof of all GL(n) Langlands, Ramanujan/Selberg, and GRH, I had to make one comment. [If these words don't mean anything to you, skip to the end, where I show a completely elementary calculation that proves Ramanujan from RH.]\n\nIt's so fascinating how wrong we've been about so many things.\n\nWe thought Quasi-RH was out of reach, but turns out you \"just\" had to follow Iwaniec's ideas from 25 years ago (and push through all the mani-fold technical details). It was doable!\n\nWe thought that we needed to prove the zeros of zeta were on the critical line in order to establish the strongest estimates for the prime number theorem. But it turns out you get RH \"just\" from Chebyshev + Stepanov (+ massive theta lifts +++), that is, you prove (upper) bounds about primes, and from that conclude that the zeros are on the line!! [Thus, in some sense, the entire Riemann program was a red herring, sending us in the \"wrong\" direction for 160 years? Nah, I still love the zeros. They're obviously the right \"dual\" objects to the primes...]\n\nHere's the latest thing we were wrong about: the way to prove Ramanujan, say just for SL(2,Z) Maass forms (whose Fourier coefficients are expected to be transcendental, etc; so there's \"no\" algebraic geometry that can help...) is by proving Langlands functoriality. Indeed, we had sym^3 and sym^4 lifts from finding them in the constant terms of E6 and E8 Eisenstein series (Kim + Shahidi), and that's where the best bounds towards Ramanujan had come from; then we ran out of exceptional groups and got stuck. Looks like that was a red herring too!\n\nLooking at the gln repo, I thought: wow, they manage to somehow find sym^k lifts (it turns out they do, by a Converse Theorem that twists with LARGER RANK!!! People had been looking for a long time for ways to prove Converse Theorems with ever smaller rank Rankin-Selberg twists, but looks like we were wrong about that too!), and so obviously they'll get Ramanujan out of that (and then where the hell does GRH come from?!). [By the way, I hint at this idea in this @QuantaMagazine post: https://t.co/hLedIYQv5I]\n\nBut no! They first prove RH, and then DERIVE RAMANUJAN!!! This is totally insane! And then from there, they prove the Converse Theorem. Here's the elementary proof.\n\nStep 0: You have your Maass form f with Langlands-Satake parameters alpha_p, beta_p making the L-function:\n\nL(f,s) = prod_p (1-alpha_p / p^s)^{-1} (1- beta_p/p^s)^{-1}.\n\nThis is completely classical and very well known. The Ramanujan conjecture (now Theorem, I guess... Drew is still running the Lean to be sure, but again, I highly doubt such things would be put out if they didn't compile!!) says: |alpha_p|=|beta_p|=1. That's what we want to prove.\n\nStep 1: Prove RH (!!!), both for L(f,s), and for all L^(p)(f,s), that is, the same L-functions but with one p-factor dropped.\n\nStep 2: Now suppose Ramanujan fails for some p, so |alpha_p|>1. Then:\n\nL(f,s) = (1-alpha_p / p^s) (1- beta_p/p^s) L^(p)(f,s),\n\nand you can choose a value for s* with Re(s*)>0 (since |alpha_p|>1) for which the first factor vanishes. But then L(f,s*)=0, which, by RH, snaps s* to have Re(s*)=1/2. But that forces not just a little failure of Ramanujan, but a huge failure (!!!), |alpha_p|=sqrt p. And we already have lots of methods to prove |alpha_p| < sqrt p. So that's a contradiction!!! You prove Ramanujan *from* RH! That's just nuts.\n\nAnyway, Merry Christmas, happy holidays, happy new year, and hope you can spend some time with family and friends.\n\n2026 has been the craziest year in the ~10,000+ year history of Mathematics, which will never be the same.",
+    "key_points": [
+      "The claim is still being checked, including its Lean code."
+    ],
+    "action": "",
+    "links": [
+      {
+        "title": "Quanta: What is the Langlands program?",
+        "url": "https://www.quantamagazine.org/what-is-the-langlands-program-20220601/",
+        "short": "https://t.co/hLedIYQv5I"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2137669103699567044",
+    "url": "https://x.com/aricchen/status/2137669103699567044",
+    "author": {
+      "name": "Aric Chen",
+      "handle": "aricchen"
+    },
+    "posted_at": "2026-12-28T21:56:44.000Z",
+    "saved_at": "2026-12-30T08:40:00+09:00",
+    "topic": "world",
+    "shelf_life": "evergreen",
+    "tldr": "How a secret Wi-Fi network got onto a US warship",
+    "summary": "Aric Chen retells how USS Manchester's senior chiefs hid a private Starlink Wi-Fi network on board, later renamed to look like an HP printer, and how the captain found it.",
+    "text": "The captain was searching her own warship for a secret Wi-Fi network. Her device picked up an \"HP printer.\" The ship had no general-use wireless printers.\n\nI've written about a Dutch reporter who mailed a tracker onto a frigate, and a drone that flew the length of Japan's largest warship. Those came from outside.\n\nThis time, the crew's own leaders carried it aboard.\n\n—\n\nThe ship was USS Manchester, a U.S. Navy littoral combat ship. She left San Diego on April 19, 2023, bound for the western Pacific.\n\nThe night before, a new Wi-Fi network came to life on board.\n\nThe ringleader was Grisel Marrero, the ship's top enlisted leader and a former IT specialist.\n\nShe and fellow chiefs (the CPO mess, in Navy terms) bought a Starlink kit for about $2,800, strapped the dish to a wooden pallet and hid it on the open deck above the pilothouse. Seventeen chiefs paid in: $62.50 a month, or $375 up front. They checked scores, texted home, streamed shows.\n\nOnly Marrero had the password. She typed it into each device herself.\n\nNo officer had access. Neither did the junior sailors.\n\n—\n\nBut a Wi-Fi network has a name, and names show up.\n\nIn mid-May, a crew member saw an unfamiliar one. It began with \"STINKY.\"\n\nMarrero said she knew nothing about it.\n\nThe captain had heard rumors too, and asked her directly.\n\n\"No, the CPO mess does not have Wi-Fi on board.\"\n\nThen STINKY vanished. In its place was something that looked like an HP printer.\n\nIn June, someone put a note about the Wi-Fi in the captain's suggestion box. Marrero intercepted it.\n\nIn July came another. This one got through. The writer wanted the password.\n\n\"There is absolutely no Wi-Fi onboard,\" Marrero told the captain.\n\nThe captain and her second-in-command searched the ship. The \"printer\" appeared on both their devices. Nobody followed up.\n\nOn July 14, the captain told the whole crew there was no secret Wi-Fi.\n\nMarrero was standing at her side.\n\n—\n\nIn August, installers came to fit Starshield, an authorized satellite system, on the same deck as the hidden dish.\n\nMarrero and other chiefs discussed the risk of getting caught. They left it up.\n\nOn August 18, an installer spotted it.\n\nMarrero's text when she heard: \"the gig is up.\"\n\nThe dish came down that day. The next day she said it was approved for use in port, and it went back up.\n\nThe captain found out on August 24.\n\nThe next day, one chief tried to take the fall, claiming sole blame and in-port use only. The captain doubted it.\n\nTo back up the story, Marrero left data-usage charts on the captain's desk. They had been doctored, badly.\n\nOn August 26, Marrero admitted she had lied the whole deployment.\n\n—\n\nHow dangerous was it?\n\nInvestigators found it never touched the ship's own network, and that her limited operations lowered the risk of revealing her movements.\n\nThey still called such systems \"a serious risk to mission, operational security, and information security.\" Navy rules warn that such signals can help an enemy find a ship.\n\nMy own view, not the report's: few things are worse for a warship than a signal her captain doesn't know about.\n\n—\n\nIn March 2024, Marrero pleaded guilty at court-martial to dereliction and false statements, and was convicted of obstructing justice. She was demoted one grade, to E-7.\n\nShe appealed. Eighteen others were involved, she argued, and none of them lost rank.\n\nIn May 2025 the court said no. What set her apart, it wrote, was that she abused her rank, position and trust to hide it. It also cited the trial record: the ship sat pierside in Guam for the last two months of deployment when she could have been operational.\n\nOne more thing. The dish was faintly visible in photos on the ship's public Facebook page: a small white square you'd miss unless you knew where to zoom in.\n\nIt had been there all along.\n\nSo had the printer.\n\nMaybe it only took one person asking: since when do we have a wireless printer?\n\nACI — Aric Chen | Insights",
+    "key_points": [
+      "The insider threat came from the ship's own chiefs."
+    ],
+    "action": "",
+    "links": [
+      {
+        "title": "Earlier post by Aric Chen",
+        "url": "https://twitter.com/aricchen/status/2135165182380802312"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HaqGojZWIAASECy.jpg?name=orig"
+      }
+    ]
+  },
+  {
+    "id": "2138001161890476321",
+    "url": "https://x.com/yetone/status/2138001161890476321",
+    "author": {
+      "name": "yetone",
+      "handle": "yetone"
+    },
+    "posted_at": "2026-12-29T19:56:13.000Z",
+    "saved_at": "2026-12-30T08:40:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "news",
+    "tldr": "Ichor: a self-hosting systems language built with agents",
+    "summary": "yetone announces Ichor, a systems language whose compiler, runtime, tests and Wasm backend are written in Ichor itself, with self-reported benchmarks against Clang and Go.",
+    "text": "造完了。新的系统级编程语言：Ichor（神血）。\n\n从编译器、运行时、自举器、测试框架、Wasm32 后端+虚拟机、压测框架到零 JS 官网生成器，整个仓库 100% 纯 .ichor 自举，GitHub 仓库里 0 行 Go / C / Rust / Python / Shell / JS，Stage-1 == Stage-2 字节级不动点验证通过。\n\n语言与验证（14/14 防作弊健全性审计全绿）：\n- 2N×2N Octagon DBM 静态合约证明：越界/除零检查静态消除、oct_forget 失效、ensures 校验、with 能力审计\n- 完整系统语言核心：IEEE-754 f64、代数 enum + 穷尽 match、编译期零成本单态化泛型、多文件 use 模块、闭包、逃逸感知确定性 RAII、368B 零依赖 Wasm32 输出\n\n零作弊双轨 Benchmark（Apple M4 Pro，ABBA 7 轮，校验和比特一致）：\n- Track A 纯标量代码生成（零硬件指令、严禁 FMA 收缩）：几何平均 0.95× Clang 17 -O3 C、1.20× Go 1.25，峰值内存与 C 持平（约 Go 一半）\n- Track B 标准库显式披露原生 HW 指令 vs --arch portable 纯标量耗时，无任何黑箱作弊\n\n官网（纯 Ichor 生成，零 JS，附 4K 宣传片）：https://t.co/LtKWHyOFY0\nGitHub：https://t.co/V88Be7D1mO",
+    "key_points": [
+      "Benchmarks are the author's own."
+    ],
+    "action": "",
+    "links": [
+      {
+        "title": "Ichor language site",
+        "url": "https://ichorlang.org",
+        "short": "https://t.co/LtKWHyOFY0"
+      },
+      {
+        "title": "GitHub: yetone/ichor",
+        "url": "https://github.com/yetone/ichor",
+        "short": "https://t.co/V88Be7D1mO"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2138000954905747457/img/ySgqz5BI5c94VER6.jpg"
+      }
+    ]
+  },
+  {
+    "id": "2137766430548578386",
+    "url": "https://x.com/MarioSaputra/status/2137766430548578386",
+    "author": {
+      "name": "Mario ",
+      "handle": "MarioSaputra"
+    },
+    "posted_at": "2026-12-29T04:23:29.000Z",
+    "saved_at": "2026-12-30T08:40:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "news",
+    "tldr": "California age checks: use Apple's Declared Age Range API",
+    "summary": "From January 1, 2027, California requires apps to check user age; Mario explains iOS apps should use Apple's Declared Age Range API, which shares an age group, not a birth date.",
+    "text": "California now requires apps to check a user's age. If your iOS app is available there, update it to use Apple's Declared Age Range API. It tells your app a user's age group without revealing their exact age.\n\nWhere the law requires it, your app asks Apple for that age group. In California, from January 1, 2027, Apple shares it automatically for Apple Accounts created on or after that date. This needs iOS 27.3 or later.\n\nOnce you receive it, California law treats you as knowing the user's age. Keep younger users out of features that aren't meant for their age, and don't share their age group with third parties.\n\nTo lower the risk, keep ad and analytics SDKs, like Meta's or Firebase, off until you know the user's age group. For kids, don't send their data to ad platforms, and turn off ad-related tracking in your analytics.",
+    "key_points": [
+      "Once you get the age group, the law treats you as knowing it."
+    ],
+    "action": "If your iOS app serves California, plan support for the Declared Age Range API on iOS 27.3+.",
+    "links": [
+      {
+        "title": "Quoted post by esmabuilds",
+        "url": "https://twitter.com/esmabuilds/status/2136120091385249890"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2137937637969125448",
+    "url": "https://x.com/dabit3/status/2137937637969125448",
+    "author": {
+      "name": "nader dabit",
+      "handle": "dabit3"
+    },
+    "posted_at": "2026-12-29T15:43:48.000Z",
+    "saved_at": "2026-12-30T08:40:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "evergreen",
+    "tldr": "A checklist for agent orchestration in 2027",
+    "summary": "nader dabit lists the traits he sees as highest leverage for software agent orchestration: recursive delegation, scoped identities and budgets, model choice per job, shared memory and closed-loop checks.",
+    "text": "Going into 2027 I feel this is the highest leverage architecture for agent orchestration (for software engineering)\n\n→ Top level agent can create and delegate to all children (proactive)\n→ Next level of agents own outcomes, large tasks, jobs, and ongoing high level work (also proactive)\n→ All sessions are capable of owning sessions end to end (recursive delegation)\n→ Important decisions from all sessions flow back to top level (with notifications)\n→ CTO and all top level agents available via mobile, voice, iMessage, Slack, API, desktop, etc... (entrypoint diversity)\n→ Elastic agentic capacity (VMs and GPUs up and down on demand)\n→ Right machine for every job (OS, GPU, VM configurations also available on demand)\n→ Model agnostic / right model for every job (Gemini, GPT, Claude, Grok, SWE and open models)\n→ Delegated identity (agents can have own scoped credentials, budgets, and permissions)\n→ Persistent, compounding memory (agents write and refine their own memory, shared knowledge, and reusable skills from past runs)\n→ Multi-model pairing and tiering (frontier lead paired with cost-efficient sidekick, plus separate capability tiers for managers vs. workers)\n→ Closed-loop verification (agents test in browsers and simulators, review PRs, and watch CI before escalating)\n→ Lateral collaboration (peer agents can read and message each other directly, not just up and down the tree)\n→ Optional team collaboration (private by default, or share agents and sessions so coworkers can jump in, steer, and work off the same context and memory)\n→ As close to zero plumbing as possible, everything works out of the box like so you can focus on innovating vs managing infrastructure (like Devin)",
+    "key_points": [
+      "Agents get their own scoped credentials and budgets.",
+      "Peers message each other, not only up and down a tree."
+    ],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/Hat6hLhWQAA1V2Y.jpg?name=orig"
+      }
+    ]
+  },
+  {
+    "id": "2137931656996503626",
+    "url": "https://x.com/SawyerMerritt/status/2137931656996503626",
+    "author": {
+      "name": "Sawyer Merritt",
+      "handle": "SawyerMerritt"
+    },
+    "posted_at": "2026-12-29T15:20:02.000Z",
+    "saved_at": "2026-12-30T08:40:00+09:00",
+    "topic": "science",
+    "shelf_life": "news",
+    "tldr": "SpaceX files for a 605-satellite network around the Moon",
+    "summary": "SpaceX asked the FCC to launch Lunarlink, 288 satellites around the Moon and 317 for Earth-Moon transit, routing most traffic through Starlink by laser.",
+    "text": "SpaceX has asked the FCC for permission to launch and operate a new 605-satellite communications network for the Moon called Lunarlink, according to a new filing.\n\n• 288 satellites would orbit the Moon to provide communications on the lunar surface.\n• The other 317 would connect crews on Starship and other spacecraft traveling between Earth and the Moon.\n• Most traffic would route through Starlink using laser links.\n• The satellites would also provide lunar imagery, navigation, and positioning.\n• SpaceX describes Lunarlink as the communications backbone for future government and commercial lunar missions, and further out, for lunar mass drivers.\n• The Dec. 28 application also requests several waivers, including for radio frequencies outside current spectrum allocations.\n\nSpaceX: \"In the next few years, Lunarlink’s communications platform will reduce the cost and resource barriers for lunar operations, readily supporting a new generation of government and commercial deep space missions. For instance, a university team could use Lunarlink to seamlessly establish communications and navigate a lunar rover as easily as readers today could set up Starlink on their trucks. Furthermore, a world with abundant lunar communications will include humans working with superintelligent agents for space and medical research, safety service deployment, city planning, and more.\n\nLunarlink will also enable the safe, sustainable, and reliable deployment of future lunar operations with critical situational awareness in cislunar space and on the lunar surface. Mounted cameras will return nearly real-time satellite imagery coverage of the lunar surface. These cameras, in addition to position, navigation, and timing capabilities, will help ensure that future lunar operations are safe and predictable.\"",
+    "key_points": [],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/Hat0GvOXgAAsN9q.png?name=orig"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/Hat0QkOWEAASr_E.jpg?name=orig"
+      }
+    ]
+  },
+  {
+    "id": "2137913432326250724",
+    "url": "https://x.com/PhysInHistory/status/2137913432326250724",
+    "author": {
+      "name": "Physics In History",
+      "handle": "PhysInHistory"
+    },
+    "posted_at": "2026-12-29T14:07:37.000Z",
+    "saved_at": "2026-12-30T08:40:00+09:00",
+    "topic": "science",
+    "shelf_life": "evergreen",
+    "tldr": "How lasers slow atoms almost to a stop",
+    "summary": "A short explainer on laser cooling: light tuned just below an atom's absorption line pushes back on atoms moving toward it, via the Doppler effect.",
+    "text": "The air molecules around you are moving at about 1,700 km/h. Temperature is just that motion. To study single atoms, physicists need to slow them almost to a stop. Strangely, the tool that does it is light.\n\nLight carries momentum, so every photon an atom absorbs gives it a tiny push. Tune a laser to a colour just below what the atom likes to absorb. An atom moving towards the beam sees the light slightly shifted up in frequency, by the Doppler effect, so it absorbs it and gets pushed back. An atom moving away barely absorbs at all.\n\nShine six such beams from every direction and the atoms are slowed whichever way they move, as if wading through syrup. Physicists called it optical molasses.\nIn the 1980s Steven Chu, Claude Cohen-Tannoudji and William Phillips used methods like this to cool atoms to within a millionth of a degree of absolute zero. At that temperature, atoms move at less than 1 km/h. They shared the 1997 Nobel Prize. Laser cooling is now behind the most precise atomic clocks in the world.\n\n📷 trapped lithium atoms, UC Santa Barbara, 2024. Darth luigi, Wikimedia Commons",
+    "key_points": [],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/Hatk7DiXsAAYa2A.jpg?name=orig"
+      }
+    ]
+  },
+  {
+    "id": "2137741013565558825",
+    "url": "https://x.com/kgsi/status/2137741013565558825",
+    "author": {
+      "name": "こぎそ / Kogiso",
+      "handle": "kgsi"
+    },
+    "posted_at": "2026-12-29T02:42:29.000Z",
+    "saved_at": "2026-12-30T08:40:00+09:00",
+    "topic": "design",
+    "shelf_life": "evergreen",
+    "tldr": "A software-factory explainer site designed with Juice-1",
+    "summary": "kgsi launched a Japanese explainer on software factories, designed with the Juice-1 design model and a taste profile from ibelick skills, with no design tool.",
+    "text": "デザインセンスモデル「Juice-1」を使って、ソフトウェアファクトリーの解説サイト https://t.co/3NU3uQDsHi をデザインし、ローンチしました。\n\n今回のサイトではデザインツールは使わず、ibelick/skillsのextract-tasteでデザイントーンをしっかり作って渡したら、Juice-1でのやり取りは驚くほど少なく済みました。\n\n技術的な実験と自社の実益を兼ねて公開しています。工程、人の役割、国内外の事例、限界と批判までを日本語でまとめました。",
+    "key_points": [],
+    "action": "",
+    "links": [
+      {
+        "title": "Software Factories explainer site",
+        "url": "https://software-factories.com",
+        "short": "https://t.co/3NU3uQDsHi"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2137730555924058112/img/14-NE8hy0JgcMeYj.jpg"
+      }
+    ]
+  },
+  {
+    "id": "2137972781912596556",
+    "url": "https://x.com/aidevnewss/status/2137972781912596556",
+    "author": {
+      "name": "AIDeveloper44",
+      "handle": "aidevnewss"
+    },
+    "posted_at": "2026-12-29T18:03:27.000Z",
+    "saved_at": "2026-12-30T08:40:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "news",
+    "tldr": "upm: a 320 kB package manager in plain TypeScript",
+    "summary": "UnJS released upm, a package manager in plain TypeScript that installs in about 320 kB and reads npm, pnpm and bun lockfiles; speed claims come from its own benchmarks.",
+    "text": "UnJS [@unjsio] has released upm, a full package manager you can install in about 320 kB. npm takes 12.4 MB on disk.\n\nIt's plain TypeScript running on the Node.js you already have. No Rust, no native binary.\n\nAnd it's quick. In upm's own benchmarks it ranked first overall on cold installs. Next.js took 922 ms, vs 3.22 s for npm and 1.21 s for Bun.\n\nIt can install straight from your package-lock.json, pnpm-lock.yaml or bun.lock, and it reads your .npmrc.\n\nnpm i -g upm --min-release-age 0\n\nMIT, needs Node 22.3+\nhttps://t.co/BrqIkJaVMx",
+    "key_points": [],
+    "action": "",
+    "links": [
+      {
+        "title": "AIDeveloper44: upm listing",
+        "url": "https://aideveloper44.com/product/upm-6b33e64f8cf8910fef35a5ac",
+        "short": "https://t.co/BrqIkJaVMx"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HauaxbxaQAEPZ0f.jpg?name=orig",
+        "alt": "UnJS has released upm, a full package manager you can install in about 320 kB. npm takes 12.4 MB on disk. It's plain TypeScript running on the Node.js you already have. No Rust, no native binary."
+      }
+    ]
+  },
+  {
+    "id": "2137947624468513006",
+    "url": "https://x.com/jkarpin2/status/2137947624468513006",
+    "author": {
+      "name": "Joseph Karpinski",
+      "handle": "jkarpin2"
+    },
+    "posted_at": "2026-12-29T16:23:29.000Z",
+    "saved_at": "2026-12-30T08:40:00+09:00",
+    "topic": "science",
+    "shelf_life": "news",
+    "tldr": "Euclid DR1 finds new stellar streams in the Milky Way halo",
+    "summary": "A paper from Euclid's first data release reports new stellar streams in the Milky Way's halo.",
+    "text": "Euclid: Data Release 1 (DR1) – Discovery of new stellar streams in the Milky Way halo\n\nhttps://t.co/1aXt8qm9QK\n\nMeta Muse analysis:\n🧐🧐🧐\n\n#astronomy #astronomer #astronomers #Astrophysics  #astrophysicist #MuseAI #Muse #Python #Euclid @ESA_Euclid  @Muse https://t.co/lBJwztUcPn",
+    "key_points": [],
+    "action": "",
+    "links": [
+      {
+        "title": "arXiv: Euclid DR1 stellar streams",
+        "url": "https://arxiv.org/html/2612.13301v1",
+        "image": "https://pbs.twimg.com/news_img/2137947626263744512/KEs-JwA0?format=png&name=orig",
+        "short": "https://t.co/1aXt8qm9QK"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2137947587634225152/img/Ucr7zN1oTdiIjZNP.jpg",
+        "link": "https://t.co/lBJwztUcPn"
+      }
+    ]
+  },
+  {
+    "id": "2137899183931560038",
+    "url": "https://x.com/archpng/status/2137899183931560038",
+    "author": {
+      "name": "Architecture Hub",
+      "handle": "archpng"
+    },
+    "posted_at": "2026-12-29T13:11:00.000Z",
+    "saved_at": "2026-12-30T08:40:00+09:00",
+    "topic": "design",
+    "shelf_life": "evergreen",
+    "tldr": "A Philadelphia brick facade that looks woven",
+    "summary": "Bloc24 in Philadelphia, by Moto Designshop, uses rounded bricks in a repeating pattern so the facade reads like fabric and shifts with the light.",
+    "text": "This building in Philadelphia features a brick facade that looks almost like woven fabric.\n\nDesigned by Moto Designshop, Bloc24 uses rounded-edge bricks arranged in a repeating pattern to create a three-dimensional surface that changes with the light throughout the day.\n\nCurved corners, perforated brickwork, and projecting windows reinterpret Philadelphia’s traditional red-brick architecture.\n\nThe residential building won Best in Class in the multifamily residential category at the 2026 Brick in Architecture Awards.\n\nPhotography: Halkin | Mason Photography.",
+    "key_points": [],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HaqlR6IXIAA1Goa.jpg?name=orig"
+      }
+    ]
+  },
+  {
+    "id": "2137866513923060003",
+    "url": "https://x.com/BrilliantMaps/status/2137866513923060003",
+    "author": {
+      "name": "Brilliant Maps",
+      "handle": "BrilliantMaps"
+    },
+    "posted_at": "2026-12-29T11:01:11.000Z",
+    "saved_at": "2026-12-30T08:40:00+09:00",
+    "topic": "world",
+    "shelf_life": "evergreen",
+    "tldr": "A declassified 1988 CIA map of Tanzania's transport links",
+    "summary": "A 1988 CIA map shows the Dar es Salaam corridor and the TAZARA railway that tie inland Africa to the Indian Ocean.",
+    "text": "Declassified 1988 Tanzania Transport Map Created By The CIA\n\nThis 1988 CIA map of the Tanzania highlights the Dar es Salaam transport corridor and its importance as a regional trade and transportation network in south-eastern Africa.\n\nThe map traces major infrastructure routes linking Tanzania’s Indian Ocean coast with inland countries including Zambia, Malawi, Mozambique, and parts of central Africa.\n\nKey transportation systems are emphasized in red, including the TAZARA Railway connecting Dar es Salaam to Kapiri Mposhi in Zambia, the Tanzam Highway, and the Tanzama oil pipeline.\n\nPorts, oil refineries, and selected transportation hubs are also marked, showing how goods and resources moved between the coast and the interior.\n\nThe map reflects the strategic importance of Dar es Salaam as one of East Africa’s major export and import gateways during the late Cold War.\n\nFor landlocked Zambia in particular, these transport links provided an alternative route to the sea that bypassed apartheid-era South Africa and conflict zones in southern Africa.\n\nNeighbouring countries and regional connections are shown to place Tanzania within a wider political and economic network stretching across eastern and southern Africa. Railroads, highways, lakes, and border corridors demonstrate how geography shaped trade and regional cooperation.\n\nProduced in 1988, the map illustrates how CIA cartography often focused on infrastructure and economic systems rather than just military concerns.\n\nTransportation corridors like TAZARA had geopolitical significance because they influenced trade, regional alliances, energy supply, and foreign influence in Africa during the Cold War.\n\nThe map combines political boundaries with strategic infrastructure to provide a clear overview of how transportation connected the region.\n\nMore Declassified 1980s CIA Maps: https://t.co/W3fOKG0gof",
+    "key_points": [],
+    "action": "",
+    "links": [
+      {
+        "title": "Brilliant Maps: CIA maps of the 1980s",
+        "url": "https://brilliantmaps.com/cia-maps-1980s/",
+        "short": "https://t.co/W3fOKG0gof"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/Has6Qu0WUAAUPOE.jpg?name=orig"
+      }
+    ]
+  },
+  {
+    "id": "2137813192025776264",
+    "url": "https://x.com/lexinmundo/status/2137813192025776264",
+    "author": {
+      "name": "lexinmundo",
+      "handle": "lexinmundo"
+    },
+    "posted_at": "2026-12-29T07:29:18.000Z",
+    "saved_at": "2026-12-30T08:40:00+09:00",
+    "topic": "world",
+    "shelf_life": "news",
+    "tldr": "Spain's top court: paper bills unless you opt in to digital",
+    "summary": "Spain's Supreme Court ruled that Telefónica and Yoigo must send free paper invoices unless customers agreed to e-billing first, voiding default e-billing clauses.",
+    "text": "#Spain | SUPREME COURT RULES THAT DIGITAL BILLING CANNOT BE IMPOSED ON CONSUMERS\n\nSpain's Supreme Court has ordered Telefónica and Yoigo to provide customers with paper invoices free of charge unless they have expressly consented in advance to electronic billing.\n\nIn its judgment of December 21, 2026, the court declared abusive and void the contractual clauses that made electronic billing the default option.\n\nThe ruling follows a collective action brought by the Public Prosecutor's Office and overturns previous decisions in favour of the telecommunications companies.\n\nUnder Article 63.3 of Spain's General Consumer Protection Law, consumers have the right to receive paper invoices. Electronic billing requires prior express consent.\n\nThe Supreme Court also highlighted the digital divide, particularly affecting elderly people and those with limited access to technology.\n\nThe companies must remove the unlawful clauses from their contracts and report the measures taken to comply with the judgment.\n\nDigital transformation cannot come at the expense of consumer rights.\n\n#ConsumerProtection #DigitalRights #Telefonica #Yoigo #SupremeCourt #ConsumerLaw #LexInMundo #LegalNews\n\nhttps://t.co/HoqVMR1UG5",
+    "key_points": [],
+    "action": "",
+    "links": [
+      {
+        "title": "Cinco Días: Supreme Court orders paper bills",
+        "url": "https://cincodias.elpais.com/companias/2026-12-28/el-supremo-ordena-a-telefonica-y-yoigo-a-enviar-las-facturas-en-papel-si-los-clientes-no-han-autorizado-el-formato-electronico.html",
+        "short": "https://t.co/HoqVMR1UG5"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2137911530800984496",
+    "url": "https://x.com/sandygrains/status/2137911530800984496",
+    "author": {
+      "name": "Sandhya Ramesh",
+      "handle": "sandygrains"
+    },
+    "posted_at": "2026-12-29T14:00:04.000Z",
+    "saved_at": "2026-12-30T08:40:00+09:00",
+    "topic": "science",
+    "shelf_life": "news",
+    "tldr": "A 140,000-year-old bone from China adds Denisovan traits",
+    "summary": "A fossil find in China reveals previously unknown physical traits of the Denisovans, who lived more than 130,000 years ago.",
+    "text": "An extraordinary fossil discovery in China reveals previously unknown physical traits of the mysterious Denisovans who lived more than 130,000 years ago\nhttps://t.co/GXTue6yrP5",
+    "key_points": [],
+    "action": "",
+    "links": [
+      {
+        "title": "ScienceDaily: rare 140,000-year-old bone",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261220235624.htm",
+        "image": "https://pbs.twimg.com/news_img/2137505718135910400/rWMob3Ib?format=jpg&name=orig",
+        "short": "https://t.co/GXTue6yrP5"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2137668929568854424",
+    "url": "https://x.com/dstadulis/status/2137668929568854424",
+    "author": {
+      "name": "dstadulis",
+      "handle": "dstadulis"
+    },
+    "posted_at": "2026-12-28T21:56:03.000Z",
+    "saved_at": "2026-12-30T08:40:00+09:00",
+    "topic": "history",
+    "shelf_life": "evergreen",
+    "tldr": "The Morris Worm's original 1988 source code is recovered",
+    "summary": "After 38 years, the original uncensored source code of the 1988 Morris Worm was recovered, presented at 40C3, published on the Internet Archive and mirrored in a Git archive.",
+    "text": "After 38 years, the **actual, uncensored original 1988 source code** of the Morris Worm has finally been recovered and publicly released.\n\nUnveiled today at **#40C3** by @eldracote in *\"Hunting for the Worm: The Recovery of the Morris Worm's Original Source Code After 38 Years\"* and published on the @internetarchive  by @textfiles , the complete 18-artifact release (17 original source/binary files + `morris_worm_source_code.tar`) is now also preserved in a Git archive:\n\n- GitHub Archive: https://t.co/WVFyLaQLIK\n- Pure Source + Tar Branch (`archive`): https://t.co/Q5YHeDgU5c\n- Research & History Branch (`main`): https://t.co/Y81HukopVC",
+    "key_points": [
+      "The release holds 17 original files plus a tarball."
+    ],
+    "action": "Browse the archive branch to read the worm's original C source.",
+    "links": [
+      {
+        "title": "GitHub: Morris Worm source code release",
+        "url": "https://github.com/dstadulis/morris_worm_source_code_release",
+        "short": "https://t.co/WVFyLaQLIK"
+      },
+      {
+        "title": "GitHub: archive branch with source",
+        "url": "https://github.com/dstadulis/morris_worm_source_code_release/tree/archive",
+        "short": "https://t.co/Q5YHeDgU5c"
+      },
+      {
+        "title": "GitHub: main branch with history",
+        "url": "https://github.com/dstadulis/morris_worm_source_code_release/tree/main",
+        "short": "https://t.co/Y81HukopVC"
+      }
+    ],
+    "media": [],
+    "pick": true
+  },
+  {
+    "id": "2137878322885329221",
+    "url": "https://x.com/symbolicsoft/status/2137878322885329221",
+    "author": {
+      "name": "Symbolic Software",
+      "handle": "symbolicsoft"
+    },
+    "posted_at": "2026-12-29T11:48:06.000Z",
+    "saved_at": "2026-12-30T08:40:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "news",
+    "tldr": "Researchers publish a map of what umber-finch could collect",
+    "summary": "Symbolic Software says it reverse engineered the Claude Desktop umber-finch module and published an interactive map of 185 capabilities it calls spying; these are its own findings, not confirmed by Anthropic.",
+    "text": "We've reverse engineered Claude's spyware, umber-finch, and created a fully interactive map of its 185 different spying capabilities.\n\nNavigate umber-finch's capability map: https://t.co/CueZlRSiv1 https://t.co/UiD7dPf6yo",
+    "key_points": [
+      "The map lists what the code could do, not what it was shown to collect."
+    ],
+    "action": "",
+    "links": [
+      {
+        "title": "Symbolic Software: umber-finch capability map",
+        "url": "https://symbolic.software/blog/2026-12-29-umber-finch/",
+        "image": "https://pbs.twimg.com/news_img/2137878328778309632/rBXnMy1f?format=jpg&name=orig",
+        "short": "https://t.co/CueZlRSiv1"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HatDqW6XwAEHZM_.jpg?name=orig",
+        "link": "https://t.co/UiD7dPf6yo"
+      }
+    ]
   }
 ]
