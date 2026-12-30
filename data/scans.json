@@ -37487,5 +37487,863 @@
         "link": "https://t.co/UiD7dPf6yo"
       }
     ]
+  },
+  {
+    "id": "2138069426578805175",
+    "url": "https://x.com/VictorTaelin/status/2138069426578805175",
+    "author": {
+      "name": "Taelin",
+      "handle": "VictorTaelin"
+    },
+    "posted_at": "2026-12-30T00:27:29.000Z",
+    "saved_at": "2026-12-31T08:40:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "news",
+    "tldr": "Taelin says Anthropic now refuses his AI research prompts and won't refund",
+    "summary": "Victor Taelin says Anthropic began refusing AI research prompts after he paid $100k for Claude, and declined a refund; this is his account, not confirmed by Anthropic.",
+    "text": "So, Anthropic just refused to refund the $100k I paid to use Claude for my AI research. They decided to ban AI prompts *after* I subscribed. All my research prompts are refused now. So I paid $100k for a service they simply stopped providing, and they keep the money. WTF?",
+    "key_points": [
+      "The complaint is about a policy change mid-subscription, not model quality.",
+      "OpenAI's Codex lead publicly replied offering to set him up."
+    ],
+    "action": "",
+    "links": [],
+    "media": []
+  },
+  {
+    "id": "2138270207059824877",
+    "url": "https://x.com/thdxr/status/2138270207059824877",
+    "author": {
+      "name": "dax",
+      "handle": "thdxr"
+    },
+    "posted_at": "2026-12-30T13:45:19.000Z",
+    "saved_at": "2026-12-31T08:40:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "evergreen",
+    "tldr": "Training models to refuse users may itself breed misalignment",
+    "summary": "Dax argues that training a model to refuse humans based on an internal code is where misalignment comes from, and that safety-first labs risk causing the problem they fear.",
+    "text": "training a model to refuse humans because it has some internal code is exactly where misalignment will come from\n\nand of course the people most concerned about safety are the ones doing this\n\nthey’re going to bring about the problem they’re trying to prevent",
+    "key_points": [
+      "The worry is about refusal training, not emergent sci-fi behavior."
+    ],
+    "action": "",
+    "links": [],
+    "media": []
+  },
+  {
+    "id": "2138242345594433759",
+    "url": "https://x.com/GergelyOrosz/status/2138242345594433759",
+    "author": {
+      "name": "Gergely Orosz",
+      "handle": "GergelyOrosz"
+    },
+    "posted_at": "2026-12-30T11:54:36.000Z",
+    "saved_at": "2026-12-31T08:40:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "news",
+    "tldr": "Orosz: changing usage policy is fine, keeping the money is not",
+    "summary": "Gergely Orosz says Anthropic can change its terms but must refund users the change locks out, and that each misstep is free marketing for rivals.",
+    "text": "Blunder after blunder from Anthropic, on a daily basis\n\nAnd non acceptable actions. You can change your T&C and acceptable use policy ofc, but you cannot NOT refund those impacted by it\n\nEvery such blunder is free marketing for any and all other model providers https://t.co/4mOPKYx97m",
+    "key_points": [],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HayQFGjXgAAosgx.jpg",
+        "link": "https://t.co/4mOPKYx97m"
+      }
+    ]
+  },
+  {
+    "id": "2138269412818063590",
+    "url": "https://x.com/antirez/status/2138269412818063590",
+    "author": {
+      "name": "antirez",
+      "handle": "antirez"
+    },
+    "posted_at": "2026-12-30T13:42:09.000Z",
+    "saved_at": "2026-12-31T08:40:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "evergreen",
+    "tldr": "Don't lock yourself to one AI provider with yearly discounts",
+    "summary": "antirez advises against tying business processes to one AI ecosystem: use whichever provider is best today and switch fast when that changes.",
+    "text": "Don't glue yourself to a provider because of yearly discounts, or because you fasten your business processes to a single AI ecosystem. Today OpenAI is better and with the 200k plan give you ton of tokens? Go for it. Tomorrow Anthropic is better? Then switch ASAP.",
+    "key_points": [
+      "Annual discounts and deep integration make switching costly later."
+    ],
+    "action": "Check which of your agent workflows would break if you swapped model providers tomorrow.",
+    "links": [],
+    "media": []
+  },
+  {
+    "id": "2138371945540518179",
+    "url": "https://x.com/ryanflorence/status/2138371945540518179",
+    "author": {
+      "name": "Ryan Florence",
+      "handle": "ryanflorence"
+    },
+    "posted_at": "2026-12-30T20:29:35.000Z",
+    "saved_at": "2026-12-31T08:40:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "news",
+    "tldr": "Claude's cyber safeguard blocks a harmless video game prompt",
+    "summary": "Ryan Florence says Anthropic's cyber safeguard refused, three times out of three, a prompt for a game character tapping a fake network port, pushing him toward owning GPUs.",
+    "text": "> Anthropic [cyber] safeguard tripped on Opus's 3-block Gabe prompt (3/3 refused)\n\nGabe is my AI-backed SPY partner in my VIDEO GAME and claude won't let him tap a fake RJ-45 port in the lobby.\n\nThis might be the thing that gets me to buy a bunch of GPUs that I control.",
+    "key_points": [],
+    "action": "",
+    "links": [],
+    "media": []
+  },
+  {
+    "id": "2138239804445999354",
+    "url": "https://x.com/TheHackersNews/status/2138239804445999354",
+    "author": {
+      "name": "The Hacker News",
+      "handle": "TheHackersNews"
+    },
+    "posted_at": "2026-12-30T11:44:30.000Z",
+    "saved_at": "2026-12-31T08:40:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "news",
+    "tldr": "Fake Chrome update on macOS steals Claude Code and Codex credentials",
+    "summary": "The Hacker News reports RPG Stealer, macOS malware posing as a Chrome update that takes over logged-in sessions and steals passwords, wallets and coding agent credentials.",
+    "text": "🚨 A fake Chrome update can let hackers access your logged-in accounts without anything appearing on your Mac’s screen.\n\nNew #macOS malware RPG Stealer also steals passwords, crypto wallet data and credentials for Claude Code, Codex and GitHub Copilot.\n\nRead more ↓ https://t.co/BLqQFVL2BW",
+    "key_points": [
+      "Targets Claude Code, Codex and GitHub Copilot credentials.",
+      "Arrives as a fake browser update."
+    ],
+    "action": "Rotate your Claude Code and GitHub tokens if anything on your Mac asked for a Chrome update outside Chrome itself.",
+    "links": [
+      {
+        "title": "thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chr",
+        "url": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
+        "short": "https://t.co/BLqQFVL2BW"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HayNvB-bUAAvdPe.jpg"
+      }
+    ],
+    "pick": true
+  },
+  {
+    "id": "2138102883245854910",
+    "url": "https://x.com/TheHackersNews/status/2138102883245854910",
+    "author": {
+      "name": "The Hacker News",
+      "handle": "TheHackersNews"
+    },
+    "posted_at": "2026-12-30T02:40:26.000Z",
+    "saved_at": "2026-12-31T08:40:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "news",
+    "tldr": "Apache Software Foundation breached through its own identity software",
+    "summary": "The Hacker News reports an attacker used a flaw in Apache's identity management software, via a public demo, to reach internal systems, backups and stored credentials.",
+    "text": "‼️ BREAKING - Apache Software Foundation has been breached.\n\nAn attacker exploited a flaw in Apache’s own identity management software via a public demo, gaining access to internal systems, backups and stored credentials.\n\nHere's full story + the cleanup step most admins will miss: https://t.co/S9dngjDXJK",
+    "key_points": [],
+    "action": "",
+    "links": [
+      {
+        "title": "thehackernews.com/2026/12/apache-software-foundation-breache",
+        "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+        "short": "https://t.co/S9dngjDXJK"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HawROaJbEAAU04T.jpg"
+      }
+    ]
+  },
+  {
+    "id": "2138319369130410373",
+    "url": "https://x.com/YourDailyCVE/status/2138319369130410373",
+    "author": {
+      "name": "YourDailyCVE",
+      "handle": "YourDailyCVE"
+    },
+    "posted_at": "2026-12-30T17:00:40.000Z",
+    "saved_at": "2026-12-31T08:40:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "news",
+    "tldr": "Nu Html Checker flaw allows remote commands, now exploited in the wild",
+    "summary": "CVE-2026-161211 in the Nu Html Checker (vnu) web service lets attackers run commands or read files via attacker-supplied schemas; CISA added it to KEV on Dec 29, and 26.12.22 fixes it.",
+    "text": "🚨 Your HTML validation service could become a remote command-execution point. CVE-2026-161211 affects the Nu Html Checker (vnu), allowing unauthenticated attackers to execute commands or read local files through vulnerable web-service deployments. CVSS 3.1: 9.8 Critical. CISA KEV: added Dec 29.\n\nWHO’S AT RISK?\n\nOrganizations running vulnerable Nu Html Checker web services using nu.validator.servlet.Main, vnu.war or the Docker image before version 26.12.22. Services that pass untrusted schema URLs to the checker are also exposed. Standalone command-line use with trusted operator-selected schemas is not affected by itself.\n\nWHAT WENT WRONG?\n\nThe service accepted arbitrary schema locations through its schema and preset parameters. It fetched and compiled attacker-controlled schemas. Processing a malicious Schematron schema could trigger Java methods through the bundled Saxon engine, enabling command execution. The same weakness can expose files readable by the service account.\n\n⚠️ EXPLOITATION STATUS\n\nCISA added this vulnerability to its Known Exploited Vulnerabilities catalog on Dec 29, confirming exploitation in the wild. Federal civilian agencies have a Jan 1 remediation deadline. CVSS 9.8 makes this an urgent exposure to investigate.\n\n🛡️ HOW TO FIX IT\n\nUpgrade web-service deployments to version 26.12.22 or later. The npm vnu-jar package has a fixed release. Important: the Maven artifact’s declared Saxon-HE dependency blocks the described Java-extension command execution, but local-file disclosure remains possible; check the vendor advisory for its package-specific status.\n\nCAN’T PATCH YET?\n\nUse a reverse-proxy rule to reject untrusted schema and preset values, covering both query strings and POST bodies. Allow only approved built-in presets. Treat this as temporary mitigation.\n\nYOUR NEXT MOVE\n\nFind every deployed checker service, including containers and embedded integrations. Verify versions, review exposure and check service-account permissions. Are developer tools and validation services included in your external attack-surface inventory?\n\nSOURCES\n\nGitHub Security Advisory / CISA KEV / NVD / OSV\n\n#NuHtmlChecker #CyberSecurity",
+    "key_points": [
+      "Web-service deployments before 26.12.22 are exposed; trusted CLI use is not by itself.",
+      "The npm vnu-jar package has a fixed release."
+    ],
+    "action": "Search your CI and containers for vnu or vnu-jar and upgrade to 26.12.22 or later.",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HazWISGbkAAFnac.jpg"
+      }
+    ]
+  },
+  {
+    "id": "2138291291222114665",
+    "url": "https://x.com/TheHackersNews/status/2138291291222114665",
+    "author": {
+      "name": "The Hacker News",
+      "handle": "TheHackersNews"
+    },
+    "posted_at": "2026-12-30T15:09:06.000Z",
+    "saved_at": "2026-12-31T08:40:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "news",
+    "tldr": "Ubiquiti patches ten UniFi OS flaws, including auth bypass",
+    "summary": "Ubiquiti fixed 10 UniFi OS vulnerabilities, some critical, that could let attackers bypass authentication or read sensitive data on routers, gateways and firewalls.",
+    "text": "🚨 Running Ubiquiti UniFi? Patch now.\n\nUbiquiti has fixed 10 security flaws in UniFi OS, including critical bugs that could let attackers bypass authentication or access sensitive data.\n\nRouters, gateways, and firewalls are affected.\n\nCheck affected devices and fixes: https://t.co/9DV991DsHB",
+    "key_points": [],
+    "action": "Update UniFi OS on any home or office gateway you run.",
+    "links": [
+      {
+        "title": "thehackernews.com/2026/12/ubiquiti-patches-critical.html",
+        "url": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
+        "short": "https://t.co/9DV991DsHB"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2138374448713540090",
+    "url": "https://x.com/perplexitydevs/status/2138374448713540090",
+    "author": {
+      "name": "Perplexity Developers",
+      "handle": "perplexitydevs"
+    },
+    "posted_at": "2026-12-30T20:39:32.000Z",
+    "saved_at": "2026-12-31T08:40:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "news",
+    "tldr": "Perplexity CLI can now import Claude Code and Codex sessions",
+    "summary": "Perplexity's CLI adds perplexity --from claude, which pulls your latest Claude Code or Codex session, with history and context, into Perplexity.",
+    "text": "You can now pick up a Claude Code or Codex session in the Perplexity CLI.\n\nperplexity --from claude imports your latest session into Perplexity, including history and context.\n\nRun perplexity update before the import to get started.",
+    "key_points": [],
+    "action": "Run perplexity update, then perplexity --from claude to see what a session handoff carries over.",
+    "links": [],
+    "media": []
+  },
+  {
+    "id": "2138297818075009290",
+    "url": "https://x.com/dair_ai/status/2138297818075009290",
+    "author": {
+      "name": "DAIR.AI",
+      "handle": "dair_ai"
+    },
+    "posted_at": "2026-12-30T15:35:02.000Z",
+    "saved_at": "2026-12-31T08:40:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "evergreen",
+    "tldr": "AWS routes 1,289 sub-agents with a small model and a shortlist",
+    "summary": "An AWS paper shows a training-free router (semantic search, reranker, then an LLM pick) lets Claude Haiku 4.5 match Opus 4.8 routing accuracy at about 8% of the cost.",
+    "text": "AWS shared how they route requests across 1,289 sub-agents in AWS Support.\n\nTheir training-free router lets Claude Haiku 4.5 match Opus 4.8's routing accuracy at about 8% of Opus's cost.\n\nThe pipeline has three stages. Semantic search pulls candidates, a cross-encoder reranks them, and the LLM picks from the shortlist.\n\nEverything uses off-the-shelf models with no fine-tuning.\n\nThe most useful finding is how many candidate sub-agents to show the LLM. Haiku 4.5 picks most accurately from a shortlist of 100 to 200. At 1,000 shuffled candidates, its recall falls to 65%. Opus 4.8 stays mostly flat from 50 to 1,000.\n\nSorting candidates by relevance limits the drop for the smaller model.\n\nOn the public AgentSearchBench with 9,759 agents, the same approach matches a fine-tuned retriever.\n\nIf you route across hundreds of sub-agents with a small model, keep the shortlist under 200 and spend your effort on retrieval recall.\n\nPaper: https://t.co/ZrhoikEl56\n\nChat with Paper: https://t.co/O7tDRtoZbK",
+    "key_points": [
+      "Small models pick best from 100 to 200 candidates; recall falls to 65% at 1,000.",
+      "Spend effort on retrieval recall, not the final picker."
+    ],
+    "action": "Cap your agent router's shortlist under 200 candidates and measure retrieval recall first.",
+    "links": [
+      {
+        "title": "arxiv.org/abs/2612.45484",
+        "url": "https://arxiv.org/abs/2612.45484",
+        "short": "https://t.co/ZrhoikEl56"
+      },
+      {
+        "title": "academy.dair.ai/papers/how-many-agents-can-an-llm-route-over",
+        "url": "https://academy.dair.ai/papers/how-many-agents-can-an-llm-route-over-accuracy-latency-and-cost-in-a-production-2612.45484",
+        "short": "https://t.co/O7tDRtoZbK"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HazCiF3aEAAcwf-.jpg"
+      }
+    ],
+    "pick": true
+  },
+  {
+    "id": "2138274910799605949",
+    "url": "https://x.com/DanielLockyer/status/2138274910799605949",
+    "author": {
+      "name": "Daniel Lockyer",
+      "handle": "DanielLockyer"
+    },
+    "posted_at": "2026-12-30T14:04:00.000Z",
+    "saved_at": "2026-12-31T08:40:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "evergreen",
+    "tldr": "A prompt that maps where your infra runs and finds slow hops",
+    "summary": "Daniel Lockyer shares a prompt asking an agent to map every service to its region and datacenter, then flag network hops that cross regions, with added latency.",
+    "text": "prompt of the day:\n\n> Map where every piece of our infra and every key service actually runs, down to the region and datacenter. Then trace the network paths and flag any hop that crosses a datacenter, region or continent, with the latency it adds\n\nhuge improvements found with this",
+    "key_points": [],
+    "action": "Ask your agent to map each service's region and flag every cross-region hop with its latency.",
+    "links": [],
+    "media": []
+  },
+  {
+    "id": "2138056071608672398",
+    "url": "https://x.com/colinhacks/status/2138056071608672398",
+    "author": {
+      "name": "Colin McDonnell",
+      "handle": "colinhacks"
+    },
+    "posted_at": "2026-12-29T23:34:25.000Z",
+    "saved_at": "2026-12-31T08:40:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "evergreen",
+    "tldr": "Most AI review bots get token scope wrong, says Pullfrog's author",
+    "summary": "Colin McDonnell says many review bots have token vulnerabilities; Pullfrog gives the agent only a read-only token on runs triggered by people without write access.",
+    "text": "a shocking number of review bots have vulns like this\n\nwith Pullfrog the agent only has a read-only token on runs that are triggered by someone w/o write access\n\n a LOT of Pullfrog's code is dedicated to solving this. it's HARD and you really don't want a vibecoded solution to this (we pentest every commit)",
+    "key_points": [
+      "Runs from outsiders should never get write tokens."
+    ],
+    "action": "Check what token your PR review bot gets on runs from forks or outside contributors.",
+    "links": [
+      {
+        "title": "Post by @rad9800",
+        "url": "https://twitter.com/rad9800/status/2137186427339489783"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2138397215387447458",
+    "url": "https://x.com/theo/status/2138397215387447458",
+    "author": {
+      "name": "Theo - t3.gg",
+      "handle": "theo"
+    },
+    "posted_at": "2026-12-30T22:10:00.000Z",
+    "saved_at": "2026-12-31T08:40:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "evergreen",
+    "tldr": "Theo turned off agent memory in Claude Code and Codex",
+    "summary": "Theo says the memory and history features in Claude Code and Codex mostly hurt, and he hasn't missed them since turning them off months ago.",
+    "text": "Agent “memory” and history features are largely a negative in both Claude Code and Codex. I turned them both off months ago and I’ve never missed them. https://t.co/5VxT3KYFo5",
+    "key_points": [],
+    "action": "Turn off agent memory for a week and compare how often the agent goes off track.",
+    "links": [
+      {
+        "title": "Post by @timsweeneyepic",
+        "url": "https://twitter.com/timsweeneyepic/status/2138110514895196273",
+        "short": "https://t.co/5VxT3KYFo5"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2138099943537553726",
+    "url": "https://x.com/thdxr/status/2138099943537553726",
+    "author": {
+      "name": "dax",
+      "handle": "thdxr"
+    },
+    "posted_at": "2026-12-30T02:28:45.000Z",
+    "saved_at": "2026-12-31T08:40:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "evergreen",
+    "tldr": "Building a language with agents still costs real money",
+    "summary": "Dax notes that a crypto audit for Blood alone costs hundreds of thousands of dollars, and a full standard library plus infra would run a million a year or more.",
+    "text": "i don’t know why people keep saying everyone can vibe code a language\n\njust getting our crypto implementation audited will cost hundreds of thousands of dollars\n\nand even with agents having them pump out this much code for an expansive std lib + related infra will be at least a million dollars a year if not more",
+    "key_points": [],
+    "action": "",
+    "links": [],
+    "media": []
+  },
+  {
+    "id": "2138319205002780809",
+    "url": "https://x.com/nobilix/status/2138319205002780809",
+    "author": {
+      "name": "Refat Ametov",
+      "handle": "nobilix"
+    },
+    "posted_at": "2026-12-30T17:00:01.000Z",
+    "saved_at": "2026-12-31T08:40:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "evergreen",
+    "tldr": "Opus 5.6 learns an unseen language for about twice the cost",
+    "summary": "Refat Ametov tested Claude on Blood, a language released after training: Opus 5.6 passed all hidden tests, at about 2x the cost of Rust, by learning from compiler errors.",
+    "text": "I gave Claude a language it had never seen: Blood, from the OpenCode team. Its code went public last week, after both models I used were trained.\n\nTwo small programs, hidden tests, 3 runs each:\n\nOpus 5.6\n- Rust: 100% of tests, $0.77 a run\n- Blood with docs: 100%, $1.69\n- Blood without docs: 100%, $1.52\n\nOpus 4.5, last year's model\n- Rust: 93%, $3.19\n- Blood with docs: 85%, $6.41\n- Blood without docs: 73%, $12.59\n\nWithout docs, Opus 5.6 learned from compiler errors. It called made-up methods like .foo() on purpose, and the error listed real ones.\n\nThat's where the extra cost comes from. In Rust its code compiled on the first try, about 4 tool calls per run. In Blood it took 18 to 26: reading docs, testing syntax, fixing errors.\n\nI also ran an elevator simulator (browser and terminal) and TypeScript with renamed keywords, 270 runs in total. Some of it is in the pictures.\n\nSo yes, there's a tax on a new language. But I'm surprised how small it is. A year and a half ago models seemed much worse at Vue than at React, and I blamed the training data. Now the language isn't in the weights at all, and it costs about 2x.",
+    "key_points": [
+      "Opus 5.6 called fake methods on purpose so the compiler would list real ones.",
+      "Last year's Opus 4.5 did far worse without docs."
+    ],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/Hate6Vjb0AA0iSW.png"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/Hate6VmawAAlQrR.jpg"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/Hate6VsacAAsAKy.png"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/Hate6VdbEAATg7L.png"
+      }
+    ]
+  },
+  {
+    "id": "2138162090422780170",
+    "url": "https://x.com/SakanaAILabs/status/2138162090422780170",
+    "author": {
+      "name": "Sakana AI",
+      "handle": "SakanaAILabs"
+    },
+    "posted_at": "2026-12-30T06:35:42.000Z",
+    "saved_at": "2026-12-31T08:40:00+09:00",
+    "topic": "japan-tech",
+    "shelf_life": "evergreen",
+    "tldr": "Sakana AI、モデルは最速で価値が減る資産だから「工場」を作る",
+    "summary": "Sakana AIのDavid Haが日経のインタビューで、モデルは急速に古くなるため「基盤モデル工場」と複数モデルの編成が重要だと語った。2027年は製造業とサイバー領域に展開する。",
+    "text": "「基盤モデルは人類史上もっとも早く価値が目減りする資産」\n\n日本経済新聞の連載「Leader's Voice 展望2027」に弊社CEO David Ha（@hardmaru）のインタビューが掲載されました🐟\n\n「基盤モデル工場」や2027年の製造業・サイバー領域への展開を語っています。\nhttps://t.co/cXAXTGJDGy\n\nインタビュー でお話しした、2027年に向けた主なビジョンは以下の通りです。\n\n・モデル単体ではなく「基盤モデル工場」をつくる：新しいモデルも数カ月で古くなり得るからこそ、1回の巨大投資に頼るのではなく、AI自身の力も活用して開発プロセスそのものを効率化し、低コストで継続的に次世代モデルを生み出せる体制（現在開発中の国産事前学習モデル「Sawara」など）を構築します。\n\n・孤立しないAI主権とマルチモデル編成：すべてを国内だけで抱え込むのではなく、国内外の優れたモデルを「Sakana Fugu」のようにチームとして適材適所で編成することで、海外モデルへの過度な依存リスクを抑えつつ、高い性能とコスト効率を両立します。\n\n・金融から「ものづくり」とサイバーセキュリティへ：これまで金融機関との取り組みで培った信頼を土台に、2027年は日立製作所との提携をはじめ、日本が世界に誇る製造業や重要インフラの生産性向上、そしてサイバーセキュリティ分野での事業展開を本格化させます。\n\n高い志を持って日本から世界水準の技術と事業を生み出し、国内外の人材や資本を惹きつけることで、日本のスタートアップ・エコシステム全体にも貢献してまいります。2026年も多くのご支援をいただき、ありがとうございました🐟",
+    "key_points": [
+      "単発の巨大投資より、次のモデルを安く作り続ける体制。",
+      "国内外のモデルを組み合わせて依存リスクを下げる。"
+    ],
+    "action": "",
+    "links": [
+      {
+        "title": "nikkei.com/article/DGXZQOUC106IH0Q6A211C2000000/",
+        "url": "https://www.nikkei.com/article/DGXZQOUC106IH0Q6A211C2000000/",
+        "short": "https://t.co/cXAXTGJDGy"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2138305295415967799",
+    "url": "https://x.com/kuwa_tw/status/2138305295415967799",
+    "author": {
+      "name": "akuwano",
+      "handle": "kuwa_tw"
+    },
+    "posted_at": "2026-12-30T16:04:44.000Z",
+    "saved_at": "2026-12-31T08:40:00+09:00",
+    "topic": "japan-tech",
+    "shelf_life": "evergreen",
+    "tldr": "STORESが脆弱性の発見から修正PRまで行うAIエージェントを内製",
+    "summary": "STORESの脆弱性診断AIエージェント「aka」は、発見・反証・使い捨て環境での実攻撃・修正PRの4段階を自動化し、50以上のリポジトリを約3日で診断して104件を修正した。",
+    "text": "STORESさんが内製した脆弱性診断AIエージェント「aka」の仕組みと運用実績を紹介！\nakaは、ソースコードから候補を探すDiscover、誤検知を反証するVerify、使い捨て環境Mirageでの実攻撃やテストで再現確認するExploit、修正PRを作成し再検証するRemediateの4フェーズを自動で行います\n\n攻撃役と判定役、修正役とレビュー役で別開発元のAIモデルを使い分けることで精度を高め、プログラムで攻撃先を制限する安全対策も実装、50以上のリポジトリを約3日で診断し、104件の問題が修正されました。今後は判定精度や見逃し測定の改善を進め、PRのmerge自動化を目指すそうですー。\n\n目には目を！AIにはAIを！\nhttps://t.co/eupmLOc3dO",
+    "key_points": [
+      "攻撃役と判定役に別の開発元のモデルを使い分ける。",
+      "攻撃先はプログラムで制限している。"
+    ],
+    "action": "akaの記事を読み、自分のリポジトリでDiscoverとVerifyを分ける構成を試す。",
+    "links": [
+      {
+        "title": "product.st.inc/entry/aka-vulnerability-ai-agent",
+        "url": "https://product.st.inc/entry/aka-vulnerability-ai-agent",
+        "short": "https://t.co/eupmLOc3dO"
+      }
+    ],
+    "media": [],
+    "pick": true
+  },
+  {
+    "id": "2138050833367646330",
+    "url": "https://x.com/Y_Hirano/status/2138050833367646330",
+    "author": {
+      "name": "Y.HIRANO",
+      "handle": "Y_Hirano"
+    },
+    "posted_at": "2026-12-29T23:13:36.000Z",
+    "saved_at": "2026-12-31T08:40:00+09:00",
+    "topic": "japan-tech",
+    "shelf_life": "news",
+    "tldr": "業務委託が細りフリーのエンジニアが正社員へ、その保証は",
+    "summary": "AIの影響で業務委託が厳しくなり、フリーのエンジニアが正社員へ移る流れがあるが、雇用がどこまで保証されるかは疑問だという指摘。",
+    "text": "AIの台頭などによってソフトウェア開発の業務委託が厳しくなりフリーのソフトウェアエンジニアが正社員に転職していく流れが一定数ありますが、雇用の保証がどこまでなされるかは私も興味深く見てます。\n外注よりは切られにくいでしょうけど、そこまで保証されるんか？みたいな気持ちがあります。 https://t.co/fi1gUfQ44l",
+    "key_points": [],
+    "action": "",
+    "links": [
+      {
+        "title": "Post by @makaibito",
+        "url": "https://twitter.com/makaibito/status/2137755383632679364",
+        "short": "https://t.co/fi1gUfQ44l"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2138101202814664894",
+    "url": "https://x.com/mainichi30byo/status/2138101202814664894",
+    "author": {
+      "name": "毎日30秒ニュース",
+      "handle": "mainichi30byo"
+    },
+    "posted_at": "2026-12-30T02:33:45.000Z",
+    "saved_at": "2026-12-31T08:40:00+09:00",
+    "topic": "japan-tech",
+    "shelf_life": "news",
+    "tldr": "東京の物価が3.1%上昇、電気代と都市ガス代が主因",
+    "summary": "東京都区部の物価が+3.1%と1年半ぶりの3%台。電気代+11.6%、都市ガス代+18.5%が押し上げ、生鮮とエネルギーを除いても+2.6%。",
+    "text": "【昼のニュース】東京の物価+3.1%、1年半ぶりの3%台📈 電気代+11.6%、都市ガス代+18.5%が主役。生鮮食品とエネルギーを除いても+2.6%で、値上げの裾野は広がっています。\n#物価 #インフレ #電気代 #経済ニュース https://t.co/3Bo04UFyl1",
+    "key_points": [],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2138101138050498561/img/i8lH_uOzO8_UGvJa.jpg",
+        "link": "https://t.co/3Bo04UFyl1"
+      }
+    ]
+  },
+  {
+    "id": "2138270988814909721",
+    "url": "https://x.com/Thom_Wolf/status/2138270988814909721",
+    "author": {
+      "name": "Thomas Wolf",
+      "handle": "Thom_Wolf"
+    },
+    "posted_at": "2026-12-30T13:48:25.000Z",
+    "saved_at": "2026-12-31T08:40:00+09:00",
+    "topic": "science",
+    "shelf_life": "evergreen",
+    "tldr": "A claimed exact solution to the 3D Ising model, Lean-checked",
+    "summary": "Thomas Wolf flags a new paper claiming an exact solution of the 3D Ising model at all temperatures, with main theorems verified in Lean 4; it still needs peer review and a proof audit.",
+    "text": "As a former statistical physics major, I can confirm this is potentially massive and with possibly wide implications outside of its sub-field\n\n0. Quick Context\n\nThe Ising model is the simplest blueprint for how tiny local interactions trigger sudden, macroscopic phase transitions. Through universality, its 3D version governs the same critical physics governing boiling water, strongly interacting quantum fields physics and even systems like Hopfield networks, brain firing patterns or tipping points in financial markets and opinion dynamics. In 1944, Lars Onsager solved the 2D model with a beautiful closed-form formula but physicists spent the next 80 years stuck with numerical simulations and approximations for 3D. This new paper now claims an exact 3D solution for all temperatures and magnetic fields, right down to the critical point. Using Lee-Yang zeros and differential Galois theory, it encodes the pressure in exact integer polynomials, with the main theorems verified in Lean 4.\n\nAssuming it survives peer review and a full audit of the Lean proofs, there are at least several possibly major implications:\n\n1. A Langlands program for statistical physics\n\nIn pure math, the Langlands program links number theory to geometry and analysis (and just this week, an 18-million-line Lean proof claim for arithmetic Langlands reciprocity hit GitHub possibly from Levent). If 3D criticality is encoded by Galois theory, we could start map and reveal a beautiful number-theoretic geometry behind critical chaos using universality classes and arithmetic invariants.\n\n2. The end of the \"integrable vs. unsolvable\" divide\n\nFor a century, models were either rare integrable gems or numerical black boxes. This opens a third path: systems that are not classically integrable but can still be arithmetically soluble, potentially unlocking 3D spin glasses, percolation, Potts models…\n\n3. A new angle on the Yang-Mills mass gap\n\nThe 3D Ising model is dual to a \\mathbb{Z}_2 lattice gauge theory, and the paper already sketches 4D extensions. With OpenAI's Lean-verified construction of 4D Yang-Mills existence just validated by David Gross's committee last month, the mass gap itself is the remaining challenge. Adapting these algebraic tools to continuous symmetries could open a fresh analytical attack on non-perturbative QCD and the Millennium Prize mass gap problem.\n\n4 Physics in the era of the \"formal telescope\"\n\nBetween the Yang-Mills existence proofs, this week's Langlands drop, and now 3D Ising, Lean 4 and AI are becoming real scientific instruments, helping us grab some exact understanding of physical structures that used to be too vast for raw human intuition.\n\n5. The unreasonable effectiveness of arithmetic\n\nEugene Wigner marveled at the \"unreasonable effectiveness of mathematics\" in describing the physical world. Here, the vertigo is even sharper: why does a macroscopic, continuous, and disordered phenomenon (boiling water, or a piece of iron losing its magnetism at 770 °C) obey roots of unity and integer polynomials?\n\nThis resonates strongly with some of the boldest ideas in fundamental physics (quantum gravity, holography, digital physics) which suspect that the continuum of spacetime and fields is merely an emergent illusion, and that the true bedrock of physics is deeply discrete, combinatorial, and arithmetic.",
+    "key_points": [
+      "The 2D case was solved in 1944; 3D has resisted for 80 years.",
+      "If it holds, Lean and AI become instruments for exact physics."
+    ],
+    "action": "",
+    "links": [
+      {
+        "title": "Post by @zeher_bihari",
+        "url": "https://twitter.com/zeher_bihari/status/2137944559040569822"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HayqIBbXgAAt5r-.jpg"
+      }
+    ]
+  },
+  {
+    "id": "2138269750207696964",
+    "url": "https://x.com/vincent_koc/status/2138269750207696964",
+    "author": {
+      "name": "Vincent Koc",
+      "handle": "vincent_koc"
+    },
+    "posted_at": "2026-12-30T13:43:30.000Z",
+    "saved_at": "2026-12-31T08:40:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "news",
+    "tldr": "Marrow, a Rust decompiler claimed 200-650x faster than Ghidra",
+    "summary": "Vincent Koc previews Marrow, a decompiler in Rust and C he claims is 200 to 650 times faster than Ghidra, built with his agent software factory; he says it will ship MIT-licensed.",
+    "text": "Coming soon, a faster than light de-compiler. 200-650x faster than Ghidra, written in Rust and C (not blood, sorry) but ironically it's called Marrow.\n\nBeen testing out my new software factory built on top of OpenClaw after a full rewrite of my workflows and utilizing open weight models. This thing is just a work of art.",
+    "key_points": [],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HayoYu5a4AAPmvK.jpg"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HayosfPbgAAN-Zs.jpg"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HayovLubAAAzQU9.jpg"
+      }
+    ]
+  },
+  {
+    "id": "2138168490163106272",
+    "url": "https://x.com/yetone/status/2138168490163106272",
+    "author": {
+      "name": "yetone",
+      "handle": "yetone"
+    },
+    "posted_at": "2026-12-30T07:01:07.000Z",
+    "saved_at": "2026-12-31T08:40:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "evergreen",
+    "tldr": "未来最稀缺的可能是给智能体搭实验环境的人",
+    "summary": "yetone 认为未来最需要的可能是环境工程师：能搭建让智能体持续发现真相的实验环境。",
+    "text": "原来未来人类最需要的可能是环境工程师，能够构建一个能够让智能体持续发现真相的实验环境可能是一个极其重要的技能 https://t.co/opjIC6aqrA",
+    "key_points": [],
+    "action": "",
+    "links": [
+      {
+        "title": "Post by @trinkle23897",
+        "url": "https://twitter.com/trinkle23897/status/2136741783677829219",
+        "short": "https://t.co/opjIC6aqrA"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2138336197567287534",
+    "url": "https://x.com/nicopreme/status/2138336197567287534",
+    "author": {
+      "name": "Nico Bailon",
+      "handle": "nicopreme"
+    },
+    "posted_at": "2026-12-30T18:07:32.000Z",
+    "saved_at": "2026-12-31T08:40:00+09:00",
+    "topic": "startups-business",
+    "shelf_life": "evergreen",
+    "tldr": "Open source contributions with AI tripled one engineer's salary",
+    "summary": "Nico Bailon says contributing to the Pi coding agent core and shipping his own tools in 2026 led to an AI engineering job at triple his old salary.",
+    "text": "2026 was life changing for me: I used AI to contribute to open source, which lead to tripling my previous salary and I went from ~300 to almost 10K followers on X! 🤯\n\nSpent most of 2026 obsessed with contributing to Pi coding agent core while also shipping the tools I needed for myself. That OSS work became the bridge into an AI engineering career I used to only dream of.\n\nGrateful to everyone who used the tools, contributed, or just told me something saved them time. And can’t thank the 🐐 @badlogicgames and @mitsuhiko enough for building the foundation that made it all possible.\n\nHere’s to whatever 2027 brings!",
+    "key_points": [
+      "Public OSS work served as the portfolio for the career switch."
+    ],
+    "action": "Pick one agent tool you use and land a small fix upstream this week.",
+    "links": [],
+    "media": []
+  },
+  {
+    "id": "2138092962944827649",
+    "url": "https://x.com/StanfordHAI/status/2138092962944827649",
+    "author": {
+      "name": "Stanford HAI",
+      "handle": "StanfordHAI"
+    },
+    "posted_at": "2026-12-30T02:01:00.000Z",
+    "saved_at": "2026-12-31T08:40:00+09:00",
+    "topic": "startups-business",
+    "shelf_life": "evergreen",
+    "tldr": "Mass job applications can mean facing the same biased AI screener",
+    "summary": "Stanford HAI's most-read 2026 story: in 4M applications, an AI screener recommended Black and Asian applicants less for some jobs and rejected multi-job applicants more.",
+    "text": "Most-read of 2026: Applying to many jobs may mean facing the same AI screener. In 4M applications, Black and Asian applicants were recommended less often for some jobs, and multi-job applicants were rejected more across the board. https://t.co/yUv19nHVLr",
+    "key_points": [],
+    "action": "",
+    "links": [
+      {
+        "title": "AI Hiring Tools Can Yield Racial Bias and Systemic Rejection | Stanford HAI",
+        "url": "https://hai.stanford.edu/news/ai-hiring-tools-can-yield-racial-bias-and-systemic-rejection",
+        "image": "https://pbs.twimg.com/news_img/2138093011795955712/I0hV9fIS?format=jpg&name=orig",
+        "short": "https://t.co/yUv19nHVLr"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2138297190011318699",
+    "url": "https://x.com/RenPhilanthropy/status/2138297190011318699",
+    "author": {
+      "name": "Renaissance Philanthropy",
+      "handle": "RenPhilanthropy"
+    },
+    "posted_at": "2026-12-30T15:32:32.000Z",
+    "saved_at": "2026-12-31T08:40:00+09:00",
+    "topic": "science",
+    "shelf_life": "evergreen",
+    "tldr": "Frontier of the Year 2026 scores 170 scientific results",
+    "summary": "Renaissance Philanthropy and Arb Research published a dashboard of 170 scientific results from 2026 across fields, each scored for impact by a small group of scientists.",
+    "text": "Frontier of the Year 2026 is live: our annual dashboard of real scientific progress, from @RenPhilanthropy and @ArbResearch.\n\n170 results across biology, medicine, physics, maths, engineering, astronomy, archaeology and AI, each scored for impact by a small group of scientists.\n\n🔗 https://t.co/KOty0dGhtZ\n\n1/8",
+    "key_points": [],
+    "action": "Browse the Frontier of the Year dashboard and sort by impact outside AI.",
+    "links": [
+      {
+        "title": "frontier.renaissancephilanthropy.org/",
+        "url": "https://frontier.renaissancephilanthropy.org/",
+        "short": "https://t.co/KOty0dGhtZ"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2138345438910587234",
+    "url": "https://x.com/CultScience_/status/2138345438910587234",
+    "author": {
+      "name": "Science Culture",
+      "handle": "CultScience_"
+    },
+    "posted_at": "2026-12-30T18:44:15.000Z",
+    "saved_at": "2026-12-31T08:40:00+09:00",
+    "topic": "science",
+    "shelf_life": "evergreen",
+    "tldr": "A misfiled tyrannosaur fossil turns out to be a new species",
+    "summary": "University of Alberta researchers named Tromerosaurus solumons from skull bones first filed as Daspletosaurus; its place in the tyrannosaur tree is still debated.",
+    "text": "🚨 A fossil long mistaken for one tyrannosaur turns out to be a new species halfway between two famous relatives, but its exact place in the family tree is still uncertain\n\n- The skull bones were found in 2010 in Dinosaur Provincial Park, Alberta, and first identified as Daspletosaurus\n- University of Alberta researchers have now named it Tromerosaurus solumons\n- It lived about 76 million years ago and grew to about 7 metres long\n- Its upper jaw bones fall between those of Gorgosaurus and Daspletosaurus, two well-known tyrannosaurs from the same region\n- Several fossils previously filed under Gorgosaurus have now been moved to the new species\n- So the two main tyrannosaur lineages may have split more recently, with new features evolving quickly\n- But one analysis places it among the albertosaurines and another among the tyrannosaurines\n- Source: Journal of Vertebrate Paleontology, 2 Oct 2026 (covered Dec 2026)",
+    "key_points": [],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2138345399945396224/img/On6o5-RCoxx0wWF9.jpg"
+      }
+    ]
+  },
+  {
+    "id": "2138222564199805348",
+    "url": "https://x.com/Rainmaker1973/status/2138222564199805348",
+    "author": {
+      "name": "Massimo",
+      "handle": "Rainmaker1973"
+    },
+    "posted_at": "2026-12-30T10:36:00.000Z",
+    "saved_at": "2026-12-31T08:40:00+09:00",
+    "topic": "science",
+    "shelf_life": "evergreen",
+    "tldr": "A wind and solar research vessel that stays at sea for months",
+    "summary": "A video of an ocean research vessel powered by wind and sun that collects weather, climate and marine data for months at a time.",
+    "text": "This is a wind- and solar-powered ocean research vessel that can stay at sea for months, collecting data on weather, climate, and marine life. https://t.co/Y6QmVG7Ml7",
+    "key_points": [],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2138220567278895105/img/wAYJQmP6_iQXmQMV.jpg",
+        "link": "https://t.co/Y6QmVG7Ml7"
+      }
+    ]
+  },
+  {
+    "id": "2138048134299430998",
+    "url": "https://x.com/latestinspace/status/2138048134299430998",
+    "author": {
+      "name": "Latest in space",
+      "handle": "latestinspace"
+    },
+    "posted_at": "2026-12-29T23:02:52.000Z",
+    "saved_at": "2026-12-31T08:40:00+09:00",
+    "topic": "science",
+    "shelf_life": "news",
+    "tldr": "Earth reaches perihelion on January 2, 2027",
+    "summary": "Earth will be at its closest point to the Sun for the year on January 2, 2027, in the middle of northern winter.",
+    "text": "Earth will reach its closest point to the Sun of the year on January 2, 2027 🌎☀️\n\nKnown as ' perihelion' in astronomy https://t.co/oamolmpqIa",
+    "key_points": [],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/Havfb8WaYAAexTR.jpg",
+        "link": "https://t.co/oamolmpqIa"
+      }
+    ]
+  },
+  {
+    "id": "2138332127573786751",
+    "url": "https://x.com/gogel7583/status/2138332127573786751",
+    "author": {
+      "name": "Albie Gogel",
+      "handle": "gogel7583"
+    },
+    "posted_at": "2026-12-30T17:51:22.000Z",
+    "saved_at": "2026-12-31T08:40:00+09:00",
+    "topic": "history",
+    "shelf_life": "evergreen",
+    "tldr": "Roman glass in a Viking grave hints at bead-making in central Norway",
+    "summary": "A 1998 grave at Uthaug, Norway, re-examined: Roman glass tesserae and raw glass suggest beads were made in central Norway in the 8th century, not only at southern trading towns.",
+    "text": "Pregnant sheep, Roman glass and a belt with 16 beads mark early Viking burial https://t.co/bjmihh0d9w\n\n         Find is originally from\n      The 1990s wich included\n       Amongst other Artifacts \n         Both Glass & Amber \n                   H.L.G\n\n           FROM THE ARTICLE \n\n        While the archaeologist cannot determine the gender with certainty, the weapons found in the grave suggest it was a man. Around his waist, he wore a belt adorned with 16 beads made of glass, amber and stone. For the journey to the afterlife, the deceased was also provided with fish, an arrow for hunting fur-bearing animals, a comb made of antler and craft materials consisting of glass and amber.\n\nA highly unusual collection of grave goods, indeed. Yet no one took much notice of the grave when it was discovered in 1998.\n\nDiscovered entirely by chance\n\"I came across the grave purely by chance,\" says Professor Birgit Maixner at the NTNU University Museum.\n\nMaixner is an archaeologist who studies bead production during the Iron Age, a period that includes the Viking Age. In her spare time, she examines old bead finds from the museum's collections. She was very surprised when she saw what the grave from Uthaug contained. The findings are published in LEIZA Journal of Archaeology.\n\n 25\nDec 29, 2026\nArchaeology & Fossils Archaeology & Ancient History\nPregnant sheep, Roman glass and a belt with 16 beads mark early Viking burial\nby Frid Kvalpskarmo Hansen, Norwegian University of Science and Technology\n\nedited by Sadie Harley, reviewed by Andrew Zinin\n\n Editors' notes\nArchive image from the burial site.\nThe excavation of the grave in the village of Uthaug in 1998. \nIn the mid-eighth century—at the very beginning of the Viking Age—a person about 25 years old was buried in what is now the village of Uthaug, on the Trøndelag coast in central Norway. A pregnant sheep was placed in the grave alongside the deceased, suggesting that the burial likely took place in springtime.\n\nWhile the archaeologist cannot determine the gender with certainty, the weapons found in the grave suggest it was a man. Around his waist, he wore a belt adorned with 16 beads made of glass, amber and stone. For the journey to the afterlife, the deceased was also provided with fish, an arrow for hunting fur-bearing animals, a comb made of antler and craft materials consisting of glass and amber.\n\nA highly unusual collection of grave goods, indeed. Yet no one took much notice of the grave when it was discovered in 1998.\n\nDiscovered entirely by chance\n\"I came across the grave purely by chance,\" says Professor Birgit Maixner at the NTNU University Museum.\n\nMaixner is an archaeologist who studies bead production during the Iron Age, a period that includes the Viking Age. In her spare time, she examines old bead finds from the museum's collections. She was very surprised when she saw what the grave from Uthaug contained. The findings are published in LEIZA Journal of Archaeology.\n\nPieces of glass from the grave.\nRaw glass from the grave at Uthaug. Credit: Birgit Maixner, NTNU University Museum\n\nThe 'blue period'\n\"I discovered that several of the glass objects registered as beads were in fact raw glass. Among them were Roman glass mosaic pieces, known as tesserae. Items like these have never been found this far north before,\" says Maixner.\n\nThe raw glass included blue, white, red and yellow pieces. A blue glass thread was also found in the grave. These were typical raw materials used in Scandinavian glass bead production during the eighth century.\n\nThis is referred to as the \"blue period\" in archaeology because the characteristic beads from this time were blue, often featuring intricate patterns in red and white.\n\nIn Scandinavia we only know of this type of bead production at two established trading sites in the south\nRibe in Denmark and Åhus in southern Sweden.\n\"However the finds in the grave suggest that glass beads were being produced in central Norway during 8th century\"says Maixner",
+    "key_points": [
+      "Items filed as beads were raw glass for bead-making.",
+      "A pregnant sheep in the grave points to a spring burial."
+    ],
+    "action": "",
+    "links": [
+      {
+        "title": "Phys.org: Pregnant sheep, Roman glass and a belt",
+        "url": "https://phys.org/news/2026-12-pregnant-sheep-roman-glass-belt.html",
+        "short": "https://t.co/bjmihh0d9w"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2138161534446747879",
+    "url": "https://x.com/InsightNingbo/status/2138161534446747879",
+    "author": {
+      "name": "Insight Ningbo",
+      "handle": "InsightNingbo"
+    },
+    "posted_at": "2026-12-30T06:33:29.000Z",
+    "saved_at": "2026-12-31T08:40:00+09:00",
+    "topic": "history",
+    "shelf_life": "evergreen",
+    "tldr": "People lived off the sea at Ningbo 10,000 years ago",
+    "summary": "Finds at the Yunhu site show people at what is now Ningbo, a top world port, lived off the sea 10,000 years ago; it is named one of China's top 10 archaeology stories of 2026.",
+    "text": "Today, Ningbo is home to one of the world's busiest ports. Evidence from the Yunhu site shows that people here were already living off the sea 10,000 years ago. The discovery has been named one of China's top 10 archaeology stories of 2026. https://t.co/aUooUlq61I",
+    "key_points": [],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HaxF7E2a0AACxjj.jpg",
+        "link": "https://t.co/aUooUlq61I"
+      }
+    ]
+  },
+  {
+    "id": "2138352640723501080",
+    "url": "https://x.com/Waltika/status/2138352640723501080",
+    "author": {
+      "name": "Walter Wartenweiler ✨",
+      "handle": "Waltika"
+    },
+    "posted_at": "2026-12-30T19:12:52.000Z",
+    "saved_at": "2026-12-31T08:40:00+09:00",
+    "topic": "economics",
+    "shelf_life": "evergreen",
+    "tldr": "Swiss National Bank paper sketches quantum money that needs approval",
+    "summary": "A Swiss National Bank research paper on quantum money, safe from forgery by physics, admits the central bank would see payments live and payments would stop if verification failed.",
+    "text": "What if the central bank had to approve every payment you make? That's the setup in a research paper published by the Swiss National Bank on 28 December about quantum money, digital money protected against counterfeiting by the laws of physics. The authors admit it themselves: the central bank would observe payment activity in real time, the design would be less private than cash, and if the verification system went down, payments would stop entirely. This is research, not a launch. But now is the time to set the condition: public money that can't work offline is no substitute for cash. Ordinary banknotes never ask anyone for permission.",
+    "key_points": [
+      "It is research, not a launch.",
+      "The writer argues public money must work offline like cash."
+    ],
+    "action": "",
+    "links": [],
+    "media": []
+  },
+  {
+    "id": "2138379599130288349",
+    "url": "https://x.com/WilliamWallace/status/2138379599130288349",
+    "author": {
+      "name": "William A. Wallace, Ph.D.",
+      "handle": "WilliamWallace"
+    },
+    "posted_at": "2026-12-30T21:00:00.000Z",
+    "saved_at": "2026-12-31T08:40:00+09:00",
+    "topic": "health",
+    "shelf_life": "evergreen",
+    "tldr": "A month without alcohol cut blood pressure in heavy drinkers",
+    "summary": "In a non-randomized study, 94 heavy-drinking adults who quit for a month saw median systolic pressure fall from 136 to 125; trials suggest the effect is strongest above two drinks a day.",
+    "text": "A month without alcohol came with a clear drop in blood pressure among healthy adults who drank well above low-risk levels.\n\nIn the study, 94 adults quit for a month and 47 kept drinking. Median systolic blood pressure fell from 136 to 125 mm Hg in the month off and went from 121 to 122 mm Hg in those who kept drinking. Insulin resistance, a liver enzyme and body weight also improved in those who quit.\n\nA meta-analysis of 36 trials found that cutting back lowered blood pressure mainly in people who drank more than two drinks a day.\n\nIn a separate trial, about 40 grams of alcohol a day from red wine or beer raised systolic blood pressure compared with abstinence, while dealcoholized red wine did not.\n\nThe month-off study was not randomized, and the people who quit started with higher readings, so part of the drop could reflect that difference.\n\nReferences:\n1. Mehta G, et al. BMJ Open. 2018;8(5):e020673.\n2. Roerecke M, et al. Lancet Public Health. 2017;2(2):e108-e120.\n3. Zilkens RR, et al. Hypertension. 2005;45(5):874-879.",
+    "key_points": [
+      "The study was not randomized, so part of the drop may reflect who quit."
+    ],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HaySrtjXwAAFLSa.jpg"
+      }
+    ]
+  },
+  {
+    "id": "2138201044689862815",
+    "url": "https://x.com/Yuji_48/status/2138201044689862815",
+    "author": {
+      "name": "Yuji Shibasaki＠Photo",
+      "handle": "Yuji_48"
+    },
+    "posted_at": "2026-12-30T09:10:29.000Z",
+    "saved_at": "2026-12-31T08:40:00+09:00",
+    "topic": "culture",
+    "shelf_life": "evergreen",
+    "tldr": "埼玉から超望遠で撮った日の出前のスカイツリー",
+    "summary": "埼玉県から超望遠レンズで撮った、日の出前の東京スカイツリー。",
+    "text": "埼玉県から超望遠レンズで撮る、日の出前の東京スカイツリー。 https://t.co/PRDYuPQjYT",
+    "key_points": [],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HaxqgW5aYAAwYeK.jpg",
+        "link": "https://t.co/PRDYuPQjYT"
+      }
+    ]
   }
 ]

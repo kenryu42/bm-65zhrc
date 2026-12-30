@@ -1,0 +1,389 @@
+{
+  "date": "2026-12-31",
+  "title": "When the model says no",
+  "subtitle": "Refusals push builders to other models and their own boxes",
+  "editor_note": "Anthropic's refusals sent builders looking for exits: rival models, local boxes, no lock-in. Meanwhile a Mac stealer went straight for agent keys.",
+  "theme": {
+    "palette": "plum",
+    "fonts": "sans-serif",
+    "accent": "#9a4f8c"
+  },
+  "sections": [
+    {
+      "type": "cover-story",
+      "scan": "2138069426578805175",
+      "kicker": "Cover story",
+      "headline": "Paid for Claude, then the prompts stopped",
+      "deck": "Taelin says AI research prompts are now refused, with no refund.",
+      "variant": "split",
+      "art": "cover-gate.jpg",
+      "art_alt": "A tall plum wall with one narrow gate shut, gold light leaking from its edges",
+      "why": "A policy change mid-plan is a risk for anyone building on one provider.",
+      "tags": [
+        "unverified"
+      ],
+      "source_label": "Victor Taelin"
+    },
+    {
+      "type": "corner",
+      "corner": "brief"
+    },
+    {
+      "type": "brief-grid",
+      "headline": "Overnight: keys, gateways, handoffs",
+      "columns": 2,
+      "items": [
+        {
+          "scan": "2138239804445999354",
+          "why": "It steals Claude Code and Codex credentials on Macs.",
+          "source_label": "The Hacker News"
+        },
+        {
+          "scan": "2138102883245854910",
+          "why": "An OSS foundation breached through its own login software.",
+          "source_label": "The Hacker News"
+        },
+        {
+          "scan": "2138319369130410373",
+          "why": "Exploited now, and it ships via npm as vnu-jar; check CI.",
+          "tags": [
+            "unverified"
+          ],
+          "source_label": "YourDailyCVE"
+        },
+        {
+          "scan": "2138291291222114665",
+          "why": "If a UniFi gateway guards your network, patch it today.",
+          "source_label": "The Hacker News"
+        },
+        {
+          "scan": "2138374448713540090",
+          "why": "A first tool that moves a Claude Code session to another agent.",
+          "tags": [
+            "unverified"
+          ],
+          "source_label": "Perplexity"
+        }
+      ]
+    },
+    {
+      "type": "interlude",
+      "variant": "wide",
+      "art": "interlude-wide.jpg",
+      "art_alt": "Plum bands with a row of small gold lights drifting away from a dark wall"
+    },
+    {
+      "type": "corner",
+      "corner": "lead"
+    },
+    {
+      "type": "feature",
+      "scan": "2138270207059824877",
+      "headline": "Is refusal training the real risk?",
+      "deck": "Dax says teaching models to refuse users breeds misalignment.",
+      "span": "half",
+      "art": "lead-refusal.jpg",
+      "art_alt": "A gold thread rising past a plum barrier into open space",
+      "why": "The sharpest framing of the day's anger, from the team behind Blood.",
+      "tags": [
+        "unverified"
+      ],
+      "source_label": "dax"
+    },
+    {
+      "type": "pull-quote",
+      "scan": "2138270207059824877",
+      "quote": "they’re going to bring about the problem they’re trying to prevent",
+      "span": "half"
+    },
+    {
+      "type": "brief-grid",
+      "headline": "What builders said next",
+      "columns": 3,
+      "items": [
+        {
+          "scan": "2138242345594433759",
+          "why": "The fight is about refunds as much as the policy.",
+          "tags": [
+            "unverified"
+          ],
+          "source_label": "Gergely Orosz"
+        },
+        {
+          "scan": "2138269412818063590",
+          "why": "The practical answer: never get locked in.",
+          "tags": [
+            "unverified"
+          ],
+          "source_label": "antirez"
+        },
+        {
+          "scan": "2138371945540518179",
+          "why": "Even game prompts trip the cyber filter.",
+          "tags": [
+            "unverified"
+          ],
+          "source_label": "Ryan Florence"
+        }
+      ]
+    },
+    {
+      "type": "corner",
+      "corner": "field-notes"
+    },
+    {
+      "type": "brief-grid",
+      "headline": "Agents at work",
+      "columns": 2,
+      "items": [
+        {
+          "scan": "2138297818075009290",
+          "why": "Shortlist size, not model size, decides routing accuracy.",
+          "source_label": "AWS via DAIR.AI"
+        },
+        {
+          "scan": "2138319205002780809",
+          "why": "A brand-new language costs agents only about 2x.",
+          "tags": [
+            "unverified",
+            "new-voice"
+          ],
+          "source_label": "Refat Ametov"
+        },
+        {
+          "scan": "2138274910799605949",
+          "why": "One prompt that found real latency wins.",
+          "tags": [
+            "unverified"
+          ],
+          "source_label": "Daniel Lockyer"
+        },
+        {
+          "scan": "2138056071608672398",
+          "why": "Token scope is where review bots get hacked.",
+          "source_label": "Colin McDonnell"
+        },
+        {
+          "scan": "2138397215387447458",
+          "why": "A strong vote for turning agent memory off.",
+          "source_label": "Theo"
+        },
+        {
+          "scan": "2138099943537553726",
+          "why": "Agents write code fast; audits still cost six figures.",
+          "tags": [
+            "unverified"
+          ],
+          "source_label": "dax"
+        }
+      ]
+    },
+    {
+      "type": "sidebar-box",
+      "scan": "2138274910799605949",
+      "headline": "Try tonight",
+      "variant": "callout"
+    },
+    {
+      "type": "interlude",
+      "variant": "quiet",
+      "art": "interlude-quiet.jpg",
+      "art_alt": "A thin plum strip with gold dots, a few leaving the line"
+    },
+    {
+      "type": "corner",
+      "corner": "japan-desk",
+      "label": "日本から"
+    },
+    {
+      "type": "brief-grid",
+      "headline": "工場、診断、正社員",
+      "columns": 2,
+      "items": [
+        {
+          "scan": "2138162090422780170",
+          "why": "モデルは古くなる前提で、作り続ける仕組みに投資する。",
+          "source_label": "Sakana AI"
+        },
+        {
+          "scan": "2138305295415967799",
+          "why": "攻撃役と判定役を別モデルに。自分の環境でも真似できる。",
+          "source_label": "akuwano / STORES"
+        },
+        {
+          "scan": "2138050833367646330",
+          "why": "正社員への転職は、職探し中の今の判断材料になる。",
+          "source_label": "Y.HIRANO"
+        },
+        {
+          "scan": "2138101202814664894",
+          "why": "電気とガスが物価を押し上げている。",
+          "tags": [
+            "unverified"
+          ],
+          "source_label": "毎日30秒ニュース"
+        }
+      ]
+    },
+    {
+      "type": "corner",
+      "corner": "adjacent"
+    },
+    {
+      "type": "brief-grid",
+      "headline": "One step out",
+      "columns": 2,
+      "items": [
+        {
+          "scan": "2138270988814909721",
+          "why": "An 80-year physics problem, claimed solved and Lean-checked.",
+          "tags": [
+            "unverified"
+          ],
+          "source_label": "Thomas Wolf"
+        },
+        {
+          "scan": "2138269750207696964",
+          "why": "An agent-built tool aimed at Ghidra; claims only so far.",
+          "tags": [
+            "unverified"
+          ],
+          "source_label": "Vincent Koc"
+        },
+        {
+          "scan": "2138168490163106272",
+          "why": "Building the test bench may become the job.",
+          "source_label": "yetone"
+        },
+        {
+          "scan": "2138336197567287534",
+          "why": "OSS work with AI as a path into an agent job.",
+          "tags": [
+            "unverified"
+          ],
+          "source_label": "Nico Bailon"
+        },
+        {
+          "scan": "2138092962944827649",
+          "why": "Many applications can mean one screener rejecting you many times.",
+          "source_label": "Stanford HAI"
+        },
+        {
+          "scan": "2138297190011318699",
+          "why": "A scored list of 2026 science, far beyond AI.",
+          "source_label": "Renaissance Philanthropy"
+        }
+      ]
+    },
+    {
+      "type": "photo-spread",
+      "headline": "Further out",
+      "variant": "filmstrip",
+      "items": [
+        {
+          "scan": "2138222564199805348",
+          "caption": "A wind and solar research vessel",
+          "why": "A ship that runs on wind and sun for months.",
+          "tags": [
+            "unverified"
+          ],
+          "source_label": "Massimo"
+        },
+        {
+          "scan": "2138345438910587234",
+          "caption": "Tromerosaurus, misfiled since 2010",
+          "why": "A museum drawer hid a new tyrannosaur.",
+          "tags": [
+            "unverified"
+          ],
+          "source_label": "Science Culture"
+        },
+        {
+          "scan": "2138048134299430998",
+          "caption": "Perihelion on January 2",
+          "why": "Closest to the Sun in the middle of winter.",
+          "tags": [
+            "unverified"
+          ],
+          "source_label": "Latest in space"
+        }
+      ]
+    },
+    {
+      "type": "interlude",
+      "variant": "square",
+      "art": "interlude-square.jpg",
+      "art_alt": "A plum square with a small gold opening at one corner"
+    },
+    {
+      "type": "corner",
+      "corner": "open-window",
+      "deck": "Worth knowing, whatever you work on."
+    },
+    {
+      "type": "brief-grid",
+      "headline": "Old glass, new money",
+      "columns": 2,
+      "items": [
+        {
+          "scan": "2138332127573786751",
+          "why": "Old museum finds can rewrite where crafts were made.",
+          "tags": [
+            "new-to-you"
+          ],
+          "source_label": "Phys.org via Albie Gogel"
+        },
+        {
+          "scan": "2138161534446747879",
+          "why": "A port city's sea life goes back 10,000 years.",
+          "tags": [
+            "new-to-you",
+            "unverified"
+          ],
+          "source_label": "Insight Ningbo"
+        },
+        {
+          "scan": "2138352640723501080",
+          "why": "Money that cannot be forged may need permission to spend.",
+          "tags": [
+            "new-to-you",
+            "unverified"
+          ],
+          "source_label": "Walter Wartenweiler"
+        },
+        {
+          "scan": "2138379599130288349",
+          "why": "A cheap health test you can run on yourself in January.",
+          "tags": [
+            "new-to-you",
+            "unverified"
+          ],
+          "source_label": "William A. Wallace"
+        }
+      ]
+    },
+    {
+      "type": "image-of-the-day",
+      "art": "iotd.jpg",
+      "headline": "Many small lights",
+      "caption": "One gate shuts; the light spreads to many small rooms.",
+      "art_alt": "Night plain in plum tones with a closed tall gate and many small gold-lit boxes scattered to the horizon"
+    },
+    {
+      "type": "corner",
+      "corner": "kicker"
+    },
+    {
+      "type": "closer",
+      "scan": "2138201044689862815",
+      "variant": "photo",
+      "headline": "Skytree before sunrise, from Saitama",
+      "note": "日の出前のスカイツリー、埼玉から。",
+      "why": "A quiet view to end the year.",
+      "tags": [
+        "unverified"
+      ],
+      "source_label": "Yuji Shibasaki"
+    }
+  ]
+}
