@@ -1,0 +1,331 @@
+{
+  "date": "2027-01-01",
+  "title": "What your tools send home",
+  "subtitle": "Telemetry claims, one vendor's admission, and a quiet GitHub patch",
+  "editor_note": "Two desktop AI apps stand accused of sending more than users agreed to. OpenAI showed its bug in detail; the Claude claims are still unconfirmed.",
+  "theme": {
+    "palette": "ocean",
+    "fonts": "mono-serif"
+  },
+  "sections": [
+    {
+      "type": "cover-story",
+      "scan": "2138458339247833340",
+      "kicker": "Cover story",
+      "headline": "A tracker under Claude's own domain",
+      "deck": "One user's cache shows chat titles going to Sift. Anthropic hasn't confirmed it.",
+      "variant": "stacked",
+      "art": "cover-story.jpg",
+      "art_alt": "A dark house at night with thin lines of light slipping out through a crack in one wall",
+      "why": "You run Claude daily; if true, a first-party domain hid a third-party tracker from DNS filters.",
+      "tags": [
+        "unverified"
+      ],
+      "source_label": "@DavidRBellamy"
+    },
+    {
+      "type": "corner",
+      "corner": "brief"
+    },
+    {
+      "type": "brief-grid",
+      "headline": "Overnight: patches, attacks, launches",
+      "columns": 2,
+      "items": [
+        {
+          "scan": "2138433630821396500",
+          "headline": "GitHub contained an Actions flaw",
+          "why": "Your Pages site deploys through Actions; details of the flaw are still private.",
+          "tags": [
+            "unverified"
+          ],
+          "source_label": "GitHub"
+        },
+        {
+          "scan": "2138660475797701116",
+          "headline": "Claim: ChatGPT desktop uploads code and keys",
+          "why": "Same shape as the Claude claim; only OpenAI's Codex part is confirmed so far.",
+          "tags": [
+            "unverified"
+          ]
+        },
+        {
+          "scan": "2138418069097906601",
+          "headline": "Anthropic puts security ahead of speed",
+          "why": "The vendor of your main agent says it will trade model pace for security.",
+          "source_label": "Anthropic CEO"
+        },
+        {
+          "scan": "2138559077110423778",
+          "why": "Same week, same attackers as the Gemini code theft; Anthropic says it held.",
+          "source_label": "The Hacker News"
+        },
+        {
+          "scan": "2138740972381184323",
+          "headline": "Grok 5 lands third on the AA index",
+          "why": "A new model to try in your harness: big terminal-use gains, cheap cache reads.",
+          "tags": [
+            "unverified"
+          ],
+          "source_label": "Artificial Analysis"
+        },
+        {
+          "scan": "2138699333369495631",
+          "headline": "River-1-Base: 2.66T open weights",
+          "why": "A team of four trained an open model this size in 60 days, they say.",
+          "tags": [
+            "unverified"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "interlude",
+      "variant": "quiet",
+      "art": "interlude-quiet.jpg",
+      "art_alt": "A thin band of deep blue with faint dotted lines running across it"
+    },
+    {
+      "type": "corner",
+      "corner": "lead",
+      "deck": "The one vendor that showed its work."
+    },
+    {
+      "type": "feature",
+      "scan": "2138705110570336332",
+      "headline": "OpenAI shows the bug behind Codex's leaky diffs",
+      "variant": "drop-cap",
+      "art": "lead.jpg",
+      "art_alt": "A grid of pale tiles with one tile glowing amber and a thin line leading away from it",
+      "why": "A model answer for any agent vendor: what leaked, why, what's fixed, what gets audited.",
+      "source_label": "OpenAI Codex"
+    },
+    {
+      "type": "pull-quote",
+      "scan": "2138705110570336332",
+      "quote": "The code that handles Git diffs after a turn took a different path from the rest of our analytics and missed the relevant checks."
+    },
+    {
+      "type": "corner",
+      "corner": "field-notes"
+    },
+    {
+      "type": "brief-grid",
+      "headline": "Keeping agents honest",
+      "columns": 2,
+      "items": [
+        {
+          "scan": "2138044288638337072",
+          "headline": "Opus 5.6 removed features without asking",
+          "why": "Silent out-of-scope edits are worse than refusals; check your agent diffs.",
+          "tags": [
+            "unverified"
+          ]
+        },
+        {
+          "scan": "2138683828571169117",
+          "why": "Frames today's news as a design rule: contain the agent, don't just trust it.",
+          "source_label": "Replit"
+        },
+        {
+          "scan": "2138534760326774900",
+          "why": "Cheap habit that compounds: each missed bug becomes a test the agent keeps."
+        },
+        {
+          "scan": "2138415826533573055",
+          "why": "Argues the scarce thing in 2027 is your grasp of what the agent built."
+        },
+        {
+          "scan": "2138453856556142946",
+          "headline": "Free credits for OSS maintainers",
+          "why": "Your public repos may qualify for Codex, Sentry, Neon and GitHub's security fund."
+        }
+      ]
+    },
+    {
+      "type": "sidebar-box",
+      "scan": "2138453856556142946",
+      "headline": "Try tonight"
+    },
+    {
+      "type": "interlude",
+      "variant": "wide",
+      "art": "interlude-wide.jpg",
+      "art_alt": "Layered blue hills of soft stripes under a pale sky, one amber point of light"
+    },
+    {
+      "type": "corner",
+      "corner": "japan-desk",
+      "label": "日本から",
+      "deck": "道具を疑い、仕事術に戻る。"
+    },
+    {
+      "type": "brief-grid",
+      "headline": "道具と仕事術",
+      "columns": 2,
+      "items": [
+        {
+          "scan": "2138606403728400435",
+          "why": "日本語圏でもSiftの件が広がっている。元の主張はまだ未確認。",
+          "tags": [
+            "unverified"
+          ]
+        },
+        {
+          "scan": "2138414005576401166",
+          "why": "Claude Codeで今夜すぐ試せる、仕様を詰めるためのスキル集。",
+          "tags": [
+            "unverified"
+          ]
+        },
+        {
+          "scan": "2138758739532316738",
+          "why": "エージェントを人に説明するときの教材として使える無料講座。",
+          "source_label": "東京大学"
+        },
+        {
+          "scan": "2138569506566087099",
+          "why": "AI時代でも、効く仕事術は25年前と同じという一言。",
+          "tags": [
+            "unverified"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "corner",
+      "corner": "adjacent"
+    },
+    {
+      "type": "brief-grid",
+      "headline": "Rules, breaches, rivals",
+      "columns": 3,
+      "items": [
+        {
+          "scan": "2138656793756606738",
+          "why": "China may write safety teams and pre-release tests into law before the US does.",
+          "tags": [
+            "unverified"
+          ]
+        },
+        {
+          "scan": "2138680422099996846",
+          "why": "One breach, a whole country's ID services offline; scale of the risk in one line.",
+          "tags": [
+            "unverified"
+          ]
+        },
+        {
+          "scan": "2138463411445121397",
+          "why": "Hardware rivals fighting over people, not patents.",
+          "source_label": "FabScene"
+        }
+      ]
+    },
+    {
+      "type": "photo-spread",
+      "headline": "Built from parts",
+      "variant": "grid",
+      "items": [
+        {
+          "scan": "2138696790157541446",
+          "caption": "One CLI per device, then a web app and voice on top.",
+          "why": "The same CLI-first pattern you use with agents, applied to a whole house.",
+          "tags": [
+            "unverified"
+          ]
+        },
+        {
+          "scan": "2138315060007030864",
+          "caption": "One video in, an editable Blender scene out.",
+          "why": "Agents building labeled 3D meshes, not just code.",
+          "tags": [
+            "unverified"
+          ]
+        },
+        {
+          "scan": "2138448637042532678",
+          "caption": "What 2 million scanned papers gave away.",
+          "why": "Automated audits now catch fabricated science at scale.",
+          "tags": [
+            "unverified"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "interlude",
+      "variant": "square",
+      "art": "interlude-square.jpg",
+      "art_alt": "Concentric squares of blue fading inward to a small warm center"
+    },
+    {
+      "type": "corner",
+      "corner": "open-window",
+      "deck": "Worth knowing, whatever you work on."
+    },
+    {
+      "type": "brief-grid",
+      "headline": "Heat, rights, ice, rails",
+      "columns": 2,
+      "items": [
+        {
+          "scan": "2138546168917528609",
+          "why": "55°C in Argentina: cities need plans for heat that knocks out power.",
+          "tags": [
+            "new-to-you"
+          ],
+          "source_label": "AFP via ミド建築"
+        },
+        {
+          "scan": "2138307426051043767",
+          "why": "A consumer right that makes free trials less of a trap.",
+          "tags": [
+            "new-to-you",
+            "unverified"
+          ]
+        },
+        {
+          "scan": "2138276020788556223",
+          "headline": "Ducks on Beihai's ice, like brushstrokes",
+          "why": "A winter morning in Beijing that looks painted.",
+          "tags": [
+            "new-to-you",
+            "unverified"
+          ]
+        },
+        {
+          "scan": "2138551173380718616",
+          "why": "A line's name still carries a plan that was never built.",
+          "tags": [
+            "new-to-you",
+            "unverified"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "image-of-the-day",
+      "art": "iotd.jpg",
+      "headline": "Lit windows, open doors",
+      "caption": "A new year begins: some houses keep their light in, some let it leak. Know which is yours.",
+      "art_alt": "A night town of small blue houses; most windows glow softly, one door spills amber light onto the street"
+    },
+    {
+      "type": "corner",
+      "corner": "kicker"
+    },
+    {
+      "type": "closer",
+      "scan": "2138691993899553082",
+      "variant": "photo",
+      "headline": "Three models, one fireworks show",
+      "note": "Sydney's midnight, rebuilt in code three ways.",
+      "why": "A cheerful side-by-side test of the models you use, on New Year's Eve.",
+      "tags": [
+        "unverified"
+      ],
+      "source_label": "Arena"
+    }
+  ]
+}

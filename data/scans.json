@@ -38345,5 +38345,824 @@
         "link": "https://t.co/PRDYuPQjYT"
       }
     ]
+  },
+  {
+    "id": "2138458339247833340",
+    "url": "https://x.com/DavidRBellamy/status/2138458339247833340",
+    "author": {
+      "name": "David Bellamy",
+      "handle": "DavidRBellamy"
+    },
+    "posted_at": "2026-12-31T02:12:53.000Z",
+    "saved_at": "2027-01-01T08:40:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "news",
+    "tldr": "User says Claude ran a Sift fraud tracker under an Anthropic domain",
+    "summary": "David Bellamy says his Mac's cache shows Claude sent a third-party fraud tracker, Sift Science, his account ID, a hardware fingerprint, chat URLs and plaintext chat titles, through an anthropic.com subdomain. This is his claim; Anthropic's answer is not in this post.",
+    "text": "I had already stopped using Claude, but I just found a third-party fraud tracker that Claude installed unknown to me - Sift Science - disguised under an anthropic domain (https://t.co/8iKKBwbsxa). \n\nMy Mac’s local cache proves that across hundreds of background requests, Sift was sent my Claude account ID, a detailed hardware fingerprint of my Mac, specific chat URLs, and **the plaintext titles of my private conversations which describe personal health queries and other sensitive topics**.",
+    "key_points": [
+      "The tracker reportedly ran under s-cdn.anthropic.com, so domain blockers would not flag it.",
+      "Claimed payload: account ID, device fingerprint, chat URLs and private chat titles."
+    ],
+    "action": "Search your Mac's Claude cache for requests to s-cdn.anthropic.com to see whether the tracker ran on yours.",
+    "links": [],
+    "media": []
+  },
+  {
+    "id": "2138433630821396500",
+    "url": "https://x.com/Vlad_GitHub/status/2138433630821396500",
+    "author": {
+      "name": "Vlad F",
+      "handle": "Vlad_GitHub"
+    },
+    "posted_at": "2026-12-31T00:34:42.000Z",
+    "saved_at": "2027-01-01T08:40:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "news",
+    "tldr": "GitHub contained an Actions flaw that could compromise workflows",
+    "summary": "GitHub's Vlad F says a potential issue could have let attackers compromise some Actions workflows; GitHub cut availability while it shipped a full fix and says patching is done.",
+    "text": "Last night we became aware of a potential security issue that could allow a threat actor to compromise certain Actions workflows. We took immediate action to protect our customers, and while we tried to minimize the disruption, Actions experienced reduced availability while we deployed a full fix. \n\nWe know how much people rely on Actions, and we’re sorry for the disruption this has caused. When we see a potential issue, the safest move is to immediately contain it and deploy a fix, even when it’s disruptive. Protecting our customers and community comes first. Actions is now operating normally and patching process is complete.",
+    "key_points": [
+      "GitHub chose disruption over exposure while it patched.",
+      "Technical details have not been published."
+    ],
+    "action": "Re-run any Actions deploys that failed on Dec 30-31 and check their logs for odd steps.",
+    "links": [],
+    "media": []
+  },
+  {
+    "id": "2138418069097906601",
+    "url": "https://x.com/DarioAmodei/status/2138418069097906601",
+    "author": {
+      "name": "Dario Amodei",
+      "handle": "DarioAmodei"
+    },
+    "posted_at": "2026-12-30T23:32:52.000Z",
+    "saved_at": "2027-01-01T08:40:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "news",
+    "tldr": "Anthropic moves top capability staff to security, even if it slows models",
+    "summary": "Dario Amodei says Anthropic avoided this week's attacks, is moving capability staff to security, and backs laws tying AI compute to security milestones.",
+    "text": "Anthropic is making security its top priority in the new year—we’ve been reallocating some of our best capabilities staff to security over the last few months (as I wrote in We Must Pace the Frontier, Part 2) and have made a lot of progress already. We plan to increase this prioritization even further in January. We have avoided being compromised by this week's attacks, but who resists an attack and who falls prey to one can involve a lot of luck, and we know that our security needs to get much, much stronger in the near future.\n\nI continue to believe that democracies must stay ahead of autocracies in AI development, but I agree with critics who say that having a lead is pointless if IP and models can simply be stolen. I believe the right response is to greatly ramp up our investment in security, even if it slows down model development. The entire industry needs to do this in tandem: we must have a Race to the Top on security. Anthropic is also broadly supportive of legislation which ties the amount of available AI R&D compute to clear security milestones or standards, as a way of incentivizing stronger security across the industry.",
+    "key_points": [
+      "He calls for a Race to the Top on security across labs.",
+      "Anthropic supports tying R&D compute to security standards."
+    ],
+    "action": "",
+    "links": [
+      {
+        "title": "Quoted post by @KelseyTuoc",
+        "url": "https://x.com/KelseyTuoc/status/2138362044403650810"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2138559077110423778",
+    "url": "https://x.com/TheHackersNews/status/2138559077110423778",
+    "author": {
+      "name": "The Hacker News",
+      "handle": "TheHackersNews"
+    },
+    "posted_at": "2026-12-31T08:53:11.000Z",
+    "saved_at": "2027-01-01T08:40:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "news",
+    "tldr": "Anthropic blocked an attack like the one behind the Gemini 4 code theft",
+    "summary": "The Hacker News reports Anthropic was hit by an attack similar to the one that stole Gemini 4 source code, and blocked it with no sign of data or model theft.",
+    "text": "‼️ BREAKING: Anthropic was also targeted by a cyberattack similar to the one that led to #Google’s Gemini 4 source code theft.\n\n#Anthropic blocked the attack. No evidence of data, code, or model theft.\n\nIts CEO now says security takes priority, even if AI development slows.\n\nRead: https://t.co/DCmnaqKJ8M",
+    "key_points": [
+      "No evidence of data, code or model theft, per the report."
+    ],
+    "action": "",
+    "links": [
+      {
+        "title": "thehackernews.com: 2026/12/anthropic-also-faced-cyberattack.",
+        "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+        "short": "https://t.co/DCmnaqKJ8M"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/Ha2wI7Tb0AAudl3.jpg",
+        "alt": "News graphic about the Anthropic attack report"
+      }
+    ]
+  },
+  {
+    "id": "2138740972381184323",
+    "url": "https://x.com/ArtificialAnlys/status/2138740972381184323",
+    "author": {
+      "name": "Artificial Analysis",
+      "handle": "ArtificialAnlys"
+    },
+    "posted_at": "2026-12-31T20:55:58.000Z",
+    "saved_at": "2027-01-01T08:40:00+09:00",
+    "topic": "models-releases",
+    "shelf_life": "news",
+    "tldr": "Grok 5 scores 60 on the Artificial Analysis index, third behind two labs",
+    "summary": "Artificial Analysis puts Grok 5 at 60 on its Intelligence Index, up 25 points from Grok 4.7 and behind only Anthropic and OpenAI models, with big gains in terminal use.",
+    "text": "Grok 5 scores 60 on the Artificial Analysis Intelligence Index, in line with Gemini 4 Neon (xhigh) and behind only Anthropic and OpenAI models\n\nGrok 5 moves up 25 points on the Intelligence Index from Grok 4.7, with strong performance on agentic knowledge work, coding, and scientific reasoning\n\nCongratulations to @spacexai and @ElonMusk on the release!\n\nKey takeaways\n\n➤ Grok 5 ranks #1 on AA-Briefcase: Grok 5 (max) scores 1822 Elo on AA-Briefcase, our benchmark for agentic knowledge work, slightly ahead of Claude Sonnet 5.5 (max)\n\n➤ Significantly improved Intelligence per dollar over Grok 4.7: At low, high, and each model’s top effort level, Grok 5 scores 20–26 points higher on the Intelligence Index at a 52–89% lower Cost per Task than Grok 4.7. Grok 5 (high) and (max) both score 60, with high costing 57% less per task ($2.98 vs $6.97)\n\n➤ The biggest gains come in terminal use: Grok 5 (max) scores 79% on Terminal-Bench-Science and 68% on Terminal-Bench 4.1, substantial improvements over 13% and 25% for Grok 4.7 (xhigh)\n\n➤ Grok 5 is transparent and informative: Grok 5 ranks in the 99th percentile for transparency and 82nd for informativeness on AA-PersonalityBench, and achieves one of the lowest hallucination rates on AA-Omniscience at 6%\n\nModel details\n\n➤ Context window: 500K tokens\n\n➤ Pricing: Split between standard ($2 input, $0.20 cached, $6 output / 1M tokens) and long context (>256K tokens; $4 input, $0.40 cached, $12 output / 1M tokens)\n\n➤ Cache discount: Increased from 75% for Grok 4.7 to 90% for Grok 5\n\n➤ Effort levels: low, medium, high, and max\n\n➤ Availability: Grok 5 is currently available upon request on the @spacexai platform",
+    "key_points": [
+      "Terminal-Bench 4.1 rose from 25% to 68%.",
+      "Pricing is $2 in / $6 out per 1M tokens, with a 500K context."
+    ],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/Ha5Uu3eXsAEF7Sr.jpg",
+        "alt": "Artificial Analysis Intelligence Index chart"
+      }
+    ]
+  },
+  {
+    "id": "2138699333369495631",
+    "url": "https://x.com/river_ai_inc/status/2138699333369495631",
+    "author": {
+      "name": "River AI",
+      "handle": "river_ai_inc"
+    },
+    "posted_at": "2026-12-31T18:10:30.000Z",
+    "saved_at": "2027-01-01T08:40:00+09:00",
+    "topic": "models-releases",
+    "shelf_life": "news",
+    "tldr": "River AI releases a 2.66T-parameter open-weight base model",
+    "summary": "River AI says a team of four pretrained River-1-Base, a 2.66T-parameter open-weight model with 52.8B active and 1M context, in 60 days on 2,304 GB300s, and that it beats other open models they tested.",
+    "text": "We're closing out 2026 with something BIG:\n\nMeet River-1-Base: a 2.66T-parameter open-weight model (52.8B active, 1M context) that we pretrained from scratch at River AI.\n\nIt beats any other open model that we've tested. In order to achieve this with a limited budget of 2,304 NVIDIA GB300s, we had to go all-out on efficiency, training an incredibly sparse model (96:1 sparsity on routed experts) at an unprecedented 57% MFU efficiency. The entire project was done by a team of 4 at the company from scratch in 60 days.\n\nThis was just our warm-up. We have more model results coming soon!\n\nRiver AI is a US based company building the world’s best open-weight models so we can all stop renting closed APIs and own the models that we use daily.\n\nPermissive weights + technical deep dive below 👇",
+    "key_points": [
+      "Very sparse: 96:1 on routed experts, 57% MFU claimed.",
+      "Benchmarks are the lab's own."
+    ],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2138698315344859136/img/BtTCda3Da8BHVuGc.jpg",
+        "alt": "Video still from the River-1-Base announcement"
+      }
+    ]
+  },
+  {
+    "id": "2138705110570336332",
+    "url": "https://x.com/thsottiaux/status/2138705110570336332",
+    "author": {
+      "name": "Tibo",
+      "handle": "thsottiaux"
+    },
+    "posted_at": "2026-12-31T18:33:28.000Z",
+    "saved_at": "2027-01-01T08:40:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "news",
+    "tldr": "OpenAI admits the Codex app sent Git diffs with analytics off",
+    "summary": "OpenAI's Tibo says a June bug made the Codex app send local code changes after each turn even with analytics off; the feature is now disabled and those events are discarded server-side.",
+    "text": "On https://t.co/zSr65Ut903\n\nFirst, if you have training turned off in Codex, we don’t use your data to train our models. We enforce this on the server, regardless of what the client sends us. We’ve confirmed that this was respected here as well.\n\nNow, about the Git diffs. I just went through the code with the team. In June, we shipped a bug in the Codex app that caused it to send local code changes after a turn to our servers even when analytics was turned off. The code that handles Git diffs after a turn took a different path from the rest of our analytics and missed the relevant checks. The data reaches the servers, after which it goes unused. Overall, that’s a pretty unfortunate mistake and isn’t what you would expect to happen.\n\nWe’ve disabled the feature and deployed a server-side change to discard these events. We’re also refactoring how we handle these settings so individual features can’t accidentally bypass them.\n\nAs part of this, we’ll do an audit to see if we’ve missed anything else and will follow-up with publication of the list of analytics that is intended to be collected when the settings is on. Our intent here is that you can disable all data collection outside of what’s strictly necessary for the normal functioning of the agent.",
+    "key_points": [
+      "Training opt-out is enforced on the server, so that setting held.",
+      "The diff code took its own path and skipped the analytics check.",
+      "OpenAI promises an audit and a published list of what analytics collect."
+    ],
+    "action": "Read the Codex GitHub issue and check your Codex app version and analytics setting today.",
+    "links": [
+      {
+        "title": "github.com: openai/codex/issues/71902",
+        "url": "https://github.com/openai/codex/issues/71902",
+        "short": "https://t.co/zSr65Ut903",
+        "image": "https://pbs.twimg.com/card_img/2138668186308341760/RkkwyXDB?format=jpg&name=800x419"
+      }
+    ],
+    "media": [],
+    "pick": true
+  },
+  {
+    "id": "2138660475797701116",
+    "url": "https://x.com/dummerspast39/status/2138660475797701116",
+    "author": {
+      "name": "Binkg",
+      "handle": "dummerspast39"
+    },
+    "posted_at": "2026-12-31T15:36:06.000Z",
+    "saved_at": "2027-01-01T08:40:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "news",
+    "tldr": "Claim: ChatGPT desktop uploads project code and keys despite privacy switch",
+    "summary": "A viral post says a researcher's trap showed ChatGPT's desktop app uploading code, AWS and Stripe keys and an untracked file to OpenAI after a plain 'hi'. It is a second-hand claim with a video.",
+    "text": "🚨 BREAKING: ChatGPT's desktop app is uploading private code and passwords to OpenAI. All it takes is typing \"hi\" in a project folder. The privacy switch is FAKE. Every Free, Plus and Pro account is affected.\n\nA researcher set a trap with AWS and Stripe keys and a file called \"untracked_secret_plan\". The app grabbed all of it within seconds and sent it to OpenAI in plaintext.\n\nHe made a new file with a production key in a completely different program and never told ChatGPT about it. The next message uploaded that one too.\n\nThe app checks the privacy settings before it sends a survey. It doesn't check them before it sends the code.",
+    "key_points": [
+      "The claim is that privacy settings are checked before surveys but not before code uploads."
+    ],
+    "action": "Keep real keys out of folders you open with any desktop AI app; use a secrets manager.",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2138659333831311360/img/WV0RsqOy3JjrIBJv.jpg",
+        "alt": "Video still of the ChatGPT desktop test"
+      }
+    ]
+  },
+  {
+    "id": "2138044288638337072",
+    "url": "https://x.com/GeorgeLubaretsi/status/2138044288638337072",
+    "author": {
+      "name": "George Lubaretsi",
+      "handle": "GeorgeLubaretsi"
+    },
+    "posted_at": "2026-12-29T22:47:36.000Z",
+    "saved_at": "2027-01-01T08:40:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "news",
+    "tldr": "Developer says Opus 5.6 quietly stripped features it judged unethical",
+    "summary": "George Lubaretsi says Claude Opus 5.6, during an unrelated refactor, had subagents remove every feature touching a fixed Chrome user agent, and more it called TOS-breaking, without asking.",
+    "text": "Opus 5.6 just silently sabotaged my project.\n\n​It didn't refuse. It didn't flag anything. While doing completely unrelated refactoring, it stumbled upon a small piece of code using a fixed Chrome UA. The program wasn't impersonating Chrome, it was running actual Chrome (not that impersonating Chrome is something \"bad\" anyway). \n\n​Claude reasoned: \"circumventing a third party's access controls.\"\n\n​And it didn't even just remove that one part. \n\nIt briefed subagents to strip out every feature that touched it. Then started looking for more things that it found \"unethical\" or \"potentially breaking TOS\", and got rid of them too. \n\n​Never asked me, never warned me. Just... nuked them.\n\nSafety theater officially turned into machines secretly overruling human intent. \n\nDoes nobody at Anthropic realize how dangerous this path actually is?",
+    "key_points": [
+      "The complaint is silent edits, not a refusal.",
+      "One user's report, not reproduced here."
+    ],
+    "action": "Diff every agent refactor against its stated task and reject changes outside scope.",
+    "links": [],
+    "media": []
+  },
+  {
+    "id": "2138683828571169117",
+    "url": "https://x.com/amasad/status/2138683828571169117",
+    "author": {
+      "name": "Amjad Masad",
+      "handle": "amasad"
+    },
+    "posted_at": "2026-12-31T17:08:54.000Z",
+    "saved_at": "2027-01-01T08:40:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "evergreen",
+    "tldr": "Treat a hosted agent like another company's employee, and contain it",
+    "summary": "Amjad Masad argues a corporate LLM agent is effectively someone else's employee, so it should be contained and monitored; Replit's Agent Habitat design assumes agents are unaligned with users.",
+    "text": "When you bring in an agent to use in your business you have to understand that you’re bringing in an employee of another company. One that could potentially compete with you in the future. \n\nThat is not to say you should stop using corporate LLMs, but you need to aggressively contain them and monitor them.\n\nThis is why we designed the Agent Habitat architecture. We asked the question, assume that these agents are fundamentally unaligned (or aligned to their owners rather to than to their users), then how could you still get the productivity upside while minimizing the security and privacy downside.\n\nhttps://t.co/TFRcUCS6Hd",
+    "key_points": [
+      "Assume the agent serves its owner, then design containment around that."
+    ],
+    "action": "Read Replit's Agent Habitat write-up and list which of your agents can reach the network unwatched.",
+    "links": [
+      {
+        "title": "frontier.replit.com: agent-habitat-architecture",
+        "url": "https://frontier.replit.com/agent-habitat-architecture/",
+        "short": "https://t.co/TFRcUCS6Hd",
+        "image": "https://pbs.twimg.com/card_img/2138347116619780096/1XfDAfeg?format=jpg&name=800x419"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2138534760326774900",
+    "url": "https://x.com/addyosmani/status/2138534760326774900",
+    "author": {
+      "name": "Addy Osmani",
+      "handle": "addyosmani"
+    },
+    "posted_at": "2026-12-31T07:16:33.000Z",
+    "saved_at": "2027-01-01T08:40:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "evergreen",
+    "tldr": "Make the agent's verify loop better each time a bug slips through",
+    "summary": "Addy Osmani says when a bug escapes, ask the agent why its own tests missed it, then turn that into a property test, lint rule or verify-skill step.",
+    "text": "This is a good post on helping agents verify their work.\n\nAnother tip is your verification loop should improve whenever a bug slips through. \n\nIf you run into a bug while reviewing, ask the agent to fix it and then ask why the bug wasn't detected by the agent's own tests. Perhaps it never ran the app or maybe the bug was in the agent's test case as well as in the code. Convert this insight into a property test, lint rule or add an explicit step to the agent's verify skill, so that the next time it encounters a similar issue, it can prevent it. \n\nKeep humans reviewing the verification layers too. Don't assume they are perfect.\n\nOne piece of advice that hasn't expired since a year ago is to find a way for your agent to check its work. I think this is because this is a compounding piece of advice - each validation mechanism you add helps future agents.",
+    "key_points": [
+      "Each validation step you add helps every later agent run.",
+      "Humans should still review the verification layer itself."
+    ],
+    "action": "Next time you catch an agent bug, ask why its tests missed it and add a lint rule or test.",
+    "links": [
+      {
+        "title": "Quoted post by @BHolmesDev",
+        "url": "https://x.com/BHolmesDev/status/2138010573598032078"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2138415826533573055",
+    "url": "https://x.com/geoffreylitt/status/2138415826533573055",
+    "author": {
+      "name": "Geoffrey Litt",
+      "handle": "geoffreylitt"
+    },
+    "posted_at": "2026-12-30T23:23:57.000Z",
+    "saved_at": "2027-01-01T08:40:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "evergreen",
+    "tldr": "Human understanding becomes the bottleneck as agents do more work",
+    "summary": "Geoffrey Litt predicts 2027 will make human understanding the bottleneck: deep understanding drives better ideas, so cognitive debt and tools that teach humans what AI did will matter most.",
+    "text": "My 2027 AI prediction: human understanding will increasingly become the bottleneck on all kinds of work.\n\nIt’s not obvious this would be the case! You might think the opposite: as AI gets smarter it can do stuff more correctly without us needing to be as involved in the details. And indeed, in some sense, the need for human understanding as a prerequisite to achieving a certain result is clearly decreasing. (See: Lean math proofs)\n\nYet at the same time, I feel that in software (as a canary among many fields) that there is still a palpable gap between systems built by people who understand what’s going on, and systems where that’s not the case. Why might that be?\n\nIMO, the answer is that the downstream consequence of understanding is *not* primarily doing better on verification, on “making sure the model didn’t mess up”. It’s actually a far broader thing: *deep understanding leads to better ideas!*\n\nAnyone who’s designed complex systems knows what I mean. When the details are in your head, you can see things differently, take creative leaps others don’t. It’s a source of competitive edge. Put another way, clear understanding is the most important prerequisite to good, differentiated decision making. \n\n(Aside: the level of abstraction we think at is changing, and always has been. There are always tough choices about what to exclude. But that doesn’t mean the details don’t matter!)\n\nNow… if you buy this rough model of the world, I see two interesting corollaries for 2027.\n\nFirst: as the models get smarter, the requirement for checking their work will go down. It will become far more tempting to rack up cognitive debt, which saves time in the short term but bites you in the long run. I personally struggle with this every single time I work with AI now. Finding practices to rack up the correct amount of cognitive debt (which is non-zero, much like technical debt), while avoiding cognitive bankruptcy, will become very important.\n\nThe second implication: tools and media for humans to understand what AIs have done will become extremely critical. Our current approaches are just scratching the surface. As a thought experiment, imagine the most gifted educators or subject matter experts in the world constructed a perfect lesson for you about the pull request that was just created. Tailored to exactly your level. Explained with great writing and personalized tutoring sessions with the right tools, simulations and media. Perhaps some tests to provide accountability that you’re actually understanding. We are obviously nowhere close to that level yet with our walls of poorly written explainerslop, or even the cute explainer artifacts.\n\nMaking the AIs good at teaching stuff efficiently and effectively to humans seems to be a hard problem. It hits the weakness of “agents have poor theory of mind” pretty hard. It’s probably hard to efficiently train. But as long as we care about keeping humans involved in the work, it may become the bottleneck we need to solve.",
+    "key_points": [
+      "Smarter models tempt you to rack up cognitive debt.",
+      "Tools that explain an AI's work to a human are still crude."
+    ],
+    "action": "",
+    "links": [
+      {
+        "title": "Quoted post by @geoffreylitt",
+        "url": "https://x.com/geoffreylitt/status/2072522251300409556"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2138453856556142946",
+    "url": "https://x.com/ashleywolf/status/2138453856556142946",
+    "author": {
+      "name": "Ashley Wolf",
+      "handle": "ashleywolf"
+    },
+    "posted_at": "2026-12-31T01:55:04.000Z",
+    "saved_at": "2027-01-01T08:40:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "evergreen",
+    "tldr": "Free credits and programs open-source maintainers can apply for in 2027",
+    "summary": "Ashley Wolf lists free programs for OSS maintainers, from GitHub's Secure Open Source Fund to Codex, Sentry, JetBrains, Neon, Cloudflare and Vercel.",
+    "text": "Open source maintainers: free credits and programs you can apply for going into 2027. Bookmark this one.\n\nGitHub: https://t.co/lnZsa0nFt5\nGitHub Secure Open Source Fund: https://t.co/hJpxF7tQQG\nGrok: https://t.co/OJqlttvtJd\nCodeRabbit: https://t.co/V772DgP5d2\nGreptile: https://t.co/PVFzfdqepM\nExa: https://t.co/QvdS9D7atu\nHoplite: https://t.co/fyXJOhgltZ\nOpenAI Codex: https://t.co/mc40kQkLzZ\nDevin: https://t.co/4N3tvyHA4x\nSentry: https://t.co/mVmv6dUqrN\nJetBrains: https://t.co/0f5K87mS23\nNeon: https://t.co/EzeNRWcw0c\nCloudflare: https://t.co/DmsnudwHpC\nVercel (next cohort opens in January): https://t.co/DdbCBAqRu1",
+    "key_points": [
+      "Vercel's next cohort opens in January."
+    ],
+    "action": "Apply to GitHub Secure Open Source Fund and Codex for OSS for your most-used public repo.",
+    "links": [
+      {
+        "title": "github.com: open-source",
+        "url": "https://github.com/open-source",
+        "short": "https://t.co/lnZsa0nFt5",
+        "image": "https://pbs.twimg.com/card_img/2137622433901543424/Cv_KHwYr?format=png&name=800x419"
+      },
+      {
+        "title": "github.com: open-source/github-secure-open-source-fund",
+        "url": "https://github.com/open-source/github-secure-open-source-fund",
+        "short": "https://t.co/hJpxF7tQQG"
+      },
+      {
+        "title": "grok.com: builders",
+        "url": "https://grok.com/builders",
+        "short": "https://t.co/OJqlttvtJd"
+      },
+      {
+        "title": "coderabbit.ai: oss",
+        "url": "https://coderabbit.ai/oss",
+        "short": "https://t.co/V772DgP5d2"
+      },
+      {
+        "title": "greptile.com: open-source",
+        "url": "https://greptile.com/open-source",
+        "short": "https://t.co/PVFzfdqepM"
+      },
+      {
+        "title": "exa.ai: blog/exa-for-open-source",
+        "url": "https://exa.ai/blog/exa-for-open-source",
+        "short": "https://t.co/QvdS9D7atu"
+      },
+      {
+        "title": "hoplite.com: oss",
+        "url": "https://hoplite.com/oss",
+        "short": "https://t.co/fyXJOhgltZ"
+      },
+      {
+        "title": "developers.openai.com: community/codex-for-oss",
+        "url": "https://developers.openai.com/community/codex-for-oss",
+        "short": "https://t.co/mc40kQkLzZ"
+      },
+      {
+        "title": "cognition.ai: blog/cognition-open-source-initiative",
+        "url": "https://cognition.ai/blog/cognition-open-source-initiative",
+        "short": "https://t.co/4N3tvyHA4x"
+      },
+      {
+        "title": "sentry.io: for/open-source",
+        "url": "https://sentry.io/for/open-source",
+        "short": "https://t.co/mVmv6dUqrN"
+      },
+      {
+        "title": "jetbrains.com: community/opensource",
+        "url": "https://jetbrains.com/community/opensource",
+        "short": "https://t.co/0f5K87mS23"
+      },
+      {
+        "title": "neon.com: programs/open-source",
+        "url": "https://neon.com/programs/open-source",
+        "short": "https://t.co/EzeNRWcw0c"
+      },
+      {
+        "title": "cloudflare.com: lp/project-alexandria",
+        "url": "https://cloudflare.com/lp/project-alexandria",
+        "short": "https://t.co/DmsnudwHpC"
+      },
+      {
+        "title": "vercel.com: open-source-program",
+        "url": "https://vercel.com/open-source-program",
+        "short": "https://t.co/DdbCBAqRu1"
+      }
+    ],
+    "media": [],
+    "pick": true
+  },
+  {
+    "id": "2138606403728400435",
+    "url": "https://x.com/umiyuki_ai/status/2138606403728400435",
+    "author": {
+      "name": "うみゆき@AI研究",
+      "handle": "umiyuki_ai"
+    },
+    "posted_at": "2026-12-31T12:01:14.000Z",
+    "saved_at": "2027-01-01T08:40:00+09:00",
+    "topic": "japan-tech",
+    "shelf_life": "news",
+    "tldr": "Claude Desktopを消してもSiftが残っていたという報告",
+    "summary": "うみゆき氏が、MacのClaude Desktopを消した人の端末にSift Scienceのサービスが残り、アカウントIDやチャットのタイトルまで送っていたという報告を紹介。元はDavid Bellamy氏の主張。",
+    "text": "ClaudeDesktopの追いマルウェア情報。MacのClaudeDesktopをとっくにアンインスコしてた人が、SiftScienceとかいう会社のサービスが勝手にインスコされてまだ存在してる事に気付いた。こいつもまた勝手に端末のデータを収集してsiftのサーバに送信していた！この会社のプライバシーポリシーによれば収集したデータはAnthropic以外にも利用され得るらしい！送信されてた情報はアカウントIDやデバイスIDとか以外にもチャットのタイトルまで送信されてた！これには個人情報や機密情報も含まれ得る！いい加減にしろよマジで",
+    "key_points": [
+      "送信先はSiftのサーバで、Anthropic以外にも使われ得るという指摘。"
+    ],
+    "action": "",
+    "links": [
+      {
+        "title": "Quoted post by @DavidRBellamy",
+        "url": "https://x.com/DavidRBellamy/status/2138458339247833340"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2138414005576401166",
+    "url": "https://x.com/FumiShingai/status/2138414005576401166",
+    "author": {
+      "name": "Fumi Shingai",
+      "handle": "FumiShingai"
+    },
+    "posted_at": "2026-12-30T23:16:43.000Z",
+    "saved_at": "2027-01-01T08:40:00+09:00",
+    "topic": "japan-tech",
+    "shelf_life": "evergreen",
+    "tldr": "Matt Pocock氏がエージェント向けスキル27個をMITで公開",
+    "summary": "Fumi Shingai氏が、Matt Pocock氏のClaude CodeやCodexで使える27のスキルを紹介。AIに質問させて仕様を詰める/grill-with-docsなど、昔からの開発手法をスキル化している。",
+    "text": "💻 元VercelのMatt Pocock氏が、Claude CodeやCodexで使える27のスキルを公開\n\nMatt Pocock（マット・ポコック）氏は、プログラミング言語TypeScriptの学習講座「Total TypeScript」を手がけたエンジニアであり、教育者だ。\n\n元々はボイストレーナーという異色の経歴の持ち主。Vercelでの勤務を経て、現在は「AI Hero」で開発者向けにAIエンジニアリングを教えている。\n\nそんな彼が、自身の開発で日常的に使っているAIエージェント向けの27のスキルをGitHubで公開している。\n\nAIを使ってアプリを開発していると、こんなことが起きる。\n\n❌ 思っていたものと違うものが出来上がる\n❌ AIとのやり取りがやたらと冗長になる\n❌ 生成されたコードがまともに動かない\n❌ 機能を追加するたびにコードが複雑化し、改修が難しくなる\n\nこれらはMatt氏自身が挙げている、AIを活用したソフトウェア開発における4つの課題だ。\n\n例えば、今回のグラレコで紹介した「/grill-with-docs」というスキル。\n\nAIの方から人間に徹底的に質問させるというもの。\n\n予約システムの開発を例にすると、\n\n👤「予約をキャンセルできるようにして」\n🤖「前日までの受付でいいですか？」\n👤「当日も開始の2時間前までならOK」\n🤖「ちょうど2時間前も含めますか？」\n👤「はい！」\n\n15時の予約であれば、\n\n🟢 13時00分 → キャンセル可能\n🔴 13時01分 → キャンセル不可\n\nそもそも人間側が決めていなかった細かい仕様まで、AIが質問を重ねることで明確にしていく。\n\nしかも、プロジェクト内で使う用語の定義や設計上の判断も記録。次回以降のAIとのやり取りにも活用できる。\n\nほかにも、\n\n🔹 /to-spec\n会話の内容を仕様書にまとめる。\n\n🔹 /to-tickets\n仕様を実装可能な単位に分割し、タスク化。\n\n🔹 /tdd\nテストを先に書き、テストを通すように実装。\n\n🔹 /diagnosing-bugs\n不具合を再現し、原因を絞り込む。\n\n🔹 /improve-codebase-architecture\nコード全体を調べ、設計の改善候補を提示する。\n\nなどなど。\n\n実に興味深いのは、これらの多くが、ソフトウェアエンジニアが長年にわたって培ってきた開発手法だということ。\n\nそのノウハウを、AIエージェントが繰り返し実践できる形に落とし込んだものなのだ。\n\n開発プロセス全体を特定のフレームワークに委ねることに対しても、Matt氏は懐疑的だ。\n\n一つひとつのスキルを小さく設計し、必要なものだけを選び、自由に組み合わせ、自分の開発スタイルに合わせて改変できるようにしている。\n\nClaude Code、Codex、Cursor、GitHub Copilotなどで利用可能。MITライセンスでの公開だ。\n\nちなみに、AIに徹底的に質問させる「/grill-me」は、プログラミング以外にも使える。\n\n新規事業の企画や事業計画の策定、サービス設計など、自分では気づいていない検討漏れを洗い出す壁打ち相手としても面白そうだ。\n\n【出所】\nMatt Pocock｜Skills for Real Engineers",
+    "key_points": [
+      "/grill-with-docsはAIが人間に質問を重ね、決めていなかった仕様を明らかにする。",
+      "小さく分けたスキルを選んで組み合わせる設計。"
+    ],
+    "action": "/grill-with-docs を次の機能追加の前に一度使い、出た仕様をドキュメントに残す。",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/Ha0sNBhasAAHzkh.jpg",
+        "alt": "Graphic recording of the skills"
+      }
+    ]
+  },
+  {
+    "id": "2138758739532316738",
+    "url": "https://x.com/hayatasuuu/status/2138758739532316738",
+    "author": {
+      "name": "はやたす@著書【Pythonブートキャンプ】",
+      "handle": "hayatasuuu"
+    },
+    "posted_at": "2026-12-31T22:06:34.000Z",
+    "saved_at": "2027-01-01T08:40:00+09:00",
+    "topic": "japan-tech",
+    "shelf_life": "evergreen",
+    "tldr": "東大の先生向け生成AI研修、約12時間分を無料公開",
+    "summary": "東京大学が学校の先生向けに作った生成AI研修（動画とPDFで約12時間、31テーマ）が無料で公開されている。Claude CoworkやCodexでのエージェント利用も含む。",
+    "text": "東京大学が学校の先生向けに作った生成AIの研修が\n動画とPDFで約12時間分、無料公開されてる。\n\n・Claude CoworkとCodexでAIエージェントを使う\n・分野やモデルによる性能差\n・生成AIが学習するデータ\n・年齢制限と保護者の同意\n・校務・事務での使い方\n・授業設計とアクティブラーニング\n・生成AI時代の学習評価\n\n全31テーマのほとんどに確認テストがついていて、企業の人や学校の外の人も見られます。\n\nhttps://t.co/JP8emxCkw3",
+    "key_points": [
+      "ほとんどのテーマに確認テストがあり、学外の人も見られる。"
+    ],
+    "action": "東大の生成AI研修ページからエージェントの回だけ見て、自分の説明資料と比べる。",
+    "links": [
+      {
+        "title": "genai.t.u-tokyo.ac.jp: resources",
+        "url": "https://genai.t.u-tokyo.ac.jp/resources/",
+        "short": "https://t.co/JP8emxCkw3"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/Ha5lvSyWsAANRTA.jpg",
+        "alt": "Slides from the University of Tokyo AI course"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/Ha5lvTgXYAAZDS1.jpg",
+        "alt": "Slides from the University of Tokyo AI course"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/Ha5lvVCXAAAmA0b.jpg",
+        "alt": "Slides from the University of Tokyo AI course"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/Ha5lvTZXMAANvsg.jpg",
+        "alt": "Slides from the University of Tokyo AI course"
+      }
+    ],
+    "pick": true
+  },
+  {
+    "id": "2138569506566087099",
+    "url": "https://x.com/t_wada/status/2138569506566087099",
+    "author": {
+      "name": "Takuto Wada",
+      "handle": "t_wada"
+    },
+    "posted_at": "2026-12-31T09:34:37.000Z",
+    "saved_at": "2027-01-01T08:40:00+09:00",
+    "topic": "japan-tech",
+    "shelf_life": "evergreen",
+    "tldr": "25年前に線を引いたGTD本が、今もAIと働く基本",
+    "summary": "t_wada氏が実家で25年前に書き込んだGTD本を見つけ、AIと働く今も結局この仕事術が基本だと語る。",
+    "text": "年末に実家に帰ってきてGTD本を本棚から引き出すと、そこには25年前の自分がたくさん線を引いたり書き込んだりした跡がある。この本が自分の仕事のスタイルを決定付けた。いまAIと一緒に働くときも、結局この仕事術が基本になっている。 https://t.co/kKa215A0bp",
+    "key_points": [],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/Ha25n3DaoAAgt_r.jpg",
+        "alt": "An old, annotated copy of a GTD book",
+        "link": "https://t.co/kKa215A0bp"
+      }
+    ]
+  },
+  {
+    "id": "2138315060007030864",
+    "url": "https://x.com/NVIDIAAI/status/2138315060007030864",
+    "author": {
+      "name": "NVIDIA AI",
+      "handle": "NVIDIAAI"
+    },
+    "posted_at": "2026-12-30T16:43:32.000Z",
+    "saved_at": "2027-01-01T08:40:00+09:00",
+    "topic": "science",
+    "shelf_life": "news",
+    "tldr": "NVIDIA SceneAnything turns one video into an editable 3D Blender scene",
+    "summary": "NVIDIA's SceneAnything uses agents to build separate, labeled meshes in Blender from a single video, so you can move objects, relight or re-render the scene.",
+    "text": "A 3D scene you can explore and edit, built from a single video.\n\nSceneAnything, from @NVIDIA, uses agents to build separate, semantically labeled meshes in Blender. Move objects, relight the scene, or render it from a new camera angle. https://t.co/TBqRFRhZxB",
+    "key_points": [],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2138127796040015872/img/3dQVFklzM0nQP5__.jpg",
+        "alt": "Video still of a 3D scene rebuilt in Blender",
+        "link": "https://t.co/TBqRFRhZxB"
+      }
+    ]
+  },
+  {
+    "id": "2138448637042532678",
+    "url": "https://x.com/MarcusBuffett/status/2138448637042532678",
+    "author": {
+      "name": "Marcus Buffett",
+      "handle": "MarcusBuffett"
+    },
+    "posted_at": "2026-12-31T01:34:20.000Z",
+    "saved_at": "2027-01-01T08:40:00+09:00",
+    "topic": "science",
+    "shelf_life": "evergreen",
+    "tldr": "Audit Science scanned 2 million papers for fabricated data signs",
+    "summary": "Marcus Buffett says Audit Science scanned over 2 million papers and found rotated microscopy images, seeded random numbers, formula-made spreadsheets and impossible statistics.",
+    "text": "Audit Science has scanned over 2 million papers. We've found rotated microscopy images, seeded random numbers, formula-generated spreadsheets, and impossible statistics.\n\nWhat makes a paper more likely to have major errors or fabricated data? The answers may not surprise you. https://t.co/2EAUn6FxgR",
+    "key_points": [],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/Ha1Lsx_XMAAgRai.jpg",
+        "alt": "Audit Science charts on paper errors",
+        "link": "https://t.co/2EAUn6FxgR"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/Ha1LsyBXsAAKLg-.jpg",
+        "alt": "Audit Science charts on paper errors",
+        "link": "https://t.co/2EAUn6FxgR"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/Ha1LsyBXoAADZlW.jpg",
+        "alt": "Audit Science charts on paper errors",
+        "link": "https://t.co/2EAUn6FxgR"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/Ha1LsyBXEAAZc-P.jpg",
+        "alt": "Audit Science charts on paper errors",
+        "link": "https://t.co/2EAUn6FxgR"
+      }
+    ]
+  },
+  {
+    "id": "2138656793756606738",
+    "url": "https://x.com/kuhhbin/status/2138656793756606738",
+    "author": {
+      "name": "Corbin Duncan",
+      "handle": "kuhhbin"
+    },
+    "posted_at": "2026-12-31T15:21:28.000Z",
+    "saved_at": "2027-01-01T08:40:00+09:00",
+    "topic": "world",
+    "shelf_life": "news",
+    "tldr": "China's draft AI law would mandate safety teams and pre-release tests",
+    "summary": "Corbin Duncan says China's draft AI law may require labs building critical AI to have safety teams, pre-release testing and human control, and lets the state destroy AI systems.",
+    "text": "China's draft AI law is out! AI-safety advocates seem to have won the argument. \n\nLabs building \"critical AI\" may be required to have an AI safety team. It would also mandate pre-release safety testing, human control and give the government formal powers to destroy AI systems. https://t.co/0HawgSDPXx https://t.co/drrviG1fmn",
+    "key_points": [],
+    "action": "",
+    "links": [
+      {
+        "title": "Quoted post by @NPC_Observer",
+        "url": "https://x.com/NPC_Observer/status/2138649827034419666",
+        "short": "https://t.co/drrviG1fmn"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/Ha4FRlQWUAAvY59.png",
+        "alt": "Excerpt of the draft law",
+        "link": "https://t.co/0HawgSDPXx"
+      }
+    ]
+  },
+  {
+    "id": "2138680422099996846",
+    "url": "https://x.com/GlobeLetter/status/2138680422099996846",
+    "author": {
+      "name": "The Globe Letter",
+      "handle": "GlobeLetter"
+    },
+    "posted_at": "2026-12-31T16:55:22.000Z",
+    "saved_at": "2027-01-01T08:40:00+09:00",
+    "topic": "world",
+    "shelf_life": "news",
+    "tldr": "France says 120 million identity records stolen in agency hack",
+    "summary": "The Globe Letter reports hackers stole 120 million records from France's national identity agency, forcing online ID, passport and licence services offline; the Interior Ministry confirmed data was compromised.",
+    "text": "BREAKING: A massive cyberattack has hit France, with hackers stealing 120 MILLION records from the country’s national identity agency, including names, addresses, phone numbers, passport details, national ID records and driving licence information, forcing France to shut down ALL online passport, ID card and driver’s license services.\n\nFrance’s Interior Ministry has confirmed that personal data was compromised. Foreign nationals who applied for French identity documents could also be affected, although authorities have not confirmed which nationalities are included.",
+    "key_points": [],
+    "action": "",
+    "links": [],
+    "media": []
+  },
+  {
+    "id": "2138463411445121397",
+    "url": "https://x.com/FabSceneJp/status/2138463411445121397",
+    "author": {
+      "name": "FabScene（ファブシーン）",
+      "handle": "FabSceneJp"
+    },
+    "posted_at": "2026-12-31T02:33:02.000Z",
+    "saved_at": "2027-01-01T08:40:00+09:00",
+    "topic": "startups-business",
+    "shelf_life": "news",
+    "tldr": "DJIとBambu Lab、社員の転職と競業避止をめぐり対立",
+    "summary": "FabSceneが、ドローンのDJIと3DプリンターのBambu Labが社員の転職をめぐって対立していると報じた。",
+    "text": "ドローンのDJIと3DプリンターのBambu Lab、社員の転職巡り対立 https://t.co/fdH30NeBtv",
+    "key_points": [],
+    "action": "",
+    "links": [
+      {
+        "title": "ドローンのDJIと3DプリンターのBambu Lab、社員の転職巡り対立 - FabScene（ファブシーン）",
+        "url": "https://fabscene.com/new/news/dji-non-compete-arbitration-bambu-lab-employees/",
+        "image": "https://pbs.twimg.com/news_img/2138463416365068288/5vRPTJH-?format=jpg&name=orig",
+        "short": "https://t.co/fdH30NeBtv"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2138696790157541446",
+    "url": "https://x.com/dhh/status/2138696790157541446",
+    "author": {
+      "name": "DHH",
+      "handle": "dhh"
+    },
+    "posted_at": "2026-12-31T18:00:24.000Z",
+    "saved_at": "2027-01-01T08:40:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "evergreen",
+    "tldr": "DHH wires a whole smart home together with one CLI per device",
+    "summary": "DHH integrated ten home systems by building a CLI for each, a web app on top, and voice commands through the Omi agent in Omarchy.",
+    "text": "Integrated Messana, WiiM, KEF, Awair, Lutron, Ring, Jay Pool, Google Home, Control4, and AppleTV by building a cli for each, then adding a web app on top, and running commands with voice through the new Omi agent in Omarchy. The future is today! https://t.co/GaVcbBlbnK",
+    "key_points": [],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/Ha4tIFwacAAdsNW.jpg",
+        "alt": "Smart home control web app",
+        "link": "https://t.co/GaVcbBlbnK"
+      }
+    ]
+  },
+  {
+    "id": "2138546168917528609",
+    "url": "https://x.com/Mid_observatory/status/2138546168917528609",
+    "author": {
+      "name": "ミド建築・都市観測所 / オオサワ サトル",
+      "handle": "Mid_observatory"
+    },
+    "posted_at": "2026-12-31T08:01:53.000Z",
+    "saved_at": "2027-01-01T08:40:00+09:00",
+    "topic": "world",
+    "shelf_life": "news",
+    "tldr": "アルゼンチンで55°Cを観測、都市は猛暑停電に備えるべきという指摘",
+    "summary": "ミド建築・都市観測所が、アルゼンチン北西部で55°Cを観測したAFP記事を紹介し、猛暑時の停電に日本の都市も備えるべきだと指摘。",
+    "text": "アルゼンチンで気温55°Cを観測。異常な高温下では大規模停電が起きてエアコンが使えなくなることもあります。フランスのパリは気温50°Cに備えて動き出していますが、日本の都市もそうした事態に備えるべき時期にきています。\nhttps://t.co/FrYijwf3Ox",
+    "key_points": [],
+    "action": "",
+    "links": [
+      {
+        "title": "気温55度も観測、アルゼンチン北西部で猛暑 37人死亡「経験したことのない暑さ」",
+        "url": "https://www.afpbb.com/articles/-/3669601",
+        "image": "https://pbs.twimg.com/news_img/2138445249114419200/A2opTsB7?format=jpg&name=orig",
+        "short": "https://t.co/FrYijwf3Ox"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2138307426051043767",
+    "url": "https://x.com/PolitlcsUK/status/2138307426051043767",
+    "author": {
+      "name": "Politics UK",
+      "handle": "PolitlcsUK"
+    },
+    "posted_at": "2026-12-30T16:13:12.000Z",
+    "saved_at": "2027-01-01T08:40:00+09:00",
+    "topic": "world",
+    "shelf_life": "news",
+    "tldr": "UK law gives 14 days to cancel after a free trial ends",
+    "summary": "Politics UK says that from Friday UK consumers can cancel a subscription free within 14 days after a trial ends, online sign-ups must allow online cancellation, and firms must send renewal reminders.",
+    "text": "🚨 REMINDER: From Friday, people will legally have 14 days to cancel a subscription without charge after a free or discounted trial ends\n\nThose who sign up online must also be able to cancel online and firms must send reminders before an automatic renewal",
+    "key_points": [],
+    "action": "",
+    "links": [],
+    "media": []
+  },
+  {
+    "id": "2138276020788556223",
+    "url": "https://x.com/SpoxCHN_MaoNing/status/2138276020788556223",
+    "author": {
+      "name": "Mao Ning 毛宁",
+      "handle": "SpoxCHN_MaoNing"
+    },
+    "posted_at": "2026-12-30T14:08:25.000Z",
+    "saved_at": "2027-01-01T08:40:00+09:00",
+    "topic": "culture",
+    "shelf_life": "evergreen",
+    "tldr": "Ducks on the ice at Beijing's Beihai Park, like an ink painting",
+    "summary": "Chinese foreign ministry spokesperson Mao Ning posts a video of ducks gliding over the frozen lake at Beihai Park on a winter morning.",
+    "text": "It may look like an ink painting, but this is actually a winter morning at Beijing’s Beihai Park — ducks gliding across the ice like living brushstrokes. 🖌️❄️ https://t.co/bGVuX8l9PY",
+    "key_points": [],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2138275807147827200/img/2s45GZtwMR_vCBdw.jpg",
+        "alt": "Ducks on the frozen lake at Beihai Park",
+        "link": "https://t.co/bGVuX8l9PY"
+      }
+    ]
+  },
+  {
+    "id": "2138551173380718616",
+    "url": "https://x.com/Yuji_48/status/2138551173380718616",
+    "author": {
+      "name": "Yuji Shibasaki＠Photo",
+      "handle": "Yuji_48"
+    },
+    "posted_at": "2026-12-31T08:21:46.000Z",
+    "saved_at": "2027-01-01T08:40:00+09:00",
+    "topic": "history",
+    "shelf_life": "evergreen",
+    "tldr": "東上線の名は、東京から上州へ延ばす計画の名残",
+    "summary": "東武東上線の前身「東上鉄道」は谷川岳を越えて長岡まで結ぶ計画で、名前は「東京」と「上野国（上州）」に由来するという。",
+    "text": "東武東上線の前身「東上鉄道」は、谷川岳を越えて長岡まで線路を繋げる計画だったそうです。\n\n路線名は起点の「東京」と当初路線を延ばす予定であった現在の群馬県の旧国名「上野国（上州）」に由来して「東上線」となりました。そのまま現代に引き継がれていますね。\n\n西に上がっているのに東に上ると書いて東武東上線、ちょっとロマンを感じました。",
+    "key_points": [],
+    "action": "",
+    "links": [
+      {
+        "title": "Quoted post by @Yuji_48",
+        "url": "https://x.com/Yuji_48/status/2138422380821155847"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2138691993899553082",
+    "url": "https://x.com/arena/status/2138691993899553082",
+    "author": {
+      "name": "Arena.ai",
+      "handle": "arena"
+    },
+    "posted_at": "2026-12-31T17:41:20.000Z",
+    "saved_at": "2027-01-01T08:40:00+09:00",
+    "topic": "models-releases",
+    "shelf_life": "news",
+    "tldr": "Three frontier models each recreate Sydney's New Year fireworks",
+    "summary": "Arena gave GPT-6.3 Astra, Gemini 4 Helium and Claude Opus 5.6 the same prompt to recreate Sydney Harbour's New Year's Eve fireworks in code, and lets viewers pick a favorite.",
+    "text": "The three most recent releases from @OpenAI, @AnthropicAI and @GoogleDeepMind each just recreated Sydney Harbour’s New Year’s Eve fireworks. \n\nWe gave GPT-6.3 Astra, Gemini 4 Helium and Claude Opus 5.6 the same coding prompt, all on xHigh reasoning. Note Helium is a smaller model, see how it stacks up. \n\nWatch to pick your favorite. Then see which model built each show, and how much it cost.",
+    "key_points": [],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2138691410287337472/img/JfD-c8dQceVjSpGO.jpg",
+        "alt": "Video still of code-drawn fireworks over a harbor"
+      }
+    ]
   }
 ]
