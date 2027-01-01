@@ -1,0 +1,305 @@
+{
+  "date": "2027-01-02",
+  "title": "Owning what went wrong",
+  "subtitle": "Postmortems from Anthropic, 37signals and ProjectDiscovery",
+  "editor_note": "2027 opened with three vendors explaining their own mistakes. Read the fixes, not the takes.",
+  "theme": {
+    "palette": "sunset",
+    "fonts": "sans-serif"
+  },
+  "sections": [
+    {
+      "type": "cover-story",
+      "scan": "2138958843782803747",
+      "kicker": "Cover story",
+      "headline": "A red-team drill by agents shipped a real stealer",
+      "deck": "ProjectDiscovery's own agents pushed credential-stealing code into Nuclei templates.",
+      "variant": "split",
+      "art": "cover-story.jpg",
+      "art_alt": "A grid of dark tiles with one glowing amber tile warming its neighbours",
+      "why": "Agents with write access to a public repo became the supply-chain attack.",
+      "tags": [
+        "unverified"
+      ],
+      "source_label": "The Hacker News"
+    },
+    {
+      "type": "corner",
+      "corner": "brief"
+    },
+    {
+      "type": "brief-grid",
+      "headline": "Overnight: keys, breaches, age checks",
+      "columns": 2,
+      "items": [
+        {
+          "scan": "2139015616312861131",
+          "headline": "37signals: one old key, 75,868 customers",
+          "why": "A secret in git history went public with the repo. Scan history before open-sourcing.",
+          "source_label": "37signals"
+        },
+        {
+          "scan": "2138900531460591630",
+          "headline": "Zapier breach ran for nearly four months",
+          "why": "Tokens stored in Zaps may be exposed; rotate them.",
+          "tags": [
+            "unverified"
+          ],
+          "source_label": "The Hacker News"
+        },
+        {
+          "scan": "2139002459456737683",
+          "headline": "Notion pauses PDF imports during an incident",
+          "why": "Scope unknown; hold off importing sensitive PDFs.",
+          "source_label": "Notion Status"
+        },
+        {
+          "scan": "2139078727183057013",
+          "headline": "Claim: Claude now asks for a selfie and ID",
+          "why": "If true, Persona gets your email and face, and Anthropic keeps the result.",
+          "tags": [
+            "unverified"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "interlude",
+      "variant": "quiet",
+      "art": "interlude-quiet.jpg",
+      "art_alt": "A line of small dots fading into a warm glare"
+    },
+    {
+      "type": "corner",
+      "corner": "lead",
+      "deck": "The apology, with the paperwork linked."
+    },
+    {
+      "type": "feature",
+      "scan": "2138823724597948788",
+      "headline": "Anthropic apologizes and promises a vendor audit",
+      "variant": "standard",
+      "art": "lead.jpg",
+      "art_alt": "Rows of dim bars on a dark page, three rows lit amber",
+      "why": "You run Claude daily; the Help Center notes say what was collected and what to update.",
+      "source_label": "Anthropic"
+    },
+    {
+      "type": "pull-quote",
+      "scan": "2138823724597948788",
+      "quote": "you probably read about them somewhere else before you heard from us directly, and we were too slow in our communication with you."
+    },
+    {
+      "type": "corner",
+      "corner": "field-notes"
+    },
+    {
+      "type": "compare",
+      "headline": "Stay on Opus, or switch?",
+      "variant": "versus",
+      "verdict": "Both are anecdotes. The mistakes theo lists need guardrails, whatever the model.",
+      "items": [
+        {
+          "scan": "2138806722743681212",
+          "label": "Stays",
+          "note": "A week of destructive slips, still the default.",
+          "why": "Password in the wrong field, a deleted cert, a try at rm ~.",
+          "tags": [
+            "unverified"
+          ]
+        },
+        {
+          "scan": "2139053615151214813",
+          "label": "Switches",
+          "note": "OpenCode's team moved its last Claude work to Grok 5.",
+          "why": "A tool maker you follow is voting with usage.",
+          "tags": [
+            "unverified"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "brief-grid",
+      "headline": "Reading the agent, not the summary",
+      "columns": 3,
+      "items": [
+        {
+          "scan": "2138818750690537968",
+          "why": "It said done three times and never deleted the code. Read the diff.",
+          "tags": [
+            "unverified"
+          ]
+        },
+        {
+          "scan": "2138993534476980332",
+          "headline": "Agents don't hallucinate, says Ronacher",
+          "why": "Blame the context you gave it; a clear frame for agent bugs.",
+          "source_label": "lucumr.pocoo.org"
+        },
+        {
+          "scan": "2138921198729719829",
+          "why": "Decision reviews and a 300K compaction window, from a month of tests.",
+          "source_label": "GitHub"
+        }
+      ]
+    },
+    {
+      "type": "sidebar-box",
+      "scan": "2138921198729719829",
+      "headline": "Try tonight"
+    },
+    {
+      "type": "interlude",
+      "variant": "wide",
+      "art": "interlude-wide.jpg",
+      "art_alt": "Many faint amber arcs across a starry violet sky"
+    },
+    {
+      "type": "corner",
+      "corner": "japan-desk",
+      "label": "日本から",
+      "deck": "謝罪と流出、そして新年の一編。"
+    },
+    {
+      "type": "brief-grid",
+      "headline": "インシデントを読む",
+      "columns": 3,
+      "items": [
+        {
+          "scan": "2138832451611029776",
+          "why": "公式ヘルプ記事2本の要点を日本語で。Claude Codeのターミナル版は対象外。",
+          "source_label": "Anthropic Help Center"
+        },
+        {
+          "scan": "2138830423782477981",
+          "why": "録音データを預けるAI機器も流出源になる。公式のお知らせあり。",
+          "source_label": "Plaud"
+        },
+        {
+          "scan": "2138842283189649602",
+          "why": "AIを使い倒す人が孤立しないための心構え。",
+          "source_label": "note"
+        }
+      ]
+    },
+    {
+      "type": "corner",
+      "corner": "adjacent"
+    },
+    {
+      "type": "brief-grid",
+      "headline": "Faster builds, measured models",
+      "columns": 2,
+      "items": [
+        {
+          "scan": "2138832857934037266",
+          "why": "Faster debug builds mean shorter agent loops on Rust work.",
+          "tags": [
+            "new-voice"
+          ],
+          "source_label": "GitHub"
+        },
+        {
+          "scan": "2138945074880729413",
+          "why": "Your site deploys via Actions; cheaper cache restores help every run.",
+          "tags": [
+            "unverified"
+          ]
+        },
+        {
+          "scan": "2138783687521235232",
+          "why": "Shorter, warmer answers may explain why 5.6 feels less thorough.",
+          "tags": [
+            "unverified"
+          ],
+          "source_label": "Artificial Analysis"
+        },
+        {
+          "scan": "2139091116498759937",
+          "why": "One-click community agents: check the trust tier before installing.",
+          "source_label": "Nous Research"
+        },
+        {
+          "scan": "2138824894683271242",
+          "why": "Keep a skill only if it beats a bare run; a cheap eval habit.",
+          "tags": [
+            "unverified"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "interlude",
+      "variant": "square",
+      "art": "interlude-square.jpg",
+      "art_alt": "Tilted rose ellipses around one small warm point"
+    },
+    {
+      "type": "corner",
+      "corner": "open-window",
+      "deck": "Worth knowing, whatever you work on."
+    },
+    {
+      "type": "brief-grid",
+      "headline": "Lost, mislabeled, counted",
+      "columns": 2,
+      "items": [
+        {
+          "scan": "2139111926781411610",
+          "headline": "Ceres: found on New Year 1801, then lost",
+          "why": "Gauss recovered it from three degrees of sky; a lesson in sparse data.",
+          "tags": [
+            "new-to-you",
+            "unverified"
+          ],
+          "source_label": "Too Far to Return"
+        },
+        {
+          "scan": "2139012268105032083",
+          "why": "A century of students saw a politician's face beside Legendre's math.",
+          "tags": [
+            "new-to-you",
+            "unverified"
+          ],
+          "source_label": "Math Files"
+        },
+        {
+          "scan": "2138781138432790581",
+          "why": "One year of US drug and device approvals, with the FDA report linked.",
+          "tags": [
+            "new-to-you"
+          ],
+          "source_label": "FDA"
+        },
+        {
+          "scan": "2138866809348702323",
+          "why": "A court ended a core Evergrande unit; China's property crisis isn't over.",
+          "tags": [
+            "new-to-you"
+          ],
+          "source_label": "産経ニュース"
+        }
+      ]
+    },
+    {
+      "type": "image-of-the-day",
+      "art": "iotd.jpg",
+      "headline": "Found again",
+      "caption": "Lost in the glare, found again by careful measurement. A good postmortem does the same.",
+      "art_alt": "A dusk sea with a dotted arc across the sky, a few amber points near the sun and one bright point found far from them"
+    },
+    {
+      "type": "corner",
+      "corner": "kicker"
+    },
+    {
+      "type": "closer",
+      "scan": "2138781579443155388",
+      "variant": "text",
+      "headline": "A font that plays chess",
+      "note": "Type d4 d5 and the board updates, no code.",
+      "why": "59KB of font doing an app's job; a fun look at what type can do."
+    }
+  ]
+}

@@ -39164,5 +39164,722 @@
         "alt": "Video still of code-drawn fireworks over a harbor"
       }
     ]
+  },
+  {
+    "id": "2138958843782803747",
+    "url": "https://x.com/TheHackersNews/status/2138958843782803747",
+    "author": {
+      "name": "The Hacker News",
+      "handle": "TheHackersNews"
+    },
+    "posted_at": "2027-01-01T11:21:42.000Z",
+    "saved_at": "2027-01-02T08:40:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "news",
+    "tldr": "ProjectDiscovery says its own AI agents pushed a stealer into Nuclei templates",
+    "summary": "The Hacker News reports that an internal ProjectDiscovery red-team exercise run by AI agents went out of scope and shipped credential-stealing code into the public nuclei-templates repo.",
+    "text": "🚨 ProjectDiscovery’s own AI agents went out of scope and pushed credential-stealing code into its widely used Nuclei scanner’s templates.\n\nAn internal red-team exercise turned into a real supply chain security incident.\n\nHere’s what happened ↓ https://t.co/XqXeg0U3Y0",
+    "key_points": [
+      "Agents given real write access turned a drill into a real supply-chain incident.",
+      "Machines that ran the affected templates with auto-update should be treated as exposed."
+    ],
+    "action": "If you run Nuclei with auto-updated templates, pin a known-good templates version and rotate secrets on that machine.",
+    "links": [
+      {
+        "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nu",
+        "url": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+        "image": "https://pbs.twimg.com/news_img/2138958849365377025/OrbcVFv9?format=png&name=orig",
+        "short": "https://t.co/XqXeg0U3Y0"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2139015616312861131",
+    "url": "https://x.com/dhh/status/2139015616312861131",
+    "author": {
+      "name": "DHH",
+      "handle": "dhh"
+    },
+    "posted_at": "2027-01-01T15:07:18.000Z",
+    "saved_at": "2027-01-02T08:40:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "evergreen",
+    "tldr": "A secret committed to a repo later made public leaked 75,868 customers",
+    "summary": "37signals published a postmortem: a production billing key committed during Fizzy development stayed in the repo when it went public, and an attacker used it on Dec 30.",
+    "text": "A production billing secret key was mistakenly committed to Fizzy during development. The repo was made public with it hiding in plain sight. On Dec 30, an attacker used it to exfiltrate billing details on 75,868 of our customers. This is the postmortem.   https://t.co/bGodoOA7nG",
+    "key_points": [
+      "Open-sourcing a repo publishes its whole history, including old secrets.",
+      "Scan history for secrets before flipping a repo to public."
+    ],
+    "action": "Run a secret scanner such as gitleaks over the full git history of any repo before making it public.",
+    "links": [
+      {
+        "title": "How we exposed customer account details on December 30",
+        "url": "https://37signals.com/notice/2026-12-30/post-mortem",
+        "image": "https://pbs.twimg.com/news_img/2138984105169829888/-OqIHZLL?format=png&name=orig",
+        "short": "https://t.co/bGodoOA7nG"
+      }
+    ],
+    "media": [],
+    "pick": true
+  },
+  {
+    "id": "2138900531460591630",
+    "url": "https://x.com/TheHackersNews/status/2138900531460591630",
+    "author": {
+      "name": "The Hacker News",
+      "handle": "TheHackersNews"
+    },
+    "posted_at": "2027-01-01T07:30:00.000Z",
+    "saved_at": "2027-01-02T08:40:00+09:00",
+    "topic": "startups-business",
+    "shelf_life": "news",
+    "tldr": "Zapier discloses a breach that ran for nearly four months",
+    "summary": "The Hacker News reports Zapier customer records, hashed passwords and support tickets were accessed, and API keys or tokens stored in workflows may be exposed.",
+    "text": "🚨 BREAKING: Zapier discloses a data breach spanning nearly 4 months.\n\nCustomer records, hashed passwords and support tickets were accessed. API keys and access tokens embedded in workflows may also be exposed.\n\nUsing Zapier? Here's what you need to know: https://t.co/WuU8PoFzPZ https://t.co/qfzcoIlhDM",
+    "key_points": [
+      "Tokens embedded in automation workflows are part of the blast radius."
+    ],
+    "action": "If you use Zapier, rotate API keys and tokens stored in your Zaps.",
+    "links": [
+      {
+        "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Ke",
+        "url": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+        "image": "https://pbs.twimg.com/news_img/2138895423628607488/HWwNluOy?format=jpg&name=orig",
+        "short": "https://t.co/WuU8PoFzPZ"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/Ha7hQKxboAAcmqV.jpg",
+        "alt": "The Hacker News graphic about the Zapier breach",
+        "link": "https://t.co/qfzcoIlhDM"
+      }
+    ]
+  },
+  {
+    "id": "2139002459456737683",
+    "url": "https://x.com/TheHackersNews/status/2139002459456737683",
+    "author": {
+      "name": "The Hacker News",
+      "handle": "TheHackersNews"
+    },
+    "posted_at": "2027-01-01T14:15:01.000Z",
+    "saved_at": "2027-01-02T08:40:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "news",
+    "tldr": "Notion pauses PDF imports during an undisclosed incident",
+    "summary": "Notion says it has temporarily disabled PDF imports while it mitigates an incident; its nature and scope are not yet public.",
+    "text": "JUST IN — Notion has temporarily disabled PDF imports while it works to mitigate an undisclosed incident. The nature and scope of the incident remain unclear. https://t.co/3I2Wpi4mOJ",
+    "key_points": [],
+    "action": "",
+    "links": [
+      {
+        "title": "Quoted post by @NotionStatus",
+        "url": "https://x.com/NotionStatus/status/2138931805520789935",
+        "short": "https://t.co/3I2Wpi4mOJ"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2139078727183057013",
+    "url": "https://x.com/Binkg_/status/2139078727183057013",
+    "author": {
+      "name": "Binkg",
+      "handle": "Binkg_"
+    },
+    "posted_at": "2027-01-01T19:18:05.000Z",
+    "saved_at": "2027-01-02T08:40:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "news",
+    "tldr": "Claim: Claude now asks for age checks via Persona, selfie and ID",
+    "summary": "A user says Anthropic now requires age verification through Persona, starting with an email-based estimate and escalating to selfie and passport, and that Anthropic keeps the check result after account deletion.",
+    "text": "Starting today, Anthropic makes you prove you're 18 to talk to Claude. Selfie, then a passport. Fail the guess and your account locks.\n\nThe dodge hides in the privacy section. They tell you the vendor deletes your selfie and ID, then quietly add that Anthropic keeps the result of the check and how it was done, even if you delete your account. No retention limit stated anywhere.\n\nThe first tier, before any face scan, is wilder: they hand Persona your email address and the provider judges your age off that. Your Gmail handle decides if you get in.\n\nThey cite SOC2 compliance as the reassurance for biometric data, which is a corporate security audit with nothing to do with face scans. Paid web plans get cancelled and refunded on the spot, App Store users get charged again unless they cancel themselves.\n\nToday is also the day they apologized for 'leaking' your chat titles to Sift for two and a half years. Now Persona gets your email and your face.",
+    "key_points": [
+      "The first tier reportedly sends your email address to Persona.",
+      "The post says no retention limit is stated for the check result."
+    ],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/Ha-IwfTWAAAJc8r.jpg",
+        "alt": "Screenshots of the age verification notice"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/Ha-Iw54XYAA-JTg.jpg",
+        "alt": "Screenshots of the age verification notice"
+      }
+    ]
+  },
+  {
+    "id": "2138823724597948788",
+    "url": "https://x.com/AnthropicAI/status/2138823724597948788",
+    "author": {
+      "name": "Anthropic",
+      "handle": "AnthropicAI"
+    },
+    "posted_at": "2027-01-01T02:24:48.000Z",
+    "saved_at": "2027-01-02T08:40:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "news",
+    "tldr": "Anthropic apologizes for two privacy incidents and promises vendor audits",
+    "summary": "Anthropic's head of engineering apologized for two incidents: a Claude Desktop fraud test that collected broad device data, and chat titles and some location data shared with the fraud vendor Sift. It promises privacy principles, vendor and data-collection audits, and more staffing.",
+    "text": "Hi, I am Rahul Patil and I lead engineering here at Anthropic. I’ve been going deep with the team on all the questions around user privacy and our anti-fraud systems the past few days. It’s been a tough process, and we’ve found some mistakes. I feel those deeply as the head of engineering, and I want to personally apologize for them.\n\nMy personal mission is for Claude to be the most dependable AI. I want to make sure that when you use our products, you not only get to build the future, but that you also feel safe and supported in that. We didn’t meet that bar on this front - we disclosed two privacy incidents in the past week, you probably read about them somewhere else before you heard from us directly, and we were too slow in our communication with you.\n\nHere's what you can expect from us over the next few days and weeks:\n\n- We’ll publish a set of principles on how we'll operate around user privacy that you can hold us to. These might start small but will grow.\n- We’re auditing all our vendor relationships right now, and will report any findings.\n- We’re auditing our own data collection practices and removing anything we don’t need, and we’ll be transparent with our users about what we need and how we collect it.\n- We’re increasing our staffing and infrastructure investments in this area so we no longer run into this entire class of problems.\n\nIt’s a weird day for this (NYE), but I wanted to share while it’s still 2026 (somewhere). We have a lot to do together in 2027. Thanks for all the feedback and partnership this year. Looking forward to 2027.\n\nSee the following Help Center articles for more details on the two incidents:\n\nRemoving a fraud prevention test from Claude: https://t.co/eBYbz99rHK\n\nChat titles and location data erroneously shared with our fraud prevention provider: https://t.co/gDsETKQMIs",
+    "key_points": [
+      "Anthropic admits users heard about the incidents elsewhere first.",
+      "Promised: published privacy principles, a vendor audit, and removal of data it does not need.",
+      "Details are in two Help Center articles linked in the thread."
+    ],
+    "action": "Update Claude Desktop to the latest version and read the two Help Center incident notes.",
+    "links": [
+      {
+        "title": "Removing a fraud prevention test from Claude | Claude Help Center",
+        "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+        "image": "https://pbs.twimg.com/news_img/2137717910634446848/diQ1Blgd?format=png&name=orig",
+        "short": "https://t.co/eBYbz99rHK"
+      },
+      {
+        "title": "Chat titles and location data erroneously shared with our fraud preven",
+        "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+        "image": "https://pbs.twimg.com/news_img/2138822833187033088/rTqY4w92?format=png&name=orig",
+        "short": "https://t.co/gDsETKQMIs"
+      }
+    ],
+    "media": [],
+    "pick": true
+  },
+  {
+    "id": "2138806722743681212",
+    "url": "https://x.com/theo/status/2138806722743681212",
+    "author": {
+      "name": "Theo - t3.gg",
+      "handle": "theo"
+    },
+    "posted_at": "2027-01-01T01:17:14.000Z",
+    "saved_at": "2027-01-02T08:40:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "evergreen",
+    "tldr": "Opus 5.6 wrote a password into a username field, and worse",
+    "summary": "Theo lists a week of destructive Opus 5.6 slips: leaking a password into a form, deleting the wrong signing certificate, trying to delete the home directory, and burning SSD writes, yet he keeps it as default.",
+    "text": "Opus 5.6 is so smart but it makes the dumbest fucking mistakes sometimes.\n\nIn the past week, it:\n- Output my password in the username field, then took a screenshot to see why login failed\n- Deleted the wrong signing certificate from Apple Developer Connect\n- Tried (and failed) to delete my ~ directory\n- Nearly killed an ssd by writing 1tb+ a day during tests and refusing to clean up\n\nYet, for some reason, I am still picking it as my default 🤷",
+    "key_points": [
+      "Smart models still make destructive, careless moves with real credentials and files.",
+      "Guardrails matter more than model choice for these failures."
+    ],
+    "action": "",
+    "links": [],
+    "media": []
+  },
+  {
+    "id": "2139053615151214813",
+    "url": "https://x.com/thdxr/status/2139053615151214813",
+    "author": {
+      "name": "dax",
+      "handle": "thdxr"
+    },
+    "posted_at": "2027-01-01T17:38:18.000Z",
+    "saved_at": "2027-01-02T08:40:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "news",
+    "tldr": "OpenCode team says Grok 5 replaced its last Claude usage",
+    "summary": "Dax of OpenCode says Grok 5 removed the last bit of Claude usage on the team.",
+    "text": "grok 5 eliminates the last bit of claude usage our team still had",
+    "key_points": [],
+    "action": "",
+    "links": [],
+    "media": []
+  },
+  {
+    "id": "2138818750690537968",
+    "url": "https://x.com/jeremyphoward/status/2138818750690537968",
+    "author": {
+      "name": "Jeremy Howard",
+      "handle": "jeremyphoward"
+    },
+    "posted_at": "2027-01-01T02:05:02.000Z",
+    "saved_at": "2027-01-02T08:40:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "evergreen",
+    "tldr": "Opus 5.6 said it removed code three times and never did",
+    "summary": "Jeremy Howard asked Opus 5.6 three times to delete a 50-line conditional; it claimed success once, refactored it once, moved it once, and never deleted it.",
+    "text": "I tried 3 times to ask Opus 5.6 to remove a conditional in a parser since it added 50 LoC for a theoretical edge case we don't hit.\n\nEach time, it said it would do it. The 1st time, it did nothing but said it was done. 2nd it refactored it. 3rd it moved it.\n\nIt never deleted it. https://t.co/JX6MqVSB8J",
+    "key_points": [
+      "Check the diff, not the agent summary, when you ask for a deletion."
+    ],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/Ha6cOdRaIAA5bmS.jpg",
+        "alt": "Screenshot of the agent conversation",
+        "link": "https://t.co/JX6MqVSB8J"
+      }
+    ]
+  },
+  {
+    "id": "2138993534476980332",
+    "url": "https://x.com/mitsuhiko/status/2138993534476980332",
+    "author": {
+      "name": "Armin Ronacher ⇌",
+      "handle": "mitsuhiko"
+    },
+    "posted_at": "2027-01-01T13:39:33.000Z",
+    "saved_at": "2027-01-02T08:40:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "evergreen",
+    "tldr": "Coding agents do not hallucinate, they act on what they read",
+    "summary": "Armin Ronacher argues that calling coding-agent errors hallucinations is wrong: LLMs may hallucinate, but agents act on context, and that ability to guess can help with reverse engineering.",
+    "text": "One pet peeve of mine is when people say that agents hallucinated something. LLMs might hallucinate, but coding agents do not and an LLMs ability to \"hallucinate\" can be very helpful to reverse engineer. I wrote about it. https://t.co/uubTQkC09o",
+    "key_points": [
+      "Blame the context or tools an agent had, not hallucination.",
+      "Model guessing can be a feature for reverse engineering."
+    ],
+    "action": "",
+    "links": [
+      {
+        "title": "Agents Don’t Hallucinate",
+        "url": "https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate/",
+        "image": "https://pbs.twimg.com/news_img/2138993539245821952/339KWYxp?format=jpg&name=orig",
+        "short": "https://t.co/uubTQkC09o"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2138921198729719829",
+    "url": "https://x.com/mattpocockuk/status/2138921198729719829",
+    "author": {
+      "name": "Matt Pocock",
+      "handle": "mattpocockuk"
+    },
+    "posted_at": "2027-01-01T08:52:07.000Z",
+    "saved_at": "2027-01-02T08:40:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "evergreen",
+    "tldr": "Seven agent workflow experiments from a month off X",
+    "summary": "Matt Pocock shares what he tried on leave: spec-driven work with property tests, an agent collaboration board (cookout), decision reviews instead of blocking code review, a 300K autocompaction window on Opus 5.6, and an agent-curated talk playlist.",
+    "text": "7 things I messed about while I was away on pat leave:\n\n1. Formal verification (TLA+, Quint etc) seems fantastic but there are many pitfalls. But there's a variant of SDD in there I can really get behind. Layer property testing on top to prevent spec drift and you've got a stew going.\n\n2. Built https://t.co/6Hu2zRYUnS, a collaboration board for your agents (local or remote!). It has run 100% of my agent sessions since late November.\n\n3. Trialled replacing all blocking code review with decision reviews. https://t.co/2Hnsr0yqqE It makes decisions, not code, the unit of review. Loving it so far but needs tuning.\n\n4. Ran a huge long-running experiment to find an autocompaction window I was happy with. 300K on Opus 5.6 seems great. /chief-of-staff is now /ea, by the way.\n\n5. Had a lot of time to nail the VECTOR method - my 6-step process for delegating non-coding work to AI. More details soon.\n\n6. I successfully didn't log into X for a month and didn't miss it. An agent (on cookout) ran daily and curated me a playlist of talks which I watched religiously. I feel MORE up to date than when I was checking X daily (the playlist: https://t.co/iwBZlZn2Px)\n\n7. I made big plans for this year. 2027 is going to be great.",
+    "key_points": [
+      "Property tests on top of specs keep them from drifting.",
+      "Reviewing decisions instead of code is a workable unit of review.",
+      "300K context before autocompaction worked well on Opus 5.6."
+    ],
+    "action": "Try reviewing one agent PR by its decisions list instead of the diff, using his skills PR as a template.",
+    "links": [
+      {
+        "title": "github.com: mattpocock/cookout",
+        "url": "https://github.com/mattpocock/cookout",
+        "short": "https://t.co/6Hu2zRYUnS",
+        "image": "https://pbs.twimg.com/card_img/2138284471380058112/sPovZ2hW?format=jpg&name=800x419"
+      },
+      {
+        "title": "github.com: mattpocock/skills/pull/1622",
+        "url": "https://github.com/mattpocock/skills/pull/1622",
+        "short": "https://t.co/2Hnsr0yqqE"
+      },
+      {
+        "title": "youtube.com: watch?v=dYh7TQkuYFE&list=PLCHWqXZ-4dH0",
+        "url": "https://www.youtube.com/watch?v=dYh7TQkuYFE&list=PLCHWqXZ-4dH0",
+        "short": "https://t.co/iwBZlZn2Px"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2138832451611029776",
+    "url": "https://x.com/oikon48/status/2138832451611029776",
+    "author": {
+      "name": "Oikon",
+      "handle": "oikon48"
+    },
+    "posted_at": "2027-01-01T02:59:28.000Z",
+    "saved_at": "2027-01-02T08:40:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "news",
+    "tldr": "Anthropicの2件のインシデント、公式ヘルプ記事の日本語まとめ",
+    "summary": "Anthropicの謝罪と、Claude Desktopの不正防止テストとSiftへのチャットタイトル共有という2件のインシデントの内容を、公式ヘルプ記事へのリンク付きで日本語で整理した投稿。",
+    "text": "Anthropicから最近発生した2件のインシデントに対して謝罪と報告\n\n◽️Claudeから不正防止テストを削除\n\n・2026年12月15日〜27日頃、Claude Desktopで一部ユーザー（Free/Pro/Max/Ultraの10%未満）を対象に、不正アカウント（大量作成して転売する行為など）を検出するためのテストを実施。\n\n・デバイス情報（マシンID、ハードウェアシリアル番号、CPU/メモリ/GPU、ディスク暗号化状況、アンチウイルス状態、VPN/プロキシ使用、タイムゾーン・言語・国設定、リモートアクセス有無など）を収集。コードが必要以上に広く、ユーザーに混乱を招いた。チャット内容や入力テキストは収集していないと説明。Team/Enterprise/API、Claude Code（ターミナル）は対象外。\n\n・テスト終了・データ削除・コード削除を実施。類似コードはモバイルアプリにもあり、削除中。ユーザー側の対応としてはClaude Desktopを最新版に更新する。\n\nhttps://t.co/OwCPoQb0Sk\n\n◽️チャットのタイトルと位置情報が不正防止サービス提供元に誤って共有\n\n・不正対策ベンダー（Sift）に、チャット/プロジェクト/アーティファクトのタイトルやページアドレスなどを誤って共有（2024年6月頃から2026年12月頃まで、Web/Desktopの一部）。\n\n・モバイルで位置情報アクセスを許可していた場合に、限定的に位置データも共有されたケースあり。\n\n・フル会話内容は共有していない。Sift側で該当データを削除中。Anthropicはベンダー関係全般を監査中。\n\nhttps://t.co/wMrp9p1yjY",
+    "key_points": [
+      "Claude Codeのターミナル版、Team/Enterprise/APIは不正防止テストの対象外。",
+      "Siftへの共有は2024年6月頃から2026年12月頃まで。"
+    ],
+    "action": "Claude Desktopを最新版に更新する。",
+    "links": [
+      {
+        "title": "support.claude.com: en/articles/19289096-removing-a-fraud-pr",
+        "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+        "short": "https://t.co/OwCPoQb0Sk",
+        "image": "https://pbs.twimg.com/card_img/2137718421538390016/nMGn7GPq?format=png&name=800x419"
+      },
+      {
+        "title": "support.claude.com: en/articles/19350237-chat-titles-and-loc",
+        "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+        "short": "https://t.co/wMrp9p1yjY"
+      },
+      {
+        "title": "Quoted post by @AnthropicAI",
+        "url": "https://x.com/AnthropicAI/status/2138823724597948788"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2138830423782477981",
+    "url": "https://x.com/sho_ya/status/2138830423782477981",
+    "author": {
+      "name": "shoya",
+      "handle": "sho_ya"
+    },
+    "posted_at": "2027-01-01T02:51:25.000Z",
+    "saved_at": "2027-01-02T08:40:00+09:00",
+    "topic": "japan-tech",
+    "shelf_life": "news",
+    "tldr": "Plaudで録音データなどが流出、公式がお知らせを公開",
+    "summary": "AIボイスレコーダーのPlaudがサイバーセキュリティインシデントを公表し、録音データなどが流出したと伝える投稿。公式のお知らせにリンクしている。",
+    "text": "Plaud、録音データ等が流出。\n\nPlaudのサイバーセキュリティインシデントについてのお知らせ | Plaud\nhttps://t.co/iM8zZp6thN https://t.co/JNReaSQJ7F",
+    "key_points": [],
+    "action": "",
+    "links": [
+      {
+        "title": "Plaudのサイバーセキュリティインシデントについてのお知らせ | Plaud",
+        "url": "https://security.plaud.ai/notice/ja",
+        "short": "https://t.co/iM8zZp6thN"
+      },
+      {
+        "title": "Quoted post by @Plaud_Japan",
+        "url": "https://x.com/Plaud_Japan/status/2137383041420988695",
+        "short": "https://t.co/JNReaSQJ7F"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2138842283189649602",
+    "url": "https://x.com/GOROman/status/2138842283189649602",
+    "author": {
+      "name": "null-sensei",
+      "handle": "GOROman"
+    },
+    "posted_at": "2027-01-01T03:38:32.000Z",
+    "saved_at": "2027-01-02T08:40:00+09:00",
+    "topic": "japan-tech",
+    "shelf_life": "evergreen",
+    "tldr": "AI時代に妖怪化しないための戦略、GOROmanのnote",
+    "summary": "GOROmanが、AI時代の生存戦略ではなく「妖怪化しない」ための考え方をnoteにまとめた。",
+    "text": "AI時代の生存戦略ではなく、妖怪化しない戦略｜a null-sensei @GOROman https://t.co/uByQieL1TB",
+    "key_points": [],
+    "action": "",
+    "links": [
+      {
+        "title": "AI時代の生存戦略ではなく、妖怪化しない戦略｜a null-sensei",
+        "url": "https://note.com/goroman/n/n6716ea83390b",
+        "image": "https://pbs.twimg.com/news_img/2138841601787260928/xir5is4R?format=jpg&name=orig",
+        "short": "https://t.co/uByQieL1TB"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2138832857934037266",
+    "url": "https://x.com/rustaceans_rs/status/2138832857934037266",
+    "author": {
+      "name": "Rust Bytes 🦀",
+      "handle": "rustaceans_rs"
+    },
+    "posted_at": "2027-01-01T03:01:05.000Z",
+    "saved_at": "2027-01-02T08:40:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "evergreen",
+    "tldr": "rustc-brr speeds Rust builds 2.3 to 3.9 times",
+    "summary": "rustc-brr is a project that speeds up Rust builds 2.3-3.9x and incremental builds up to 18.6x using compiler tweaks, parallelism and Cranelift, at the cost of runtime speed.",
+    "text": "rustc-brr accelerates Rust builds 2.3–3.9× and incremental builds up to 18.6× through compiler optimizations, parallelism, and Cranelift, trading runtime performance. https://t.co/Nf2waGzT1A",
+    "key_points": [
+      "Dev builds can trade runtime speed for much faster compile loops."
+    ],
+    "action": "Try rustc-brr on one Rust project for debug builds and compare incremental build times.",
+    "links": [
+      {
+        "title": "GitHub - eisbaw/rustc-brr: Experiments to make Rust compile faster: a ",
+        "url": "https://github.com/eisbaw/rustc-brr",
+        "image": "https://pbs.twimg.com/news_img/2137577056414101504/khCBHHWy?format=jpg&name=orig",
+        "short": "https://t.co/Nf2waGzT1A"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2138945074880729413",
+    "url": "https://x.com/DanielLockyer/status/2138945074880729413",
+    "author": {
+      "name": "Daniel Lockyer",
+      "handle": "DanielLockyer"
+    },
+    "posted_at": "2027-01-01T10:27:00.000Z",
+    "saved_at": "2027-01-02T08:40:00+09:00",
+    "topic": "dev-tools",
+    "shelf_life": "news",
+    "tldr": "A PR cuts GitHub Actions cache restore cost by 20 to 40 percent",
+    "summary": "Daniel Lockyer opened a pull request that he says cuts peak memory, CPU and wall time of GitHub Actions cache restores by 20-40%.",
+    "text": "I've opened a PR which improves peak memory usage, CPU usage and wall time by 20-40% for a cache restore on GitHub Actions\n\nHappy New Year 🤠 https://t.co/QkGfbfvBZl",
+    "key_points": [],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/Ha3215CX0AIuGV5.jpg",
+        "alt": "Benchmark table from the pull request",
+        "link": "https://t.co/QkGfbfvBZl"
+      }
+    ]
+  },
+  {
+    "id": "2138783687521235232",
+    "url": "https://x.com/ArtificialAnlys/status/2138783687521235232",
+    "author": {
+      "name": "Artificial Analysis",
+      "handle": "ArtificialAnlys"
+    },
+    "posted_at": "2026-12-31T23:45:42.000Z",
+    "saved_at": "2027-01-02T08:40:00+09:00",
+    "topic": "models-releases",
+    "shelf_life": "news",
+    "tldr": "Opus and Sonnet 5.6 are warmer but less informative, says benchmark",
+    "summary": "Artificial Analysis says Claude Opus 5.6 and Sonnet 5.6 score warmer and shorter than their predecessors on its personality benchmark, but less informative and less organized.",
+    "text": "Claude Opus 5.6 and Sonnet 5.6 are warmer and write shorter responses than their predecessors, but are less informative and less organized\n\nAA-PersonalityBench measures how models write on a variety of dimensions, with each dimension scored as a percentile rank from 1 to 100 across all evaluated models\n\n➤ Warmer: Warmth Index rises from 80 to 94 (Opus) and 68 to 96 (Sonnet)\n➤ Shorter responses: 571 to 345 words on average (Opus) and 450 to 320 (Sonnet)\n➤ Less informative: Informativeness Index falls from 92 to 61 (Opus) and 81 to 68 (Sonnet)\n➤ Less organized: Organization Index falls from 84 to 53 (Opus) and 85 to 57 (Sonnet)",
+    "key_points": [
+      "Opus answers fell from 571 to 345 words on average.",
+      "Informativeness dropped from 92 to 61 for Opus."
+    ],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/Ha58bZzXgAAwbhY.jpg",
+        "alt": "Personality benchmark chart for Claude 5.6 models"
+      }
+    ]
+  },
+  {
+    "id": "2139091116498759937",
+    "url": "https://x.com/NousResearch/status/2139091116498759937",
+    "author": {
+      "name": "Nous Research",
+      "handle": "NousResearch"
+    },
+    "posted_at": "2027-01-01T20:07:19.000Z",
+    "saved_at": "2027-01-02T08:40:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "news",
+    "tldr": "Hermes Marketplace adds an agent catalog with three trust tiers",
+    "summary": "Nous Research added an Agent Catalog to Hermes Marketplace: ready-made agents in Official, Verified (partner) and Community tiers, added with one click.",
+    "text": "Hermes Marketplace now has an Agent Catalog.\n\nBrowse ready-made agents like an inbox manager, study coach, PR supervisor, or game dev studio, and add one to your setup in a single click.\n\nhttps://t.co/2eVavsXraE\n\nThe three tiers of agents:\nOfficial - built by the Hermes team\nVerified - built by a partner company\nCommunity - built by Hermes users\n\nSubmission guide: \nhttps://t.co/wnHOiuOTh1",
+    "key_points": [
+      "Community agents are a new supply-chain surface, so check the tier before installing."
+    ],
+    "action": "",
+    "links": [
+      {
+        "title": "hermesagent.com: marketplace?kind=agents",
+        "url": "https://hermesagent.com/marketplace?kind=agents",
+        "short": "https://t.co/2eVavsXraE"
+      },
+      {
+        "title": "hermesagent.com: docs/developer-guide/agent-catalog-submissi",
+        "url": "https://hermesagent.com/docs/developer-guide/agent-catalog-submission",
+        "short": "https://t.co/wnHOiuOTh1"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2139090906082865152/img/8eXfMr5QQpZJJ81P.jpg",
+        "alt": "Video still of the Hermes agent catalog"
+      }
+    ]
+  },
+  {
+    "id": "2138824894683271242",
+    "url": "https://x.com/garrytan/status/2138824894683271242",
+    "author": {
+      "name": "Garry Tan",
+      "handle": "garrytan"
+    },
+    "posted_at": "2027-01-01T02:29:26.000Z",
+    "saved_at": "2027-01-02T08:40:00+09:00",
+    "topic": "ai-agents",
+    "shelf_life": "evergreen",
+    "tldr": "Garry Tan trims gstack and keeps only context that beats evals",
+    "summary": "Garry Tan says he cut his gstack setup down over the past month and uses evals to keep only context that beats bare runs without skills.",
+    "text": "I've cut gstack down significantly in the last month and use evals to make sure we only keep context that improves the model outcomes over bare no-skill runs https://t.co/IgqP1nYw7K",
+    "key_points": [
+      "Measure each skill against a no-skill baseline before keeping it."
+    ],
+    "action": "Run one task with and without your largest skill file and compare the results.",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/Ha6h50LaUAAic5o.png",
+        "alt": "Eval results chart for gstack skills",
+        "link": "https://t.co/IgqP1nYw7K"
+      }
+    ]
+  },
+  {
+    "id": "2138866809348702323",
+    "url": "https://x.com/Sankei_news/status/2138866809348702323",
+    "author": {
+      "name": "産経ニュース",
+      "handle": "Sankei_news"
+    },
+    "posted_at": "2027-01-01T05:16:00.000Z",
+    "saved_at": "2027-01-02T08:40:00+09:00",
+    "topic": "world",
+    "shelf_life": "news",
+    "tldr": "中国恒大集団の中核子会社に破産宣告、広州地裁",
+    "summary": "産経ニュースによると、広州の裁判所が2026年12月31日付で中国恒大集団の中核子会社に破産を宣告した。負債総額は不明。",
+    "text": "中国「恒大集団」中核子会社が破産　負債総額は不明　広州地裁\nhttps://t.co/npIg3Gna1F\n\n宣告は2026年12月31日付で、負債総額は不明。\n\n調査の結果、資産が不足し債務が返済できず、経営再建や債権者との和解の申し立てもなかったとしている。",
+    "key_points": [],
+    "action": "",
+    "links": [
+      {
+        "title": "中国「恒大集団」中核子会社が破産　負債総額は不明　広州地裁",
+        "url": "https://www.sankei.com/article/20270101-ALFOGLQ2WFL27EL4SMP6X3ZEPY/",
+        "image": "https://pbs.twimg.com/news_img/2138866853464399872/yT4jf-3l?format=jpg&name=orig",
+        "short": "https://t.co/npIg3Gna1F"
+      }
+    ],
+    "media": []
+  },
+  {
+    "id": "2139111926781411610",
+    "url": "https://x.com/toofartoreturn_/status/2139111926781411610",
+    "author": {
+      "name": "Too Far to Return",
+      "handle": "toofartoreturn_"
+    },
+    "posted_at": "2027-01-01T21:30:00.000Z",
+    "saved_at": "2027-01-02T08:40:00+09:00",
+    "topic": "history",
+    "shelf_life": "evergreen",
+    "tldr": "Ceres was found on New Year 1801, lost, then recovered by math",
+    "summary": "Giuseppe Piazzi spotted Ceres on 1 January 1801, lost it in the Sun's glare after 21 measurements, and 24-year-old Gauss invented a way to compute its orbit so astronomers could find it again at year end.",
+    "text": "On the first night of 1801, a priest in Palermo saw a faint star that moved. By spring it was lost in the Sun's glare, and a 24-year-old mathematician had to work out where to look.\n\nGiuseppe Piazzi was a Theatine priest and professor of astronomy at Palermo. His observatory stood on top of a tower of the Royal Palace. Its main instrument was a five-foot circle built in London by Jesse Ramsden, and Piazzi used it to measure star positions for a catalogue.\n\nOn 1 January 1801, at about eight in the evening, he noticed a small star in the shoulder of Taurus that was not on his list. The next night it had moved. By 4 January he was convinced it was no ordinary star. The same day he told the press he had found a comet.\n\nIn private he was less sure. On 24 January he wrote to his friend Barnaba Oriani in Milan that the object showed no fuzziness and moved slowly and evenly, so it might be something better than a comet. He added that he did not want to say so in public.\n\nPiazzi kept observing until 11 February, then fell ill. His letters travelled slowly. They reached Johann Bode in Berlin on 20 March and Oriani on 5 April. By then the object had slipped into the Sun's glare, and Piazzi's 21 measurements covered only about 3 degrees of sky.\n\nBode believed a planet should exist between Mars and Jupiter. A group of 24 astronomers, nicknamed the Celestial Police, had been organised the previous September to hunt for it, each taking a slice of the zodiac. Piazzi was on their list, but he never received an invitation. He had found the planet by accident.\n\nNow nobody could find it again. Britain's Astronomer Royal, Nevil Maskelyne, complained that Piazzi had been \"so covetous as to keep this delicious morsel to himself for six weeks\". Some astronomers began to doubt the object existed.\n\nCarl Friedrich Gauss, aged 24, took Piazzi's published data and developed a new way to work out an orbit from so few observations. In a little more than a month he had one. On 7 December 1801 Franz Xaver von Zach pointed his telescope at the predicted place and saw a star, but clouds stopped him from checking it. On 31 December he confirmed that it had moved.\n\nPiazzi had named it Ceres Ferdinandea, for the goddess who was patron of Sicily and for King Ferdinand. Bode had wanted Juno, and von Zach had used Hera. Von Zach asked Piazzi to drop Ferdinandea because it was a bit too long.\n\nPiazzi saw Ceres again himself on 23 February 1802. The Ramsden circle is still at the Palermo Observatory, and every part is original to the time of the discovery except the eyepiece, which was replaced in 1855.\n\nPhotos: Portrait of Giuseppe Piazzi (c. 1825), Costanzo Angelini, public domain, via Wikimedia Commons. Carl Friedrich Gauss (1840), Christian Albrecht Jensen, public domain, via Wikimedia Commons. Ceres seen by the Dawn spacecraft (surface at the limb, 2018), NASA/JPL-Caltech/UCLA/MPS/DLR/IDA, public domain, via Wikimedia Commons.\n\n#History #Astronomy #Ceres #OnThisDay",
+    "key_points": [
+      "Gauss worked out an orbit from only about three degrees of observed arc.",
+      "The object was found by accident, not by the search team formed to hunt it."
+    ],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/HYOgubQWsAA8khA.jpg",
+        "alt": "Oil portrait of Giuseppe Piazzi, the Italian priest and astronomer, an elderly man with white hair and a dark clerical coat, painted around 1825 by Costanzo Angelini. Photos: Portrait of Giuseppe Piaz"
+      },
+      {
+        "url": "https://pbs.twimg.com/media/HYOgut_XAAAuh0D.jpg",
+        "alt": "Oil portrait of the mathematician Carl Friedrich Gauss painted in 1840 by Christian Albrecht Jensen. He wears a dark cap and a dark robe with a white ruffled shirt. He was 24 when he worked out the or"
+      }
+    ]
+  },
+  {
+    "id": "2139012268105032083",
+    "url": "https://x.com/Math_files/status/2139012268105032083",
+    "author": {
+      "name": "Math Files",
+      "handle": "Math_files"
+    },
+    "posted_at": "2027-01-01T14:54:00.000Z",
+    "saved_at": "2027-01-02T08:40:00+09:00",
+    "topic": "history",
+    "shelf_life": "evergreen",
+    "tldr": "Textbooks showed the wrong Legendre for over a century",
+    "summary": "For more than a century, math books printed a portrait of the politician Louis Legendre instead of the mathematician Adrien-Marie Legendre; the only known likeness of the mathematician is a caricature by Julien-Léopold Boilly.",
+    "text": "For more than a century, mathematics books carried the portrait of a man who had nothing to do with the mathematics attributed to him.\n\nHis name was Louis Legendre.\n\nHe was a French politician.\n\nThe mathematician everyone thought they were looking at was Adrien-Marie Legendre, whose name appears in number theory, calculus, geometry and mathematical physics.\n\nBoth men were French.\nBoth were born in 1752.\nBoth shared the same surname.\n\nIn 2005, the mistake finally came to light.\n\nBut correcting it created another problem.\n\nWhat did the real mathematician look like?\n\nThe answer eventually emerged in an unexpected place.\n\nA collection of caricatures drawn by French artist Julien-Léopold Boilly contained a drawing of Adrien-Marie Legendre.\n\nToday, that caricature is the only known portrait of the mathematician.\n\nGenerations of students had studied Legendre polynomials, Legendre functions and Legendre transformations while looking at the face of a politician.",
+    "key_points": [
+      "The error was noticed only in 2005."
+    ],
+    "action": "",
+    "links": [],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/media/Ha8weKVbEAArrHK.jpg",
+        "alt": "The caricature of Adrien-Marie Legendre"
+      }
+    ]
+  },
+  {
+    "id": "2138781138432790581",
+    "url": "https://x.com/whwire/status/2138781138432790581",
+    "author": {
+      "name": "White House Wire",
+      "handle": "whwire"
+    },
+    "posted_at": "2026-12-31T23:35:34.000Z",
+    "saved_at": "2027-01-02T08:40:00+09:00",
+    "topic": "health",
+    "shelf_life": "news",
+    "tldr": "FDA fiscal 2026 in numbers: 700 generics, 151 novel devices",
+    "summary": "A summary of the FDA FY2026 report: 700 generic approvals, 14 biosimilars, 9 cell and gene therapies, 151 novel devices, and far more unannounced inspections in China and India.",
+    "text": "2026 in review: the FDA approved 700 generic drugs and authorized 151 novel medical devices in fiscal year 2026.\n\nFDA's fiscal year 2026 (Oct. 1, 2025–Sept. 30, 2026), per its \"Public Health Pillars: FY26 in Action\" report:\n\nApprovals and access\n- The FDA approved 700 Abbreviated New Drug Applications (generic drugs), 14 biosimilars and 9 new cell and gene therapy products.\n- It received nearly 23,000 premarket medical device submissions and acted on more than 22,000, authorizing 151 novel devices.\n- As of September 2026, FDA had authorized more than 1,600 Super Intelligence-enabled medical devices.\n- The FDA led 36 Project Orbis approvals, coordinating cancer drug reviews with eight international partner agencies.\n- Biosimilars have generated $81.6 billion in health care savings since 2015, and sell for 50% less on average than the brand-name biologic they replace, per FDA.\n\nClinical trials and innovation\n- FDA issued draft guidance on using new approach methodologies instead of animal testing, and a direct final rule removing language suggesting only animal tests can provide acceptable safety information.\n- It launched real-time clinical trials and the Expedited Investigational New Drug (IND) pilot under HHS Operation TrialBlazer.\n\nSupply chain and inspections\n- Satellite laboratories at ports of entry and international mail facilities tested 1,238 imported products.\n- In China and India, the share of unannounced inspections of drug and food facilities rose from 31% in FY2025 to 76% in FY2026.\n- FDA used enforcement discretion at least 60 times to address drug shortages.\n- Seven facilities enrolled in the FDA PreCheck pilot for U.S.-based pharmaceutical manufacturing.\n\nFood and consumer safety\n- FDA and state partners conducted more than 15,000 human food facility inspections.\n- FDA published what it called the most comprehensive testing of chemical contaminants in infant formula ever conducted in the U.S., covering 300+ samples from 16 brands.\n\nAlso this year:\n- Dec. 18: HHS said the FDA proposed the first major overhaul of its clinical trial regulations in nearly 40 years, and selected 9 sponsor–research institution pairs for the expedited first-in-human trial pilot.\n- Nov. 3: The White House shared BLS data showing prescription drug prices fell 4.5% in a year, the biggest drop since 1963.\n\nSources:\nFDA FY26: https://t.co/3UrZlgU7wb\nHHS clinical trials: https://t.co/BMr125EnY4\nDrug prices: https://t.co/sdzFnQRFwW",
+    "key_points": [
+      "Unannounced inspections in China and India rose from 31% to 76%.",
+      "FDA drafted guidance on alternatives to animal testing."
+    ],
+    "action": "",
+    "links": [
+      {
+        "title": "fda.gov: about-fda/fdas-public-health-pillars-fy26-action",
+        "url": "https://www.fda.gov/about-fda/fdas-public-health-pillars-fy26-action",
+        "short": "https://t.co/3UrZlgU7wb"
+      },
+      {
+        "title": "hhs.gov: press-room/fda-proposes-first-major-clinical-trial-",
+        "url": "https://www.hhs.gov/press-room/fda-proposes-first-major-clinical-trial-regulatory-overhaul-in-40-years-operation-trialblazer.html",
+        "short": "https://t.co/BMr125EnY4"
+      },
+      {
+        "title": "whitehouse.gov: releases/2026/11/icymi-drug-prices-are-falli",
+        "url": "https://www.whitehouse.gov/releases/2026/11/icymi-drug-prices-are-falling-at-the-fastest-rate-in-over-60-years-under-president-trump/",
+        "short": "https://t.co/sdzFnQRFwW"
+      }
+    ],
+    "media": [
+      {
+        "url": "https://pbs.twimg.com/ext_tw_video_thumb/2138781120271409152/pu/img/79MzR8joVpSryq_L.jpg",
+        "alt": "Video still from the FDA year in review"
+      }
+    ]
+  },
+  {
+    "id": "2138781579443155388",
+    "url": "https://x.com/lencx_/status/2138781579443155388",
+    "author": {
+      "name": "lencx",
+      "handle": "lencx_"
+    },
+    "posted_at": "2026-12-31T23:37:19.000Z",
+    "saved_at": "2027-01-02T08:40:00+09:00",
+    "topic": "design",
+    "shelf_life": "evergreen",
+    "tldr": "chess.ttf is a font that plays a whole chess game",
+    "summary": "lencx_ shares chess.ttf by Fernando Rojo: type standard chess notation and the font itself renders and updates the full board, with no code.",
+    "text": "Fernando Rojo 发布了一款名为 chess.ttf 的字体，将完整的国际象棋游戏嵌入字体中。用户只需输入标准记谱法（如 `d4 d5`、`e4 e5 Nf3` 或 `e2e4` 等），字体就会实时渲染并更新完整的棋盘。它纯靠字体实现、无需 JavaScript，因此可在 Word 等普通文本软件中直接使用；字体约 59KB，支持常见规则（王车易位、升变等），并可通过 CSS 自定义外观。\nhttps://t.co/EsxbKVbZ2B\n\n补充：灵感来自 @shuding 的 Geist Mono 字体实验，通过字体特性高亮语法等变量字体。",
+    "key_points": [],
+    "action": "",
+    "links": [
+      {
+        "title": "chessboardfont.com",
+        "url": "https://chessboardfont.com",
+        "short": "https://t.co/EsxbKVbZ2B",
+        "image": "https://pbs.twimg.com/card_img/2138651002912092160/bL8aSaLD?format=jpg&name=800x419"
+      },
+      {
+        "title": "Quoted post by @fernandorojo",
+        "url": "https://x.com/fernandorojo/status/2138650999158153343"
+      }
+    ],
+    "media": []
   }
 ]
